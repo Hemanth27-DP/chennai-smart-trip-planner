@@ -19,3 +19,7 @@ export const addDays = (isoDate: string, n: number) => {
   return d.toISOString().slice(0, 10)
 }
 export const daysBetween = (a: string, b: string) => Math.round((+asUtc(b) - +asUtc(a)) / 86_400_000)
+export const duration = (min: number) => {
+  const [h, m] = [Math.floor(min / 60), min % 60]
+  return [h && `${h} hr`, (m || !h) && `${m} min`].filter(Boolean).join(' ')
+}

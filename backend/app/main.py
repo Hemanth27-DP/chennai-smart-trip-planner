@@ -8,7 +8,7 @@ from sqlalchemy import select
 
 from . import models
 from .config import get_settings
-from .db import Base, SessionLocal, engine
+from .db import SessionLocal, create_tables
 from .routers import account, booking, edits, feedback, guide, reference, trips
 from .services.seeding import DATA, seed_all
 
@@ -16,7 +16,7 @@ from .services.seeding import DATA, seed_all
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     """Create tables and load the seed data on first start."""
-    Base.metadata.create_all(engine)
+    create_tables()
     with SessionLocal() as db:
         if db.scalar(select(models.City.id).limit(1)) is None:
             seed_all(db)

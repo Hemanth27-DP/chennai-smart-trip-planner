@@ -10,6 +10,7 @@
 - **Phase 5b**: Video and Listen tabs behind `FEATURE_VIDEO_LISTEN`, recording script, local and Azure Blob storage. 10 videos seeded: YouTube allows embedding all of them, but nobody has watched them. English descriptions and narration text for 22 places, Tamil for 22, Hindi for 9, copied from Wikipedia and unverified. No audio recorded yet.
 - **Redesign** (25 December 2026): photo-led screens inspired by pickyourtrail.com, 24 credited Wikimedia Commons cover photos, trip search and place picks on the start page, `/credits`. Every feature re-tested: `docs/TEST-RECORD.md`.
 - **Phase 7**: simulated annealing behind the Scheduler interface (comparison only, the app still uses the genetic algorithm), `scripts/benchmark.py` with results in `docs/benchmark/`, feedback form at `/feedback`, `scripts/export_feedback.py`.
+- **Browsing** (25 December 2026): places sorted by type and part of the city (`area` in `pois.json`, unverified), `/places` page with search and filters, must-see list by type, My Trips by stage, `start.py` to run everything locally.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.

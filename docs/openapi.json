@@ -2418,6 +2418,11 @@
             "type": "string",
             "title": "Category"
           },
+          "area": {
+            "type": "string",
+            "title": "Area",
+            "description": "Part of the city, for browsing"
+          },
           "lat": {
             "type": "number",
             "title": "Lat"
@@ -2460,6 +2465,7 @@
           "id",
           "name",
           "category",
+          "area",
           "lat",
           "lng",
           "entry_fee",

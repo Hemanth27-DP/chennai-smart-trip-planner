@@ -3,7 +3,7 @@ import { copy } from '../copy'
 import { Kolam } from './Kolam'
 
 /** A place's cover photo. Credits are on the photo credits page and in the place guide. */
-export function PlacePhoto({ place, className = '', large }: { place: Place; className?: string; large?: boolean }) {
+export function PlacePhoto({ place, className = '', large, alt }: { place: Place; className?: string; large?: boolean; alt?: string }) {
   const p = place.photo
   if (!p)
     return (
@@ -12,7 +12,7 @@ export function PlacePhoto({ place, className = '', large }: { place: Place; cla
         <span className="sr-only">{copy.place.noPhoto}</span>
       </div>
     )
-  return <img src={mediaUrl((!large && p.thumb_url) || p.url)} alt={p.caption ?? place.name} loading="lazy" decoding="async" className={`bg-bay-100 object-cover ${className}`} />
+  return <img src={mediaUrl((!large && p.thumb_url) || p.url)} alt={alt ?? p.caption ?? place.name} loading="lazy" decoding="async" className={`bg-bay-100 object-cover ${className}`} />
 }
 
 /** Up to `max` photos side by side; the first one is wider. */

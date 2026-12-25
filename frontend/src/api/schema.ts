@@ -728,6 +728,11 @@ export interface components {
             name: string;
             /** Category */
             category: string;
+            /**
+             * Area
+             * @description Part of the city, for browsing
+             */
+            area: string;
             /** Lat */
             lat: number;
             /** Lng */

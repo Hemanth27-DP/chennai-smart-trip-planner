@@ -8,8 +8,17 @@ way of travelling (train, bus, flight), can swap stops, and then follow a bookin
 **All fares, hotels, opening hours and entry fees are unverified sample data.** Nothing is booked or paid for here.
 
 ## Run it
-Needs Python 3.12+ and Node 22+. No keys are needed: the app uses fixtures until you add some.
+Needs [Python 3.12+](https://www.python.org/downloads/), [Node 22+](https://nodejs.org/) and [Git](https://git-scm.com/downloads).
+No keys are needed: the app uses sample data until you add some.
 
+```bash
+git clone https://github.com/Hemanth27-DP/chennai-smart-trip-planner.git
+cd chennai-smart-trip-planner
+python3 start.py        # Windows: py start.py
+```
+It installs what it needs, starts everything and opens http://localhost:5173. Stop with Ctrl+C.
+
+To run the two parts yourself, for development:
 ```bash
 # Terminal 1: API on http://localhost:8000 (docs at /docs). Creates and seeds SQLite on first start.
 cd backend
@@ -24,7 +33,7 @@ npm run dev
 ```
 
 After editing files in `backend/data/cities`, reload them with `python -m scripts.seed`.
-To start clean, stop the API and delete `backend/var/app.db`.
+To start clean, stop the app and delete `backend/var/app.db`. Do this too if it says the database is from an older version.
 
 ## Scripts
 Run from `backend` with the virtual environment active.
@@ -49,6 +58,7 @@ The browser tests start their own API and web server. Activate the backend virtu
 ## Layout
 | Path | What it holds |
 |---|---|
+| `start.py` | Installs and runs the whole app on your computer |
 | `backend/app/scheduler` | Genetic algorithm, the validity rules, and the `Scheduler` interface |
 | `backend/app/clients` | Places, Routes and TTS interfaces, each with fixture and live versions, and the cache |
 | `backend/app/services` | Feasibility, filtering, budget, planning, edits, booking, reminders, Place Guide |

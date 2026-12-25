@@ -56,6 +56,7 @@ class POI(Base):
     lat: Mapped[float] = mapped_column(Float)
     lng: Mapped[float] = mapped_column(Float)
     category: Mapped[str] = mapped_column(String(40), index=True)
+    area: Mapped[str] = mapped_column(String(60))  # part of the city, for browsing
     rating: Mapped[float] = mapped_column(Float)
     opening_hours: Mapped[dict] = mapped_column(JSON)  # {"mon": [["06:00", "12:00"], ...], ...}
     visit_min: Mapped[int] = mapped_column(Integer)

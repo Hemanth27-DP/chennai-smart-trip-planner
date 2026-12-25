@@ -6,6 +6,8 @@ import { ErrorState, Loading, Tag } from '../components/ui'
 import { copy } from '../copy'
 import { formatDay, money } from '../format'
 
+const GROUPS = ['confirmed', 'draft', 'completed'] as const
+
 export function MyTrips() {
   const c = copy.trips
   const trips = useQuery({ queryKey: ['trips'], queryFn: api.trips })
@@ -26,7 +28,12 @@ export function MyTrips() {
             <Link className="btn-primary mt-6" to="/plan">{copy.nav.plan}</Link>
           </div>
         ) : (
-          <ul className="space-y-4">{trips.data.map((t) => <Row key={t.id} trip={t} />)}</ul>
+          GROUPS.map((status) => ({ status, list: trips.data.filter((t) => t.status === status) })).filter((g) => g.list.length).map((g) => (
+            <section key={g.status} className="mb-10" aria-labelledby={`trips-${g.status}`}>
+              <h2 id={`trips-${g.status}`}>{c.groups[g.status]} <span className="ml-1 font-sans text-lg text-muted">{g.list.length}</span></h2>
+              <ul className="mt-4 space-y-4">{g.list.map((t) => <Row key={t.id} trip={t} />)}</ul>
+            </section>
+          ))
         )}
       </div>
     </>
@@ -49,7 +56,7 @@ function Row({ trip: t }: { trip: Trip }) {
       </p>
       <div className="flex grow flex-wrap items-center justify-between gap-x-6 gap-y-3 p-4 sm:p-5">
         <div>
-          <h2 className="text-2xl!">{name}</h2>
+          <h3 className="font-display text-2xl font-normal text-bay-900">{name}</h3>
           <p className="mt-1">{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}, {money(t.budget)}</p>
           <p className="mt-2"><Tag tone={t.status === 'confirmed' ? 'bay' : t.status === 'draft' ? 'saffron' : 'sand'}>{c.status[t.status]}</Tag></p>
         </div>
