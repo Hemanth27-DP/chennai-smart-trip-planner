@@ -9,12 +9,13 @@
 - **Phase 5**: confirm screen, booking checklist, My Trips, in-app reminders, optional email script (off).
 - **Phase 5b**: Video and Listen tabs behind `FEATURE_VIDEO_LISTEN`, recording script, local and Azure Blob storage. 10 videos seeded: YouTube allows embedding all of them, but nobody has watched them. English descriptions and narration text for 22 places, Tamil for 22, Hindi for 9, copied from Wikipedia and unverified. No audio recorded yet.
 - **Redesign** (25 December 2026): photo-led screens inspired by pickyourtrail.com, 24 credited Wikimedia Commons cover photos, trip search and place picks on the start page, `/credits`. Every feature re-tested: `docs/TEST-RECORD.md`.
+- **Phase 7**: simulated annealing behind the Scheduler interface (comparison only, the app still uses the genetic algorithm), `scripts/benchmark.py` with results in `docs/benchmark/`, feedback form at `/feedback`, `scripts/export_feedback.py`.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.
 2. Add Google keys, then make the first live calls. The live clients have only been tested against fake responses.
 3. Add Azure Speech, then `python -m scripts.generate_audio`.
-4. Phase 6 (Azure). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
+4. Phase 6 (free cloud, provider to be chosen). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
 
 ## Decisions
 - "Return" date and time mean when the group leaves Chennai. Each service within 4 hours of the requested time is considered and the cheapest wins.
@@ -35,6 +36,7 @@
 - Login tokens are kept in localStorage, and there is no rate limit or password reset.
 
 ## Open questions
-- Is `street_view_ok` by script acceptable (one more Google API on the server key), or will you set it by hand?
+- `street_view_ok`: the owner agreed on 25 December 2026 to use the Street View Static API. Run `scripts/check_street_view.py` once the server key is set.
+- The benchmark shows that letting mutation add and remove stops should improve the genetic algorithm. Not done, because the brief fixes the paper's operators.
 - UI copy has not arrived. All text is in `frontend/src/copy.ts`, ready to be replaced.
 - Every value in `backend/data/cities/chennai` needs your check.

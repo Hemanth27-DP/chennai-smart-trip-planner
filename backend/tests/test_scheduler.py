@@ -6,9 +6,11 @@ from datetime import date, timedelta
 
 import pytest
 
+from app.scheduler.annealing import AnnealingScheduler
 from app.scheduler.base import HOTEL, WEEKDAYS, DayWindow, Leg, Place, Problem, Visit, Weights
 from app.scheduler.ga import GeneticScheduler, fitness
 from app.scheduler.validity import travel_slot, violations
+from app.services.planner import DEFAULT_SCHEDULER
 
 LUNCH = (780, 840)
 
@@ -65,12 +67,13 @@ def independent_check(p: Problem, schedule) -> None:
         assert spent <= p.spend_cap + 1e-6
 
 
+@pytest.mark.parametrize("scheduler", [GeneticScheduler(), AnnealingScheduler()], ids=lambda s: s.name)
 @pytest.mark.parametrize("block", range(8))
-def test_no_invalid_schedule_is_ever_returned(block):
+def test_no_invalid_schedule_is_ever_returned(block, scheduler):
     scheduled = 0
     for seed in range(block * 25, block * 25 + 25):
         p = random_problem(seed)
-        result = GeneticScheduler().schedule(p, seed)
+        result = scheduler.schedule(p, seed)
         assert violations(p, result.schedule) == []
         independent_check(p, result.schedule)
         scheduled += sum(map(len, result.schedule))
@@ -146,3 +149,17 @@ def test_uneven_days_score_lower():
     even = [[Visit(600, 660, 1)], [Visit(600, 660, 2)]]
     uneven = [[Visit(600, 660, 1), Visit(690, 750, 2)], []]
     assert fitness(p, even) > fitness(p, uneven)
+
+
+def test_annealing_is_repeatable_and_improves_with_more_steps():
+    better = 0
+    for seed in range(10):
+        p = random_problem(seed)
+        assert AnnealingScheduler(50).schedule(p, seed) == AnnealingScheduler(50).schedule(p, seed)
+        short, full = AnnealingScheduler(1).schedule(p, seed), AnnealingScheduler().schedule(p, seed)
+        better += full.fitness > short.fitness + 1e-9
+    assert better >= 5
+
+
+def test_the_app_schedules_with_the_genetic_algorithm():
+    assert isinstance(DEFAULT_SCHEDULER(), GeneticScheduler)

@@ -223,6 +223,20 @@ class Reminder(Base):
     emailed_at: Mapped[datetime | None] = mapped_column(DateTime)
 
 
+class Feedback(Base):
+    """One answer sheet per person for the user study. Sending it again replaces it."""
+    __tablename__ = "feedback"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), unique=True)
+    easy: Mapped[int] = mapped_column(Integer)
+    interests: Mapped[int] = mapped_column(Integer)
+    realistic: Mapped[int] = mapped_column(Integer)
+    costs: Mapped[int] = mapped_column(Integer)
+    reuse: Mapped[int] = mapped_column(Integer)
+    comment: Mapped[str] = mapped_column(Text, default="")
+    updated_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow, onupdate=utcnow)
+
+
 class ApiCache(Base):
     __tablename__ = "api_cache"
     key: Mapped[str] = mapped_column(String(200), primary_key=True)

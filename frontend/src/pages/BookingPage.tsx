@@ -35,6 +35,9 @@ export function BookingPage() {
           {steps.map((s) => <Step key={s.id} step={s} tripId={id} />)}
         </ol>
         <Link className="btn-text mt-6" to={`/plans/${plan.id}`}>{c.viewPlan}</Link>
+        <p className="mt-6 border-t border-line pt-5">
+          {copy.feedback.prompt} <Link className="link" to="/feedback">{copy.footer.feedback}</Link>
+        </p>
       </div>
     </>
   )

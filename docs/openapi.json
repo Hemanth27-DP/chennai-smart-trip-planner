@@ -1405,6 +1405,84 @@
           }
         }
       }
+    },
+    "/api/feedback": {
+      "get": {
+        "tags": [
+          "feedback"
+        ],
+        "summary": "My Feedback",
+        "operationId": "my_feedback",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/FeedbackIn"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "title": "Response My Feedback"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      },
+      "put": {
+        "tags": [
+          "feedback"
+        ],
+        "summary": "Send Feedback",
+        "operationId": "send_feedback",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FeedbackIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FeedbackIn"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
     }
   },
   "components": {
@@ -1802,6 +1880,60 @@
           "warnings"
         ],
         "title": "FeasibilityOut"
+      },
+      "FeedbackIn": {
+        "properties": {
+          "easy": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Easy",
+            "description": "1 = strongly disagree, 5 = strongly agree"
+          },
+          "interests": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Interests",
+            "description": "1 = strongly disagree, 5 = strongly agree"
+          },
+          "realistic": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Realistic",
+            "description": "1 = strongly disagree, 5 = strongly agree"
+          },
+          "costs": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Costs",
+            "description": "1 = strongly disagree, 5 = strongly agree"
+          },
+          "reuse": {
+            "type": "integer",
+            "maximum": 5.0,
+            "minimum": 1.0,
+            "title": "Reuse",
+            "description": "1 = strongly disagree, 5 = strongly agree"
+          },
+          "comment": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Comment",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "easy",
+          "interests",
+          "realistic",
+          "costs",
+          "reuse"
+        ],
+        "title": "FeedbackIn"
       },
       "GuideEmbed": {
         "properties": {

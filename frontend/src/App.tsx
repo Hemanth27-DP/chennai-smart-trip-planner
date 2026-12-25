@@ -10,6 +10,7 @@ import { AuthPage } from './pages/AuthPage'
 import { BookingPage } from './pages/BookingPage'
 import { ConfirmPage } from './pages/ConfirmPage'
 import { Credits } from './pages/Credits'
+import { FeedbackPage } from './pages/FeedbackPage'
 import { Landing } from './pages/Landing'
 import { MyTrips } from './pages/MyTrips'
 import { PlanPage } from './pages/PlanPage'
@@ -117,6 +118,7 @@ export function App() {
           <Route path="/login" element={<AuthPage key="login" mode="login" />} />
           <Route path="/signup" element={<AuthPage key="signup" mode="signup" />} />
           <Route path="/plan" element={guard(<TripFormPage key="new" />)} />
+          <Route path="/feedback" element={guard(<FeedbackPage />)} />
           <Route path="/trips" element={guard(<MyTrips />)} />
           <Route path="/trips/:id" element={guard(<TripPage />)} />
           <Route path="/trips/:id/edit" element={guard(<TripFormPage key="edit" />)} />
@@ -141,8 +143,8 @@ export function App() {
             <p className="font-display text-xl text-white">{copy.app.name}</p>
             <p className="mt-2 text-base">{copy.footer.note}</p>
           </div>
-          <nav aria-label={copy.footer.links} className="flex gap-x-8 md:flex-col">
-            {[['/about', copy.nav.about], ['/credits', copy.footer.credits]].map(([to, label]) => (
+          <nav aria-label={copy.footer.links} className="flex flex-wrap gap-x-8 md:flex-col">
+            {[['/about', copy.nav.about], ['/feedback', copy.footer.feedback], ['/credits', copy.footer.credits]].map(([to, label]) => (
               <Link key={to} to={to} className="inline-flex min-h-11 items-center font-semibold underline decoration-saffron decoration-2 underline-offset-4">{label}</Link>
             ))}
           </nav>
