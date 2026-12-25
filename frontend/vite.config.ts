@@ -1,7 +1,11 @@
+import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+const api = process.env.API_URL ?? 'http://localhost:8000'
+
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), tailwindcss()],
+  server: { proxy: { '/api': api, '/media': api } },
+  preview: { proxy: { '/api': api, '/media': api } },
 })

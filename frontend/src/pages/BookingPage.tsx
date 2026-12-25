@@ -1,0 +1,77 @@
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { useState } from 'react'
+import { Link, useParams } from 'react-router'
+import { ApiError, api, type Booking, type BookingStep } from '../api/client'
+import { ErrorState, FormError, Loading, Notice } from '../components/ui'
+import { copy } from '../copy'
+
+export function BookingPage() {
+  const c = copy.booking
+  const id = Number(useParams().id)
+  const booking = useQuery({ queryKey: ['booking', id], queryFn: () => api.booking(id) })
+  if (booking.error instanceof ApiError && booking.error.status === 409)
+    return (
+      <div className="page">
+        <h1>{c.title}</h1>
+        <p className="mt-3">{c.needsChoice}</p>
+        <Link className="btn-primary mt-6" to={`/trips/${id}`}>{copy.plan.back}</Link>
+      </div>
+    )
+  if (booking.error) return <div className="page"><ErrorState error={booking.error} retry={() => void booking.refetch()} /></div>
+  if (!booking.data) return <div className="page"><Loading /></div>
+  const { steps, plan } = booking.data
+  const done = steps.filter((s) => s.done).length
+  return (
+    <div className="page max-w-3xl">
+      <h1>{c.title}</h1>
+      <p className="mt-3 text-lg">{c.lead}</p>
+      <div className="mt-5"><Notice>{c.cannotVerify}</Notice></div>
+      <p role="status" className="mt-6 font-semibold">{done === steps.length ? c.allDone : c.progress(done, steps.length)}</p>
+      <ol className="mt-3 space-y-5">
+        {steps.map((s) => <Step key={s.id} step={s} tripId={id} />)}
+      </ol>
+      <Link className="btn-text mt-6" to={`/plans/${plan.id}`}>{c.viewPlan}</Link>
+    </div>
+  )
+}
+
+function Step({ step: s, tripId }: { step: BookingStep; tripId: number }) {
+  const c = copy.booking
+  const qc = useQueryClient()
+  const [checked, setChecked] = useState(s.done)
+  const tick = useMutation({
+    mutationFn: (done: boolean) => api.tick(s.id, done),
+    scope: { id: `step-${s.id}` }, // quick double clicks are saved in order
+    onError: () => setChecked(s.done),
+    onSuccess: (next) =>
+      qc.setQueryData<Booking>(['booking', tripId], (b) => b && { ...b, steps: b.steps.map((x) => (x.id === next.id ? next : x)) }),
+  })
+  return (
+    <li className={`panel p-5 sm:p-6 ${checked ? 'border-bay-700 bg-bay-100' : ''}`}>
+      <h2 className="text-2xl!">{s.label}</h2>
+      <p className="mt-2 text-muted">{s.prefilled ? c.prefilled : c.notPrefilled}</p>
+      <dl aria-label={c.details} className="mt-3 grid grid-cols-[auto_1fr] gap-x-5 gap-y-1">
+        {s.details.map((d) => (
+          <div key={d.label} className="contents">
+            <dt className="text-muted">{d.label}</dt>
+            <dd className="font-semibold">{d.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="mt-4 flex flex-wrap items-center gap-x-8 gap-y-3">
+        <a className="btn-quiet" href={s.deep_link} target="_blank" rel="noopener noreferrer">
+          {c.open(s.vendor)} <span className="sr-only">({c.newTab})</span>
+        </a>
+        <label className="flex min-h-11 cursor-pointer items-center gap-3 font-semibold">
+          <input type="checkbox" className="size-6 shrink-0 accent-bay-700" checked={checked}
+            onChange={(e) => {
+              setChecked(e.target.checked)
+              tick.mutate(e.target.checked)
+            }} />
+          {c.mark(s.label)}
+        </label>
+      </div>
+      {tick.error && <div className="mt-3"><FormError error={tick.error} /></div>}
+    </li>
+  )
+}
