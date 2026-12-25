@@ -1,5 +1,5 @@
 # Plan
-- [x] 0 Scaffold, repo layout, README, .env.example, CLAUDE.md, PLAN.md, PROGRESS.md, CI
+- [x] 0 Scaffold, repo layout, README, .env.example, PROJECT-RULES.md, PLAN.md, PROGRESS.md, CI
 - [x] 1 Data + backend core: models, seed, clients (fixture + live), cache, feasibility, filtering, budget, tests
 - [x] 2 GA scheduler + validity checker, tests, frozen OpenAPI contract
 - [x] 3 Frontend flow: auth, form, feasibility, plan comparison, plan detail

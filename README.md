@@ -67,4 +67,4 @@ The browser tests start their own API and web server. Activate the backend virtu
 | `docs/openapi.json` | Frozen API contract |
 | `frontend/src/copy.ts` | Every piece of UI text |
 
-Copy `.env.example` to `.env` to add keys. See `PLAN.md` and `PROGRESS.md` for status.
+Copy `.env.example` to `.env` to add keys. See `PROJECT-RULES.md` for the design rules, and `PLAN.md` and `PROGRESS.md` for status.
