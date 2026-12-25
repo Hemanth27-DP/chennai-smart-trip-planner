@@ -1,12 +1,11 @@
 # Build report, Phases 0 to 5b and 7
 
-Checked on 25 December 2026: 161 backend tests pass, and 10 browser tests pass (5 flows, each at desktop and phone
+Checked on 25 December 2026: 163 backend tests pass, and 10 browser tests pass (5 flows, each at desktop and phone
 size, with automatic accessibility checks). GitHub runs the same checks and builds the Docker image on every push. The demo
 also ran on PostgreSQL 16. Feature-by-feature results: `TEST-RECORD.md`. Never tried: any live Google, Azure or email call.
 
 ## Run it
-See `README.md`. In short: `uvicorn app.main:app --reload` in `backend`, `npm run dev` in `frontend`, then open
-http://localhost:5173. No keys needed.
+`python3 start.py` (Windows: `py start.py`) installs, starts and opens http://localhost:5173. No keys needed. See `README.md`.
 
 ## Acceptance demo
 Mumbai to Chennai, 3 travellers, morning out, night back 2 days later, heritage + temples + beach, sample fares.

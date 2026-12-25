@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from sqlalchemy import create_engine, event
+from sqlalchemy import create_engine, event, inspect
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 from .config import get_settings
@@ -25,9 +25,22 @@ engine = make_engine(get_settings().database_url)
 SessionLocal = sessionmaker(engine, expire_on_commit=False)
 
 
+def create_tables() -> None:
+    """Create missing tables. An older database with missing columns cannot be fixed this way, so say what to do."""
+    Base.metadata.create_all(engine)
+    found = inspect(engine)
+    for table in Base.metadata.sorted_tables:
+        missing = {c.name for c in table.columns} - {c["name"] for c in found.get_columns(table.name)}
+        if missing:
+            names = ", ".join(sorted(missing))
+            raise RuntimeError(f"The database is from an older version ({table.name} has no {names}). For "
+                               "local work, stop the app, delete backend/var/app.db and start again. That also deletes "
+                               "the accounts and trips saved in it.")
+
+
 def get_db():
     with SessionLocal() as db:
         yield db
 
 
-__all__ = ["Base", "Session", "SessionLocal", "engine", "get_db", "make_engine"]
+__all__ = ["Base", "Session", "SessionLocal", "create_tables", "engine", "get_db", "make_engine"]

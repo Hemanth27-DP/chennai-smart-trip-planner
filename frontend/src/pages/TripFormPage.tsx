@@ -7,6 +7,7 @@ import { PageHead } from '../components/PageHead'
 import { PlacePhoto } from '../components/Photo'
 import { ErrorState, Field, FormError, Loading, Notice } from '../components/ui'
 import { copy } from '../copy'
+import { clearPicks } from '../picks'
 import { addDays, daysBetween, formatDay, money } from '../format'
 
 const PACES = {
@@ -75,6 +76,7 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
   const save = useMutation({
     mutationFn: (t: TripIn) => (existing ? api.updateTrip(existing.id, t) : api.createTrip(t)),
     onSuccess: (t) => {
+      if (!existing) clearPicks()
       qc.setQueryData(['trip', t.id], t)
       void qc.invalidateQueries({ queryKey: ['trips'] })
       void navigate(`/trips/${t.id}`)
@@ -206,17 +208,22 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
           <fieldset className="panel p-5 sm:p-7" aria-describedby="must-hint">
             <legend className="float-left w-full font-display text-2xl text-bay-900">{c.mustSee}</legend>
             <p id="must-hint" className="clear-both pt-1 text-muted">{c.mustSeeHint}</p>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2">
-              {choices.map((p) => (
-                <label key={p.id} className="flex min-h-16 cursor-pointer items-center gap-3 rounded-xl border border-line p-2 pr-3 hover:border-bay-700 has-checked:border-bay-700 has-checked:bg-bay-100 has-disabled:cursor-not-allowed has-disabled:opacity-70">
-                  <PlacePhoto place={p} className="h-14 w-18 shrink-0 rounded-lg" />
-                  <span className="grow leading-snug font-semibold" id={`see-${p.id}`}>{p.name}</span>
-                  <input type="checkbox" aria-labelledby={`see-${p.id}`} className="size-5 shrink-0 accent-bay-700" checked={must.includes(p.id)}
-                    disabled={!must.includes(p.id) && must.length >= 5}
-                    onChange={() => set({ must_see_poi_ids: must.includes(p.id) ? must.filter((x) => x !== p.id) : [...must, p.id] })} />
-                </label>
-              ))}
-            </div>
+            {city.interests.filter((i) => v.interests.includes(i.slug)).map((i) => (
+              <div key={i.slug} role="group" aria-label={i.label} className="mt-5">
+                <h3>{i.label}</h3>
+            <div className="mt-2 grid gap-3 sm:grid-cols-2">
+                  {choices.filter((p) => p.category === i.slug).map((p) => (
+                    <label key={p.id} className="flex min-h-16 cursor-pointer items-center gap-3 rounded-xl border border-line p-2 pr-3 hover:border-bay-700 has-checked:border-bay-700 has-checked:bg-bay-100 has-disabled:cursor-not-allowed has-disabled:opacity-70">
+                      <PlacePhoto place={p} className="h-14 w-18 shrink-0 rounded-lg" />
+                      <span className="grow leading-snug font-semibold" id={`see-${p.id}`}>{p.name}</span>
+                      <input type="checkbox" aria-labelledby={`see-${p.id}`} className="size-5 shrink-0 accent-bay-700" checked={must.includes(p.id)}
+                        disabled={!must.includes(p.id) && must.length >= 5}
+                        onChange={() => set({ must_see_poi_ids: must.includes(p.id) ? must.filter((x) => x !== p.id) : [...must, p.id] })} />
+                    </label>
+                  ))}
+                </div>
+              </div>
+            ))}
           </fieldset>
         )}
 

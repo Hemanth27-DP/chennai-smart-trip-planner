@@ -9,7 +9,7 @@ from ..config import BACKEND, get_settings
 from ..models import POI, City, Hotel, LocalRate, PlaceAudio, TransportOption
 
 DATA = BACKEND / "data" / "cities"
-MARKED = ["name", "category", "lat", "lng", "rating", "opening_hours", "visit_min", "visit_max", "entry_fee"]
+MARKED = ["name", "category", "area", "lat", "lng", "rating", "opening_hours", "visit_min", "visit_max", "entry_fee"]
 PLAIN = ["place_id", "description_text", "description_source", "street_view_ok", "youtube_embed_id"]
 
 

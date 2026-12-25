@@ -4,26 +4,17 @@ import { Link, useNavigate } from 'react-router'
 import { api, type City, type Meta, type Place } from '../api/client'
 import { Icon } from '../components/Icon'
 import { PlacePhoto } from '../components/Photo'
+import { PickBar, PlaceCard } from '../components/PlaceCard'
 import { Field } from '../components/ui'
 import { copy } from '../copy'
-import { addDays, money } from '../format'
+import { addDays } from '../format'
+import { planUrl, usePicks } from '../picks'
 
-const MAX_PICKS = 5
 const FIRST = 8
-
-/** Trip details travel to the form in the address, so they survive logging in. */
-function planUrl(details: Record<string, string>, picks: Place[]) {
-  const q = new URLSearchParams(Object.entries(details).filter(([, v]) => v))
-  if (picks.length) {
-    q.set('see', picks.map((p) => p.id).join(','))
-    q.set('interests', [...new Set(picks.map((p) => p.category))].join(','))
-  }
-  return `/plan${q.size ? `?${q}` : ''}`
-}
 
 export function Landing() {
   const c = copy.landing
-  const [picks, setPicks] = useState<Place[]>([])
+  const picks = usePicks()
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta })
   const city = meta.data?.cities[0]
   return (
@@ -48,7 +39,7 @@ export function Landing() {
           </div>
         </div>
       </section>
-      {city && <Places city={city} picks={picks} setPicks={setPicks} />}
+      {city && <Places city={city} />}
       <section className="bg-white">
         <div className="page">
           <h2>{c.stepsTitle}</h2>
@@ -69,14 +60,7 @@ export function Landing() {
           </div>
         </div>
       </section>
-      {picks.length > 0 && (
-        <div className="sticky bottom-0 z-10 border-t border-line bg-white">
-          <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-            <p role="status" className="font-semibold">{c.picked(picks.length)}</p>
-            <Link to={planUrl({}, picks)} className="btn-primary">{c.planPicked}</Link>
-          </div>
-        </div>
-      )}
+      <PickBar />
     </>
   )
 }
@@ -129,55 +113,40 @@ function Search({ meta, city, picks }: { meta: Meta; city: City; picks: Place[] 
   )
 }
 
-function Places({ city, picks, setPicks }: { city: City; picks: Place[]; setPicks: (p: Place[]) => void }) {
+function Places({ city }: { city: City }) {
   const c = copy.landing
-  const [interest, setInterest] = useState('')
-  const [all, setAll] = useState(false)
   const places = useQuery({ queryKey: ['places', city.slug], queryFn: () => api.places(city.slug) })
   if (!places.data) return null
-  const label = (slug: string) => city.interests.find((i) => i.slug === slug)?.label ?? slug
   // The city file lists places best known first. Take one of each kind in turn, so the short list shows the range.
   const byId = [...places.data].sort((a, b) => Number(!a.photo) - Number(!b.photo) || a.id - b.id)
   const turn = (p: Place) => byId.filter((x) => x.category === p.category).indexOf(p)
-  const list = byId.filter((p) => !interest || p.category === interest).sort((a, b) => turn(a) - turn(b))
-  const shown = all || interest ? list : list.slice(0, FIRST)
+  const kinds = city.interests.map((i) => ({ ...i, places: byId.filter((p) => p.category === i.slug) })).filter((i) => i.places.length)
   return (
-    <section className="page" aria-labelledby="places">
-      <h2 id="places">{c.placesTitle}</h2>
-      <p className="mt-2 text-lg text-muted">{c.placesLead}</p>
-      <fieldset className="mt-6">
-        <legend className="sr-only">{c.filter}</legend>
-        <div className="flex flex-wrap gap-2">
-          {[{ slug: '', label: c.all }, ...city.interests].map((i) => (
-            <label key={i.slug} className="chip has-checked:border-bay-900 has-checked:bg-bay-900 has-checked:text-white has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-saffron">
-              <input type="radio" name="kind" className="sr-only" checked={interest === i.slug} onChange={() => setInterest(i.slug)} />
-              {i.label}
-            </label>
-          ))}
-        </div>
-      </fieldset>
-      <ul className="mt-6 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-        {shown.map((p) => {
-          const on = picks.some((x) => x.id === p.id)
-          return (
-            <li key={p.id} className="panel flex flex-col overflow-hidden">
-              <PlacePhoto place={p} className="aspect-4/3 w-full" />
-              <div className="flex grow flex-col p-3 sm:p-4">
-                <h3 className="text-base sm:text-lg">{p.name}</h3>
-                <p className="mb-3 text-base text-muted">{label(p.category)}. {p.entry_fee ? copy.place.fee(money(p.entry_fee)) : copy.place.free}</p>
-                <button type="button" aria-pressed={on} aria-label={c.addFor(p.name)} disabled={!on && picks.length >= MAX_PICKS}
-                  className={`${on ? 'btn bg-bay-900 text-white' : 'btn-quiet'} mt-auto w-full px-3!`}
-                  onClick={() => setPicks(on ? picks.filter((x) => x.id !== p.id) : [...picks, p])}>
-                  <Icon name={on ? 'check' : 'plus'} /> {on ? c.added : c.add}
-                </button>
-              </div>
+    <div className="page">
+      <section aria-labelledby="types">
+        <h2 id="types">{c.typesTitle}</h2>
+        <ul className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-6">
+          {kinds.map((i) => (
+            <li key={i.slug}>
+              <Link to={`/places?type=${i.slug}`} className="group relative block overflow-hidden rounded-2xl bg-bay-900 text-white">
+                <PlacePhoto place={i.places[0]} alt="" className="aspect-4/5 w-full transition-transform duration-300 group-hover:scale-105 max-sm:aspect-4/3" />
+                <span className="absolute inset-x-0 bottom-0 bg-linear-to-t from-bay-900 via-bay-900/85 to-transparent px-4 pt-14 pb-3">
+                  <span className="block text-xl leading-tight font-bold">{i.label}</span>
+                  <span className="block text-base">{copy.places.found(i.places.length)}</span>
+                </span>
+              </Link>
             </li>
-          )
-        })}
-      </ul>
-      {shown.length < list.length && (
-        <button type="button" className="btn-quiet mt-8" onClick={() => setAll(true)}>{c.showAll(list.length)}</button>
-      )}
-    </section>
+          ))}
+        </ul>
+      </section>
+      <section className="mt-14" aria-labelledby="places">
+        <h2 id="places">{c.placesTitle}</h2>
+        <p className="mt-2 text-lg text-muted">{c.placesLead}</p>
+        <ul className="mt-6 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+          {[...byId].sort((a, b) => turn(a) - turn(b)).slice(0, FIRST).map((p) => <PlaceCard key={p.id} place={p} city={city} />)}
+        </ul>
+        <Link className="btn-quiet mt-8" to="/places">{c.showAll(places.data.length)}</Link>
+      </section>
+    </div>
   )
 }

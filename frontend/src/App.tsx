@@ -13,6 +13,7 @@ import { Credits } from './pages/Credits'
 import { FeedbackPage } from './pages/FeedbackPage'
 import { Landing } from './pages/Landing'
 import { MyTrips } from './pages/MyTrips'
+import { PlacesPage } from './pages/PlacesPage'
 import { PlanPage } from './pages/PlanPage'
 import { TripFormPage } from './pages/TripFormPage'
 import { TripPage } from './pages/TripPage'
@@ -61,6 +62,7 @@ function Header() {
           {copy.app.name}
         </Link>
         <nav aria-label={copy.app.menu} className="flex flex-wrap items-center gap-x-5">
+          <NavLink to="/places" className={item}>{copy.nav.places}</NavLink>
           <NavLink to="/about" className={item}>{copy.nav.about}</NavLink>
           {session ? (
             <>
@@ -114,6 +116,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/about" element={<About />} />
+          <Route path="/places" element={<PlacesPage />} />
           <Route path="/credits" element={<Credits />} />
           <Route path="/login" element={<AuthPage key="login" mode="login" />} />
           <Route path="/signup" element={<AuthPage key="signup" mode="signup" />} />

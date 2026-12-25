@@ -75,6 +75,7 @@ class PlaceOut(Out):
     id: int
     name: str
     category: str
+    area: str = Field(description="Part of the city, for browsing")
     lat: float
     lng: float
     entry_fee: float
