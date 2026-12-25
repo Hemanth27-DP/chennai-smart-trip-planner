@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ApiError, api, type Booking, type BookingStep } from '../api/client'
+import { PageHead } from '../components/PageHead'
 import { ErrorState, FormError, Loading, Notice } from '../components/ui'
 import { copy } from '../copy'
 
@@ -22,16 +23,20 @@ export function BookingPage() {
   const { steps, plan } = booking.data
   const done = steps.filter((s) => s.done).length
   return (
-    <div className="page max-w-3xl">
-      <h1>{c.title}</h1>
-      <p className="mt-3 text-lg">{c.lead}</p>
-      <div className="mt-5"><Notice>{c.cannotVerify}</Notice></div>
-      <p role="status" className="mt-6 font-semibold">{done === steps.length ? c.allDone : c.progress(done, steps.length)}</p>
-      <ol className="mt-3 space-y-5">
-        {steps.map((s) => <Step key={s.id} step={s} tripId={id} />)}
-      </ol>
-      <Link className="btn-text mt-6" to={`/plans/${plan.id}`}>{c.viewPlan}</Link>
-    </div>
+    <>
+      <PageHead title={c.title} width="max-w-3xl"><p>{c.lead}</p></PageHead>
+      <div className="page max-w-3xl">
+        <Notice>{c.cannotVerify}</Notice>
+        <p role="status" className="mt-6 font-semibold">{done === steps.length ? c.allDone : c.progress(done, steps.length)}</p>
+        <div aria-hidden="true" className="mt-2 h-2 overflow-hidden rounded-full bg-bay-100">
+          <div className="h-full rounded-full bg-bay-700 transition-[width]" style={{ width: `${(done / steps.length) * 100}%` }} />
+        </div>
+        <ol className="mt-6 space-y-5">
+          {steps.map((s) => <Step key={s.id} step={s} tripId={id} />)}
+        </ol>
+        <Link className="btn-text mt-6" to={`/plans/${plan.id}`}>{c.viewPlan}</Link>
+      </div>
+    </>
   )
 }
 

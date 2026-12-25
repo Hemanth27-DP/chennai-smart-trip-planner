@@ -1,0 +1,25 @@
+/** Line icons on a 24px grid. Decorative: the text next to each one carries the meaning. */
+const PATHS = {
+  train: 'M7 3h10a2 2 0 0 1 2 2v10a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2ZM5 11h14M8 21l2-3M16 21l-2-3M9 14.5h.01M15 14.5h.01',
+  bus: 'M6 4h12a2 2 0 0 1 2 2v11H4V6a2 2 0 0 1 2-2ZM4 12h16M7 17v3M17 17v3M8 14.5h.01M16 14.5h.01',
+  flight: 'M10.5 21l1.5-6.5L5 17v-2l7-5V5a1.5 1.5 0 0 1 3 0v5l7 5v2l-7-2.5 1.5 6.5-3-1.5Z',
+  hotel: 'M3 19V6M3 15h18v4M21 15v-2a3 3 0 0 0-3-3h-7v5M7 12.5a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5Z',
+  pin: 'M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',
+  rest: 'M5 9h11v5a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V9ZM16 10h2a2 2 0 0 1 0 5h-2M8 3v3M12 3v3M5 21h12',
+  cab: 'M4 16v-3.5l2-5A2 2 0 0 1 7.9 6h8.2A2 2 0 0 1 18 7.5l2 5V16H4ZM5 12h14M6.5 16v2.5M17.5 16v2.5',
+  check: 'm5 12.5 4.5 4.5L19 7.5',
+  calendar: 'M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1ZM4 10h16M8 3v4M16 3v4',
+  people: 'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.3a3 3 0 0 1 0 5.4M17.5 14.3c2.1.8 3.5 3 3.5 5.7',
+  rupee: 'M7 4h10M7 8.5h10M7 4h3.5a4.5 4.5 0 0 1 0 9H7l7.5 7',
+  plus: 'M12 5v14M5 12h14',
+}
+export type IconName = keyof typeof PATHS
+
+/** Transport modes share their icon's name; one we have no icon for gets a pin. */
+export function Icon({ name, className = 'size-5' }: { name: IconName | (string & {}); className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={`shrink-0 ${className}`} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={PATHS[name as IconName] ?? PATHS.pin} />
+    </svg>
+  )
+}

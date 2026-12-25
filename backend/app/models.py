@@ -61,12 +61,16 @@ class POI(Base):
     visit_min: Mapped[int] = mapped_column(Integer)
     visit_max: Mapped[int] = mapped_column(Integer)
     entry_fee: Mapped[float] = mapped_column(Float)
-    photo_refs: Mapped[list] = mapped_column(JSON, default=list)
+    photo_refs: Mapped[list] = mapped_column(JSON, default=list)  # our own licensed photos, cover first
     description_text: Mapped[str | None] = mapped_column(Text)
     description_source: Mapped[str | None] = mapped_column(String(255))
     street_view_ok: Mapped[bool | None] = mapped_column(Boolean)  # None = nobody has checked yet
     youtube_embed_id: Mapped[str | None] = mapped_column(String(20))
     verified: Mapped[bool] = mapped_column(Boolean, default=False)
+
+    @property
+    def photo(self) -> dict | None:
+        return self.photo_refs[0] if self.photo_refs else None
 
 
 class PlaceAudio(Base):

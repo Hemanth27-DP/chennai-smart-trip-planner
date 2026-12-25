@@ -2197,6 +2197,29 @@
             "type": "string",
             "title": "Url"
           },
+          "thumb_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Thumb Url",
+            "description": "Small version for cards"
+          },
+          "caption": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Caption"
+          },
           "author": {
             "type": "string",
             "title": "Author"
@@ -2210,11 +2233,34 @@
                 "type": "null"
               }
             ],
-            "title": "Author Url"
+            "title": "Author Url",
+            "description": "Where the photo or its author can be found"
           },
           "source": {
             "type": "string",
             "title": "Source"
+          },
+          "licence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Licence"
+          },
+          "licence_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Licence Url"
           }
         },
         "type": "object",
@@ -2264,6 +2310,17 @@
             "type": "boolean",
             "title": "Verified",
             "description": "False while the seed values are unverified"
+          },
+          "photo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PhotoOut"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Cover photo, freely licensed; the credit must be shown"
           }
         },
         "type": "object",
@@ -2276,7 +2333,8 @@
           "entry_fee",
           "visit_min",
           "visit_max",
-          "verified"
+          "verified",
+          "photo"
         ],
         "title": "PlaceOut"
       },

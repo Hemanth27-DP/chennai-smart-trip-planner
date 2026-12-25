@@ -41,13 +41,13 @@ def listen(db: Session, poi: POI) -> GuideListen:
 
 def guide(db: Session, poi: POI) -> GuideOut:
     client = places_client(db)
-    photos = [PhotoOut.model_validate(p) for p in client.photos(poi)]
+    photos = [PhotoOut.model_validate(p) for p in client.photos(poi) or poi.photo_refs]
     if photos:
         reason = None
     elif client.source == "fixture":
-        reason = "Photos come from Google Maps, which is not connected on this site yet."
+        reason = "We don't have a photo of this place yet."
     else:
-        reason = "Google Maps has no photos to show for this place right now."
+        reason = "There are no photos to show for this place right now."
     text, source = poi.description_text, poi.description_source
     if not text:
         text = client.facts(poi).editorial_summary

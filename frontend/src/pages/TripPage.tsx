@@ -1,8 +1,11 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { Link, useParams } from 'react-router'
 import { api, type Feasibility, type PlanSummary, type TripDetail } from '../api/client'
-import { BudgetTag, Costs } from '../components/Costs'
-import { ErrorState, FormError, Loading, Notice, Sample } from '../components/ui'
+import { BudgetBar, BudgetTag, Costs } from '../components/Costs'
+import { Icon } from '../components/Icon'
+import { PageHead } from '../components/PageHead'
+import { PhotoStrip } from '../components/Photo'
+import { ErrorState, FormError, Loading, Notice, Sample, Tag } from '../components/ui'
 import { copy } from '../copy'
 import { formatDay, formatTime, money } from '../format'
 
@@ -18,26 +21,29 @@ export function TripPage() {
   if (!trip.data) return <div className="page"><Loading /></div>
   const t = trip.data
   return (
-    <div className="page">
-      <h1>{copy.trip.heading(t.origin, t.city_name)}</h1>
-      <p className="mt-3 flex flex-wrap items-center gap-x-4 text-lg">
-        <span>{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}</span>
-        {t.status === 'draft' && <Link className="btn-text" to={`/trips/${id}/edit`}>{copy.trip.change}</Link>}
-      </p>
-      {t.status === 'draft' && t.feasibility.warnings.map((w) => <div key={w} className="mt-3"><Notice>{w}</Notice></div>)}
-      <div className="mt-8">
-        {build.isPending ? (
-          <div className="panel p-8" role="status">
-            <h2>{copy.trip.building}</h2>
-            <p className="mt-2 text-muted">{copy.trip.buildingNote}</p>
-          </div>
-        ) : t.plans.length ? (
-          <Compare trip={t} />
-        ) : (
-          <Budget f={t.feasibility} trip={t} build={() => build.mutate()} error={build.error} />
-        )}
+    <>
+      <PageHead title={copy.trip.heading(t.origin, t.city_name)}>
+        <p className="flex flex-wrap items-center gap-x-5">
+          <span>{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}, {money(t.budget)}</span>
+          {t.status === 'draft' && <Link className="btn-text text-white! decoration-saffron!" to={`/trips/${id}/edit`}>{copy.trip.change}</Link>}
+        </p>
+      </PageHead>
+      <div className="page">
+        {t.status === 'draft' && t.feasibility.warnings.map((w) => <div key={w} className="mt-3"><Notice>{w}</Notice></div>)}
+        <div className="mt-2">
+          {build.isPending ? (
+            <div className="panel p-8" role="status">
+              <h2>{copy.trip.building}</h2>
+              <p className="mt-2 text-muted">{copy.trip.buildingNote}</p>
+            </div>
+          ) : t.plans.length ? (
+            <Compare trip={t} />
+          ) : (
+            <Budget f={t.feasibility} trip={t} build={() => build.mutate()} error={build.error} />
+          )}
+        </div>
       </div>
-    </div>
+    </>
   )
 }
 
@@ -78,12 +84,13 @@ function Budget({ f, trip, build, error }: { f: Feasibility; trip: TripDetail; b
 
 function Compare({ trip }: { trip: TripDetail }) {
   const c = copy.trip
+  const lowest = trip.plans.length > 1 ? Math.min(...trip.plans.map((p) => p.total_cost)) : null
   return (
     <section>
       <h2>{c.compareTitle}</h2>
       <p className="mt-2">{c.compareLead(money(trip.budget))}</p>
       <div className={`mt-6 grid gap-6 ${trip.plans.length > 2 ? 'lg:grid-cols-3' : 'md:grid-cols-2'}`}>
-        {trip.plans.map((p) => <PlanCard key={p.id} plan={p} />)}
+        {trip.plans.map((p) => <PlanCard key={p.id} plan={p} people={trip.group_size} cheapest={p.total_cost === lowest} />)}
       </div>
       {trip.unavailable_modes.map((m) => (
         <p key={m.mode} className="mt-4 text-muted">{c.unavailable(copy.mode(m.mode))} {m.reason}</p>
@@ -92,26 +99,47 @@ function Compare({ trip }: { trip: TripDetail }) {
   )
 }
 
-function PlanCard({ plan }: { plan: PlanSummary }) {
+const SHOWN = 4
+
+function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: number; cheapest: boolean }) {
   const c = copy.trip
   const mode = copy.mode(plan.transport_mode)
   return (
-    <article className="panel flex flex-col p-5 sm:p-6" data-testid={`plan-${plan.transport_mode}`}>
-      <h3 className="font-display text-2xl font-normal text-bay-900">{c.planTitle(mode)}</h3>
-      <p className="mt-2 text-3xl font-bold tabular-nums">{money(plan.total_cost)}</p>
-      <BudgetTag plan={plan} />
-      <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
-        <dt className="text-muted">{c.leaves}</dt>
-        <dd>{formatDay(plan.outbound.arrives)}, {formatTime(plan.outbound.arrives)}</dd>
-        <dt className="text-muted">{c.returns}</dt>
-        <dd>{formatDay(plan.inbound.departs)}, {formatTime(plan.inbound.departs)}</dd>
-        <dt className="text-muted">{c.hotel}</dt>
-        <dd>{plan.hotel ? `${plan.hotel.name}${plan.hotel.breakfast_included ? `, ${c.breakfast}` : ''}` : c.noHotel}</dd>
-      </dl>
-      <div className="mt-4"><Costs plan={plan} /></div>
-      <h4 className="mt-5 font-bold">{c.places(plan.places.length)}</h4>
-      <p className="mb-6 text-muted">{plan.places.map((p) => p.name).join(', ') || c.noPlaces}</p>
-      <Link to={`/plans/${plan.id}`} className="btn-primary mt-auto">{c.open(mode)}</Link>
+    <article className="panel flex flex-col overflow-hidden" data-testid={`plan-${plan.transport_mode}`}>
+      <PhotoStrip places={plan.places} className="h-44 sm:h-52" />
+      <div className="flex grow flex-col p-5 sm:p-6">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="flex items-center gap-2 font-display text-2xl font-normal text-bay-900">
+            <Icon name={plan.transport_mode} className="size-6 text-clay" /> {c.planTitle(mode)}
+          </h3>
+          {cheapest && <Tag tone="saffron">{c.cheapest}</Tag>}
+        </div>
+        <p className="mt-3 flex flex-wrap items-baseline gap-x-3">
+          <span className="text-4xl font-bold tabular-nums">{money(plan.total_cost)}</span>
+          <span className="text-muted">{c.each(money(plan.total_cost / people))}</span>
+        </p>
+        <div className="mt-3 mb-1"><BudgetBar plan={plan} /></div>
+        <BudgetTag plan={plan} />
+        <dl className="mt-5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
+          <dt className="text-muted">{c.leaves}</dt>
+          <dd>{formatDay(plan.outbound.arrives)}, {formatTime(plan.outbound.arrives)}</dd>
+          <dt className="text-muted">{c.returns}</dt>
+          <dd>{formatDay(plan.inbound.departs)}, {formatTime(plan.inbound.departs)}</dd>
+          <dt className="text-muted">{c.hotel}</dt>
+          <dd>{plan.hotel ? `${plan.hotel.name}${plan.hotel.breakfast_included ? `, ${c.breakfast}` : ''}` : c.noHotel}</dd>
+        </dl>
+        <div className="mt-4"><Costs plan={plan} /></div>
+        <h4 className="mt-5 font-bold">{c.places(plan.places.length)}</h4>
+        {plan.places.length ? (
+          <ul className="mt-2 mb-6 flex flex-wrap gap-2">
+            {plan.places.slice(0, plan.places.length > SHOWN + 1 ? SHOWN : undefined).map((p) => (
+              <li key={p.id}><Tag tone="bay">{p.name}</Tag></li>
+            ))}
+            {plan.places.length > SHOWN + 1 && <li className="font-semibold text-muted">{c.morePlaces(plan.places.length - SHOWN)}</li>}
+          </ul>
+        ) : <p className="mb-6 text-muted">{c.noPlaces}</p>}
+        <Link to={`/plans/${plan.id}`} className="btn-primary mt-auto">{c.open(mode)}</Link>
+      </div>
     </article>
   )
 }

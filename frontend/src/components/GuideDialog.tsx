@@ -1,8 +1,8 @@
 import { useQuery } from '@tanstack/react-query'
 import { type KeyboardEvent, type ReactNode, useId, useState } from 'react'
-import { API_BASE, api, type Guide, type Place } from '../api/client'
+import { api, type Guide, mediaUrl, type Place } from '../api/client'
 import { copy } from '../copy'
-import { Dialog, ErrorState, Loading } from './ui'
+import { Credit, Dialog, ErrorState, Loading } from './ui'
 
 const c = copy.guide
 
@@ -34,7 +34,7 @@ function Source({ text }: { text: string }) {
 function Embed({ url, title, reason }: { url: string | null; title: string; reason: string | null }) {
   if (!url) return <p>{reason}</p>
   return (
-    <iframe src={url} title={title} className="aspect-video min-h-52 w-full rounded-md border-0" loading="lazy" allowFullScreen
+    <iframe src={url} title={title} className="aspect-video min-h-52 w-full rounded-xl border-0" loading="lazy" allowFullScreen
       referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" />
   )
 }
@@ -54,7 +54,7 @@ function Listen({ listen }: { listen: NonNullable<Guide['listen']> }) {
           </label>
         ))}
       </fieldset>
-      <audio key={track.url} controls preload="none" className="w-full" src={track.url.startsWith('http') ? track.url : API_BASE + track.url} />
+      <audio key={track.url} controls preload="none" className="w-full" src={mediaUrl(track.url)} />
       <details>
         <summary className="link cursor-pointer">{c.script}</summary>
         <p lang={track.language} className="mt-2">{track.script_text}</p>
@@ -69,13 +69,12 @@ function Body({ guide: g }: { guide: Guide }) {
   const [active, setActive] = useState(0)
   const tabs: { label: string; body: ReactNode }[] = [
     { label: c.tabs.photos, body: g.photos.items.length ? (
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <ul className="grid gap-4 sm:grid-cols-2">
         {g.photos.items.map((p) => (
           <li key={p.url}>
-            <img src={p.url} alt={g.place.name} loading="lazy" className="aspect-4/3 w-full rounded-md bg-line object-cover" />
-            <p className="text-sm text-muted">
-              {c.photoBy} {p.author_url ? <a className="underline" href={p.author_url} target="_blank" rel="noreferrer">{p.author}</a> : p.author}, {p.source}
-            </p>
+            <img src={mediaUrl(p.url)} alt={p.caption ?? g.place.name} loading="lazy" className="aspect-4/3 w-full rounded-xl bg-bay-100 object-cover" />
+            {p.caption && <p className="mt-2 text-base leading-snug font-semibold">{p.caption}</p>}
+            <Credit photo={p} />
           </li>
         ))}
       </ul>

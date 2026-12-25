@@ -60,6 +60,17 @@ class MetaOut(BaseModel):
     live_routes: bool
 
 
+class PhotoOut(Out):
+    url: str
+    thumb_url: str | None = Field(default=None, description="Small version for cards")
+    caption: str | None = None
+    author: str
+    author_url: str | None = Field(description="Where the photo or its author can be found")
+    source: str
+    licence: str | None = None
+    licence_url: str | None = None
+
+
 class PlaceOut(Out):
     id: int
     name: str
@@ -70,6 +81,7 @@ class PlaceOut(Out):
     visit_min: int
     visit_max: int
     verified: bool = Field(description="False while the seed values are unverified")
+    photo: PhotoOut | None = Field(description="Cover photo, freely licensed; the credit must be shown")
 
 
 class Preferences(BaseModel):
@@ -276,13 +288,6 @@ class ReminderOut(Out):
     kind: Literal["trip_tomorrow", "check_in_today"]
     due_on: date
     message: str
-
-
-class PhotoOut(Out):
-    url: str
-    author: str
-    author_url: str | None
-    source: str
 
 
 class GuidePhotos(BaseModel):

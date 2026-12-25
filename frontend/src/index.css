@@ -21,7 +21,7 @@
 }
 
 @layer base {
-  html { scroll-padding-top: 5rem; scroll-padding-bottom: 6rem; }
+  html { scroll-behavior: smooth; scroll-padding-top: 8rem; scroll-padding-bottom: 6rem; }
   body { @apply bg-sand font-sans text-ink text-[1.0625rem] leading-relaxed; }
   h1, h2 { @apply font-display font-normal text-bay-900 text-balance; line-height: 1.12; }
   h1 { @apply text-4xl sm:text-5xl; }
@@ -35,16 +35,18 @@
 }
 
 @utility page { @apply mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-12; }
-@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 py-2 text-center font-semibold no-underline transition-colors disabled:opacity-60; }
+@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 py-2 text-center font-semibold no-underline transition-colors disabled:opacity-60; }
 @utility btn-primary { @apply btn bg-clay text-white hover:bg-clay-dark; }
 @utility btn-quiet { @apply btn border border-bay-700 bg-white text-bay-800 hover:bg-bay-100; }
 @utility btn-text { @apply inline-flex min-h-11 items-center font-semibold text-bay-700 underline decoration-bay-200 decoration-2 underline-offset-4 hover:decoration-bay-700 disabled:opacity-60; }
-@utility panel { @apply rounded-lg border border-line bg-white; }
-@utility input { @apply min-h-11 w-full rounded-md border border-[#8a9893] bg-white px-3 py-2 text-ink aria-invalid:border-clay; }
+@utility panel { @apply rounded-2xl border border-line bg-white; }
+@utility input { @apply min-h-12 w-full rounded-lg border border-[#8a9893] bg-white px-3 py-2 text-ink aria-invalid:border-clay; }
+@utility chip { @apply inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-[#8a9893] bg-white px-4 font-semibold whitespace-nowrap hover:bg-bay-100; }
 @utility link { @apply font-semibold text-bay-700 underline decoration-bay-200 decoration-2 underline-offset-4 hover:decoration-bay-700; }
 
 .kolam-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.4s ease-out forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
 }

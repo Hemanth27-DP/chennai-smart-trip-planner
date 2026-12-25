@@ -6,6 +6,7 @@ type S = components['schemas']
 export type Meta = S['MetaOut']
 export type City = S['CityOut']
 export type Place = S['PlaceOut']
+export type Photo = S['PhotoOut']
 export type TripIn = S['TripIn']
 export type Trip = S['TripOut']
 export type TripDetail = S['TripDetail']
@@ -25,6 +26,7 @@ export type Token = S['TokenOut']
 export type Direction = 'outbound' | 'return'
 
 export const API_BASE: string = import.meta.env.VITE_API_BASE ?? ''
+export const mediaUrl = (url: string) => (url.startsWith('http') ? url : API_BASE + url)
 
 export class ApiError extends Error {
   status: number

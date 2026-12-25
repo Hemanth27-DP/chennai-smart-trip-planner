@@ -1,0 +1,395 @@
+{
+ "_note": "Freely licensed photos from Wikimedia Commons, resized and cropped. The first photo of a place is its cover. Not checked on site.",
+ "photos": {
+  "marina-beach": [
+   {
+    "file": "marina-beach-1",
+    "caption": "The Marina seen from Chennai Lighthouse",
+    "author": "SlowPhoton",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chennai_-_bird%27s-eye_view.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "marina-beach-2",
+    "caption": "Catamaran at Marina Beach",
+    "author": "Vengatraman",
+    "licence": "Public domain",
+    "licence_url": null,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chennai_catamaran.jpg",
+    "status": "unverified"
+   }
+  ],
+  "elliots-beach": [
+   {
+    "file": "elliots-beach-1",
+    "caption": "The Karl Schmidt Memorial at Elliot's Beach",
+    "author": "Saptakatha",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Karl_Schmidt_Memorial_at_Elliot_Beach,_Chennai.jpg",
+    "status": "unverified"
+   }
+  ],
+  "thiruvanmiyur-beach": [
+   {
+    "file": "thiruvanmiyur-beach-1",
+    "caption": "Thiruvanmiyur beach",
+    "author": "Vkraja",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruvanmiyur_BEACH_AREA_.jpg",
+    "status": "unverified"
+   }
+  ],
+  "covelong-beach": [
+   {
+    "file": "covelong-beach-1",
+    "caption": "Covelong beach",
+    "author": "Kmanoj",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Covelong_beach.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kapaleeshwarar-temple": [
+   {
+    "file": "kapaleeshwarar-temple-1",
+    "caption": "Inside the Kapaleeshwarar temple grounds",
+    "author": "Sailko",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chennai,_Arulmigu_Kapaleeswarar,_templi_interni_01.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "kapaleeshwarar-temple-2",
+    "caption": "The temple tank at dawn",
+    "author": "PlaneMad",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mylapore_tank_at_dawn_panorama.jpg",
+    "status": "unverified"
+   }
+  ],
+  "parthasarathy-temple": [
+   {
+    "file": "parthasarathy-temple-1",
+    "caption": "Parthasarathy Temple, Triplicane",
+    "author": "Ssriram mt",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiruvallikeni.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "parthasarathy-temple-2",
+    "caption": "The temple towers during a festival",
+    "author": "Kartshutterarts",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Parthasarathy_Temple_during_Shri_Vaikunda_Ekaadasi_festival.jpg",
+    "status": "unverified"
+   }
+  ],
+  "ashtalakshmi-temple": [
+   {
+    "file": "ashtalakshmi-temple-1",
+    "caption": "Ashtalakshmi Temple, Besant Nagar",
+    "author": "Sudharsun.j",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ashtalakshmi_temple_2.jpg",
+    "status": "unverified"
+   }
+  ],
+  "vadapalani-murugan-temple": [
+   {
+    "file": "vadapalani-murugan-temple-1",
+    "caption": "The Vadapalani temple tank",
+    "author": "Simply CVR",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vadapalani_murugan_temple_tank.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "vadapalani-murugan-temple-2",
+    "caption": "Vadapalani temple tower",
+    "author": "L.vivian.richard",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vadapalani_Temple_2.JPG",
+    "status": "unverified"
+   }
+  ],
+  "marundeeswarar-temple": [
+   {
+    "file": "marundeeswarar-temple-1",
+    "caption": "Marundeeswarar Temple",
+    "author": "Ssriram mt",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruvanmiyur2.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "marundeeswarar-temple-2",
+    "caption": "Marundeeswarar Temple",
+    "author": "Ssriram mt",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thiruvanmiyur5.jpg",
+    "status": "unverified"
+   }
+  ],
+  "fort-museum": [
+   {
+    "file": "fort-museum-1",
+    "caption": "Fort St. George. The museum is inside the fort; this is not the museum building.",
+    "author": "L.vivian.richard",
+    "licence": "Public domain",
+    "licence_url": null,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fort_St._George,_Chennai_2.jpg",
+    "status": "unverified"
+   }
+  ],
+  "san-thome-basilica": [
+   {
+    "file": "san-thome-basilica-1",
+    "caption": "San Thome Basilica from the front",
+    "author": "PlaneMad",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Santhome_Basilica.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "san-thome-basilica-2",
+    "caption": "Inside the basilica before evening mass",
+    "author": "Mamichaelraj",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SANTHOME_CATHEDRAL_-_JUST_BEFORE_EVENING_MASS.jpg",
+    "status": "unverified"
+   }
+  ],
+  "vivekananda-house": [
+   {
+    "file": "vivekananda-house-1",
+    "caption": "At Vivekananda House",
+    "author": "Jatin071178",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vivekananda_Illam.jpg",
+    "status": "unverified"
+   }
+  ],
+  "valluvar-kottam": [
+   {
+    "file": "valluvar-kottam-1",
+    "caption": "The stone chariot at Valluvar Kottam",
+    "author": "Joe Ravi, edited by Kingpin13",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Valluvar_Kottam_Edit1.JPG",
+    "status": "unverified"
+   },
+   {
+    "file": "valluvar-kottam-2",
+    "caption": "The gardens at Valluvar Kottam",
+    "author": "Iswarya",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Outside_valluvar_kottam.jpg",
+    "status": "unverified"
+   }
+  ],
+  "st-thomas-mount": [
+   {
+    "file": "st-thomas-mount-1",
+    "caption": "The church on St. Thomas Mount",
+    "author": "Timothy A. Gonsalves",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Main_Entrance_St_Thomas_Mount_Church_Chennai_Aug22_A7C_02249.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "st-thomas-mount-2",
+    "caption": "St. Thomas Mount from the air",
+    "author": "Timothy A. Gonsalves",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_SE_St_Thomas_Mount_Chennai_Jul25_R16_07931.jpg",
+    "status": "unverified"
+   }
+  ],
+  "dakshinachitra": [
+   {
+    "file": "dakshinachitra-1",
+    "caption": "The Kerala house at DakshinaChitra",
+    "author": "Destination8infinity",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dakshina-Chitra-Kerala-House.JPG",
+    "status": "unverified"
+   },
+   {
+    "file": "dakshinachitra-2",
+    "caption": "The Karnataka house at DakshinaChitra",
+    "author": "Destination8infinity",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dakshina-Chitra-Karnataka-House.JPG",
+    "status": "unverified"
+   }
+  ],
+  "shore-temple": [
+   {
+    "file": "shore-temple-1",
+    "caption": "The Shore Temple, Mamallapuram",
+    "author": "Swarna1311",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
+    "status": "unverified"
+   }
+  ],
+  "government-museum": [
+   {
+    "file": "government-museum-1",
+    "caption": "The Museum Theatre at the Government Museum, Egmore",
+    "author": "L.vivian.richard",
+    "licence": "Public domain",
+    "licence_url": null,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Madras_museum_theatre_in_October_2007.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "government-museum-2",
+    "caption": "Inside the Government Museum",
+    "author": "raja sekaran",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Egmore_Museum,_Chennai.jpg",
+    "status": "unverified"
+   }
+  ],
+  "birla-planetarium": [
+   {
+    "file": "birla-planetarium-1",
+    "caption": "Periyar Science and Technology Centre and Birla Planetarium",
+    "author": "Sivahari",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periyar_Science_and_Technology_Centre_and_Birla_Planetarium,_Chennai_43.jpg",
+    "status": "unverified"
+   }
+  ],
+  "rail-museum": [
+   {
+    "file": "rail-museum-1",
+    "caption": "An engine at the ICF rail museum",
+    "author": "Destination8infinity",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An-Rail-Engine-display-in-ICF-Rail-Museum-Chennai.JPG",
+    "status": "unverified"
+   }
+  ],
+  "guindy-national-park": [
+   {
+    "file": "guindy-national-park-1",
+    "caption": "Deer at the children's park, Guindy",
+    "author": "Sudharsun Jayaraj",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Deer_at_Guindy_National_Park.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "guindy-national-park-2",
+    "caption": "A path in Guindy National Park",
+    "author": "Sudharsun Jayaraj",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guindy_National_Park,_Chennai.jpg",
+    "status": "unverified"
+   }
+  ],
+  "semmozhi-poonga": [
+   {
+    "file": "semmozhi-poonga-1",
+    "caption": "The pond at Semmozhi Poonga",
+    "author": "Eashchand",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Semmozhi_Poonga_4.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "semmozhi-poonga-2",
+    "caption": "The walkway at Semmozhi Poonga",
+    "author": "Eashchand",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Semmozhi_Poonga_1.jpg",
+    "status": "unverified"
+   }
+  ],
+  "vandalur-zoo": [
+   {
+    "file": "vandalur-zoo-1",
+    "caption": "Giraffes at Vandalur Zoo",
+    "author": "Samuelrjn",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Giraffe_-_Vandalur_Zoo.jpg",
+    "status": "unverified"
+   }
+  ],
+  "crocodile-bank": [
+   {
+    "file": "crocodile-bank-1",
+    "caption": "Muggers basking at the Crocodile Bank",
+    "author": "Rasnaboy",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CrocBank_CrocsOnDisplay.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "crocodile-bank-2",
+    "caption": "The walkway at the Crocodile Bank",
+    "author": "Rasnaboy",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CrocBank_WalkAlley.jpg",
+    "status": "unverified"
+   }
+  ],
+  "express-avenue": [
+   {
+    "file": "express-avenue-1",
+    "caption": "Outside Express Avenue",
+    "author": "Phinehaz",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Express_avenue_chennai.jpg",
+    "status": "unverified"
+   },
+   {
+    "file": "express-avenue-2",
+    "caption": "Inside Express Avenue",
+    "author": "Sasik1981",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Express_Avenue.JPG",
+    "status": "unverified"
+   }
+  ]
+ }
+}

@@ -10,7 +10,7 @@ from . import models
 from .config import get_settings
 from .db import Base, SessionLocal, engine
 from .routers import account, booking, edits, guide, reference, trips
-from .services.seeding import seed_all
+from .services.seeding import DATA, seed_all
 
 
 @asynccontextmanager
@@ -33,6 +33,9 @@ def create_app() -> FastAPI:
         app.include_router(module.router)
     Path(s.audio_dir).mkdir(parents=True, exist_ok=True)
     app.mount("/media/audio", StaticFiles(directory=s.audio_dir), name="audio")
+    for folder in DATA.glob("*/photos"):
+        slug = folder.parent.name
+        app.mount(f"/media/cities/{slug}/photos", StaticFiles(directory=folder), name=f"photos-{slug}")
     return app
 
 

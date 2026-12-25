@@ -14,6 +14,11 @@ async function accessible(page: Page) {
 
 async function shot(page: Page, name: string) {
   if (!process.env.SHOTS) return
+  await page.evaluate(() => { // photos below the fold load lazily
+    const photos = [...document.images]
+    for (const i of photos) i.loading = 'eager'
+    return Promise.race([Promise.all(photos.map((i) => i.decode().catch(() => {}))), new Promise((r) => setTimeout(r, 1500))])
+  }).catch(() => {})
   await page.waitForTimeout(400)
   await page.screenshot({ path: `${process.env.SHOTS}/${test.info().project.name}-${name}.png`, fullPage: true })
 }
@@ -38,6 +43,7 @@ async function fillDemo(page: Page, budget: string) {
 }
 
 test('acceptance demo: budget to booking checklist', async ({ page }) => {
+  test.slow() // walks through every screen, with an accessibility scan on each
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
@@ -176,6 +182,34 @@ test('three plans from Bengaluru, and pages that need no login', async ({ page }
   await page.getByRole('button', { name: 'Build my plans' }).click()
   await expect(page.getByRole('article')).toHaveCount(3)
   await shot(page, 'compare-three')
+  await accessible(page)
+})
+
+test('details from the start page survive signing up', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Add Marina Beach to your trip' }).click()
+  await page.getByRole('radio', { name: 'Shopping' }).check({ force: true })
+  await page.getByRole('button', { name: 'Add Express Avenue Mall to your trip' }).click()
+  await expect(page.getByText('2 places added')).toBeVisible()
+  await page.getByLabel('Starting from').selectOption('Delhi')
+  await page.getByLabel('Travellers').selectOption('4')
+  await page.getByLabel('Total budget').fill('60,000')
+  await page.getByRole('button', { name: 'Start planning' }).click()
+  await page.getByRole('link', { name: 'Create account' }).click()
+  await page.getByLabel('Name').fill('Asha')
+  await page.getByLabel('Email').fill(`asha-${crypto.randomUUID()}@example.com`)
+  await page.getByLabel('Password').fill(password)
+  await page.getByRole('button', { name: 'Create account' }).click()
+  await expect(page.getByLabel('Starting from')).toHaveValue('Delhi')
+  await expect(page.getByLabel('Travellers')).toHaveValue('4')
+  await expect(page.getByLabel('Total budget')).toHaveValue('60000')
+  for (const name of ['Beaches', 'Shopping', 'Marina Beach', 'Express Avenue Mall'])
+    await expect(page.getByRole('checkbox', { name, exact: true })).toBeChecked()
+  await page.getByRole('button', { name: 'Check my budget' }).click()
+  await expect(page.getByRole('heading', { name: 'Delhi to Chennai' })).toBeVisible()
+  await page.goto('/credits')
+  await expect(page.getByText(/^Photo by/).nth(20)).toBeVisible()
+  await shot(page, 'credits')
   await accessible(page)
 })
 
