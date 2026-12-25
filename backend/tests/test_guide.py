@@ -29,16 +29,14 @@ def read(client, auth, poi):
     return r.json()
 
 
-def test_without_keys_or_content_every_tab_explains_itself(client, auth, db, poi):
+def test_without_keys_or_content_there_is_no_empty_tab(client, auth, db, poi):
     poi.youtube_embed_id = poi.description_text = None
     poi.photo_refs = []
     db.query(PlaceAudio).delete()
     db.commit()
     g = read(client, auth, poi)
     assert g["photos"]["items"] == [] and g["photos"]["reason"]
-    assert g["street_view"]["embed_url"] is None and g["street_view"]["reason"]
-    assert g["video"]["embed_url"] is None and g["video"]["reason"]
-    assert g["listen"]["tracks"] == [] and g["listen"]["reason"]
+    assert g["street_view"] is None and g["video"] is None and g["listen"] is None
     assert g["description"] is None and g["description_source"] is None
     assert client.get("/api/places/99999/guide", headers=auth).status_code == 404
     assert client.get(f"/api/places/{poi.id}/guide").status_code == 401
@@ -56,7 +54,8 @@ def test_seeded_photos_are_served_with_their_credit(client, auth, poi):
 
 
 def test_street_view_only_embeds_when_checked(client, auth, db, poi, monkeypatch):
-    reasons = {read(client, auth, poi)["street_view"]["reason"]}
+    assert read(client, auth, poi)["street_view"] is None  # nothing is set up, so there is no tab
+    reasons = set()
     monkeypatch.setattr(get_settings(), "google_maps_browser_key", "browser-key")
     for value in (None, False):
         poi.street_view_ok = value
@@ -64,7 +63,7 @@ def test_street_view_only_embeds_when_checked(client, auth, db, poi, monkeypatch
         sv = read(client, auth, poi)["street_view"]
         assert sv["embed_url"] is None
         reasons.add(sv["reason"])
-    assert len(reasons) == 3
+    assert len(reasons) == 2
     poi.street_view_ok = True
     db.commit()
     url = urlparse(read(client, auth, poi)["street_view"]["embed_url"])
@@ -105,7 +104,7 @@ def add_script(db, poi, text="Hello.", language="en"):
 
 def test_audio_is_recorded_once_and_then_served(client, auth, db, poi):
     add_script(db, poi)
-    assert read(client, auth, poi)["listen"]["tracks"] == []  # a script alone is not a recording
+    assert read(client, auth, poi)["listen"] is None  # a script alone is not a recording
     store = LocalAudioStore(get_settings().audio_dir)
     assert generate_audio.generate(db, FixtureTtsClient(), store) == (1, 0)
     assert generate_audio.generate(db, FixtureTtsClient(), store) == (0, 0)

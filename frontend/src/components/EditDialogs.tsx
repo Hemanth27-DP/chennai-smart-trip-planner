@@ -137,7 +137,7 @@ export function TransportDialog({ plan, direction, onDone, onClose }: Props & { 
                       <h3>{name}</h3>
                       {o.name && <p className="text-base font-semibold">{o.name}</p>}
                       <p className="text-base text-muted">
-                        {copy.trip.leaves} {formatDay(o.arrives)}, {formatTime(o.arrives)}. {c.perPerson(money(o.price_pp))}.
+                        {copy.trip.leaves} {formatDay(o.arrives)}, {formatTime(o.arrives)}. {c.perPerson(money(o.price_pp))}{o.fare_class && `, ${o.fare_class}`}.
                       </p>
                       {x.selected ? <p className="font-semibold text-bay-700">{c.selected}</p> : x.fits ? (
                         <Effect cost={x.cost_change} over={x.over_budget} notes={[x.rearranges && c.rearrangesDays, x.drops.length > 0 && c.drops(x.drops.join(', '))]} />

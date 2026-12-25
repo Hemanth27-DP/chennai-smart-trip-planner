@@ -73,6 +73,22 @@ def test_confirming_locks_the_trip(client, auth, trip):
     assert client.post(f"/api/trips/{trip['id']}/plans", headers=auth).status_code == 409
 
 
+def test_a_chosen_plan_can_be_changed_after_all(client, auth, trip):
+    train, flight = by_mode(trip, "train"), by_mode(trip, "flight")
+    booking = confirm(client, auth, train).json()
+    for s in booking["steps"]:
+        assert not client.get("/api/trips", headers=auth).json()[0]["booked"]
+        client.patch(f"/api/booking-steps/{s['id']}", json={"done": True}, headers=auth)
+    assert client.get("/api/trips", headers=auth).json()[0]["booked"]
+    assert client.post(f"/api/trips/{trip['id']}/reopen", headers=signup(client, "b@example.com")).status_code == 404
+    back = client.post(f"/api/trips/{trip['id']}/reopen", headers=auth).json()
+    assert (back["status"], back["confirmed_plan_id"], back["booked"]) == ("draft", None, False)
+    item = next(i["id"] for i in client.get(f"/api/plans/{train}", headers=auth).json()["items"] if i["type"] == "poi")
+    assert client.post(f"/api/plans/{train}/items/{item}/rest", headers=auth).status_code == 200
+    again = confirm(client, auth, flight).json()
+    assert again["trip"]["confirmed_plan_id"] == flight and not any(s["done"] for s in again["steps"])
+
+
 def test_ticking_steps(client, auth, trip):
     step = confirm(client, auth, by_mode(trip, "train")).json()["steps"][0]
     url = f"/api/booking-steps/{step['id']}"

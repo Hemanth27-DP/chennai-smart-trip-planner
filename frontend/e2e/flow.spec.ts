@@ -68,7 +68,7 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await signUp(page)
 
   // Nothing filled in: errors are shown and focused
-  await page.getByRole('button', { name: 'Check my budget' }).click()
+  await page.getByRole('button', { name: 'Build my plans' }).click()
   await expect(page.getByText('Enter your total budget in rupees.')).toBeVisible()
   await expect(page.getByText('Choose at least one interest.')).toBeVisible()
 
@@ -76,7 +76,7 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await expect(page.getByTestId('too-low').locator('visible=true')).toContainText('Budget too low')
   await shot(page, 'form')
   await accessible(page)
-  await page.getByRole('button', { name: 'Check my budget' }).click()
+  await page.getByRole('button', { name: 'Build my plans' }).click()
   await expect(page.getByRole('heading', { name: 'This budget is too low' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Build my plans' })).toHaveCount(0)
   await shot(page, 'too-low')
@@ -84,29 +84,26 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
 
   await page.getByRole('link', { name: 'Change trip details' }).first().click()
   await page.getByLabel('Total budget').fill('15000')
-  await page.getByRole('button', { name: 'Check my budget' }).click()
-  await expect(page.getByRole('heading', { name: 'Your budget works' })).toBeVisible()
-  await shot(page, 'feasible')
   await page.getByRole('button', { name: 'Build my plans' }).click()
 
   const train = page.getByTestId('plan-train')
-  await expect(train).toContainText('under budget')
+  await expect(train).toContainText('Within budget')
   await expect(page.getByTestId('plan-flight')).toContainText('over budget')
   await expect(train).toContainText('sample data')
   await expect(train).toContainText('est.')
   await shot(page, 'compare')
   await accessible(page)
 
-  await train.getByRole('link', { name: 'See the train plan' }).click()
+  await train.getByRole('link', { name: 'View plan: train' }).click()
   await expect(page.getByRole('heading', { name: 'Your train plan' })).toBeVisible()
   await shot(page, 'plan')
   await accessible(page)
 
   // Swap a place: the old one goes, the new one appears, the total still adds up
-  const swap = page.getByRole('button', { name: /^Swap: / })
+  const swap = page.getByRole('button', { name: /^Swap this stop: / })
   let swapped = ''
   for (let i = 0; i < (await swap.count()) && !swapped; i++) {
-    const old = (await swap.nth(i).getAttribute('aria-label'))!.slice(6)
+    const old = (await swap.nth(i).getAttribute('aria-label'))!.slice('Swap this stop: '.length)
     await swap.nth(i).click()
     const dialog = page.getByRole('dialog')
     await expect(dialog.getByRole('status')).toHaveCount(0)
@@ -126,8 +123,8 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   // Rest instead of a place never costs more
   const before = await rupees(page)
   await page.getByRole('button', { name: 'Close' }).click()
-  await page.getByRole('button', { name: /^Rest instead: / }).last().click()
-  await expect(page.getByText('Plan updated.')).toBeVisible()
+  await page.getByRole('button', { name: /^Rest at hotel: / }).last().click()
+  await expect(page.getByText('Updated.')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Add a place' })).toHaveCount(2)
   expect(await rupees(page)).toBeLessThanOrEqual(before)
 
@@ -139,32 +136,31 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // Place Guide without keys: every tab has content or says why not, and 360° never shows a broken frame
-  await page.getByRole('button', { name: /^Place guide: / }).first().click()
-  for (const tab of ['Photos', '360°', 'Video', 'Listen']) {
-    await page.getByRole('tab', { name: tab }).click()
-    await expect(page.getByRole('tabpanel').locator('p, iframe').first()).toBeVisible()
-  }
-  await page.getByRole('tab', { name: 'Listen' }).press('ArrowRight')
-  await expect(page.getByRole('tab', { name: 'Photos' })).toBeFocused()
-  await page.getByRole('tab', { name: '360°' }).click()
-  await expect(page.locator('iframe')).toHaveCount(0)
+  // The ordered costs, and the checks made on the finished plan
+  const costs = page.getByRole('complementary', { name: 'Cost breakdown' }).locator('li > div:first-child > span:first-child')
+  await expect(costs).toHaveText([/^Journey out/, /^Station to hotel/, /^Hotel · 2 nights|^Hotel · \d night/, /^Entry fees/, /^Local travel/, /^Hotel to station/, /^Journey back/])
+  await expect(page.getByRole('region', { name: 'How this plan was checked' }).getByText('Passed')).toHaveCount(5)
+
+  // Place Guide without keys: the facts are there, and tabs with nothing in them (360°, Listen) are not
+  await page.getByRole('button', { name: /^Look around: / }).first().click()
+  await expect(page.getByRole('dialog').getByText('Opening hours', { exact: true })).toBeVisible()
+  await expect(page.getByRole('tab', { name: /360|Listen/ })).toHaveCount(0)
   await shot(page, 'guide')
   await accessible(page)
   await page.keyboard.press('Escape')
 
   await page.getByRole('link', { name: 'Choose this plan' }).locator('visible=true').click()
-  await expect(page.getByText('does not book or pay for anything')).toBeVisible()
+  await expect(page.getByText('Nothing has been booked or charged.')).toBeVisible()
   await shot(page, 'confirm')
   await accessible(page)
-  await page.getByRole('button', { name: 'Choose this plan' }).click()
+  await page.getByRole('button', { name: 'Yes, guide me through booking' }).click()
 
   await expect(page.getByRole('heading', { name: 'Booking checklist' })).toBeVisible()
-  await expect(page.getByText('We can’t see your bookings')).toBeVisible()
+  await expect(page.getByText('We can’t see what happens on other sites')).toBeVisible()
   const ticks = page.getByRole('checkbox')
   await expect(ticks).toHaveCount(3)
-  await expect(page.getByRole('link', { name: /Open IRCTC/ }).first()).toHaveAttribute('href', /irctc\.co\.in/)
-  await expect(page.getByRole('link', { name: /Open Booking\.com/ })).toHaveAttribute('href', /checkin=\d{4}-/)
+  await expect(page.getByRole('link', { name: /IRCTC/ }).first()).toHaveAttribute('href', /irctc\.co\.in/)
+  await expect(page.getByRole('link', { name: /Booking\.com/ })).toHaveAttribute('href', /checkin=\d{4}-/)
   await ticks.first().check()
   await expect(page.getByText('1 of 3 done')).toBeVisible()
   await page.reload()
@@ -173,18 +169,33 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await accessible(page)
 
   await page.getByRole('link', { name: 'See the full plan' }).click()
-  await expect(page.getByRole('button', { name: /^Swap: / })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /^Swap this stop: / })).toHaveCount(0)
   await page.getByRole('link', { name: 'My trips' }).click()
-  await expect(page.getByText('Plan chosen')).toBeVisible()
+  await expect(page.getByText('Booking in progress')).toBeVisible()
   await shot(page, 'trips')
   await accessible(page)
+
+  // Choosing a plan is not final: it can be opened again and changed
+  await page.getByRole('link', { name: /^Booking checklist: / }).click()
+  await page.getByRole('link', { name: 'Change this plan' }).click()
+  await page.getByRole('button', { name: 'Change this plan' }).click()
+  await expect(page.getByRole('button', { name: /^Swap this stop: / }).first()).toBeEnabled({ timeout: 15_000 })
+  await shot(page, 'reopened')
+  await page.goto('/trips')
+  await expect(page.getByRole('link', { name: /^Continue planning: / })).toBeVisible()
   expect(errors).toEqual([])
 })
 
 test('three plans from Bengaluru, and pages that need no login', async ({ page }) => {
   await page.goto('/about')
-  await expect(page.getByRole('heading', { name: 'How it works' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'About', exact: true })).toBeVisible()
   await shot(page, 'about')
+  await accessible(page)
+  await page.goto('/method')
+  await expect(page.getByRole('heading', { name: 'How well it does' })).toBeVisible()
+  await page.getByRole('img', { name: /^Score by length of trip/ }).press('ArrowRight')
+  await expect(page.getByRole('status')).toContainText('Days: 1')
+  await shot(page, 'method')
   await accessible(page)
   await page.goto('/nowhere')
   await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible()
@@ -194,7 +205,6 @@ test('three plans from Bengaluru, and pages that need no login', async ({ page }
   await page.getByRole('checkbox', { name: 'Museums' }).check()
   await page.getByRole('checkbox', { name: 'Parks and gardens' }).check()
   await page.getByRole('checkbox', { name: 'Semmozhi Poonga' }).check()
-  await page.getByRole('button', { name: 'Check my budget' }).click()
   await page.getByRole('button', { name: 'Build my plans' }).click()
   await expect(page.getByRole('article')).toHaveCount(3)
   await shot(page, 'compare-three')
@@ -208,7 +218,7 @@ test('details from the start page survive signing up', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Places in Chennai' })).toBeVisible()
   await expect(page.getByRole('heading', { level: 2 })).toHaveCount(1)
   await page.getByRole('button', { name: 'Add Express Avenue Mall to your trip' }).click()
-  await expect(page.getByText('2 of 5 places added')).toBeVisible()
+  await expect(page.getByText('2/5 places added')).toBeVisible()
   await page.getByRole('radio', { name: /^All/ }).check({ force: true })
   await shot(page, 'places')
   await accessible(page)
@@ -225,7 +235,7 @@ test('details from the start page survive signing up', async ({ page }) => {
   await page.getByLabel('Travelling from').selectOption('Delhi')
   await page.getByLabel('Travellers').selectOption('4')
   await page.getByLabel('Total budget').fill('60,000')
-  await page.getByRole('button', { name: 'Start planning' }).click()
+  await page.getByRole('button', { name: 'Plan my trip' }).click()
   await page.getByRole('link', { name: 'Create account' }).click()
   await register(page)
   await expect(page.getByLabel('Travelling from')).toHaveValue('Delhi')
@@ -233,7 +243,7 @@ test('details from the start page survive signing up', async ({ page }) => {
   await expect(page.getByLabel('Total budget')).toHaveValue('60000')
   for (const name of ['Beaches', 'Shopping', 'Marina Beach', 'Express Avenue Mall'])
     await expect(page.getByRole('checkbox', { name, exact: true })).toBeChecked()
-  await page.getByRole('button', { name: 'Check my budget' }).click()
+  await page.getByRole('button', { name: 'Build my plans' }).click()
   await expect(page.getByRole('heading', { name: 'Delhi to Chennai' })).toBeVisible()
   await page.goto('/credits')
   await expect(page.getByText(/^Photo by/).nth(20)).toBeVisible()
@@ -330,9 +340,8 @@ test('the plan changes with the transport, hotel and places, and so does the tot
   await page.getByLabel('Total budget').fill('25000')
   await page.getByRole('checkbox', { name: 'Heritage', exact: true }).check()
   await page.getByRole('checkbox', { name: 'Temples', exact: true }).check()
-  await page.getByRole('button', { name: 'Check my budget' }).click()
   await page.getByRole('button', { name: 'Build my plans' }).click()
-  await page.getByRole('link', { name: 'See the train plan' }).click()
+  await page.getByRole('link', { name: 'View plan: train' }).click()
 
   /** The amount promised before a change is the amount the plan ends up with. */
   const shown = async (mode: string) => Number((await page.getByTestId(`mode-${mode}`).getByText(/^₹[\d,]+$/).innerText()).replace(/\D/g, ''))
@@ -342,7 +351,7 @@ test('the plan changes with the transport, hotel and places, and so does the tot
     await page.getByRole('button', { name: `Switch to ${mode}` }).click()
     await expect(page.getByRole('heading', { name: `Your ${mode} plan` })).toBeVisible()
     expect(await rupees(page)).toBe(promised)
-    await expect(page.getByText('Plan updated.')).toBeVisible()
+    await expect(page.getByText('Updated.')).toBeVisible()
     await page.getByRole('button', { name: 'Close' }).click()
   }
   await shot(page, 'switched')

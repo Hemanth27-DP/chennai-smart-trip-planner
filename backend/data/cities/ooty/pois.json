@@ -551,6 +551,64 @@
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodanad_View_Point",
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-emerald-lake",
+   "name": {"value": "Emerald Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Around Ooty", "status": "unverified"},
+   "lat": {"value": 11.328, "status": "unverified"},
+   "lng": {"value": 76.619, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Emerald Lake is located near Emerald village in the Nilgiris district in Tamil Nadu, India. It is located in a region called the silent valley, about 25 kilometers from the Ooty town.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Emerald_Lake_(Ooty)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-laws-falls",
+   "name": {"value": "Law’s Falls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.346, "status": "unverified"},
+   "lng": {"value": 76.816, "status": "unverified"},
+   "rating": {"value": 4.0, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

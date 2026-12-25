@@ -4,7 +4,7 @@ import { api } from '../api/client'
 import { Costs } from '../components/Costs'
 import { PageHead } from '../components/PageHead'
 import { PhotoStrip } from '../components/Photo'
-import { ErrorState, FormError, Loading, Notice, Sample } from '../components/ui'
+import { ErrorState, FormError, Loading, Sample } from '../components/ui'
 import { copy } from '../copy'
 import { formatDay, formatTime } from '../format'
 
@@ -36,6 +36,7 @@ export function ConfirmPage() {
           <PhotoStrip places={p.places} className="h-40 sm:h-52" />
           <div className="p-5 sm:p-7">
           <dl className="space-y-3">
+            <div><dt className="font-semibold">{c.group}</dt><dd>{copy.people(p.group_size)}</dd></div>
             <div><dt className="font-semibold">{copy.trip.leaves} <Sample /></dt><dd>{leg(p.outbound)}</dd></div>
             <div><dt className="font-semibold">{copy.trip.returns} <Sample /></dt><dd>{leg(p.inbound)}</dd></div>
             {p.hotel && <div><dt className="font-semibold">{c.stay} <Sample /></dt><dd>{p.hotel.name}, {p.hotel.area}</dd></div>}
@@ -45,13 +46,12 @@ export function ConfirmPage() {
           </div>
         </div>
         <div className="mt-6 space-y-5">
-          <Notice tone="bay">{c.nothingBooked}</Notice>
           <FormError error={confirm.error} />
           <div className="flex flex-wrap items-center gap-6">
             <button type="button" className="btn-primary px-8" disabled={confirm.isPending} onClick={() => confirm.mutate()}>
               {confirm.isPending ? c.submitting : c.submit}
             </button>
-            <Link className="btn-text" to={`/plans/${id}`}>{c.back}</Link>
+            <Link className="btn-quiet" to={`/plans/${id}`}>{c.back}</Link>
           </div>
         </div>
       </div>

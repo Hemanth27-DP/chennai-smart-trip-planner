@@ -40,16 +40,14 @@ The app also does this by itself on start when the files have changed. To start 
 `backend/var/app.db`. This also deletes saved accounts and trips.
 
 ## Email codes
-Signing up asks for a 6-digit code. Until email is set up, the page shows the code itself. To send it with a Gmail account:
-1. Turn on 2-Step Verification for the account, then create an app password at https://myaccount.google.com/apppasswords.
-2. Copy `.env.example` to `.env` and set `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=587`, `SMTP_USER` and `SMTP_FROM` to the
-   address, and `SMTP_PASSWORD` to the app password without spaces.
-3. Start the app again.
+Signing up asks for a 6-digit code. Until email is set up, the page shows the code itself. The settings are in `.env.example`.
 
 ## Scripts
 Run from `backend` with the virtual environment active.
 | Command | What it does |
 |---|---|
+| `python -m scripts.check_apis` | Say which outside services are connected. Also `python3 start.py --apis` |
+| `python -m scripts.check_data` | Check every city: number of places, fares, times and distances |
 | `python -m scripts.benchmark` | Compare the schedulers, see `docs/benchmark` |
 | `python -m scripts.export_feedback` | Save the user study answers as CSV, without names |
 | `python -m scripts.seed` | Load `data/cities` into the database |
@@ -74,6 +72,7 @@ The browser tests start their own API and web server. Activate the backend virtu
 | `start.py` | Installs and runs the whole app on your computer. `start.bat` does it on Windows with a double-click |
 | `backend/app/scheduler` | Genetic algorithm, the validity rules, and the `Scheduler` interface |
 | `backend/app/clients` | Places, Routes and TTS interfaces, each with fixture and live versions, and the cache |
+| `backend/app/services/checks.py` | Checks every finished plan again, sharing no code with the scheduler |
 | `backend/app/services` | Feasibility, filtering, budget, planning, edits, booking, reminders, Place Guide |
 | `backend/data/cities/<slug>` | All city data. Copy the folder to add a city |
 | `backend/data/india` | Starting cities for every state, and the trains between them |

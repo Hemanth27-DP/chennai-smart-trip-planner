@@ -7,7 +7,7 @@ import { PageHead } from '../components/PageHead'
 import { PhotoStrip } from '../components/Photo'
 import { ErrorState, Est, FormError, Loading, Notice, Sample, Tag } from '../components/ui'
 import { copy } from '../copy'
-import { formatDay, formatTime, money } from '../format'
+import { daysBetween, formatDay, formatTime, money } from '../format'
 
 export function TripPage() {
   const id = Number(useParams().id)
@@ -62,7 +62,7 @@ function Budget({ f, trip, build, error }: { f: Feasibility; trip: TripDetail; b
     <section className="panel max-w-2xl p-6 sm:p-8" aria-labelledby="budget-result">
       <h2 id="budget-result">{f.feasible ? c.feasibleTitle : c.infeasibleTitle}</h2>
       <p className="mt-3 text-lg">
-        {f.feasible ? c.feasible(min, money(trip.budget - (f.minimum ?? 0))) : c.infeasible(min, money(f.shortfall))}
+        {f.feasible ? c.feasible(min, money(trip.budget - (f.minimum ?? 0))) : c.infeasible(copy.people(trip.group_size), min, money(trip.budget))}
       </p>
       <dl className="mt-5 tabular-nums">
         <div className="flex justify-between gap-3 border-b border-line py-2"><dt>{c.minimumRow(copy.mode(f.mode ?? ''))} <Sample /></dt><dd>{money(f.intercity)}</dd></div>
@@ -91,7 +91,7 @@ function Compare({ trip }: { trip: TripDetail }) {
       <h2>{c.compareTitle}</h2>
       <p className="mt-2">{c.compareLead(money(trip.budget))}</p>
       <div className={`mt-6 grid gap-6 ${trip.plans.length > 2 ? 'lg:grid-cols-3' : 'md:grid-cols-2'}`}>
-        {trip.plans.map((p) => <PlanCard key={p.id} plan={p} people={trip.group_size} cheapest={p.total_cost === lowest} />)}
+        {byFit(trip.plans).map((p) => <PlanCard key={p.id} plan={p} people={trip.group_size} days={days(p)} cheapest={p.total_cost === lowest} />)}
       </div>
       {trip.unavailable_modes.map((m) => (
         <p key={m.mode} className="mt-4 text-muted">{c.unavailable(copy.mode(m.mode))} {m.reason}</p>
@@ -100,9 +100,14 @@ function Compare({ trip }: { trip: TripDetail }) {
   )
 }
 
+/** Plans within the budget first, then the ones with the most places, then the cheapest. */
+const byFit = (plans: PlanSummary[]) =>
+  [...plans].sort((a, b) => Number(b.within_budget) - Number(a.within_budget) || b.places.length - a.places.length || a.total_cost - b.total_cost)
+const days = (p: PlanSummary) => daysBetween(p.outbound.arrives.slice(0, 10), p.inbound.departs.slice(0, 10)) + 1
+
 const SHOWN = 4
 
-function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: number; cheapest: boolean }) {
+function PlanCard({ plan, people, days, cheapest }: { plan: PlanSummary; people: number; days: number; cheapest: boolean }) {
   const c = copy.trip
   const mode = copy.mode(plan.transport_mode)
   return (
@@ -118,7 +123,8 @@ function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: numbe
             {cheapest && <Tag tone="saffron">{c.cheapest}</Tag>}
           </span>
         </div>
-        <p className="mt-3 flex flex-wrap items-baseline gap-x-3">
+        <p className="mt-3 text-base text-muted">{c.estimated}</p>
+        <p className="flex flex-wrap items-baseline gap-x-3">
           <span className="text-4xl font-bold tabular-nums">{money(plan.total_cost)}</span>
           <span className="text-muted">{c.each(money(plan.total_cost / people))}</span>
         </p>
@@ -133,7 +139,7 @@ function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: numbe
           <dd>{plan.hotel ? `${plan.hotel.name}${plan.hotel.breakfast_included ? `, ${c.breakfast}` : ''}` : c.noHotel}</dd>
         </dl>
         <div className="mt-4"><Costs plan={plan} /></div>
-        <h4 className="mt-5 font-bold">{c.places(plan.places.length)}</h4>
+        <h4 className="mt-5 font-bold">{c.places(plan.places.length)}, {c.days(days)}</h4>
         {plan.places.length ? (
           <ul className="mt-2 mb-6 flex flex-wrap gap-2">
             {plan.places.slice(0, plan.places.length > SHOWN + 1 ? SHOWN : undefined).map((p) => (
@@ -142,7 +148,7 @@ function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: numbe
             {plan.places.length > SHOWN + 1 && <li className="font-semibold text-muted">{c.morePlaces(plan.places.length - SHOWN)}</li>}
           </ul>
         ) : <p className="mb-6 text-muted">{c.noPlaces}</p>}
-        <Link to={`/plans/${plan.id}`} className="btn-primary mt-auto">{c.open(mode)}</Link>
+        <Link to={`/plans/${plan.id}`} className="btn-primary mt-auto" aria-label={c.openFor(mode)}>{c.open}</Link>
       </div>
     </article>
   )

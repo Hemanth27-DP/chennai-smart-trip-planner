@@ -1,7 +1,7 @@
 """Run the whole app on this computer: python start.py   (Windows: py start.py)
 
 The first run installs what is needed, which takes a few minutes. Later runs start in seconds. Stop with Ctrl+C.
---check starts everything, makes sure it answers, and stops again."""
+--check starts everything, makes sure it answers, and stops again. --apis says which outside services are connected."""
 import os
 import shutil
 import socket
@@ -75,7 +75,7 @@ def wait_for(url: str, process: subprocess.Popen, what: str) -> None:
 
 def main() -> None:
     node, npm = check_tools()
-    for port in (8000, 5173):
+    for port in () if "--apis" in sys.argv else (8000, 5173):
         if not port_free(port):
             stop(f"Port {port} is already in use. Is the app already running in another window? Close it and try again.")
     if not PYTHON.exists():
@@ -83,6 +83,8 @@ def main() -> None:
         venv.create(VENV, with_pip=True)
     pip = [str(PYTHON), "-m", "pip", "install", "-q", "--disable-pip-version-check", "-r", "requirements.txt"]
     install("Python", VENV, BACKEND / "requirements.txt", pip)
+    if "--apis" in sys.argv:
+        raise SystemExit(subprocess.run([str(PYTHON), "-m", "scripts.check_apis"], cwd=BACKEND).returncode)
     install("web", FRONTEND / "node_modules", FRONTEND / "package-lock.json", [npm, "ci", "--no-audit", "--no-fund"])
 
     running: list[subprocess.Popen] = []

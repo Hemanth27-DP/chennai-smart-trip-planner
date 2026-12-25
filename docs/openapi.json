@@ -1723,6 +1723,74 @@
         }
       }
     },
+    "/api/trips/{trip_id}/reopen": {
+      "post": {
+        "tags": [
+          "booking"
+        ],
+        "summary": "Reopen",
+        "description": "Go back to changing the plan. Removes the booking checklist and its ticks.",
+        "operationId": "reopen",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "trip_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Trip Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TripOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/trips/{trip_id}/booking": {
       "get": {
         "tags": [
@@ -2550,10 +2618,13 @@
           "key": {
             "type": "string",
             "enum": [
-              "intercity",
+              "out",
+              "to_hotel",
               "hotel",
               "entry",
-              "local"
+              "local",
+              "to_station",
+              "back"
             ],
             "title": "Key"
           },
@@ -2812,23 +2883,11 @@
             },
             "type": "array",
             "title": "Tracks"
-          },
-          "reason": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Reason"
           }
         },
         "type": "object",
         "required": [
-          "tracks",
-          "reason"
+          "tracks"
         ],
         "title": "GuideListen"
       },
@@ -2836,6 +2895,27 @@
         "properties": {
           "place": {
             "$ref": "#/components/schemas/PlaceOut"
+          },
+          "opening_hours": {
+            "additionalProperties": {
+              "items": {
+                "prefixItems": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ],
+                "type": "array",
+                "maxItems": 2,
+                "minItems": 2
+              },
+              "type": "array"
+            },
+            "type": "object",
+            "title": "Opening Hours",
+            "description": "Opening and closing times by weekday, mon to sun"
           },
           "description": {
             "anyOf": [
@@ -2863,7 +2943,15 @@
             "$ref": "#/components/schemas/GuidePhotos"
           },
           "street_view": {
-            "$ref": "#/components/schemas/GuideEmbed"
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GuideEmbed"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "null when 360° views are not set up here"
           },
           "video": {
             "anyOf": [
@@ -2874,7 +2962,7 @@
                 "type": "null"
               }
             ],
-            "description": "null when the Video and Listen feature is off"
+            "description": "null when there is no video or the feature is off"
           },
           "listen": {
             "anyOf": [
@@ -2884,12 +2972,14 @@
               {
                 "type": "null"
               }
-            ]
+            ],
+            "description": "null when nothing is recorded or the feature is off"
           }
         },
         "type": "object",
         "required": [
           "place",
+          "opening_hours",
           "description",
           "description_source",
           "photos",
@@ -2897,7 +2987,8 @@
           "video",
           "listen"
         ],
-        "title": "GuideOut"
+        "title": "GuideOut",
+        "description": "A part that has nothing to show is null, or says why when the reason is about the place itself."
       },
       "GuidePhotos": {
         "properties": {
@@ -3549,6 +3640,40 @@
         ],
         "title": "PlaceOut"
       },
+      "PlanCheck": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "enum": [
+              "open",
+              "length",
+              "travel",
+              "order",
+              "budget"
+            ],
+            "title": "Key"
+          },
+          "ok": {
+            "type": "boolean",
+            "title": "Ok"
+          },
+          "problems": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Problems"
+          }
+        },
+        "type": "object",
+        "required": [
+          "key",
+          "ok",
+          "problems"
+        ],
+        "title": "PlanCheck",
+        "description": "One rule, worked out again from the finished plan and not taken from the scheduler."
+      },
       "PlanOut": {
         "properties": {
           "id": {
@@ -3617,9 +3742,20 @@
             "type": "array",
             "title": "Costs"
           },
+          "checks": {
+            "items": {
+              "$ref": "#/components/schemas/PlanCheck"
+            },
+            "type": "array",
+            "title": "Checks"
+          },
           "budget": {
             "type": "number",
             "title": "Budget"
+          },
+          "group_size": {
+            "type": "integer",
+            "title": "Group Size"
           },
           "trip_status": {
             "type": "string",
@@ -3654,7 +3790,9 @@
           "inbound",
           "places",
           "costs",
+          "checks",
           "budget",
+          "group_size",
           "trip_status",
           "items"
         ],
@@ -4187,6 +4325,11 @@
             "title": "Name",
             "description": "Train number and name, when known"
           },
+          "fare_class": {
+            "type": "string",
+            "title": "Fare Class",
+            "description": "What the price buys, for example Sleeper or Non-AC seat"
+          },
           "source": {
             "type": "string",
             "enum": [
@@ -4206,6 +4349,7 @@
           "arrives",
           "price_pp",
           "name",
+          "fare_class",
           "source"
         ],
         "title": "TransportOut"
@@ -4323,6 +4467,11 @@
             ],
             "title": "Confirmed Plan Id"
           },
+          "booked": {
+            "type": "boolean",
+            "title": "Booked",
+            "description": "Every step of the booking checklist is ticked"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -4364,6 +4513,7 @@
           "preferences",
           "status",
           "confirmed_plan_id",
+          "booked",
           "created_at",
           "feasibility",
           "plans",
@@ -4556,6 +4706,11 @@
             ],
             "title": "Confirmed Plan Id"
           },
+          "booked": {
+            "type": "boolean",
+            "title": "Booked",
+            "description": "Every step of the booking checklist is ticked"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -4580,6 +4735,7 @@
           "preferences",
           "status",
           "confirmed_plan_id",
+          "booked",
           "created_at"
         ],
         "title": "TripOut"

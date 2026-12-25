@@ -2,10 +2,10 @@ from fastapi import APIRouter, HTTPException
 
 from ..auth import CurrentUser, Db
 from ..models import Reminder
-from ..schemas import BookingOut, BookingStepOut, ErrorOut, ReminderOut, StepPatch
+from ..schemas import BookingOut, BookingStepOut, ErrorOut, ReminderOut, StepPatch, TripOut
 from ..services import booking as service
 from ..services.reminders import due_reminders
-from ..services.trips import owned_plan, owned_trip
+from ..services.trips import owned_plan, owned_trip, trip_out
 
 router = APIRouter(prefix="/api", tags=["booking"], responses={404: {"model": ErrorOut}, 409: {"model": ErrorOut}})
 
@@ -13,6 +13,12 @@ router = APIRouter(prefix="/api", tags=["booking"], responses={404: {"model": Er
 @router.post("/plans/{plan_id}/confirm", response_model=BookingOut)
 def confirm(plan_id: int, db: Db, user: CurrentUser):
     return service.confirm(db, owned_plan(db, user, plan_id))
+
+
+@router.post("/trips/{trip_id}/reopen", response_model=TripOut,
+             description="Go back to changing the plan. Removes the booking checklist and its ticks.")
+def reopen(trip_id: int, db: Db, user: CurrentUser):
+    return trip_out(service.reopen(db, owned_trip(db, user, trip_id)))
 
 
 @router.get("/trips/{trip_id}/booking", response_model=BookingOut)

@@ -551,6 +551,64 @@
    "description_source": null,
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-thirumohur-temple",
+   "name": {"value": "Kalamegaperumal Temple, Thirumohur", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.951, "status": "unverified"},
+   "lng": {"value": 78.2071, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Thirumohoor Kalamegaperumal Temple (also known as Thirumohoor or Tirumogoor temple) is a Hindu temple near Melur, Madurai district in the Indian state of Tamil Nadu, to the Hindu god Vishnu. Constructed in the Dravidian style of architecture, the temple is glorified in the Nalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desams dedicated to Vishnu, who is worshipped as Kalamega Perumal and his consort Lakshmi as Mohanavalli Thayar. As per Hindu legend, the presiding deity is believed to have appeared as the divine enchantress Mohini to allure the asuras to support the devas, the celestial deities. The temple is also known as Mohanapuram and Mohanakshetram.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thirumohoor_Kalamegaperumal_temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-narasingam-temple",
+   "name": {"value": "Yoga Narasimhar Temple, Narasingam", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.9637, "status": "unverified"},
+   "lng": {"value": 78.1903, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

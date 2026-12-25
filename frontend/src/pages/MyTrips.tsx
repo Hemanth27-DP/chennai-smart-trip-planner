@@ -58,7 +58,7 @@ function Row({ trip: t }: { trip: Trip }) {
         <div>
           <h3 className="font-display text-2xl font-normal text-bay-900">{name}</h3>
           <p className="mt-1">{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}, {money(t.budget)}</p>
-          <p className="mt-2"><Tag tone={t.status === 'confirmed' ? 'bay' : t.status === 'draft' ? 'saffron' : 'sand'}>{c.status[t.status]}</Tag></p>
+          <p className="mt-2"><Tag tone={t.status === 'confirmed' ? 'bay' : t.status === 'draft' ? 'saffron' : 'sand'}>{c.status[t.status === 'confirmed' && !t.booked ? 'booking' : t.status]}</Tag></p>
         </div>
         <Link className="btn-quiet" to={to} aria-label={`${label}: ${name}, ${formatDay(t.depart_date)}`}>{label}</Link>
       </div>

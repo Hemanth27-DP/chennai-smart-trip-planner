@@ -18,6 +18,14 @@
   - `POST /api/quote` gives the lowest price per mode and hotel class while the form is filled in.
   - Sign-up needs a 6-digit code (10 minutes, 5 tries, 30 seconds between codes). Password boxes have a show button.
   - Clips play without sound first, from YouTube. Photos and texts for the new cities are from Wikimedia Commons and Wikipedia, unverified.
+- **Second brief, first part** (25 December 2026):
+  - Fares follow the 2025 railway fare table and looked-up bus and flight prices per km. Before, a bus cost about three times a sleeper train. Still sample data.
+  - Every city has at least 20 places (Chennai 55) and 8 hotels. `scripts/check_data.py` keeps it so.
+  - The change panel is at the top of the plan, and a chosen plan can be opened again (`POST /api/trips/{id}/reopen`).
+  - `services/checks.py` works every rule out again for each saved plan, and the page shows the result.
+  - Greedy planner added to the benchmark (1,680 runs), with charts on the Method page.
+  - `start.py --apis` says which outside services are connected. None is yet.
+  - New wording on every page, one-row trip search, slim bar for picked places, drawn cards where a photo is missing, and no empty tabs in the place guide.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.
@@ -47,5 +55,4 @@
 ## Open questions
 - `street_view_ok`: the owner agreed on 25 December 2026 to use the Street View Static API. Run `scripts/check_street_view.py` once the server key is set.
 - The benchmark shows that letting mutation add and remove stops should improve the genetic algorithm. Not done, because the brief fixes the paper's operators.
-- UI copy has not arrived. All text is in `frontend/src/copy.ts`, ready to be replaced.
 - Every value in `backend/data/cities` needs your check.

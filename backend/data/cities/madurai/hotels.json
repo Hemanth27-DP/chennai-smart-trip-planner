@@ -57,6 +57,17 @@
    "status": "unverified"
   },
   {
+   "name": "Periyar Family Hotel (sample)",
+   "area": "Periyar",
+   "lat": 9.9165,
+   "lng": 78.1125,
+   "tier": "mid",
+   "price_per_night": 3500,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
    "name": "Alagarkoil Road Grand (sample)",
    "area": "Alagarkoil Road",
    "lat": 9.948,

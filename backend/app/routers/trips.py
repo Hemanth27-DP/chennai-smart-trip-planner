@@ -43,7 +43,7 @@ def get_trip(trip_id: int, db: Db, user: CurrentUser):
 def _draft(db, user, trip_id: int) -> Trip:
     trip = owned_trip(db, user, trip_id)
     if trip.status != "draft":
-        raise HTTPException(409, "This trip is confirmed, so it can no longer be changed.")
+        raise HTTPException(409, "You have already chosen a plan for this trip. Press Change this plan first.")
     return trip
 
 

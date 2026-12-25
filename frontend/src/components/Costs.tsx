@@ -5,7 +5,7 @@ import { Est, Notice, Sample } from './ui'
 
 export function BudgetTag({ plan }: { plan: PlanSummary }) {
   return plan.within_budget ? (
-    <span className="font-semibold text-bay-700">{copy.trip.within(money(plan.remaining))}</span>
+    <span className="font-semibold text-bay-700">{copy.trip.within} <span className="font-normal text-muted">({copy.trip.left(money(plan.remaining))})</span></span>
   ) : (
     <span className="font-semibold text-clay-dark">{copy.trip.over(money(-plan.remaining))}</span>
   )
@@ -36,7 +36,7 @@ export function Costs({ plan, budget, detailed }: { plan: PlanSummary; budget?: 
                 {money(g.amount)} {g.is_estimate && <Est />}
               </span>
             </div>
-            {detailed && g.key !== 'local' && g.lines.map((l, i) => (
+            {detailed && (g.key === 'entry' || g.key === 'out' || g.key === 'back') && g.lines.map((l, i) => (
               <div key={i} className="flex justify-between gap-3 text-base text-muted">
                 <span>{l.label}</span>
                 <span>{money(l.amount)}</span>
@@ -61,7 +61,12 @@ export function Costs({ plan, budget, detailed }: { plan: PlanSummary; budget?: 
           </>
         )}
       </ul>
-      {budget !== undefined && <p className="mt-2 text-base text-muted">{copy.plan.foodNote}</p>}
+      {budget !== undefined && (
+        <div className="mt-3 space-y-2 text-base leading-snug text-muted">
+          <p>{copy.plan.localNote} {copy.plan.localRule}</p>
+          <p>{copy.plan.sampleNote} {copy.plan.foodNote}</p>
+        </div>
+      )}
       {budget !== undefined && !plan.within_budget && (
         <div className="mt-3">
           <Notice tone="clay">{copy.plan.overNote}</Notice>

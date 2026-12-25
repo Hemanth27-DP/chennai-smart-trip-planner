@@ -493,6 +493,122 @@
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sittanavasal_Cave",
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "tiruchirappalli-panchavarnaswamy",
+   "name": {"value": "Panchavarnaswamy Temple, Woraiyur", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "West of the city", "status": "unverified"},
+   "lat": {"value": 10.83, "status": "unverified"},
+   "lng": {"value": 78.678, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Panchavarnaswamy Temple (usually Panjavarnaswamy Temple) is a Tamil temple dedicated to Shiva in Woraiyur, a neighborhood in the town of Tiruchirapalli in Tamil Nadu, India. Shiva is believed to portray five different colours, giving the name of the presiding deity, Panchavarnaswamy. Panchavarnaswamy is mentioned in the 7th century Tamil Saiva canonical work, the Tevaram, written by Tamil saint poets known as the tri-nayanars (Sambandar, Thirunavukkarasar, Sundar) (சம்பந்தர், திருநாவுக்கரசர், சுந்தரர், and classified as Paadal Petra Sthalam.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Panchavarnaswamy_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "tiruchirappalli-holy-redeemers-church",
+   "name": {"value": "Holy Redeemer’s Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "South of the city", "status": "unverified"},
+   "lat": {"value": 10.793, "status": "unverified"},
+   "lng": {"value": 78.688, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "19:00"]],
+     "tue": [["06:00", "19:00"]],
+     "wed": [["06:00", "19:00"]],
+     "thu": [["06:00", "19:00"]],
+     "fri": [["06:00", "19:00"]],
+     "sat": [["06:00", "19:00"]],
+     "sun": [["06:00", "19:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "tiruchirappalli-narthamalai",
+   "name": {"value": "Narthamalai", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "South of the city", "status": "unverified"},
+   "lat": {"value": 10.511, "status": "unverified"},
+   "lng": {"value": 78.756, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Narthamalai is a cluster of small hills that lie 25 km from Trichy on the Trichy-Pudukottai highway in the state of Tamil Nadu, India. It has some of the oldest rock cut cave temples, as well as the longest rock-cut edicts, similar to Asokan edicts which are rare in the south of India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Narthamalai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "tiruchirappalli-kudumiyanmalai",
+   "name": {"value": "Kudumiyanmalai Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "South of the city", "status": "unverified"},
+   "lat": {"value": 10.417, "status": "unverified"},
+   "lng": {"value": 78.6529, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kudumiyanmalai   is a village in the Annavasal revenue block of Pudukkottai district, Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kudumiyanmalai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

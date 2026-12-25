@@ -13,7 +13,9 @@
   {"slug": "beach", "label": "Beaches"},
   {"slug": "viewpoints", "label": "Hills and views"},
   {"slug": "wildlife", "label": "Wildlife"},
-  {"slug": "museums", "label": "Museums"}
+  {"slug": "museums", "label": "Museums"},
+  {"slug": "faith", "label": "Churches and mosques"},
+  {"slug": "heritage", "label": "Heritage"}
  ],
  "hubs": {
   "train": {

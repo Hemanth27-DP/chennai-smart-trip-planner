@@ -21,12 +21,15 @@ def test_acceptance_demo(client, auth, db):
     assert plans["train"]["within_budget"] and plans["train"]["places"]
     assert not plans["flight"]["within_budget"]
     for p in plans.values():
-        assert [g["key"] for g in p["costs"]] == ["intercity", "hotel", "entry", "local"]
+        assert [g["key"] for g in p["costs"]] == ["out", "to_hotel", "hotel", "entry", "local", "to_station", "back"]
+        assert [g["key"] for g in p["costs"] if g["is_estimate"]] == ["to_hotel", "local", "to_station"]
         assert sum(g["amount"] for g in p["costs"]) == pytest.approx(p["total_cost"])
         assert p["remaining"] == 15000 - p["total_cost"]
         assert check_plan(db, db.get(Plan, p["id"])) == []
         full = client.get(f"/api/plans/{p['id']}", headers=auth).json()
         assert all(i["is_estimate"] == (i["type"] == "transfer") for i in full["items"])
+        assert [c["key"] for c in full["checks"]] == ["open", "length", "travel", "order", "budget"]
+        assert {c["key"] for c in full["checks"] if not c["ok"]} == (set() if p["within_budget"] else {"budget"})
         times = [(i["start"], i["end"]) for i in full["items"]]
         assert all(a[1] <= b[0] for a, b in zip(times, times[1:])), "items overlap"
 

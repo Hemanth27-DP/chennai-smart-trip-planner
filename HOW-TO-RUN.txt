@@ -14,8 +14,9 @@ TAMIL NADU TRIP PLANNER: HOW TO RUN
    The first start needs the internet and takes a few minutes. The browser then opens http://localhost:5173.
 
 4. Try it: choose Mumbai to Chennai, 3 travellers and a budget of 15000, then create an account. The page shows a
-   6-digit code: type it in. Pick Heritage, Temples and Beaches, then "Check my budget" and "Build my plans".
-   Open a plan to switch between train, bus and flight, or change the hotel and places.
+   6-digit code: type it in. Pick Heritage, Temples and Beaches, then "Build my plans".
+   Open a plan. "Change this plan" at the top switches between train, bus and flight, or changes the hotel and places.
+   After "Choose this plan" you can still press "Change this plan" to open it again.
 
 5. Stop: press Ctrl+C in the terminal.
 
@@ -37,4 +38,5 @@ To get the sign-up code by email instead (example for Gmail)
    5. Stop the app and start it again. Never share .env or put it on GitHub.
 
 No keys are needed. To add Google keys later, copy .env.example to .env and fill it in.
+To see which outside services are connected:   py start.py --apis   (Mac or Linux: python3 start.py --apis)
 README.md has the rest.

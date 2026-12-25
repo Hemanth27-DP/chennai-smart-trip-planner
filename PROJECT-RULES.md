@@ -8,8 +8,11 @@ city (10 so far). Adding a city must be a data change (`backend/data/cities/<slu
 
 ## Hard constraints
 - Scheduling is done by a genetic algorithm only. No language model and no machine learning model does it. (Simulated annealing is in the code for comparison only.)
-- No real payments, no scraping, no automated booking. Booking = pre-filled deep links to official sites plus a self-reported checklist. We cannot verify bookings, and the UI must say so.
+- No real payments, no scraping, no automated booking. Booking = links to booking sites plus a self-reported checklist. We cannot verify bookings, and the UI must say so.
 - Intercity transport and hotels come from curated seed data. Label it "sample data" in the UI. Don't present invented fares as real. Train names and times are from a public timetable (around 2016) and must be labelled as possibly out of date.
+- Never claim what isn't built. Words on the pages must match what the app does.
+- Voice recordings are made ahead of time, never when a visitor asks. An empty tab or a broken embed is never shown.
+- Every city has at least 20 places. `python -m scripts.check_data` checks this and the sample fares.
 - Local transport (bike/auto/cab) cost is an estimate, always labelled "est.", never bookable.
 - No food cost line. Hotels only have breakfast_included (bool).
 - Place facts (descriptions, narration scripts) come only from Google Places editorial summaries, Wikipedia summaries, or text the owner supplies. Facts about a place are never invented.
@@ -21,7 +24,7 @@ Use Places API (New) and Routes API (computeRouteMatrix, with the X-Goog-FieldMa
 (Checked 2026-12-25: 100 elements per request for TRAFFIC_AWARE_OPTIMAL, 625 otherwise, 3,000 elements per minute.)
 
 ## Stack
-React + Vite + TypeScript + Tailwind frontend. Python FastAPI backend with SQLAlchemy. SQLite locally, PostgreSQL in cloud. JWT email/password auth. pytest. Dockerfile for the backend. GitHub Actions CI/CD to Azure (backend on App Service or Container Apps, frontend on Static Web Apps, audio in Blob Storage). Keep it portable to AWS.
+React + Vite + TypeScript + Tailwind frontend. Python FastAPI backend with SQLAlchemy. SQLite locally, PostgreSQL in cloud. JWT email/password auth. pytest. Dockerfile for the backend. GitHub Actions for tests. The hosting provider is not chosen yet.
 
 ## Keys
 Keys go in `.env`, which is git-ignored, and never in the code or in messages. Without a key the app uses sample data.
@@ -40,4 +43,5 @@ The app calls no language model, so it needs no key for one.
 - A hotel's class comes only from its price for one room for one night: `backend/app/services/tiers.py`. A test keeps the data to it.
 - The price shown before a change must be the price after it. `backend/app/services/edits.py` works out previews by making the change on a draft.
 - All UI copy lives in `frontend/src/copy.ts`. Text supplied by the project owner is used word for word.
+- A plan that fails `backend/app/services/checks.py` on anything but the budget is not saved. Keep that file free of scheduler imports.
 - Plan times are naive wall-clock times in the city's timezone. Never convert them through the browser's timezone.

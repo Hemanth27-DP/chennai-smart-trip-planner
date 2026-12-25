@@ -57,6 +57,17 @@
    "status": "unverified"
   },
   {
+   "name": "Main Road Family Hotel (sample)",
+   "area": "Main Road",
+   "lat": 8.0855,
+   "lng": 77.5475,
+   "tier": "mid",
+   "price_per_night": 3500,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
    "name": "Sunset Point Grand (sample)",
    "area": "Sunset Point",
    "lat": 8.079,

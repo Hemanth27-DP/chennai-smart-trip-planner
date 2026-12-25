@@ -1,13 +1,15 @@
-"""Compare schedulers: python -m scripts.benchmark [--seeds 20] [--out ../docs/benchmark]
+"""Compare schedulers: python -m scripts.benchmark [--seeds 30] [--out ../docs/benchmark]
 
 Measures CPU time and fitness against the number of days and the number of places, for the genetic algorithm the
-app uses, for simulated annealing, and for the best of the 30 random schedules the genetic algorithm starts from.
+app uses, for simulated annealing, for a greedy planner that always picks the best nearby place next, and for the best of
+the 30 random schedules the genetic algorithm starts from.
 Both searches try at most 1,200 changes after their first schedules. Writes benchmark.csv, summary.csv and benchmark.png.
 
 Places come from the city's own data file. Counts above that add made-up places: copies of real ones moved a few
 kilometres, so they test scale and say nothing about the city. There is no spending limit and no must-see place."""
 import argparse
 import csv
+import json
 import os
 import random
 import time
@@ -24,6 +26,7 @@ from app.config import BACKEND
 from app.scheduler.annealing import AnnealingScheduler
 from app.scheduler.base import HOTEL, DayWindow, Place, Problem, minutes
 from app.scheduler.ga import GeneticScheduler
+from app.scheduler.greedy import GreedyScheduler
 from app.scheduler.validity import violations
 from app.services.budget import Rate
 from app.services.filtering import nearness
@@ -32,6 +35,7 @@ from scripts.datafiles import city_folder, load
 
 DAYS, PLACES = [1, 2, 3, 4, 5, 6, 7], [5, 10, 15, 20, 26, 50, 100]
 FIXED_DAYS, FIXED_PLACES, GROUP, STEPS = 3, 26, 3, 1200
+OUT = BACKEND.parent / "docs" / "benchmark"
 MONDAY = date(2027, 1, 4)
 
 
@@ -43,9 +47,10 @@ class FirstGeneration(GeneticScheduler):
         super().__init__(generations=0)
 
 
-SCHEDULERS = [GeneticScheduler(), AnnealingScheduler(STEPS), FirstGeneration()]
-LABELS = {"genetic": "Genetic algorithm", "annealing": "Simulated annealing", "random": "Best of 30 random"}
-COLOURS = {"genetic": "#00838f", "annealing": "#ad451c", "random": "#8b6fb0"}
+SCHEDULERS = [GeneticScheduler(), AnnealingScheduler(STEPS), GreedyScheduler(), FirstGeneration()]
+LABELS = {"genetic": "Genetic algorithm", "annealing": "Simulated annealing",
+          "greedy": "Greedy: best nearby place next", "random": "Best of 30 random"}
+COLOURS = {"genetic": "#007c9e", "annealing": "#ad451c", "greedy": "#b8860b", "random": "#8b6fb0"}
 
 
 def make_problem(folder: Path, n_days: int, n_places: int, seed: int) -> Problem:
@@ -117,6 +122,17 @@ def write(path: Path, rows: list[dict]) -> None:
         w.writerows(rows)
 
 
+def publish(path: Path, summary: list[dict], rows: list[dict]) -> None:
+    """The means, and how often the genetic algorithm did better, for the website's Method page."""
+    draws = defaultdict(dict)
+    for r in rows:
+        draws[r["sweep"], r["days"], r["places"], r["seed"]][r["scheduler"]] = float(r["fitness"])
+    wins = {s.name: sum(d["genetic"] > d[s.name] for d in draws.values()) for s in SCHEDULERS if s.name != "genetic"}
+    keep = ("sweep", "days", "places", "scheduler", "fitness_mean", "fitness_sd", "cpu_seconds_mean", "stops_mean")
+    out = {"runs": summary[0]["runs"], "draws": len(draws), "wins": wins, "rows": [{k: r[k] for k in keep} for r in summary]}
+    path.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+
+
 def chart(path: Path, summary: list[dict]) -> None:
     import matplotlib
     matplotlib.use("Agg")
@@ -146,9 +162,9 @@ def chart(path: Path, summary: list[dict]) -> None:
             if col == 0:
                 ax.set_ylabel(label)
             if sweep == "places":
-                ax.axvline(26.5, color="#9aa5a1", linewidth=1, linestyle=":")
+                ax.axvline(55, color="#9aa5a1", linewidth=1, linestyle=":")
                 if row == 0:
-                    ax.annotate("made-up places beyond 26", (28, 0.03), xycoords=("data", "axes fraction"),
+                    ax.annotate("some made up beyond 55", (56, 0.03), xycoords=("data", "axes fraction"),
                                 color="#52635f", fontsize=9)
     fig.legend(*axes[0][0].get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.055, 0.94), ncols=3,
                frameon=False)
@@ -161,9 +177,9 @@ def chart(path: Path, summary: list[dict]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--city", default="chennai")
-    parser.add_argument("--seeds", type=int, default=20)
+    parser.add_argument("--seeds", type=int, default=30)
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 1), help="runs side by side")
-    parser.add_argument("--out", type=Path, default=BACKEND.parent / "docs" / "benchmark")
+    parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     rows = run(city_folder(args.city), args.seeds, args.jobs)
@@ -171,6 +187,8 @@ def main() -> None:
     summary = summarise(rows)
     write(args.out / "summary.csv", summary)
     chart(args.out / "benchmark.png", summary)
+    if args.out == OUT:
+        publish(BACKEND.parent / "frontend" / "src" / "benchmark.json", summary, rows)
     print(f"{len(rows)} runs, every itinerary valid. Results in {args.out}")
 
 

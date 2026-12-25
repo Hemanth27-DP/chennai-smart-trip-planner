@@ -12,7 +12,8 @@
      "dep": "06:15",
      "arr": "11:40",
      "arr_day_offset": 1,
-     "price_pp": 660,
+     "price_pp": 690,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -24,8 +25,9 @@
      "dep": "07:40",
      "arr": "11:50",
      "arr_day_offset": 0,
-     "price_pp": 5500,
+     "price_pp": 6430,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -34,8 +36,9 @@
      "dep": "13:15",
      "arr": "17:25",
      "arr_day_offset": 0,
-     "price_pp": 5640,
+     "price_pp": 6580,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -44,8 +47,9 @@
      "dep": "18:00",
      "arr": "22:10",
      "arr_day_offset": 0,
-     "price_pp": 5330,
+     "price_pp": 6260,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -54,8 +58,9 @@
      "dep": "06:50",
      "arr": "18:20",
      "arr_day_offset": 1,
-     "price_pp": 660,
+     "price_pp": 690,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -64,8 +69,9 @@
      "dep": "21:35",
      "arr": "09:05",
      "arr_day_offset": 2,
-     "price_pp": 660,
+     "price_pp": 690,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -74,8 +80,9 @@
      "dep": "06:45",
      "arr": "10:55",
      "arr_day_offset": 0,
-     "price_pp": 5190,
+     "price_pp": 6120,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -84,8 +91,9 @@
      "dep": "13:10",
      "arr": "17:20",
      "arr_day_offset": 0,
-     "price_pp": 4990,
+     "price_pp": 5920,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -94,8 +102,9 @@
      "dep": "18:55",
      "arr": "23:05",
      "arr_day_offset": 0,
-     "price_pp": 5360,
+     "price_pp": 6290,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -111,7 +120,8 @@
      "dep": "07:35",
      "arr": "10:25",
      "arr_day_offset": 1,
-     "price_pp": 590,
+     "price_pp": 600,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -123,7 +133,8 @@
      "dep": "10:50",
      "arr": "08:45",
      "arr_day_offset": 1,
-     "price_pp": 590,
+     "price_pp": 600,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "12642 D H Nizamuddin - Kanyakumari Thirukkural Express",
      "source": "timetable",
@@ -135,7 +146,8 @@
      "dep": "19:20",
      "arr": "22:00",
      "arr_day_offset": 1,
-     "price_pp": 590,
+     "price_pp": 600,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -147,8 +159,9 @@
      "dep": "07:05",
      "arr": "10:55",
      "arr_day_offset": 0,
-     "price_pp": 4550,
+     "price_pp": 5470,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -157,8 +170,9 @@
      "dep": "13:15",
      "arr": "17:05",
      "arr_day_offset": 0,
-     "price_pp": 4590,
+     "price_pp": 5510,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -167,8 +181,9 @@
      "dep": "19:30",
      "arr": "23:20",
      "arr_day_offset": 0,
-     "price_pp": 4580,
+     "price_pp": 5500,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -177,7 +192,8 @@
      "dep": "14:00",
      "arr": "16:00",
      "arr_day_offset": 1,
-     "price_pp": 590,
+     "price_pp": 600,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -189,7 +205,8 @@
      "dep": "19:15",
      "arr": "15:55",
      "arr_day_offset": 1,
-     "price_pp": 590,
+     "price_pp": 600,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -201,8 +218,9 @@
      "dep": "07:45",
      "arr": "11:35",
      "arr_day_offset": 0,
-     "price_pp": 4770,
+     "price_pp": 5690,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -211,8 +229,9 @@
      "dep": "12:45",
      "arr": "16:35",
      "arr_day_offset": 0,
-     "price_pp": 4930,
+     "price_pp": 5860,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -221,8 +240,9 @@
      "dep": "18:50",
      "arr": "22:40",
      "arr_day_offset": 0,
-     "price_pp": 5290,
+     "price_pp": 6230,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -239,6 +259,7 @@
      "arr": "22:00",
      "arr_day_offset": 0,
      "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -251,6 +272,7 @@
      "arr": "12:45",
      "arr_day_offset": 1,
      "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16381 Mumbai CST - Kanyakumari Express",
      "source": "timetable",
@@ -262,8 +284,9 @@
      "dep": "07:00",
      "arr": "08:40",
      "arr_day_offset": 0,
-     "price_pp": 4050,
+     "price_pp": 4970,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -272,8 +295,9 @@
      "dep": "13:50",
      "arr": "15:30",
      "arr_day_offset": 0,
-     "price_pp": 4240,
+     "price_pp": 5170,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -282,8 +306,9 @@
      "dep": "19:25",
      "arr": "21:05",
      "arr_day_offset": 0,
-     "price_pp": 3890,
+     "price_pp": 4810,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -293,6 +318,7 @@
      "arr": "03:35",
      "arr_day_offset": 1,
      "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -305,6 +331,7 @@
      "arr": "09:08",
      "arr_day_offset": 1,
      "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -316,8 +343,9 @@
      "dep": "07:40",
      "arr": "09:20",
      "arr_day_offset": 0,
-     "price_pp": 4170,
+     "price_pp": 5090,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -326,8 +354,9 @@
      "dep": "13:40",
      "arr": "15:20",
      "arr_day_offset": 0,
-     "price_pp": 4050,
+     "price_pp": 4970,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -336,8 +365,9 @@
      "dep": "18:25",
      "arr": "20:05",
      "arr_day_offset": 0,
-     "price_pp": 4370,
+     "price_pp": 5310,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -353,8 +383,9 @@
      "dep": "07:55",
      "arr": "14:15",
      "arr_day_offset": 0,
-     "price_pp": 7870,
+     "price_pp": 8840,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -363,8 +394,9 @@
      "dep": "13:15",
      "arr": "19:35",
      "arr_day_offset": 0,
-     "price_pp": 8520,
+     "price_pp": 9460,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -373,8 +405,9 @@
      "dep": "18:35",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 8590,
+     "price_pp": 9530,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -383,8 +416,9 @@
      "dep": "07:00",
      "arr": "13:20",
      "arr_day_offset": 0,
-     "price_pp": 8690,
+     "price_pp": 9630,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -393,8 +427,9 @@
      "dep": "12:45",
      "arr": "19:05",
      "arr_day_offset": 0,
-     "price_pp": 8930,
+     "price_pp": 9860,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -403,8 +438,9 @@
      "dep": "18:55",
      "arr": "01:15",
      "arr_day_offset": 1,
-     "price_pp": 8190,
+     "price_pp": 9150,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -420,7 +456,8 @@
      "dep": "12:15",
      "arr": "10:25",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1050,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -432,8 +469,9 @@
      "dep": "07:15",
      "arr": "13:20",
      "arr_day_offset": 0,
-     "price_pp": 7980,
+     "price_pp": 8920,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -442,8 +480,9 @@
      "dep": "12:50",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 7410,
+     "price_pp": 8380,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -452,8 +491,9 @@
      "dep": "18:05",
      "arr": "00:10",
      "arr_day_offset": 1,
-     "price_pp": 7640,
+     "price_pp": 8600,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -462,7 +502,8 @@
      "dep": "14:00",
      "arr": "13:45",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1050,
+     "fare_class": "Sleeper",
      "seats": 60,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -474,8 +515,9 @@
      "dep": "06:40",
      "arr": "12:45",
      "arr_day_offset": 0,
-     "price_pp": 7550,
+     "price_pp": 8510,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -484,8 +526,9 @@
      "dep": "14:00",
      "arr": "20:05",
      "arr_day_offset": 0,
-     "price_pp": 8180,
+     "price_pp": 9110,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -494,8 +537,9 @@
      "dep": "19:00",
      "arr": "01:05",
      "arr_day_offset": 1,
-     "price_pp": 7460,
+     "price_pp": 8430,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -511,8 +555,9 @@
      "dep": "07:10",
      "arr": "19:30",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -521,8 +566,9 @@
      "dep": "21:15",
      "arr": "09:35",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -531,8 +577,9 @@
      "dep": "06:45",
      "arr": "12:10",
      "arr_day_offset": 0,
-     "price_pp": 7750,
+     "price_pp": 8670,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -541,8 +588,9 @@
      "dep": "13:25",
      "arr": "18:50",
      "arr_day_offset": 0,
-     "price_pp": 7140,
+     "price_pp": 8080,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -551,8 +599,9 @@
      "dep": "19:30",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 7220,
+     "price_pp": 8160,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -561,8 +610,9 @@
      "dep": "07:20",
      "arr": "19:40",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -571,8 +621,9 @@
      "dep": "20:25",
      "arr": "08:45",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -581,8 +632,9 @@
      "dep": "07:25",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 6890,
+     "price_pp": 7840,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -591,8 +643,9 @@
      "dep": "12:50",
      "arr": "18:15",
      "arr_day_offset": 0,
-     "price_pp": 7180,
+     "price_pp": 8120,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -601,8 +654,9 @@
      "dep": "18:50",
      "arr": "00:15",
      "arr_day_offset": 1,
-     "price_pp": 7030,
+     "price_pp": 7980,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -618,8 +672,9 @@
      "dep": "06:50",
      "arr": "02:45",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -628,8 +683,9 @@
      "dep": "21:35",
      "arr": "17:30",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -638,8 +694,9 @@
      "dep": "06:45",
      "arr": "11:20",
      "arr_day_offset": 0,
-     "price_pp": 5940,
+     "price_pp": 6870,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -648,8 +705,9 @@
      "dep": "12:50",
      "arr": "17:25",
      "arr_day_offset": 0,
-     "price_pp": 6440,
+     "price_pp": 7370,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -658,8 +716,9 @@
      "dep": "18:50",
      "arr": "23:25",
      "arr_day_offset": 0,
-     "price_pp": 6320,
+     "price_pp": 7250,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -668,8 +727,9 @@
      "dep": "07:10",
      "arr": "03:05",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -678,8 +738,9 @@
      "dep": "20:35",
      "arr": "16:30",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -688,8 +749,9 @@
      "dep": "07:35",
      "arr": "12:10",
      "arr_day_offset": 0,
-     "price_pp": 6220,
+     "price_pp": 7150,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -698,8 +760,9 @@
      "dep": "13:45",
      "arr": "18:20",
      "arr_day_offset": 0,
-     "price_pp": 5790,
+     "price_pp": 6730,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -708,8 +771,9 @@
      "dep": "18:20",
      "arr": "22:55",
      "arr_day_offset": 0,
-     "price_pp": 5740,
+     "price_pp": 6680,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -727,6 +791,7 @@
      "arr_day_offset": 1,
      "price_pp": 560,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -737,6 +802,7 @@
      "arr_day_offset": 1,
      "price_pp": 560,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -745,8 +811,9 @@
      "dep": "08:00",
      "arr": "11:35",
      "arr_day_offset": 0,
-     "price_pp": 4230,
+     "price_pp": 5150,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -755,8 +822,9 @@
      "dep": "12:50",
      "arr": "16:25",
      "arr_day_offset": 0,
-     "price_pp": 4900,
+     "price_pp": 5840,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -765,8 +833,9 @@
      "dep": "19:05",
      "arr": "22:40",
      "arr_day_offset": 0,
-     "price_pp": 4890,
+     "price_pp": 5830,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -777,6 +846,7 @@
      "arr_day_offset": 1,
      "price_pp": 560,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -787,6 +857,7 @@
      "arr_day_offset": 1,
      "price_pp": 560,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -795,8 +866,9 @@
      "dep": "07:45",
      "arr": "11:20",
      "arr_day_offset": 0,
-     "price_pp": 4870,
+     "price_pp": 5800,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -805,8 +877,9 @@
      "dep": "13:40",
      "arr": "17:15",
      "arr_day_offset": 0,
-     "price_pp": 4450,
+     "price_pp": 5370,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -815,8 +888,9 @@
      "dep": "18:35",
      "arr": "22:10",
      "arr_day_offset": 0,
-     "price_pp": 4780,
+     "price_pp": 5720,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -832,8 +906,9 @@
      "dep": "06:45",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 800,
+     "price_pp": 860,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -842,8 +917,9 @@
      "dep": "20:45",
      "arr": "22:45",
      "arr_day_offset": 2,
-     "price_pp": 800,
+     "price_pp": 860,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -852,8 +928,9 @@
      "dep": "07:20",
      "arr": "12:10",
      "arr_day_offset": 0,
-     "price_pp": 5870,
+     "price_pp": 6810,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -862,8 +939,9 @@
      "dep": "13:25",
      "arr": "18:15",
      "arr_day_offset": 0,
-     "price_pp": 6230,
+     "price_pp": 7170,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -872,8 +950,9 @@
      "dep": "19:00",
      "arr": "23:50",
      "arr_day_offset": 0,
-     "price_pp": 6020,
+     "price_pp": 6960,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -882,8 +961,9 @@
      "dep": "06:45",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 800,
+     "price_pp": 860,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -892,8 +972,9 @@
      "dep": "21:10",
      "arr": "23:10",
      "arr_day_offset": 2,
-     "price_pp": 800,
+     "price_pp": 860,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -902,8 +983,9 @@
      "dep": "06:55",
      "arr": "11:45",
      "arr_day_offset": 0,
-     "price_pp": 6170,
+     "price_pp": 7110,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -912,8 +994,9 @@
      "dep": "12:45",
      "arr": "17:35",
      "arr_day_offset": 0,
-     "price_pp": 6700,
+     "price_pp": 7630,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -922,8 +1005,9 @@
      "dep": "19:25",
      "arr": "00:15",
      "arr_day_offset": 1,
-     "price_pp": 6720,
+     "price_pp": 7650,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -939,8 +1023,9 @@
      "dep": "06:55",
      "arr": "03:10",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -949,8 +1034,9 @@
      "dep": "21:20",
      "arr": "17:35",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -959,8 +1045,9 @@
      "dep": "07:40",
      "arr": "12:15",
      "arr_day_offset": 0,
-     "price_pp": 6240,
+     "price_pp": 7170,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -969,8 +1056,9 @@
      "dep": "13:55",
      "arr": "18:30",
      "arr_day_offset": 0,
-     "price_pp": 5820,
+     "price_pp": 6750,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -979,8 +1067,9 @@
      "dep": "18:50",
      "arr": "23:25",
      "arr_day_offset": 0,
-     "price_pp": 5770,
+     "price_pp": 6700,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -989,8 +1078,9 @@
      "dep": "06:15",
      "arr": "02:30",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -999,8 +1089,9 @@
      "dep": "20:40",
      "arr": "16:55",
      "arr_day_offset": 2,
-     "price_pp": 740,
+     "price_pp": 800,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1009,8 +1100,9 @@
      "dep": "06:55",
      "arr": "11:30",
      "arr_day_offset": 0,
-     "price_pp": 5980,
+     "price_pp": 6910,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1019,8 +1111,9 @@
      "dep": "13:00",
      "arr": "17:35",
      "arr_day_offset": 0,
-     "price_pp": 5680,
+     "price_pp": 6620,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1029,8 +1122,9 @@
      "dep": "18:55",
      "arr": "23:30",
      "arr_day_offset": 0,
-     "price_pp": 5580,
+     "price_pp": 6510,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1046,7 +1140,8 @@
      "dep": "06:00",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 940,
+     "price_pp": 990,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "12642 D H Nizamuddin - Kanyakumari Thirukkural Express",
      "source": "timetable",
@@ -1058,7 +1153,8 @@
      "dep": "14:10",
      "arr": "22:00",
      "arr_day_offset": 2,
-     "price_pp": 940,
+     "price_pp": 990,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -1070,8 +1166,9 @@
      "dep": "07:10",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 8020,
+     "price_pp": 8940,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1080,8 +1177,9 @@
      "dep": "13:15",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 8040,
+     "price_pp": 8960,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1090,8 +1188,9 @@
      "dep": "19:05",
      "arr": "00:45",
      "arr_day_offset": 1,
-     "price_pp": 7310,
+     "price_pp": 8260,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1100,7 +1199,8 @@
      "dep": "14:00",
      "arr": "21:40",
      "arr_day_offset": 2,
-     "price_pp": 940,
+     "price_pp": 990,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -1112,7 +1212,8 @@
      "dep": "19:15",
      "arr": "18:00",
      "arr_day_offset": 2,
-     "price_pp": 940,
+     "price_pp": 990,
+     "fare_class": "Sleeper",
      "seats": 60,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -1124,8 +1225,9 @@
      "dep": "06:50",
      "arr": "12:30",
      "arr_day_offset": 0,
-     "price_pp": 7190,
+     "price_pp": 8140,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1134,8 +1236,9 @@
      "dep": "12:45",
      "arr": "18:25",
      "arr_day_offset": 0,
-     "price_pp": 7770,
+     "price_pp": 8700,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1144,8 +1247,9 @@
      "dep": "18:30",
      "arr": "00:10",
      "arr_day_offset": 1,
-     "price_pp": 7190,
+     "price_pp": 8140,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1161,8 +1265,9 @@
      "dep": "07:30",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 8310,
+     "price_pp": 9250,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1171,8 +1276,9 @@
      "dep": "12:55",
      "arr": "19:10",
      "arr_day_offset": 0,
-     "price_pp": 8340,
+     "price_pp": 9280,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1181,8 +1287,9 @@
      "dep": "18:40",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 7960,
+     "price_pp": 8920,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1191,8 +1298,9 @@
      "dep": "07:45",
      "arr": "14:00",
      "arr_day_offset": 0,
-     "price_pp": 7950,
+     "price_pp": 8920,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1201,8 +1309,9 @@
      "dep": "13:45",
      "arr": "20:00",
      "arr_day_offset": 0,
-     "price_pp": 7810,
+     "price_pp": 8780,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1211,8 +1320,9 @@
      "dep": "19:15",
      "arr": "01:30",
      "arr_day_offset": 1,
-     "price_pp": 7640,
+     "price_pp": 8620,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1228,8 +1338,9 @@
      "dep": "07:25",
      "arr": "13:30",
      "arr_day_offset": 2,
-     "price_pp": 840,
+     "price_pp": 900,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1238,8 +1349,9 @@
      "dep": "20:25",
      "arr": "02:30",
      "arr_day_offset": 3,
-     "price_pp": 840,
+     "price_pp": 900,
      "seats": 40,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1248,8 +1360,9 @@
      "dep": "07:00",
      "arr": "12:10",
      "arr_day_offset": 0,
-     "price_pp": 6790,
+     "price_pp": 7730,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1258,8 +1371,9 @@
      "dep": "13:25",
      "arr": "18:35",
      "arr_day_offset": 0,
-     "price_pp": 6300,
+     "price_pp": 7250,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1268,8 +1382,9 @@
      "dep": "19:25",
      "arr": "00:35",
      "arr_day_offset": 1,
-     "price_pp": 6940,
+     "price_pp": 7870,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1278,8 +1393,9 @@
      "dep": "07:10",
      "arr": "13:15",
      "arr_day_offset": 2,
-     "price_pp": 840,
+     "price_pp": 900,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1288,8 +1404,9 @@
      "dep": "21:55",
      "arr": "04:00",
      "arr_day_offset": 3,
-     "price_pp": 840,
+     "price_pp": 900,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1298,8 +1415,9 @@
      "dep": "06:45",
      "arr": "11:55",
      "arr_day_offset": 0,
-     "price_pp": 6400,
+     "price_pp": 7350,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1308,8 +1426,9 @@
      "dep": "13:50",
      "arr": "19:00",
      "arr_day_offset": 0,
-     "price_pp": 6730,
+     "price_pp": 7670,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1318,8 +1437,9 @@
      "dep": "18:15",
      "arr": "23:25",
      "arr_day_offset": 0,
-     "price_pp": 6830,
+     "price_pp": 7770,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1335,7 +1455,8 @@
      "dep": "21:40",
      "arr": "19:00",
      "arr_day_offset": 1,
-     "price_pp": 400,
+     "price_pp": 410,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16526 Bangalore - Kanniyakumari Island Express",
      "source": "timetable",
@@ -1347,8 +1468,9 @@
      "dep": "07:50",
      "arr": "23:25",
      "arr_day_offset": 0,
-     "price_pp": 1230,
+     "price_pp": 880,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1357,8 +1479,9 @@
      "dep": "21:45",
      "arr": "13:20",
      "arr_day_offset": 1,
-     "price_pp": 1370,
+     "price_pp": 1300,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1367,8 +1490,9 @@
      "dep": "06:45",
      "arr": "08:15",
      "arr_day_offset": 0,
-     "price_pp": 3870,
+     "price_pp": 4790,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1377,8 +1501,9 @@
      "dep": "13:35",
      "arr": "15:05",
      "arr_day_offset": 0,
-     "price_pp": 3650,
+     "price_pp": 4560,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1387,8 +1512,9 @@
      "dep": "18:30",
      "arr": "20:00",
      "arr_day_offset": 0,
-     "price_pp": 3900,
+     "price_pp": 4820,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1397,7 +1523,8 @@
      "dep": "10:30",
      "arr": "06:55",
      "arr_day_offset": 1,
-     "price_pp": 400,
+     "price_pp": 410,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "16525 Kanniyakumari - Bangalore Island Express",
      "source": "timetable",
@@ -1409,8 +1536,9 @@
      "dep": "07:40",
      "arr": "23:15",
      "arr_day_offset": 0,
-     "price_pp": 1230,
+     "price_pp": 880,
      "seats": 34,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1419,8 +1547,9 @@
      "dep": "21:50",
      "arr": "13:25",
      "arr_day_offset": 1,
-     "price_pp": 1370,
+     "price_pp": 1300,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1429,8 +1558,9 @@
      "dep": "07:15",
      "arr": "08:45",
      "arr_day_offset": 0,
-     "price_pp": 3950,
+     "price_pp": 4880,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1439,8 +1569,9 @@
      "dep": "13:35",
      "arr": "15:05",
      "arr_day_offset": 0,
-     "price_pp": 3670,
+     "price_pp": 4580,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1449,8 +1580,9 @@
      "dep": "18:15",
      "arr": "19:45",
      "arr_day_offset": 0,
-     "price_pp": 3880,
+     "price_pp": 4800,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1466,8 +1598,9 @@
      "dep": "06:55",
      "arr": "19:55",
      "arr_day_offset": 0,
-     "price_pp": 360,
+     "price_pp": 380,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1476,8 +1609,9 @@
      "dep": "21:30",
      "arr": "10:30",
      "arr_day_offset": 1,
-     "price_pp": 360,
+     "price_pp": 380,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1486,8 +1620,9 @@
      "dep": "08:00",
      "arr": "21:45",
      "arr_day_offset": 0,
-     "price_pp": 1090,
+     "price_pp": 780,
      "seats": 26,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1496,8 +1631,9 @@
      "dep": "21:35",
      "arr": "11:20",
      "arr_day_offset": 1,
-     "price_pp": 1220,
+     "price_pp": 1150,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1506,8 +1642,9 @@
      "dep": "07:30",
      "arr": "08:50",
      "arr_day_offset": 0,
-     "price_pp": 3800,
+     "price_pp": 4730,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1516,8 +1653,9 @@
      "dep": "12:45",
      "arr": "14:05",
      "arr_day_offset": 0,
-     "price_pp": 3690,
+     "price_pp": 4610,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1526,8 +1664,9 @@
      "dep": "18:15",
      "arr": "19:35",
      "arr_day_offset": 0,
-     "price_pp": 3590,
+     "price_pp": 4510,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1536,8 +1675,9 @@
      "dep": "07:25",
      "arr": "20:25",
      "arr_day_offset": 0,
-     "price_pp": 360,
+     "price_pp": 380,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1546,8 +1686,9 @@
      "dep": "20:30",
      "arr": "09:30",
      "arr_day_offset": 1,
-     "price_pp": 360,
+     "price_pp": 380,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1556,8 +1697,9 @@
      "dep": "07:15",
      "arr": "21:00",
      "arr_day_offset": 0,
-     "price_pp": 1090,
+     "price_pp": 780,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1566,8 +1708,9 @@
      "dep": "21:45",
      "arr": "11:30",
      "arr_day_offset": 1,
-     "price_pp": 1220,
+     "price_pp": 1150,
      "seats": 26,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1576,8 +1719,9 @@
      "dep": "06:30",
      "arr": "07:50",
      "arr_day_offset": 0,
-     "price_pp": 3890,
+     "price_pp": 4830,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1586,8 +1730,9 @@
      "dep": "13:30",
      "arr": "14:50",
      "arr_day_offset": 0,
-     "price_pp": 3780,
+     "price_pp": 4710,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1596,8 +1741,9 @@
      "dep": "19:20",
      "arr": "20:40",
      "arr_day_offset": 0,
-     "price_pp": 3850,
+     "price_pp": 4780,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1613,8 +1759,9 @@
      "dep": "06:35",
      "arr": "22:55",
      "arr_day_offset": 0,
-     "price_pp": 430,
+     "price_pp": 450,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1623,8 +1770,9 @@
      "dep": "20:25",
      "arr": "12:45",
      "arr_day_offset": 1,
-     "price_pp": 430,
+     "price_pp": 450,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1633,8 +1781,9 @@
      "dep": "07:30",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 1370,
+     "price_pp": 980,
      "seats": 38,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1643,8 +1792,9 @@
      "dep": "21:30",
      "arr": "14:55",
      "arr_day_offset": 1,
-     "price_pp": 1530,
+     "price_pp": 1440,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1653,8 +1803,9 @@
      "dep": "07:00",
      "arr": "08:30",
      "arr_day_offset": 0,
-     "price_pp": 3740,
+     "price_pp": 4660,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1663,8 +1814,9 @@
      "dep": "13:10",
      "arr": "14:40",
      "arr_day_offset": 0,
-     "price_pp": 3880,
+     "price_pp": 4800,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1673,8 +1825,9 @@
      "dep": "19:20",
      "arr": "20:50",
      "arr_day_offset": 0,
-     "price_pp": 3660,
+     "price_pp": 4570,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1683,8 +1836,9 @@
      "dep": "06:45",
      "arr": "23:05",
      "arr_day_offset": 0,
-     "price_pp": 430,
+     "price_pp": 450,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1693,8 +1847,9 @@
      "dep": "21:00",
      "arr": "13:20",
      "arr_day_offset": 1,
-     "price_pp": 430,
+     "price_pp": 450,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -1703,8 +1858,9 @@
      "dep": "07:55",
      "arr": "01:20",
      "arr_day_offset": 1,
-     "price_pp": 1370,
+     "price_pp": 980,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1713,8 +1869,9 @@
      "dep": "22:10",
      "arr": "15:35",
      "arr_day_offset": 1,
-     "price_pp": 1530,
+     "price_pp": 1440,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1723,8 +1880,9 @@
      "dep": "07:30",
      "arr": "09:00",
      "arr_day_offset": 0,
-     "price_pp": 3920,
+     "price_pp": 4840,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1733,8 +1891,9 @@
      "dep": "13:05",
      "arr": "14:35",
      "arr_day_offset": 0,
-     "price_pp": 3770,
+     "price_pp": 4680,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -1743,8 +1902,9 @@
      "dep": "18:15",
      "arr": "19:45",
      "arr_day_offset": 0,
-     "price_pp": 3670,
+     "price_pp": 4580,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -1760,7 +1920,8 @@
      "dep": "02:35",
      "arr": "10:25",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -1772,7 +1933,8 @@
      "dep": "04:45",
      "arr": "12:45",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "16381 Mumbai CST - Kanyakumari Express",
      "source": "timetable",
@@ -1784,7 +1946,8 @@
      "dep": "10:10",
      "arr": "19:00",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16526 Bangalore - Kanniyakumari Island Express",
      "source": "timetable",
@@ -1796,7 +1959,8 @@
      "dep": "14:20",
      "arr": "22:00",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -1808,8 +1972,9 @@
      "dep": "07:05",
      "arr": "14:25",
      "arr_day_offset": 0,
-     "price_pp": 600,
+     "price_pp": 420,
      "seats": 30,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1818,8 +1983,9 @@
      "dep": "22:15",
      "arr": "05:35",
      "arr_day_offset": 1,
-     "price_pp": 670,
+     "price_pp": 630,
      "seats": 38,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -1828,7 +1994,8 @@
      "dep": "05:30",
      "arr": "13:15",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -1840,7 +2007,8 @@
      "dep": "10:30",
      "arr": "17:45",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "16525 Kanniyakumari - Bangalore Island Express",
      "source": "timetable",
@@ -1852,7 +2020,8 @@
      "dep": "14:00",
      "arr": "20:30",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 250,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -1864,8 +2033,9 @@
      "dep": "07:40",
      "arr": "15:00",
      "arr_day_offset": 0,
-     "price_pp": 600,
+     "price_pp": 420,
      "seats": 34,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1874,8 +2044,9 @@
      "dep": "22:10",
      "arr": "05:30",
      "arr_day_offset": 1,
-     "price_pp": 670,
+     "price_pp": 630,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     }
    ]
@@ -1891,7 +2062,8 @@
      "dep": "10:20",
      "arr": "12:45",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16381 Mumbai CST - Kanyakumari Express",
      "source": "timetable",
@@ -1903,7 +2075,8 @@
      "dep": "19:25",
      "arr": "22:00",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -1915,8 +2088,9 @@
      "dep": "07:45",
      "arr": "10:15",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1925,8 +2099,9 @@
      "dep": "14:10",
      "arr": "16:40",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1935,8 +2110,9 @@
      "dep": "17:45",
      "arr": "20:15",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1945,7 +2121,8 @@
      "dep": "05:30",
      "arr": "07:50",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 60,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -1957,7 +2134,8 @@
      "dep": "10:30",
      "arr": "12:45",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "16525 Kanniyakumari - Bangalore Island Express",
      "source": "timetable",
@@ -1969,7 +2147,8 @@
      "dep": "14:00",
      "arr": "15:55",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -1981,8 +2160,9 @@
      "dep": "07:45",
      "arr": "10:15",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 38,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -1991,8 +2171,9 @@
      "dep": "14:50",
      "arr": "17:20",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 26,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -2001,8 +2182,9 @@
      "dep": "17:40",
      "arr": "20:10",
      "arr_day_offset": 0,
-     "price_pp": 230,
+     "price_pp": 150,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     }
    ]
@@ -2018,8 +2200,9 @@
      "dep": "07:05",
      "arr": "18:00",
      "arr_day_offset": 0,
-     "price_pp": 320,
+     "price_pp": 330,
      "seats": 40,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2028,8 +2211,9 @@
      "dep": "20:15",
      "arr": "07:10",
      "arr_day_offset": 1,
-     "price_pp": 320,
+     "price_pp": 330,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2038,8 +2222,9 @@
      "dep": "07:55",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 920,
+     "price_pp": 660,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -2048,8 +2233,9 @@
      "dep": "21:30",
      "arr": "09:05",
      "arr_day_offset": 1,
-     "price_pp": 1030,
+     "price_pp": 970,
      "seats": 32,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -2058,8 +2244,9 @@
      "dep": "07:40",
      "arr": "08:55",
      "arr_day_offset": 0,
-     "price_pp": 3800,
+     "price_pp": 4750,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2068,8 +2255,9 @@
      "dep": "12:30",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 3820,
+     "price_pp": 4770,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2078,8 +2266,9 @@
      "dep": "19:20",
      "arr": "20:35",
      "arr_day_offset": 0,
-     "price_pp": 3650,
+     "price_pp": 4580,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2088,8 +2277,9 @@
      "dep": "06:15",
      "arr": "17:10",
      "arr_day_offset": 0,
-     "price_pp": 320,
+     "price_pp": 330,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2098,8 +2288,9 @@
      "dep": "21:40",
      "arr": "08:35",
      "arr_day_offset": 1,
-     "price_pp": 320,
+     "price_pp": 330,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2108,8 +2299,9 @@
      "dep": "07:15",
      "arr": "18:50",
      "arr_day_offset": 0,
-     "price_pp": 920,
+     "price_pp": 660,
      "seats": 32,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -2118,8 +2310,9 @@
      "dep": "21:45",
      "arr": "09:20",
      "arr_day_offset": 1,
-     "price_pp": 1030,
+     "price_pp": 970,
      "seats": 26,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -2128,8 +2321,9 @@
      "dep": "07:35",
      "arr": "08:50",
      "arr_day_offset": 0,
-     "price_pp": 3450,
+     "price_pp": 4370,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2138,8 +2332,9 @@
      "dep": "13:05",
      "arr": "14:20",
      "arr_day_offset": 0,
-     "price_pp": 3710,
+     "price_pp": 4650,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2148,8 +2343,9 @@
      "dep": "18:05",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 3430,
+     "price_pp": 4350,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2165,7 +2361,8 @@
      "dep": "01:50",
      "arr": "22:00",
      "arr_day_offset": 1,
-     "price_pp": 780,
+     "price_pp": 840,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -2177,7 +2374,8 @@
      "dep": "17:15",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 780,
+     "price_pp": 840,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12642 D H Nizamuddin - Kanyakumari Thirukkural Express",
      "source": "timetable",
@@ -2189,8 +2387,9 @@
      "dep": "06:30",
      "arr": "11:20",
      "arr_day_offset": 0,
-     "price_pp": 6590,
+     "price_pp": 7520,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2199,8 +2398,9 @@
      "dep": "12:50",
      "arr": "17:40",
      "arr_day_offset": 0,
-     "price_pp": 6730,
+     "price_pp": 7660,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2209,8 +2409,9 @@
      "dep": "18:40",
      "arr": "23:30",
      "arr_day_offset": 0,
-     "price_pp": 6030,
+     "price_pp": 6970,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2219,7 +2420,8 @@
      "dep": "14:00",
      "arr": "09:25",
      "arr_day_offset": 2,
-     "price_pp": 780,
+     "price_pp": 840,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -2231,7 +2433,8 @@
      "dep": "19:15",
      "arr": "08:10",
      "arr_day_offset": 2,
-     "price_pp": 780,
+     "price_pp": 840,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -2243,8 +2446,9 @@
      "dep": "07:30",
      "arr": "12:20",
      "arr_day_offset": 0,
-     "price_pp": 6250,
+     "price_pp": 7190,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2253,8 +2457,9 @@
      "dep": "13:55",
      "arr": "18:45",
      "arr_day_offset": 0,
-     "price_pp": 6620,
+     "price_pp": 7550,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2263,8 +2468,9 @@
      "dep": "18:15",
      "arr": "23:05",
      "arr_day_offset": 0,
-     "price_pp": 6540,
+     "price_pp": 7470,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2280,8 +2486,9 @@
      "dep": "06:05",
      "arr": "05:05",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2290,8 +2497,9 @@
      "dep": "21:25",
      "arr": "20:25",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2300,8 +2508,9 @@
      "dep": "06:50",
      "arr": "11:35",
      "arr_day_offset": 0,
-     "price_pp": 5780,
+     "price_pp": 6720,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2310,8 +2519,9 @@
      "dep": "13:20",
      "arr": "18:05",
      "arr_day_offset": 0,
-     "price_pp": 6170,
+     "price_pp": 7100,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2320,8 +2530,9 @@
      "dep": "18:50",
      "arr": "23:35",
      "arr_day_offset": 0,
-     "price_pp": 6430,
+     "price_pp": 7360,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2330,8 +2541,9 @@
      "dep": "07:15",
      "arr": "06:15",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2340,8 +2552,9 @@
      "dep": "21:00",
      "arr": "20:00",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -2350,8 +2563,9 @@
      "dep": "06:45",
      "arr": "11:30",
      "arr_day_offset": 0,
-     "price_pp": 6580,
+     "price_pp": 7510,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2360,8 +2574,9 @@
      "dep": "13:05",
      "arr": "17:50",
      "arr_day_offset": 0,
-     "price_pp": 6560,
+     "price_pp": 7490,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2370,8 +2585,9 @@
      "dep": "18:05",
      "arr": "22:50",
      "arr_day_offset": 0,
-     "price_pp": 6220,
+     "price_pp": 7160,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2387,7 +2603,8 @@
      "dep": "15:45",
      "arr": "12:45",
      "arr_day_offset": 2,
-     "price_pp": 680,
+     "price_pp": 720,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16381 Mumbai CST - Kanyakumari Express",
      "source": "timetable",
@@ -2399,8 +2616,9 @@
      "dep": "07:50",
      "arr": "12:05",
      "arr_day_offset": 0,
-     "price_pp": 5050,
+     "price_pp": 5980,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2409,8 +2627,9 @@
      "dep": "13:00",
      "arr": "17:15",
      "arr_day_offset": 0,
-     "price_pp": 5710,
+     "price_pp": 6640,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2419,8 +2638,9 @@
      "dep": "18:50",
      "arr": "23:05",
      "arr_day_offset": 0,
-     "price_pp": 5240,
+     "price_pp": 6180,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2429,7 +2649,8 @@
      "dep": "05:30",
      "arr": "04:50",
      "arr_day_offset": 2,
-     "price_pp": 680,
+     "price_pp": 720,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -2441,8 +2662,9 @@
      "dep": "06:55",
      "arr": "11:10",
      "arr_day_offset": 0,
-     "price_pp": 5130,
+     "price_pp": 6060,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2451,8 +2673,9 @@
      "dep": "13:05",
      "arr": "17:20",
      "arr_day_offset": 0,
-     "price_pp": 5140,
+     "price_pp": 6070,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2461,8 +2684,9 @@
      "dep": "18:05",
      "arr": "22:20",
      "arr_day_offset": 0,
-     "price_pp": 5280,
+     "price_pp": 6220,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2478,7 +2702,8 @@
      "dep": "19:25",
      "arr": "12:45",
      "arr_day_offset": 2,
-     "price_pp": 660,
+     "price_pp": 690,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16381 Mumbai CST - Kanyakumari Express",
      "source": "timetable",
@@ -2490,8 +2715,9 @@
      "dep": "06:35",
      "arr": "10:40",
      "arr_day_offset": 0,
-     "price_pp": 5550,
+     "price_pp": 6490,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2500,8 +2726,9 @@
      "dep": "13:40",
      "arr": "17:45",
      "arr_day_offset": 0,
-     "price_pp": 5340,
+     "price_pp": 6270,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2510,8 +2737,9 @@
      "dep": "18:30",
      "arr": "22:35",
      "arr_day_offset": 0,
-     "price_pp": 5650,
+     "price_pp": 6580,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2520,7 +2748,8 @@
      "dep": "05:30",
      "arr": "00:40",
      "arr_day_offset": 2,
-     "price_pp": 660,
+     "price_pp": 690,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -2532,8 +2761,9 @@
      "dep": "07:35",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 4970,
+     "price_pp": 5900,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2542,8 +2772,9 @@
      "dep": "12:55",
      "arr": "17:00",
      "arr_day_offset": 0,
-     "price_pp": 5400,
+     "price_pp": 6330,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2552,8 +2783,9 @@
      "dep": "18:30",
      "arr": "22:35",
      "arr_day_offset": 0,
-     "price_pp": 5680,
+     "price_pp": 6620,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2569,7 +2801,8 @@
      "dep": "08:40",
      "arr": "22:00",
      "arr_day_offset": 1,
-     "price_pp": 720,
+     "price_pp": 770,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -2581,7 +2814,8 @@
      "dep": "23:25",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "12642 D H Nizamuddin - Kanyakumari Thirukkural Express",
      "source": "timetable",
@@ -2593,8 +2827,9 @@
      "dep": "07:10",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 5510,
+     "price_pp": 6450,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2603,8 +2838,9 @@
      "dep": "13:45",
      "arr": "18:15",
      "arr_day_offset": 0,
-     "price_pp": 5630,
+     "price_pp": 6560,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2613,8 +2849,9 @@
      "dep": "18:40",
      "arr": "23:10",
      "arr_day_offset": 0,
-     "price_pp": 5850,
+     "price_pp": 6780,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2623,7 +2860,8 @@
      "dep": "14:00",
      "arr": "02:45",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -2635,7 +2873,8 @@
      "dep": "19:15",
      "arr": "02:00",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -2647,8 +2886,9 @@
      "dep": "06:45",
      "arr": "11:15",
      "arr_day_offset": 0,
-     "price_pp": 5920,
+     "price_pp": 6850,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2657,8 +2897,9 @@
      "dep": "12:40",
      "arr": "17:10",
      "arr_day_offset": 0,
-     "price_pp": 5400,
+     "price_pp": 6330,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2667,8 +2908,9 @@
      "dep": "18:55",
      "arr": "23:25",
      "arr_day_offset": 0,
-     "price_pp": 5790,
+     "price_pp": 6730,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2684,8 +2926,9 @@
      "dep": "07:35",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 8280,
+     "price_pp": 9220,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2694,8 +2937,9 @@
      "dep": "13:40",
      "arr": "19:50",
      "arr_day_offset": 0,
-     "price_pp": 8210,
+     "price_pp": 9150,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2704,8 +2948,9 @@
      "dep": "18:45",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 8690,
+     "price_pp": 9610,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2714,8 +2959,9 @@
      "dep": "06:45",
      "arr": "12:55",
      "arr_day_offset": 0,
-     "price_pp": 8180,
+     "price_pp": 9120,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2724,8 +2970,9 @@
      "dep": "12:30",
      "arr": "18:40",
      "arr_day_offset": 0,
-     "price_pp": 8400,
+     "price_pp": 9340,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2734,8 +2981,9 @@
      "dep": "18:15",
      "arr": "00:25",
      "arr_day_offset": 1,
-     "price_pp": 7980,
+     "price_pp": 8930,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2751,8 +2999,9 @@
      "dep": "07:30",
      "arr": "13:30",
      "arr_day_offset": 0,
-     "price_pp": 7640,
+     "price_pp": 8600,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2761,8 +3010,9 @@
      "dep": "12:45",
      "arr": "18:45",
      "arr_day_offset": 0,
-     "price_pp": 8400,
+     "price_pp": 9330,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2771,8 +3021,9 @@
      "dep": "18:25",
      "arr": "00:25",
      "arr_day_offset": 1,
-     "price_pp": 7680,
+     "price_pp": 8640,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2781,8 +3032,9 @@
      "dep": "07:20",
      "arr": "13:20",
      "arr_day_offset": 0,
-     "price_pp": 7870,
+     "price_pp": 8820,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2791,8 +3043,9 @@
      "dep": "13:05",
      "arr": "19:05",
      "arr_day_offset": 0,
-     "price_pp": 7660,
+     "price_pp": 8610,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2801,8 +3054,9 @@
      "dep": "18:25",
      "arr": "00:25",
      "arr_day_offset": 1,
-     "price_pp": 8650,
+     "price_pp": 9570,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2818,8 +3072,9 @@
      "dep": "06:55",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 8330,
+     "price_pp": 9250,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2828,8 +3083,9 @@
      "dep": "13:30",
      "arr": "19:25",
      "arr_day_offset": 0,
-     "price_pp": 8130,
+     "price_pp": 9060,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2838,8 +3094,9 @@
      "dep": "18:20",
      "arr": "00:15",
      "arr_day_offset": 1,
-     "price_pp": 7970,
+     "price_pp": 8910,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2848,8 +3105,9 @@
      "dep": "07:20",
      "arr": "13:15",
      "arr_day_offset": 0,
-     "price_pp": 8270,
+     "price_pp": 9190,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2858,8 +3116,9 @@
      "dep": "12:35",
      "arr": "18:30",
      "arr_day_offset": 0,
-     "price_pp": 8040,
+     "price_pp": 8980,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2868,8 +3127,9 @@
      "dep": "19:20",
      "arr": "01:15",
      "arr_day_offset": 1,
-     "price_pp": 8430,
+     "price_pp": 9340,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2885,7 +3145,8 @@
      "dep": "06:00",
      "arr": "10:25",
      "arr_day_offset": 3,
-     "price_pp": 1040,
+     "price_pp": 1080,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -2897,8 +3158,9 @@
      "dep": "06:45",
      "arr": "13:00",
      "arr_day_offset": 0,
-     "price_pp": 8520,
+     "price_pp": 9460,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2907,8 +3169,9 @@
      "dep": "13:15",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 8630,
+     "price_pp": 9560,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2917,8 +3180,9 @@
      "dep": "18:10",
      "arr": "00:25",
      "arr_day_offset": 1,
-     "price_pp": 7900,
+     "price_pp": 8860,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2927,7 +3191,8 @@
      "dep": "14:00",
      "arr": "18:45",
      "arr_day_offset": 3,
-     "price_pp": 1040,
+     "price_pp": 1080,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -2939,8 +3204,9 @@
      "dep": "07:30",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 7980,
+     "price_pp": 8940,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2949,8 +3215,9 @@
      "dep": "12:40",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 8660,
+     "price_pp": 9590,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -2959,8 +3226,9 @@
      "dep": "18:55",
      "arr": "01:10",
      "arr_day_offset": 1,
-     "price_pp": 8850,
+     "price_pp": 9770,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -2976,7 +3244,8 @@
      "dep": "17:40",
      "arr": "10:25",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -2988,7 +3257,8 @@
      "dep": "22:40",
      "arr": "11:40",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3000,8 +3270,9 @@
      "dep": "06:50",
      "arr": "11:35",
      "arr_day_offset": 0,
-     "price_pp": 6480,
+     "price_pp": 7410,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3010,8 +3281,9 @@
      "dep": "13:10",
      "arr": "17:55",
      "arr_day_offset": 0,
-     "price_pp": 6620,
+     "price_pp": 7550,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3020,8 +3292,9 @@
      "dep": "18:15",
      "arr": "23:00",
      "arr_day_offset": 0,
-     "price_pp": 6720,
+     "price_pp": 7650,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3030,7 +3303,8 @@
      "dep": "14:00",
      "arr": "07:40",
      "arr_day_offset": 2,
-     "price_pp": 770,
+     "price_pp": 830,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -3042,8 +3316,9 @@
      "dep": "07:00",
      "arr": "11:45",
      "arr_day_offset": 0,
-     "price_pp": 5720,
+     "price_pp": 6660,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3052,8 +3327,9 @@
      "dep": "13:45",
      "arr": "18:30",
      "arr_day_offset": 0,
-     "price_pp": 5930,
+     "price_pp": 6860,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3062,8 +3338,9 @@
      "dep": "19:05",
      "arr": "23:50",
      "arr_day_offset": 0,
-     "price_pp": 5740,
+     "price_pp": 6680,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3079,8 +3356,9 @@
      "dep": "06:00",
      "arr": "09:15",
      "arr_day_offset": 3,
-     "price_pp": 1040,
+     "price_pp": 1090,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3089,8 +3367,9 @@
      "dep": "20:55",
      "arr": "00:10",
      "arr_day_offset": 4,
-     "price_pp": 1040,
+     "price_pp": 1090,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3099,8 +3378,9 @@
      "dep": "07:45",
      "arr": "13:55",
      "arr_day_offset": 0,
-     "price_pp": 8210,
+     "price_pp": 9160,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3109,8 +3389,9 @@
      "dep": "12:45",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 8670,
+     "price_pp": 9590,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3119,8 +3400,9 @@
      "dep": "18:00",
      "arr": "00:10",
      "arr_day_offset": 1,
-     "price_pp": 8820,
+     "price_pp": 9740,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3129,8 +3411,9 @@
      "dep": "07:25",
      "arr": "10:40",
      "arr_day_offset": 3,
-     "price_pp": 1040,
+     "price_pp": 1090,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3139,8 +3422,9 @@
      "dep": "21:00",
      "arr": "00:15",
      "arr_day_offset": 4,
-     "price_pp": 1040,
+     "price_pp": 1090,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3149,8 +3433,9 @@
      "dep": "07:10",
      "arr": "13:20",
      "arr_day_offset": 0,
-     "price_pp": 8460,
+     "price_pp": 9390,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3159,8 +3444,9 @@
      "dep": "13:10",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 8370,
+     "price_pp": 9300,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3169,8 +3455,9 @@
      "dep": "18:30",
      "arr": "00:40",
      "arr_day_offset": 1,
-     "price_pp": 8530,
+     "price_pp": 9460,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3186,8 +3473,9 @@
      "dep": "07:00",
      "arr": "19:10",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3196,8 +3484,9 @@
      "dep": "20:25",
      "arr": "08:35",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3206,8 +3495,9 @@
      "dep": "06:55",
      "arr": "12:20",
      "arr_day_offset": 0,
-     "price_pp": 6580,
+     "price_pp": 7540,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3216,8 +3506,9 @@
      "dep": "13:00",
      "arr": "18:25",
      "arr_day_offset": 0,
-     "price_pp": 7220,
+     "price_pp": 8160,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3226,8 +3517,9 @@
      "dep": "18:55",
      "arr": "00:20",
      "arr_day_offset": 1,
-     "price_pp": 6610,
+     "price_pp": 7560,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3236,8 +3528,9 @@
      "dep": "06:40",
      "arr": "18:50",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3246,8 +3539,9 @@
      "dep": "21:35",
      "arr": "09:45",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 40,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3256,8 +3550,9 @@
      "dep": "06:50",
      "arr": "12:15",
      "arr_day_offset": 0,
-     "price_pp": 7250,
+     "price_pp": 8190,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3266,8 +3561,9 @@
      "dep": "13:00",
      "arr": "18:25",
      "arr_day_offset": 0,
-     "price_pp": 7160,
+     "price_pp": 8090,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3276,8 +3572,9 @@
      "dep": "19:10",
      "arr": "00:35",
      "arr_day_offset": 1,
-     "price_pp": 7030,
+     "price_pp": 7970,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3293,8 +3590,9 @@
      "dep": "06:25",
      "arr": "12:15",
      "arr_day_offset": 2,
-     "price_pp": 840,
+     "price_pp": 890,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3303,8 +3601,9 @@
      "dep": "20:55",
      "arr": "02:45",
      "arr_day_offset": 3,
-     "price_pp": 840,
+     "price_pp": 890,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3313,8 +3612,9 @@
      "dep": "07:10",
      "arr": "12:15",
      "arr_day_offset": 0,
-     "price_pp": 7030,
+     "price_pp": 7960,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3323,8 +3623,9 @@
      "dep": "13:45",
      "arr": "18:50",
      "arr_day_offset": 0,
-     "price_pp": 6540,
+     "price_pp": 7480,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3333,8 +3634,9 @@
      "dep": "18:35",
      "arr": "23:40",
      "arr_day_offset": 0,
-     "price_pp": 6190,
+     "price_pp": 7140,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3343,8 +3645,9 @@
      "dep": "07:10",
      "arr": "13:00",
      "arr_day_offset": 2,
-     "price_pp": 840,
+     "price_pp": 890,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3353,8 +3656,9 @@
      "dep": "20:55",
      "arr": "02:45",
      "arr_day_offset": 3,
-     "price_pp": 840,
+     "price_pp": 890,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -3363,8 +3667,9 @@
      "dep": "07:00",
      "arr": "12:05",
      "arr_day_offset": 0,
-     "price_pp": 6700,
+     "price_pp": 7640,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3373,8 +3678,9 @@
      "dep": "13:15",
      "arr": "18:20",
      "arr_day_offset": 0,
-     "price_pp": 6670,
+     "price_pp": 7610,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3383,8 +3689,9 @@
      "dep": "18:10",
      "arr": "23:15",
      "arr_day_offset": 0,
-     "price_pp": 6880,
+     "price_pp": 7810,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3400,8 +3707,9 @@
      "dep": "06:55",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 8250,
+     "price_pp": 9180,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3410,8 +3718,9 @@
      "dep": "13:25",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 8090,
+     "price_pp": 9020,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3420,8 +3729,9 @@
      "dep": "18:25",
      "arr": "00:20",
      "arr_day_offset": 1,
-     "price_pp": 8470,
+     "price_pp": 9390,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3430,8 +3740,9 @@
      "dep": "06:30",
      "arr": "12:25",
      "arr_day_offset": 0,
-     "price_pp": 8110,
+     "price_pp": 9040,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3440,8 +3751,9 @@
      "dep": "13:30",
      "arr": "19:25",
      "arr_day_offset": 0,
-     "price_pp": 7570,
+     "price_pp": 8520,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3450,8 +3762,9 @@
      "dep": "18:05",
      "arr": "00:00",
      "arr_day_offset": 1,
-     "price_pp": 8510,
+     "price_pp": 9420,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3467,7 +3780,8 @@
      "dep": "17:30",
      "arr": "06:50",
      "arr_day_offset": 1,
-     "price_pp": 440,
+     "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "12633 Chennai Egmore - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3479,7 +3793,8 @@
      "dep": "20:20",
      "arr": "11:40",
      "arr_day_offset": 1,
-     "price_pp": 440,
+     "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3491,8 +3806,9 @@
      "dep": "07:25",
      "arr": "09:05",
      "arr_day_offset": 0,
-     "price_pp": 4190,
+     "price_pp": 5120,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3501,8 +3817,9 @@
      "dep": "13:50",
      "arr": "15:30",
      "arr_day_offset": 0,
-     "price_pp": 3910,
+     "price_pp": 4820,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3511,8 +3828,9 @@
      "dep": "18:55",
      "arr": "20:35",
      "arr_day_offset": 0,
-     "price_pp": 4040,
+     "price_pp": 4960,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3521,7 +3839,8 @@
      "dep": "17:20",
      "arr": "06:50",
      "arr_day_offset": 1,
-     "price_pp": 440,
+     "price_pp": 460,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "12634 Kanniyakumari - Chennai Egmore SF Express",
      "source": "timetable",
@@ -3533,8 +3852,9 @@
      "dep": "07:00",
      "arr": "08:40",
      "arr_day_offset": 0,
-     "price_pp": 4130,
+     "price_pp": 5050,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3543,8 +3863,9 @@
      "dep": "13:50",
      "arr": "15:30",
      "arr_day_offset": 0,
-     "price_pp": 4270,
+     "price_pp": 5200,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3553,8 +3874,9 @@
      "dep": "18:25",
      "arr": "20:05",
      "arr_day_offset": 0,
-     "price_pp": 3880,
+     "price_pp": 4790,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3570,7 +3892,8 @@
      "dep": "10:05",
      "arr": "22:00",
      "arr_day_offset": 0,
-     "price_pp": 280,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -3582,7 +3905,8 @@
      "dep": "22:35",
      "arr": "10:25",
      "arr_day_offset": 1,
-     "price_pp": 280,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 60,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -3594,8 +3918,9 @@
      "dep": "07:10",
      "arr": "16:45",
      "arr_day_offset": 0,
-     "price_pp": 770,
+     "price_pp": 550,
      "seats": 26,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3604,8 +3929,9 @@
      "dep": "22:25",
      "arr": "08:00",
      "arr_day_offset": 1,
-     "price_pp": 860,
+     "price_pp": 810,
      "seats": 26,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -3614,8 +3940,9 @@
      "dep": "07:50",
      "arr": "09:00",
      "arr_day_offset": 0,
-     "price_pp": 3610,
+     "price_pp": 4550,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3624,8 +3951,9 @@
      "dep": "13:45",
      "arr": "14:55",
      "arr_day_offset": 0,
-     "price_pp": 3300,
+     "price_pp": 4210,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3634,8 +3962,9 @@
      "dep": "18:15",
      "arr": "19:25",
      "arr_day_offset": 0,
-     "price_pp": 3630,
+     "price_pp": 4570,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3644,7 +3973,8 @@
      "dep": "05:30",
      "arr": "18:00",
      "arr_day_offset": 0,
-     "price_pp": 280,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -3656,7 +3986,8 @@
      "dep": "10:30",
      "arr": "22:50",
      "arr_day_offset": 0,
-     "price_pp": 280,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "16525 Kanniyakumari - Bangalore Island Express",
      "source": "timetable",
@@ -3668,7 +3999,8 @@
      "dep": "14:00",
      "arr": "00:55",
      "arr_day_offset": 1,
-     "price_pp": 280,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -3680,8 +4012,9 @@
      "dep": "07:40",
      "arr": "17:15",
      "arr_day_offset": 0,
-     "price_pp": 770,
+     "price_pp": 550,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3690,8 +4023,9 @@
      "dep": "21:40",
      "arr": "07:15",
      "arr_day_offset": 1,
-     "price_pp": 860,
+     "price_pp": 810,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -3700,8 +4034,9 @@
      "dep": "06:40",
      "arr": "07:50",
      "arr_day_offset": 0,
-     "price_pp": 3680,
+     "price_pp": 4620,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3710,8 +4045,9 @@
      "dep": "12:55",
      "arr": "14:05",
      "arr_day_offset": 0,
-     "price_pp": 3380,
+     "price_pp": 4300,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3720,8 +4056,9 @@
      "dep": "19:05",
      "arr": "20:15",
      "arr_day_offset": 0,
-     "price_pp": 3700,
+     "price_pp": 4650,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3737,7 +4074,8 @@
      "dep": "02:00",
      "arr": "06:50",
      "arr_day_offset": 0,
-     "price_pp": 210,
+     "price_pp": 220,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "12633 Chennai Egmore - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3749,7 +4087,8 @@
      "dep": "06:45",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 210,
+     "price_pp": 220,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3761,7 +4100,8 @@
      "dep": "23:40",
      "arr": "04:05",
      "arr_day_offset": 1,
-     "price_pp": 210,
+     "price_pp": 220,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12789 Rameswaram Kanyakumari SF Express",
      "source": "timetable",
@@ -3773,8 +4113,9 @@
      "dep": "07:25",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 520,
+     "price_pp": 360,
      "seats": 38,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3783,8 +4124,9 @@
      "dep": "22:25",
      "arr": "04:45",
      "arr_day_offset": 1,
-     "price_pp": 580,
+     "price_pp": 550,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -3793,7 +4135,8 @@
      "dep": "17:20",
      "arr": "21:45",
      "arr_day_offset": 0,
-     "price_pp": 210,
+     "price_pp": 220,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12634 Kanniyakumari - Chennai Egmore SF Express",
      "source": "timetable",
@@ -3805,7 +4148,8 @@
      "dep": "22:00",
      "arr": "02:10",
      "arr_day_offset": 1,
-     "price_pp": 210,
+     "price_pp": 220,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "12790 Kanyakumari Rameswaram SF Express",
      "source": "timetable",
@@ -3817,8 +4161,9 @@
      "dep": "07:25",
      "arr": "13:45",
      "arr_day_offset": 0,
-     "price_pp": 520,
+     "price_pp": 360,
      "seats": 34,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3827,8 +4172,9 @@
      "dep": "21:50",
      "arr": "04:10",
      "arr_day_offset": 1,
-     "price_pp": 580,
+     "price_pp": 550,
      "seats": 26,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     }
    ]
@@ -3844,7 +4190,8 @@
      "dep": "03:35",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 270,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3856,7 +4203,8 @@
      "dep": "23:05",
      "arr": "06:50",
      "arr_day_offset": 1,
-     "price_pp": 270,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "12633 Chennai Egmore - Kanniyakumari SF Express",
      "source": "timetable",
@@ -3868,8 +4216,9 @@
      "dep": "07:40",
      "arr": "17:10",
      "arr_day_offset": 0,
-     "price_pp": 760,
+     "price_pp": 540,
      "seats": 32,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3878,8 +4227,9 @@
      "dep": "22:15",
      "arr": "07:45",
      "arr_day_offset": 1,
-     "price_pp": 850,
+     "price_pp": 800,
      "seats": 30,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -3888,8 +4238,9 @@
      "dep": "06:50",
      "arr": "08:05",
      "arr_day_offset": 0,
-     "price_pp": 3220,
+     "price_pp": 4120,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3898,8 +4249,9 @@
      "dep": "13:50",
      "arr": "15:05",
      "arr_day_offset": 0,
-     "price_pp": 3240,
+     "price_pp": 4150,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3908,8 +4260,9 @@
      "dep": "18:25",
      "arr": "19:40",
      "arr_day_offset": 0,
-     "price_pp": 3810,
+     "price_pp": 4750,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3918,7 +4271,8 @@
      "dep": "17:20",
      "arr": "00:30",
      "arr_day_offset": 1,
-     "price_pp": 270,
+     "price_pp": 290,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "12634 Kanniyakumari - Chennai Egmore SF Express",
      "source": "timetable",
@@ -3930,8 +4284,9 @@
      "dep": "07:10",
      "arr": "16:40",
      "arr_day_offset": 0,
-     "price_pp": 760,
+     "price_pp": 540,
      "seats": 30,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -3940,8 +4295,9 @@
      "dep": "21:40",
      "arr": "07:10",
      "arr_day_offset": 1,
-     "price_pp": 850,
+     "price_pp": 800,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -3950,8 +4306,9 @@
      "dep": "07:25",
      "arr": "08:40",
      "arr_day_offset": 0,
-     "price_pp": 3520,
+     "price_pp": 4450,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3960,8 +4317,9 @@
      "dep": "12:35",
      "arr": "13:50",
      "arr_day_offset": 0,
-     "price_pp": 3330,
+     "price_pp": 4230,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -3970,8 +4328,9 @@
      "dep": "18:05",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 3340,
+     "price_pp": 4250,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -3987,7 +4346,8 @@
      "dep": "06:40",
      "arr": "22:00",
      "arr_day_offset": 0,
-     "price_pp": 320,
+     "price_pp": 330,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -3999,7 +4359,8 @@
      "dep": "19:40",
      "arr": "10:25",
      "arr_day_offset": 1,
-     "price_pp": 320,
+     "price_pp": 330,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -4011,8 +4372,9 @@
      "dep": "07:10",
      "arr": "18:50",
      "arr_day_offset": 0,
-     "price_pp": 920,
+     "price_pp": 660,
      "seats": 32,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4021,8 +4383,9 @@
      "dep": "21:55",
      "arr": "09:35",
      "arr_day_offset": 1,
-     "price_pp": 1040,
+     "price_pp": 980,
      "seats": 30,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -4031,7 +4394,8 @@
      "dep": "05:30",
      "arr": "21:00",
      "arr_day_offset": 0,
-     "price_pp": 320,
+     "price_pp": 330,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -4043,7 +4407,8 @@
      "dep": "10:30",
      "arr": "01:25",
      "arr_day_offset": 1,
-     "price_pp": 320,
+     "price_pp": 330,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16525 Kanniyakumari - Bangalore Island Express",
      "source": "timetable",
@@ -4055,7 +4420,8 @@
      "dep": "14:00",
      "arr": "04:00",
      "arr_day_offset": 1,
-     "price_pp": 320,
+     "price_pp": 330,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -4067,8 +4433,9 @@
      "dep": "07:20",
      "arr": "19:00",
      "arr_day_offset": 0,
-     "price_pp": 920,
+     "price_pp": 660,
      "seats": 30,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4077,8 +4444,9 @@
      "dep": "21:50",
      "arr": "09:30",
      "arr_day_offset": 1,
-     "price_pp": 1040,
+     "price_pp": 980,
      "seats": 32,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     }
    ]
@@ -4094,7 +4462,8 @@
      "dep": "02:05",
      "arr": "04:05",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12789 Rameswaram Kanyakumari SF Express",
      "source": "timetable",
@@ -4106,7 +4475,8 @@
      "dep": "04:50",
      "arr": "06:50",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "12633 Chennai Egmore - Kanniyakumari SF Express",
      "source": "timetable",
@@ -4118,7 +4488,8 @@
      "dep": "09:35",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -4130,8 +4501,9 @@
      "dep": "07:00",
      "arr": "09:20",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 30,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4140,8 +4512,9 @@
      "dep": "14:05",
      "arr": "16:25",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4150,8 +4523,9 @@
      "dep": "17:30",
      "arr": "19:50",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4160,7 +4534,8 @@
      "dep": "19:15",
      "arr": "20:50",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 60,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -4172,7 +4547,8 @@
      "dep": "22:00",
      "arr": "23:30",
      "arr_day_offset": 0,
-     "price_pp": 130,
+     "price_pp": 140,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "12790 Kanyakumari Rameswaram SF Express",
      "source": "timetable",
@@ -4184,8 +4560,9 @@
      "dep": "07:55",
      "arr": "10:15",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 32,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4194,8 +4571,9 @@
      "dep": "14:30",
      "arr": "16:50",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4204,8 +4582,9 @@
      "dep": "17:55",
      "arr": "20:15",
      "arr_day_offset": 0,
-     "price_pp": 220,
+     "price_pp": 150,
      "seats": 26,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     }
    ]
@@ -4221,7 +4600,8 @@
      "dep": "03:50",
      "arr": "22:00",
      "arr_day_offset": 0,
-     "price_pp": 410,
+     "price_pp": 420,
+     "fare_class": "Sleeper",
      "seats": 100,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -4233,7 +4613,8 @@
      "dep": "16:10",
      "arr": "10:25",
      "arr_day_offset": 1,
-     "price_pp": 410,
+     "price_pp": 420,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -4245,8 +4626,9 @@
      "dep": "07:05",
      "arr": "23:20",
      "arr_day_offset": 0,
-     "price_pp": 1270,
+     "price_pp": 910,
      "seats": 32,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4255,8 +4637,9 @@
      "dep": "21:35",
      "arr": "13:50",
      "arr_day_offset": 1,
-     "price_pp": 1420,
+     "price_pp": 1350,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -4265,7 +4648,8 @@
      "dep": "05:30",
      "arr": "00:45",
      "arr_day_offset": 1,
-     "price_pp": 410,
+     "price_pp": 420,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16382 Kanniyakumari - Mumbai CST Express",
      "source": "timetable",
@@ -4277,7 +4661,8 @@
      "dep": "14:00",
      "arr": "07:08",
      "arr_day_offset": 1,
-     "price_pp": 410,
+     "price_pp": 420,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -4289,8 +4674,9 @@
      "dep": "07:20",
      "arr": "23:35",
      "arr_day_offset": 0,
-     "price_pp": 1270,
+     "price_pp": 910,
      "seats": 28,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -4299,8 +4685,9 @@
      "dep": "21:40",
      "arr": "13:55",
      "arr_day_offset": 1,
-     "price_pp": 1420,
+     "price_pp": 1350,
      "seats": 32,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     }
    ]
@@ -4316,8 +4703,9 @@
      "dep": "07:20",
      "arr": "13:20",
      "arr_day_offset": 1,
-     "price_pp": 610,
+     "price_pp": 620,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4326,8 +4714,9 @@
      "dep": "21:40",
      "arr": "03:40",
      "arr_day_offset": 2,
-     "price_pp": 610,
+     "price_pp": 620,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4336,8 +4725,9 @@
      "dep": "07:30",
      "arr": "11:20",
      "arr_day_offset": 0,
-     "price_pp": 4550,
+     "price_pp": 5470,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4346,8 +4736,9 @@
      "dep": "13:50",
      "arr": "17:40",
      "arr_day_offset": 0,
-     "price_pp": 5210,
+     "price_pp": 6140,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4356,8 +4747,9 @@
      "dep": "19:00",
      "arr": "22:50",
      "arr_day_offset": 0,
-     "price_pp": 4640,
+     "price_pp": 5560,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4366,8 +4758,9 @@
      "dep": "06:05",
      "arr": "12:05",
      "arr_day_offset": 1,
-     "price_pp": 610,
+     "price_pp": 620,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4376,8 +4769,9 @@
      "dep": "20:05",
      "arr": "02:05",
      "arr_day_offset": 2,
-     "price_pp": 610,
+     "price_pp": 620,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4386,8 +4780,9 @@
      "dep": "07:50",
      "arr": "11:40",
      "arr_day_offset": 0,
-     "price_pp": 5070,
+     "price_pp": 6000,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4396,8 +4791,9 @@
      "dep": "12:40",
      "arr": "16:30",
      "arr_day_offset": 0,
-     "price_pp": 4730,
+     "price_pp": 5660,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4406,8 +4802,9 @@
      "dep": "19:20",
      "arr": "23:10",
      "arr_day_offset": 0,
-     "price_pp": 4920,
+     "price_pp": 5850,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4423,7 +4820,8 @@
      "dep": "15:33",
      "arr": "22:00",
      "arr_day_offset": 1,
-     "price_pp": 630,
+     "price_pp": 650,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -4435,7 +4833,8 @@
      "dep": "14:00",
      "arr": "19:40",
      "arr_day_offset": 1,
-     "price_pp": 630,
+     "price_pp": 650,
+     "fare_class": "Sleeper",
      "seats": 110,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -4454,8 +4853,9 @@
      "dep": "06:25",
      "arr": "23:45",
      "arr_day_offset": 2,
-     "price_pp": 950,
+     "price_pp": 1000,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4464,8 +4864,9 @@
      "dep": "20:05",
      "arr": "13:25",
      "arr_day_offset": 3,
-     "price_pp": 950,
+     "price_pp": 1000,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4474,8 +4875,9 @@
      "dep": "07:25",
      "arr": "13:10",
      "arr_day_offset": 0,
-     "price_pp": 7000,
+     "price_pp": 7960,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4484,8 +4886,9 @@
      "dep": "13:20",
      "arr": "19:05",
      "arr_day_offset": 0,
-     "price_pp": 7310,
+     "price_pp": 8270,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4494,8 +4897,9 @@
      "dep": "18:50",
      "arr": "00:35",
      "arr_day_offset": 1,
-     "price_pp": 7990,
+     "price_pp": 8920,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4504,8 +4908,9 @@
      "dep": "07:10",
      "arr": "00:30",
      "arr_day_offset": 3,
-     "price_pp": 950,
+     "price_pp": 1000,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4514,8 +4919,9 @@
      "dep": "21:45",
      "arr": "15:05",
      "arr_day_offset": 3,
-     "price_pp": 950,
+     "price_pp": 1000,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4524,8 +4930,9 @@
      "dep": "07:05",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 7520,
+     "price_pp": 8460,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4534,8 +4941,9 @@
      "dep": "13:45",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 7750,
+     "price_pp": 8680,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4544,8 +4952,9 @@
      "dep": "18:30",
      "arr": "00:15",
      "arr_day_offset": 1,
-     "price_pp": 8090,
+     "price_pp": 9010,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4561,8 +4970,9 @@
      "dep": "07:05",
      "arr": "19:45",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 70,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4571,8 +4981,9 @@
      "dep": "20:35",
      "arr": "09:15",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4581,8 +4992,9 @@
      "dep": "07:10",
      "arr": "12:35",
      "arr_day_offset": 0,
-     "price_pp": 6930,
+     "price_pp": 7870,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4591,8 +5003,9 @@
      "dep": "13:50",
      "arr": "19:15",
      "arr_day_offset": 0,
-     "price_pp": 7620,
+     "price_pp": 8550,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4601,8 +5014,9 @@
      "dep": "18:20",
      "arr": "23:45",
      "arr_day_offset": 0,
-     "price_pp": 7090,
+     "price_pp": 8030,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4611,8 +5025,9 @@
      "dep": "06:45",
      "arr": "19:25",
      "arr_day_offset": 2,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4621,8 +5036,9 @@
      "dep": "21:45",
      "arr": "10:25",
      "arr_day_offset": 3,
-     "price_pp": 900,
+     "price_pp": 950,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4631,8 +5047,9 @@
      "dep": "07:00",
      "arr": "12:25",
      "arr_day_offset": 0,
-     "price_pp": 7530,
+     "price_pp": 8460,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4641,8 +5058,9 @@
      "dep": "13:55",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 6820,
+     "price_pp": 7770,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4651,8 +5069,9 @@
      "dep": "19:20",
      "arr": "00:45",
      "arr_day_offset": 1,
-     "price_pp": 6840,
+     "price_pp": 7790,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4668,8 +5087,9 @@
      "dep": "06:05",
      "arr": "15:25",
      "arr_day_offset": 2,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4678,8 +5098,9 @@
      "dep": "21:10",
      "arr": "06:30",
      "arr_day_offset": 3,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4688,8 +5109,9 @@
      "dep": "07:05",
      "arr": "12:20",
      "arr_day_offset": 0,
-     "price_pp": 6790,
+     "price_pp": 7730,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4698,8 +5120,9 @@
      "dep": "13:00",
      "arr": "18:15",
      "arr_day_offset": 0,
-     "price_pp": 7170,
+     "price_pp": 8100,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4708,8 +5131,9 @@
      "dep": "18:05",
      "arr": "23:20",
      "arr_day_offset": 0,
-     "price_pp": 6390,
+     "price_pp": 7350,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4718,8 +5142,9 @@
      "dep": "06:45",
      "arr": "16:05",
      "arr_day_offset": 2,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4728,8 +5153,9 @@
      "dep": "21:20",
      "arr": "06:40",
      "arr_day_offset": 3,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4738,8 +5164,9 @@
      "dep": "07:50",
      "arr": "13:05",
      "arr_day_offset": 0,
-     "price_pp": 7420,
+     "price_pp": 8350,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4748,8 +5175,9 @@
      "dep": "13:00",
      "arr": "18:15",
      "arr_day_offset": 0,
-     "price_pp": 6600,
+     "price_pp": 7550,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4758,8 +5186,9 @@
      "dep": "18:45",
      "arr": "00:00",
      "arr_day_offset": 1,
-     "price_pp": 6690,
+     "price_pp": 7630,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4775,8 +5204,9 @@
      "dep": "06:10",
      "arr": "04:55",
      "arr_day_offset": 3,
-     "price_pp": 1000,
+     "price_pp": 1040,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4785,8 +5215,9 @@
      "dep": "20:00",
      "arr": "18:45",
      "arr_day_offset": 3,
-     "price_pp": 1000,
+     "price_pp": 1040,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4795,8 +5226,9 @@
      "dep": "07:35",
      "arr": "13:30",
      "arr_day_offset": 0,
-     "price_pp": 7290,
+     "price_pp": 8260,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4805,8 +5237,9 @@
      "dep": "13:25",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 7710,
+     "price_pp": 8660,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4815,8 +5248,9 @@
      "dep": "18:50",
      "arr": "00:45",
      "arr_day_offset": 1,
-     "price_pp": 8550,
+     "price_pp": 9470,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4825,8 +5259,9 @@
      "dep": "06:55",
      "arr": "05:40",
      "arr_day_offset": 3,
-     "price_pp": 1000,
+     "price_pp": 1040,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4835,8 +5270,9 @@
      "dep": "21:10",
      "arr": "19:55",
      "arr_day_offset": 3,
-     "price_pp": 1000,
+     "price_pp": 1040,
      "seats": 60,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4845,8 +5281,9 @@
      "dep": "07:55",
      "arr": "13:50",
      "arr_day_offset": 0,
-     "price_pp": 8350,
+     "price_pp": 9280,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4855,8 +5292,9 @@
      "dep": "13:00",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 8530,
+     "price_pp": 9440,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4865,8 +5303,9 @@
      "dep": "18:25",
      "arr": "00:20",
      "arr_day_offset": 1,
-     "price_pp": 8210,
+     "price_pp": 9140,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4882,7 +5321,8 @@
      "dep": "16:10",
      "arr": "11:40",
      "arr_day_offset": 2,
-     "price_pp": 870,
+     "price_pp": 920,
+     "fare_class": "Sleeper",
      "seats": 70,
      "name": "12665 Howrah - Kanniyakumari SF Express",
      "source": "timetable",
@@ -4894,8 +5334,9 @@
      "dep": "07:00",
      "arr": "12:20",
      "arr_day_offset": 0,
-     "price_pp": 7330,
+     "price_pp": 8260,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4904,8 +5345,9 @@
      "dep": "13:35",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 7060,
+     "price_pp": 8000,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4914,8 +5356,9 @@
      "dep": "19:25",
      "arr": "00:45",
      "arr_day_offset": 1,
-     "price_pp": 7270,
+     "price_pp": 8200,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4924,8 +5367,9 @@
      "dep": "06:45",
      "arr": "15:35",
      "arr_day_offset": 2,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 120,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4934,8 +5378,9 @@
      "dep": "20:55",
      "arr": "05:45",
      "arr_day_offset": 3,
-     "price_pp": 870,
+     "price_pp": 920,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -4944,8 +5389,9 @@
      "dep": "07:20",
      "arr": "12:40",
      "arr_day_offset": 0,
-     "price_pp": 6870,
+     "price_pp": 7810,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4954,8 +5400,9 @@
      "dep": "14:00",
      "arr": "19:20",
      "arr_day_offset": 0,
-     "price_pp": 7330,
+     "price_pp": 8260,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -4964,8 +5411,9 @@
      "dep": "18:15",
      "arr": "23:35",
      "arr_day_offset": 0,
-     "price_pp": 6640,
+     "price_pp": 7580,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -4981,7 +5429,8 @@
      "dep": "22:00",
      "arr": "10:25",
      "arr_day_offset": 3,
-     "price_pp": 970,
+     "price_pp": 1020,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
      "source": "timetable",
@@ -4993,8 +5442,9 @@
      "dep": "07:25",
      "arr": "13:15",
      "arr_day_offset": 0,
-     "price_pp": 7750,
+     "price_pp": 8690,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5003,8 +5453,9 @@
      "dep": "13:50",
      "arr": "19:40",
      "arr_day_offset": 0,
-     "price_pp": 7760,
+     "price_pp": 8700,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5013,8 +5464,9 @@
      "dep": "18:20",
      "arr": "00:10",
      "arr_day_offset": 1,
-     "price_pp": 8240,
+     "price_pp": 9160,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5023,7 +5475,8 @@
      "dep": "14:00",
      "arr": "03:25",
      "arr_day_offset": 3,
-     "price_pp": 970,
+     "price_pp": 1020,
+     "fare_class": "Sleeper",
      "seats": 50,
      "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
      "source": "timetable",
@@ -5035,8 +5488,9 @@
      "dep": "06:40",
      "arr": "12:30",
      "arr_day_offset": 0,
-     "price_pp": 7890,
+     "price_pp": 8830,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5045,8 +5499,9 @@
      "dep": "13:40",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 8300,
+     "price_pp": 9220,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5055,8 +5510,9 @@
      "dep": "18:40",
      "arr": "00:30",
      "arr_day_offset": 1,
-     "price_pp": 7960,
+     "price_pp": 8900,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5072,8 +5528,9 @@
      "dep": "07:50",
      "arr": "12:50",
      "arr_day_offset": 0,
-     "price_pp": 6340,
+     "price_pp": 7280,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5082,8 +5539,9 @@
      "dep": "13:30",
      "arr": "18:30",
      "arr_day_offset": 0,
-     "price_pp": 6520,
+     "price_pp": 7460,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5092,8 +5550,9 @@
      "dep": "18:15",
      "arr": "23:15",
      "arr_day_offset": 0,
-     "price_pp": 6680,
+     "price_pp": 7610,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5102,8 +5561,9 @@
      "dep": "07:00",
      "arr": "12:00",
      "arr_day_offset": 0,
-     "price_pp": 7010,
+     "price_pp": 7940,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5112,8 +5572,9 @@
      "dep": "13:55",
      "arr": "18:55",
      "arr_day_offset": 0,
-     "price_pp": 6570,
+     "price_pp": 7510,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5122,8 +5583,9 @@
      "dep": "18:55",
      "arr": "23:55",
      "arr_day_offset": 0,
-     "price_pp": 6940,
+     "price_pp": 7870,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5139,8 +5601,9 @@
      "dep": "07:10",
      "arr": "07:15",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1060,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5149,8 +5612,9 @@
      "dep": "20:05",
      "arr": "20:10",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1060,
      "seats": 40,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5159,8 +5623,9 @@
      "dep": "08:00",
      "arr": "14:00",
      "arr_day_offset": 0,
-     "price_pp": 7550,
+     "price_pp": 8510,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5169,8 +5634,9 @@
      "dep": "13:30",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 8640,
+     "price_pp": 9550,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5179,8 +5645,9 @@
      "dep": "18:30",
      "arr": "00:30",
      "arr_day_offset": 1,
-     "price_pp": 7920,
+     "price_pp": 8870,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5189,8 +5656,9 @@
      "dep": "06:05",
      "arr": "06:10",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1060,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5199,8 +5667,9 @@
      "dep": "20:00",
      "arr": "20:05",
      "arr_day_offset": 3,
-     "price_pp": 1010,
+     "price_pp": 1060,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5209,8 +5678,9 @@
      "dep": "07:50",
      "arr": "13:50",
      "arr_day_offset": 0,
-     "price_pp": 7560,
+     "price_pp": 8520,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5219,8 +5689,9 @@
      "dep": "13:10",
      "arr": "19:10",
      "arr_day_offset": 0,
-     "price_pp": 7570,
+     "price_pp": 8530,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5229,8 +5700,9 @@
      "dep": "18:25",
      "arr": "00:25",
      "arr_day_offset": 1,
-     "price_pp": 8380,
+     "price_pp": 9300,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5246,8 +5718,9 @@
      "dep": "06:05",
      "arr": "00:05",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
      "seats": 100,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5256,8 +5729,9 @@
      "dep": "20:10",
      "arr": "14:10",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
      "seats": 110,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5266,8 +5740,9 @@
      "dep": "06:40",
      "arr": "00:40",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5276,8 +5751,9 @@
      "dep": "21:10",
      "arr": "15:10",
      "arr_day_offset": 2,
-     "price_pp": 720,
+     "price_pp": 770,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     }
    ]
@@ -5293,7 +5769,8 @@
      "dep": "06:00",
      "arr": "08:45",
      "arr_day_offset": 2,
-     "price_pp": 950,
+     "price_pp": 1000,
+     "fare_class": "Sleeper",
      "seats": 90,
      "name": "12642 D H Nizamuddin - Kanyakumari Thirukkural Express",
      "source": "timetable",
@@ -5305,7 +5782,8 @@
      "dep": "14:10",
      "arr": "22:00",
      "arr_day_offset": 2,
-     "price_pp": 950,
+     "price_pp": 1000,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -5317,8 +5795,9 @@
      "dep": "07:35",
      "arr": "13:15",
      "arr_day_offset": 0,
-     "price_pp": 7210,
+     "price_pp": 8160,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5327,8 +5806,9 @@
      "dep": "13:50",
      "arr": "19:30",
      "arr_day_offset": 0,
-     "price_pp": 7170,
+     "price_pp": 8130,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5337,8 +5817,9 @@
      "dep": "19:30",
      "arr": "01:10",
      "arr_day_offset": 1,
-     "price_pp": 6890,
+     "price_pp": 7850,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5347,7 +5828,8 @@
      "dep": "14:00",
      "arr": "21:40",
      "arr_day_offset": 2,
-     "price_pp": 950,
+     "price_pp": 1000,
+     "fare_class": "Sleeper",
      "seats": 40,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -5359,7 +5841,8 @@
      "dep": "19:15",
      "arr": "18:00",
      "arr_day_offset": 2,
-     "price_pp": 950,
+     "price_pp": 1000,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "12641 Kanyakumari - D H Nizamuddin Thirukkural Express",
      "source": "timetable",
@@ -5371,8 +5854,9 @@
      "dep": "06:50",
      "arr": "12:30",
      "arr_day_offset": 0,
-     "price_pp": 7420,
+     "price_pp": 8360,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5381,8 +5865,9 @@
      "dep": "13:30",
      "arr": "19:10",
      "arr_day_offset": 0,
-     "price_pp": 8120,
+     "price_pp": 9030,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5391,8 +5876,9 @@
      "dep": "18:30",
      "arr": "00:10",
      "arr_day_offset": 1,
-     "price_pp": 7500,
+     "price_pp": 8440,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5408,8 +5894,9 @@
      "dep": "07:05",
      "arr": "13:40",
      "arr_day_offset": 0,
-     "price_pp": 8830,
+     "price_pp": 9770,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5418,8 +5905,9 @@
      "dep": "13:45",
      "arr": "20:20",
      "arr_day_offset": 0,
-     "price_pp": 9310,
+     "price_pp": 10230,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5428,8 +5916,9 @@
      "dep": "18:40",
      "arr": "01:15",
      "arr_day_offset": 1,
-     "price_pp": 8150,
+     "price_pp": 9130,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5438,8 +5927,9 @@
      "dep": "06:45",
      "arr": "13:20",
      "arr_day_offset": 0,
-     "price_pp": 9500,
+     "price_pp": 10410,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5448,8 +5938,9 @@
      "dep": "13:50",
      "arr": "20:25",
      "arr_day_offset": 0,
-     "price_pp": 8390,
+     "price_pp": 9350,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5458,8 +5949,9 @@
      "dep": "18:00",
      "arr": "00:35",
      "arr_day_offset": 1,
-     "price_pp": 9220,
+     "price_pp": 10150,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5475,7 +5967,8 @@
      "dep": "23:45",
      "arr": "22:00",
      "arr_day_offset": 3,
-     "price_pp": 1080,
+     "price_pp": 1120,
+     "fare_class": "Sleeper",
      "seats": 80,
      "name": "16318 Himsagar Express",
      "source": "timetable",
@@ -5487,8 +5980,9 @@
      "dep": "07:05",
      "arr": "13:25",
      "arr_day_offset": 0,
-     "price_pp": 8080,
+     "price_pp": 9050,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5497,8 +5991,9 @@
      "dep": "13:35",
      "arr": "19:55",
      "arr_day_offset": 0,
-     "price_pp": 8600,
+     "price_pp": 9540,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5507,8 +6002,9 @@
      "dep": "18:55",
      "arr": "01:15",
      "arr_day_offset": 1,
-     "price_pp": 8320,
+     "price_pp": 9280,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5517,7 +6013,8 @@
      "dep": "14:00",
      "arr": "13:10",
      "arr_day_offset": 3,
-     "price_pp": 1080,
+     "price_pp": 1120,
+     "fare_class": "Sleeper",
      "seats": 120,
      "name": "16317 Himsagar Express",
      "source": "timetable",
@@ -5529,8 +6026,9 @@
      "dep": "07:05",
      "arr": "13:25",
      "arr_day_offset": 0,
-     "price_pp": 8430,
+     "price_pp": 9380,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5539,8 +6037,9 @@
      "dep": "13:55",
      "arr": "20:15",
      "arr_day_offset": 0,
-     "price_pp": 7870,
+     "price_pp": 8840,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5549,8 +6048,9 @@
      "dep": "19:25",
      "arr": "01:45",
      "arr_day_offset": 1,
-     "price_pp": 8060,
+     "price_pp": 9030,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5566,8 +6066,9 @@
      "dep": "07:15",
      "arr": "13:50",
      "arr_day_offset": 0,
-     "price_pp": 9410,
+     "price_pp": 10330,
      "seats": 25,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5576,8 +6077,9 @@
      "dep": "13:20",
      "arr": "19:55",
      "arr_day_offset": 0,
-     "price_pp": 8280,
+     "price_pp": 9250,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5586,8 +6088,9 @@
      "dep": "18:55",
      "arr": "01:30",
      "arr_day_offset": 1,
-     "price_pp": 9080,
+     "price_pp": 10010,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5596,8 +6099,9 @@
      "dep": "07:15",
      "arr": "13:50",
      "arr_day_offset": 0,
-     "price_pp": 8580,
+     "price_pp": 9540,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5606,8 +6110,9 @@
      "dep": "13:45",
      "arr": "20:20",
      "arr_day_offset": 0,
-     "price_pp": 8950,
+     "price_pp": 9880,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5616,8 +6121,9 @@
      "dep": "18:30",
      "arr": "01:05",
      "arr_day_offset": 1,
-     "price_pp": 9150,
+     "price_pp": 10070,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5633,8 +6139,9 @@
      "dep": "06:30",
      "arr": "08:05",
      "arr_day_offset": 0,
-     "price_pp": 4020,
+     "price_pp": 4950,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5643,8 +6150,9 @@
      "dep": "13:40",
      "arr": "15:15",
      "arr_day_offset": 0,
-     "price_pp": 3880,
+     "price_pp": 4800,
      "seats": 40,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5653,8 +6161,9 @@
      "dep": "18:00",
      "arr": "19:35",
      "arr_day_offset": 0,
-     "price_pp": 4130,
+     "price_pp": 5060,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5663,8 +6172,9 @@
      "dep": "07:00",
      "arr": "08:35",
      "arr_day_offset": 0,
-     "price_pp": 3720,
+     "price_pp": 4630,
      "seats": 35,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5673,8 +6183,9 @@
      "dep": "14:00",
      "arr": "15:35",
      "arr_day_offset": 0,
-     "price_pp": 4160,
+     "price_pp": 5090,
      "seats": 20,
+     "fare_class": "Economy",
      "status": "unverified"
     },
     {
@@ -5683,8 +6194,9 @@
      "dep": "18:30",
      "arr": "20:05",
      "arr_day_offset": 0,
-     "price_pp": 4250,
+     "price_pp": 5190,
      "seats": 30,
+     "fare_class": "Economy",
      "status": "unverified"
     }
    ]
@@ -5700,8 +6212,9 @@
      "dep": "06:25",
      "arr": "19:50",
      "arr_day_offset": 0,
-     "price_pp": 370,
+     "price_pp": 380,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5710,8 +6223,9 @@
      "dep": "21:20",
      "arr": "10:45",
      "arr_day_offset": 1,
-     "price_pp": 370,
+     "price_pp": 380,
      "seats": 90,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5720,8 +6234,9 @@
      "dep": "07:55",
      "arr": "22:10",
      "arr_day_offset": 0,
-     "price_pp": 1120,
+     "price_pp": 800,
      "seats": 36,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -5730,8 +6245,9 @@
      "dep": "21:40",
      "arr": "11:55",
      "arr_day_offset": 1,
-     "price_pp": 1260,
+     "price_pp": 1190,
      "seats": 36,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     },
     {
@@ -5740,8 +6256,9 @@
      "dep": "06:55",
      "arr": "20:20",
      "arr_day_offset": 0,
-     "price_pp": 370,
+     "price_pp": 380,
      "seats": 50,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5750,8 +6267,9 @@
      "dep": "21:40",
      "arr": "11:05",
      "arr_day_offset": 1,
-     "price_pp": 370,
+     "price_pp": 380,
      "seats": 80,
+     "fare_class": "Sleeper",
      "status": "unverified"
     },
     {
@@ -5760,8 +6278,9 @@
      "dep": "07:10",
      "arr": "21:25",
      "arr_day_offset": 0,
-     "price_pp": 1120,
+     "price_pp": 800,
      "seats": 38,
+     "fare_class": "Non-AC seat",
      "status": "unverified"
     },
     {
@@ -5770,8 +6289,9 @@
      "dep": "21:35",
      "arr": "11:50",
      "arr_day_offset": 1,
-     "price_pp": 1260,
+     "price_pp": 1190,
      "seats": 24,
+     "fare_class": "AC sleeper",
      "status": "unverified"
     }
    ]

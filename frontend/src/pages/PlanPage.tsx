@@ -7,7 +7,7 @@ import { ClipDialog } from '../components/Clip'
 import { GuideDialog } from '../components/GuideDialog'
 import { Icon, type IconName } from '../components/Icon'
 import { PageHead } from '../components/PageHead'
-import { PhotoStrip, PlacePhoto } from '../components/Photo'
+import { PlacePhoto } from '../components/Photo'
 import { AddDialog, HotelDialog, ModeSwitch, SwapDialog, TransportDialog } from '../components/EditDialogs'
 import { ErrorState, Est, FormError, Loading, Sample } from '../components/ui'
 import { copy } from '../copy'
@@ -19,12 +19,14 @@ export function PlanPage() {
   const id = Number(useParams().id)
   const qc = useQueryClient()
   const [open, setOpen] = useState<Open>(null)
-  const [said, setSaid] = useState<{ total: string; dropped: string } | null>(null)
+  const [said, setSaid] = useState<{ text: string; dropped: string } | null>(null)
   const plan = useQuery({ queryKey: ['plan', id], queryFn: () => api.plan(id) })
   const update = (p: Plan, asked: string[] = []) => {
     const old = plan.data!
     const gone = old.places.filter((x) => !p.places.some((y) => y.id === x.id) && !asked.includes(x.name)).map((x) => x.name)
-    setSaid({ total: copy.plan.totalNow(money(old.total_cost), money(p.total_cost)), dropped: gone.length ? copy.plan.dropped(gone.join(', ')) : '' })
+    const diff = Math.round(p.total_cost - old.total_cost)
+    const change = !diff ? '' : diff < 0 ? copy.plan.saved(money(-diff)) : copy.plan.more(money(diff))
+    setSaid({ text: p.within_budget ? copy.plan.fits(change) : copy.plan.tooMuch(money(-p.remaining), change), dropped: gone.length ? copy.plan.dropped(gone.join(', ')) : '' })
     qc.setQueryData(['plan', id], p)
     void qc.invalidateQueries({ queryKey: ['trip', p.trip_id] })
     void qc.invalidateQueries({ queryKey: ['modes', id] })
@@ -32,6 +34,13 @@ export function PlanPage() {
     setOpen(null)
   }
   const rest = useMutation({ mutationFn: (item: Item) => api.rest(id, item.id), onSuccess: (p, item) => update(p, [item.label]) })
+  const reopen = useMutation({
+    mutationFn: (trip: number) => api.reopen(trip),
+    onSuccess: (t) => {
+      qc.removeQueries({ queryKey: ['booking', t.id] })
+      for (const key of [['plan'], ['trip', t.id], ['trips'], ['reminders']]) void qc.invalidateQueries({ queryKey: key })
+    },
+  })
   const saving = useIsMutating() > 0 // one change at a time: finishing one closes any open window
 
   if (plan.error) return <div className="page"><ErrorState error={plan.error} retry={() => void plan.refetch()} /></div>
@@ -48,11 +57,10 @@ export function PlanPage() {
   )
   return (
     <>
-      <PageHead title={copy.plan.title(copy.mode(p.transport_mode))}
+      <PageHead compact title={copy.plan.title(copy.mode(p.transport_mode))}
         before={<Link className="btn-text text-white! decoration-saffron!" to={`/trips/${p.trip_id}`}>{copy.plan.back}</Link>}>
         <p>{formatDay(p.outbound.departs)} – {formatDay(p.inbound.arrives)}. {copy.trip.places(p.places.length)}{p.hotel && `. ${p.hotel.name}, ${p.hotel.area}`}</p>
       </PageHead>
-      {p.places.some((x) => x.photo) && <PhotoStrip places={p.places} max={4} className="h-44 sm:h-72" />}
       <nav aria-label={copy.plan.days} className="sticky top-0 z-10 border-b border-line bg-white">
         <ul className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-4 py-2 sm:px-6">
           {days.map((d) => (
@@ -61,15 +69,26 @@ export function PlanPage() {
           ))}
         </ul>
       </nav>
-      <div className="page pt-8! pb-28! lg:pb-12!">
+      <div className="page pt-6! pb-28! lg:pb-12!">
         <div role="status" className="sticky top-16 z-10">
           {said && (
             <div className="mb-6 flex items-start justify-between gap-4 rounded-xl bg-bay-900 px-4 py-3 text-white shadow-lg">
-              <p><strong>{copy.plan.updated}.</strong> {said.total} {said.dropped}</p>
+              <p><strong>{copy.plan.updated}.</strong> {said.text} {said.dropped}</p>
               <button type="button" className="shrink-0 font-semibold underline underline-offset-4" onClick={() => setSaid(null)}>{copy.close}</button>
             </div>
           )}
         </div>
+        {p.trip_status === 'confirmed' && (
+          <section className="panel mb-10 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 p-5 sm:p-6" aria-labelledby="locked">
+            <div className="max-w-2xl">
+              <h2 id="locked" className="text-2xl!">{copy.plan.lockedTitle}</h2>
+              <p className="mt-1">{copy.plan.lockedLead}</p>
+              <p className="text-base text-muted">{copy.plan.lockedTicks}</p>
+              <FormError error={reopen.error} />
+            </div>
+            <button type="button" className="btn-primary max-sm:w-full" disabled={reopen.isPending} onClick={() => reopen.mutate(p.trip_id)}><Icon name="swap" /> {copy.plan.reopen}</button>
+          </section>
+        )}
         {draft && (
           <section className="panel mb-10 p-5 sm:p-6" aria-labelledby="edit-plan">
             <h2 id="edit-plan">{copy.plan.editTitle}</h2>
@@ -88,7 +107,8 @@ export function PlanPage() {
               <Day key={d} day={d} date={dateOf(d)} serviceOf={(i) => (i.start === p.outbound.departs ? p.outbound : p.inbound).name} mode={p.transport_mode} items={p.items.filter((i) => i.day === d)}
                 draft={draft} busy={saving} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
             ))}
-            <p className="mt-6 text-muted">{copy.plan.unverified}{(p.outbound.source === 'timetable' || p.inbound.source === 'timetable') && ` ${copy.plan.timetable}`}</p>
+            <Checks plan={p} />
+            <p className="mt-6 text-muted">{(p.outbound.source === 'timetable' || p.inbound.source === 'timetable') && copy.plan.timetable}</p>
           </div>
           <aside className="panel p-5 lg:sticky lg:top-20" aria-labelledby="costs">
             <h2 id="costs" className="text-2xl!">{copy.plan.costs}</h2>
@@ -114,6 +134,31 @@ export function PlanPage() {
         {open?.kind === 'transport' && <TransportDialog plan={p} direction={open.direction} onDone={update} onClose={() => setOpen(null)} />}
       </div>
     </>
+  )
+}
+
+/** The result of the second, independent check of this plan. */
+function Checks({ plan }: { plan: Plan }) {
+  const c = copy.plan
+  return (
+    <section className="panel p-5 sm:p-6" aria-labelledby="checks">
+      <h2 id="checks">{c.checksTitle}</h2>
+      <ul className="mt-4 space-y-3">
+        {plan.checks.map((k) => (
+          <li key={k.key} className="flex gap-3">
+            <span className={`grid size-7 shrink-0 place-items-center rounded-full text-white ${k.ok ? 'bg-bay-700' : 'bg-clay'}`}>
+              {k.ok ? <Icon name="check" className="size-4" /> : <span aria-hidden="true" className="font-bold">!</span>}
+            </span>
+            <span>
+              <span className="font-semibold">{c.checks[k.key]}</span> <span className={k.ok ? 'sr-only' : 'font-semibold text-clay-dark'}>{k.ok ? c.checkPassed : c.checkFailed}</span>
+              {k.problems.map((x) => <span key={x} className="block text-base text-muted">{x}</span>)}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-4 text-base text-muted">{c.checksNote} {c.checksFooter}</p>
+      <Link className="btn-text" to="/method">{c.checksLink}</Link>
+    </section>
   )
 }
 
@@ -174,27 +219,27 @@ function Stop({ item: i, service, mode, draft, busy, outboundStart, open, rest }
               {i.detail}
               {(i.type === 'hotel' || i.type === 'intercity') && <> <Sample /></>}
             </p>
-            <div className="flex flex-wrap gap-x-5">
+            <div className="flex flex-wrap gap-2 py-2">
               {poi && (
-                <button type="button" className="btn-text" aria-label={c.actionFor(c.guide, i.label)} onClick={() => open({ kind: 'guide', place: poi })}>{c.guide}</button>
+                <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(c.guide, i.label)} onClick={() => open({ kind: 'guide', place: poi })}>{c.guide}</button>
               )}
               {poi?.clip && (
-                <button type="button" className="btn-text" aria-label={c.actionFor(copy.clip.watch, i.label)} onClick={() => open({ kind: 'clip', place: poi })}>{copy.clip.watch}</button>
+                <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(copy.clip.watch, i.label)} onClick={() => open({ kind: 'clip', place: poi })}>{copy.clip.watch}</button>
               )}
               {draft && poi && (
                 <>
-                  <button type="button" className="btn-text" aria-label={c.actionFor(c.swap, i.label)} disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.swap}</button>
-                  <button type="button" className="btn-text" aria-label={c.actionFor(c.rest, i.label)} disabled={busy} onClick={() => rest(i)}>{c.rest}</button>
+                  <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(c.swap, i.label)} disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.swap}</button>
+                  <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(c.rest, i.label)} disabled={busy} onClick={() => rest(i)}>{c.rest}</button>
                 </>
               )}
               {draft && i.type === 'rest' && !i.is_lunch && (
-                <button type="button" className="btn-text" disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.fill}</button>
+                <button type="button" className="btn-quiet px-4! py-1! text-base" disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.fill}</button>
               )}
               {draft && i.type === 'hotel' && (
-                <button type="button" className="btn-text" aria-label={c.actionFor(c.changeHotel, i.label)} disabled={busy} onClick={() => open({ kind: 'hotel' })}>{c.changeHotel}</button>
+                <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(c.changeHotel, i.label)} disabled={busy} onClick={() => open({ kind: 'hotel' })}>{c.changeHotel}</button>
               )}
               {draft && i.type === 'intercity' && (
-                <button type="button" className="btn-text" aria-label={c.actionFor(c.changeTransport, i.label)}
+                <button type="button" className="btn-quiet px-4! py-1! text-base" aria-label={c.actionFor(c.changeTransport, i.label)}
                   disabled={busy} onClick={() => open({ kind: 'transport', direction: i.start === outboundStart ? 'outbound' : 'return' })}>{c.changeTransport}</button>
               )}
             </div>
