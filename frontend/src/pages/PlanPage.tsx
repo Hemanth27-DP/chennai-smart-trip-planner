@@ -1,4 +1,4 @@
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { useIsMutating, useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { api, type Direction, type Item, type Place, type Plan } from '../api/client'
@@ -32,6 +32,7 @@ export function PlanPage() {
     setOpen(null)
   }
   const rest = useMutation({ mutationFn: (item: Item) => api.rest(id, item.id), onSuccess: (p, item) => update(p, [item.label]) })
+  const saving = useIsMutating() > 0 // one change at a time: finishing one closes any open window
 
   if (plan.error) return <div className="page"><ErrorState error={plan.error} retry={() => void plan.refetch()} /></div>
   if (!plan.data) return <div className="page"><Loading rows={5} /></div>
@@ -75,8 +76,8 @@ export function PlanPage() {
             <p className="mt-1 mb-4 text-muted">{copy.plan.editLead}</p>
             <ModeSwitch plan={p} onDone={update} />
             <div className="mt-4 flex flex-wrap gap-3">
-              <button type="button" className="btn-quiet" onClick={() => setOpen({ kind: 'add' })}><Icon name="plus" /> {copy.plan.addPlace}</button>
-              {p.hotel && <button type="button" className="btn-quiet" onClick={() => setOpen({ kind: 'hotel' })}><Icon name="hotel" /> {copy.plan.changeHotel}</button>}
+              <button type="button" className="btn-quiet" disabled={saving} onClick={() => setOpen({ kind: 'add' })}><Icon name="plus" /> {copy.plan.addPlace}</button>
+              {p.hotel && <button type="button" className="btn-quiet" disabled={saving} onClick={() => setOpen({ kind: 'hotel' })}><Icon name="hotel" /> {copy.plan.changeHotel}</button>}
             </div>
           </section>
         )}
@@ -85,7 +86,7 @@ export function PlanPage() {
             <FormError error={rest.error} />
             {days.map((d) => (
               <Day key={d} day={d} date={dateOf(d)} serviceOf={(i) => (i.start === p.outbound.departs ? p.outbound : p.inbound).name} mode={p.transport_mode} items={p.items.filter((i) => i.day === d)}
-                draft={draft} busy={rest.isPending} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
+                draft={draft} busy={saving} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
             ))}
             <p className="mt-6 text-muted">{copy.plan.unverified}{(p.outbound.source === 'timetable' || p.inbound.source === 'timetable') && ` ${copy.plan.timetable}`}</p>
           </div>
@@ -182,19 +183,19 @@ function Stop({ item: i, service, mode, draft, busy, outboundStart, open, rest }
               )}
               {draft && poi && (
                 <>
-                  <button type="button" className="btn-text" aria-label={c.actionFor(c.swap, i.label)} onClick={() => open({ kind: 'swap', item: i })}>{c.swap}</button>
+                  <button type="button" className="btn-text" aria-label={c.actionFor(c.swap, i.label)} disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.swap}</button>
                   <button type="button" className="btn-text" aria-label={c.actionFor(c.rest, i.label)} disabled={busy} onClick={() => rest(i)}>{c.rest}</button>
                 </>
               )}
               {draft && i.type === 'rest' && !i.is_lunch && (
-                <button type="button" className="btn-text" onClick={() => open({ kind: 'swap', item: i })}>{c.fill}</button>
+                <button type="button" className="btn-text" disabled={busy} onClick={() => open({ kind: 'swap', item: i })}>{c.fill}</button>
               )}
               {draft && i.type === 'hotel' && (
-                <button type="button" className="btn-text" aria-label={c.actionFor(c.changeHotel, i.label)} onClick={() => open({ kind: 'hotel' })}>{c.changeHotel}</button>
+                <button type="button" className="btn-text" aria-label={c.actionFor(c.changeHotel, i.label)} disabled={busy} onClick={() => open({ kind: 'hotel' })}>{c.changeHotel}</button>
               )}
               {draft && i.type === 'intercity' && (
                 <button type="button" className="btn-text" aria-label={c.actionFor(c.changeTransport, i.label)}
-                  onClick={() => open({ kind: 'transport', direction: i.start === outboundStart ? 'outbound' : 'return' })}>{c.changeTransport}</button>
+                  disabled={busy} onClick={() => open({ kind: 'transport', direction: i.start === outboundStart ? 'outbound' : 'return' })}>{c.changeTransport}</button>
               )}
             </div>
           </div>
