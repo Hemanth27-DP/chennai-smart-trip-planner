@@ -1,0 +1,73 @@
+{
+ "slug": "chennai",
+ "name": "Chennai",
+ "timezone": "Asia/Kolkata",
+ "country": "India",
+ "interests": [
+  {
+   "slug": "heritage",
+   "label": "Heritage"
+  },
+  {
+   "slug": "temples",
+   "label": "Temples"
+  },
+  {
+   "slug": "beach",
+   "label": "Beaches"
+  },
+  {
+   "slug": "museums",
+   "label": "Museums"
+  },
+  {
+   "slug": "nature",
+   "label": "Nature"
+  },
+  {
+   "slug": "shopping",
+   "label": "Shopping"
+  }
+ ],
+ "hubs": {
+  "train": {
+   "name": "Chennai Central",
+   "code": "MAS",
+   "lat": 13.0827,
+   "lng": 80.2757,
+   "departure_buffer_min": 45
+  },
+  "bus": {
+   "name": "Koyambedu bus terminus",
+   "code": "",
+   "lat": 13.0694,
+   "lng": 80.1948,
+   "departure_buffer_min": 30
+  },
+  "flight": {
+   "name": "Chennai Airport",
+   "code": "MAA",
+   "lat": 12.9941,
+   "lng": 80.1709,
+   "departure_buffer_min": 120
+  }
+ },
+ "planning": {
+  "day_start": "08:30",
+  "day_end": "20:30",
+  "lunch_start": "13:00",
+  "lunch_end": "14:00",
+  "checkin_buffer_min": 60
+ },
+ "fixture_travel": {
+  "road_factor": 1.35,
+  "speed_kmh": {
+   "bike": 24,
+   "auto": 20,
+   "cab": 22
+  },
+  "pickup_min": 5
+ },
+ "status": "unverified",
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value."
+}
