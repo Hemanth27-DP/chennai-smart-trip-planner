@@ -28,6 +28,7 @@ from .journeys import Journey, best_journey, journey
 from .travel import legs_between
 
 HUB_IN, HUB_OUT = "hub_in", "hub_out"
+MAX_PLACES = {"fixture": 30, "google": 12}  # live route lookups are billed per pair of places
 LOCAL_RESERVE = 0.15  # share of the money left after intercity fares that the hotel may not use
 MODE_ORDER = ["train", "bus", "flight"]
 
@@ -94,14 +95,14 @@ def build_context(db: Session, trip: Trip, j: Journey, hotel: Hotel | None, room
     base = (hotel.lat, hotel.lng) if hotel else (hub_in["lat"], hub_in["lng"])
     must = set(trip.must_see_poi_ids or [])
     pois = {p.id: p for p in matching(_load(db, POI, trip), trip.interests) if p.id}
-    days = (j.back_dep.date() - j.out_arr.date()).days + 1
-    places = shortlist(list(pois.values()), places_client(db), base, days, must | set(keep))
+    routes = routes_client(db, city)
+    places = shortlist(list(pois.values()), places_client(db), base, MAX_PLACES[routes.source], must | set(keep))
 
     points = {HOTEL: base, HUB_IN: (hub_in["lat"], hub_in["lng"]), HUB_OUT: (hub_out["lat"], hub_out["lng"])}
     points |= {p.id: (pois[p.id].lat, pois[p.id].lng) for p in places}
     rates = [Rate(r.mode, r.rate_per_km, r.min_fare, r.max_pax) for r in _load(db, LocalRate, trip)]
     typical = datetime.combine(j.out_arr.date(), time(10))
-    legs = legs_between(points, routes_client(db, city), rates, trip.group_size, typical)
+    legs = legs_between(points, routes, rates, trip.group_size, typical)
 
     left = trip.budget - fixed_costs(trip, j, hotel, rooms, legs)
     if left <= 0:  # already over budget: keep the outing, but only suggest places that are free to enter

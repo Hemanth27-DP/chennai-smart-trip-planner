@@ -43,6 +43,10 @@ def _day(d) -> str:
     return f"{d:%a} {d.day} {d:%b %Y}"
 
 
+def _clock(t: datetime) -> str:
+    return f"{t.hour % 12 or 12}:{t:%M} {'am' if t.hour < 12 else 'pm'}"
+
+
 def build_steps(plan: Plan) -> list[BookingStep]:
     trip, j, links = plan.trip, plan_journey(plan), link_builder()
     city = trip.city
@@ -60,7 +64,7 @@ def build_steps(plan: Plan) -> list[BookingStep]:
         add(kind, mode, f"{a} to {b} by {mode}",
             {"from": a, "to": b, "from_code": codes[0], "to_code": codes[1], "date": dep.date().isoformat()},
             [("From", named(a, codes[0])), ("To", named(b, codes[1])), ("Date", _day(dep)),
-             ("Passengers", str(trip.group_size)), ("Sample departure time", f"{dep:%H:%M}")])
+             ("Passengers", str(trip.group_size)), ("Sample departure time", _clock(dep))])
 
     out, back = j.out.mode, j.back.mode
     travel("outbound", out, trip.origin, city.name,

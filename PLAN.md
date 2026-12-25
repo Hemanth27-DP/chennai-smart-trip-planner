@@ -2,9 +2,9 @@
 - [x] 0 Scaffold, repo layout, README, .env.example, CLAUDE.md, PLAN.md, PROGRESS.md, CI
 - [x] 1 Data + backend core: models, seed, clients (fixture + live), cache, feasibility, filtering, budget, tests
 - [x] 2 GA scheduler + validity checker, tests, frozen OpenAPI contract
-- [ ] 3 Frontend flow: auth, form, feasibility, plan comparison, plan detail
-- [ ] 4 Swaps, rest slot, Place Guide with Photos and 360°
-- [ ] 5 Confirm screen, booking checklist, My Trips, reminders
-- [ ] 5b Place Guide Video and Listen tabs behind a feature flag, TTS script, blob storage
+- [x] 3 Frontend flow: auth, form, feasibility, plan comparison, plan detail
+- [x] 4 Swaps, rest slot, Place Guide with Photos and 360°
+- [x] 5 Confirm screen, booking checklist, My Trips, reminders
+- [x] 5b Place Guide Video and Listen tabs behind a feature flag, TTS script, blob storage
 - [ ] 6 Deploy to Azure (not in the first run)
 - [ ] 7 Simulated Annealing, benchmark script, feedback form (not in the first run)

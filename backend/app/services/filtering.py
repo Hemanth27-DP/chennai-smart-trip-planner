@@ -37,9 +37,9 @@ def pick_hotel(hotels: list[Hotel], tier: str, group: int, nights: int, affordab
     return best, rooms_needed(group, best.room_capacity)
 
 
-def shortlist(pois: list[POI], client: PlacesClient, base: tuple[float, float], days: int,
+def shortlist(pois: list[POI], client: PlacesClient, base: tuple[float, float], limit: int,
               must_see: set[int]) -> list[Place]:
-    """Rank by rating and closeness to the hotel. Capped so that live route lookups stay affordable."""
+    """Rank by rating and closeness to the hotel, then keep the best `limit`."""
     places = []
     for p in pois:
         f = client.facts(p)
@@ -50,4 +50,4 @@ def shortlist(pois: list[POI], client: PlacesClient, base: tuple[float, float], 
                             {d: [(minutes(a), minutes(b)) for a, b in iv] for d, iv in hours.items()},
                             p.visit_min, p.visit_max, p.entry_fee))
     places.sort(key=lambda x: (x.id not in must_see, -x.score, x.id))
-    return places[: min(20, max(12, 5 * days))]
+    return places[:max(limit, len(must_see))]

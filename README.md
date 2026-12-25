@@ -26,11 +26,23 @@ npm run dev
 After editing files in `backend/data/cities`, reload them with `python -m scripts.seed`.
 To start clean, stop the API and delete `backend/var/app.db`.
 
+## Scripts
+Run from `backend` with the virtual environment active.
+| Command | What it does |
+|---|---|
+| `python -m scripts.seed` | Load `data/cities` into the database |
+| `python -m scripts.fetch_wikipedia` | Copy descriptions and narration text from Wikipedia, word for word |
+| `python -m scripts.check_street_view` | Record which places have 360° imagery |
+| `python -m scripts.generate_audio` | Record narration once per place and language |
+| `python -m scripts.send_reminders` | Email due reminders, if switched on |
+| `python -m scripts.export_openapi` | Change the frozen API contract on purpose |
+
 ## Test it
 ```bash
 cd backend && ruff check app scripts tests && pytest -q
-cd frontend && npm run lint && npm run build && npm run e2e
+cd frontend && npm run lint && npm run build && npm run e2e   # first time: npx playwright install chromium
 ```
+The browser tests start their own API and web server. Activate the backend virtual environment first.
 
 ## Layout
 | Path | What it holds |

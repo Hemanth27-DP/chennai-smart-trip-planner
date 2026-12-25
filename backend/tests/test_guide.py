@@ -204,3 +204,12 @@ def test_wikipedia_text_is_copied_word_for_word(folder, db):
     seed_city(db, folder)
     row = db.query(POI).filter_by(slug="marina-beach").one()
     assert row.description_text == "en text about Marina_Beach." and "CC BY-SA" in row.description_source
+
+
+def test_unverified_videos_are_never_seeded_in_production(db, monkeypatch):
+    from app.config import get_settings
+    from app.services.seeding import DATA, seed_city
+    assert db.query(POI).filter(POI.youtube_embed_id.is_not(None)).count() > 0
+    monkeypatch.setattr(get_settings(), "app_env", "prod")
+    seed_city(db, DATA / "chennai")
+    assert db.query(POI).filter(POI.youtube_embed_id.is_not(None)).count() == 0

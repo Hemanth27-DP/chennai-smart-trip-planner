@@ -42,6 +42,7 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   page.on('pageerror', (e) => errors.push(e.message))
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
 
+  await page.route('https://www.youtube-nocookie.com/**', (r) => r.fulfill({ contentType: 'text/html', body: '<title>Video</title>' }))
   await page.goto('/')
   await page.waitForTimeout(2600)
   await shot(page, 'landing')
@@ -116,11 +117,11 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // Place Guide without keys: every tab explains itself and there is no iframe
+  // Place Guide without keys: every tab has content or says why not, and 360° never shows a broken frame
   await page.getByRole('button', { name: /^Place guide: / }).first().click()
   for (const tab of ['Photos', '360°', 'Video', 'Listen']) {
     await page.getByRole('tab', { name: tab }).click()
-    await expect(page.getByRole('tabpanel')).not.toBeEmpty()
+    await expect(page.getByRole('tabpanel').locator('p, iframe').first()).toBeVisible()
   }
   await page.getByRole('tab', { name: 'Listen' }).press('ArrowRight')
   await expect(page.getByRole('tab', { name: 'Photos' })).toBeFocused()
