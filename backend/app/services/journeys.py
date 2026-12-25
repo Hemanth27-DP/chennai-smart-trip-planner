@@ -60,7 +60,9 @@ def best_journey(trip: Trip, options: list[TransportOption], mode: str) -> Journ
     side = {d: candidates([o for o in options if o.mode == mode and o.direction == d], wanted, trip.group_size)
             for d, wanted in (("outbound", trip.depart_time), ("return", trip.return_time))}
     pairs = (journey(trip, o, b) for o in side["outbound"] for b in side["return"])
-    return min((j for j in pairs if usable(j, trip.city)), key=lambda j: j.fare(trip.group_size), default=None)
+    # The cheapest pair. Between equal fares, the one that leaves the most time in the city.
+    return min((j for j in pairs if usable(j, trip.city)),
+               key=lambda j: (j.fare(trip.group_size), j.out_arr - j.back_dep), default=None)
 
 
 def cheapest_trip(trip: Trip, options: list[TransportOption], hotels: list[Hotel], rates: list[Rate],

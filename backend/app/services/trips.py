@@ -21,6 +21,7 @@ from ..schemas import (
     TripIn,
     TripOut,
 )
+from .checks import check
 from .journeys import at, cheapest_trip
 from .planner import local_rates, plan_journey, transport_for
 
@@ -42,7 +43,7 @@ def owned_plan(db: Session, user: User, plan_id: int, draft: bool = False) -> Pl
         raise HTTPException(404, "Plan not found.")
     refresh_status(db, plan.trip)
     if draft and plan.trip.status != "draft":
-        raise HTTPException(409, "This trip is confirmed, so its plan can no longer be changed.")
+        raise HTTPException(409, "You have already chosen a plan for this trip. Press Change this plan first.")
     return plan
 
 
@@ -70,7 +71,7 @@ def date_problem(data, now: datetime) -> str | None:
 
 def date_warnings(trip, now: datetime) -> list[str]:
     if 0 <= (trip.depart_date - now.date()).days < SHORT_NOTICE_DAYS:
-        return ["You leave in under 7 days. Seats and rooms may be scarce or cost more."]
+        return ["Your trip starts in under a week. Train seats and hotel rooms may be limited."]
     return []
 
 
@@ -111,18 +112,33 @@ def feasibility(db: Session, trip: Trip) -> FeasibilityOut:
 
 def transport_out(o: TransportOption, departs, arrives) -> TransportOut:
     return TransportOut(id=o.id, mode=o.mode, direction=o.direction, departs=departs, arrives=arrives,
-                        price_pp=o.price_pp, name=o.name, source=o.source)
+                        price_pp=o.price_pp, name=o.name, fare_class=o.fare_class, source=o.source)
 
 
 def cost_groups(plan: Plan) -> list[CostGroup]:
-    def group(key, label, kinds, **flags) -> CostGroup:
-        lines = [CostLine(label=i.label, amount=i.cost) for i in plan.items if i.type == kinds and
-                 (i.cost or key != "entry")]
-        return CostGroup(key=key, label=label, amount=sum(x.amount for x in lines), lines=lines, **flags)
-    return [group("intercity", "Travel to and from the city", "intercity", is_estimate=False, is_sample=True),
-            group("hotel", "Hotel", "hotel", is_estimate=False, is_sample=True),
-            group("entry", "Entry fees", "poi", is_estimate=False, is_sample=True),
-            group("local", "Local rides", "transfer", is_estimate=True, is_sample=False)]
+    """What the trip costs, in the order the money is spent. Every rupee of the total is in exactly one group."""
+    items = sorted(plan.items, key=lambda i: (i.start, i.end))
+    travel, rides = [i for i in items if i.type == "intercity"], [i for i in items if i.type == "transfer"]
+    out, back = travel[0], travel[-1]
+    # With a hotel, the first ride comes from the station and the last one goes back to it.
+    first, last, local = ([rides[0]], [rides[-1]], rides[1:-1]) if plan.hotel else ([], [], rides)
+
+    def stop(mode: str) -> str:
+        return "Airport" if mode == "flight" else "Bus stand" if mode == "bus" else "Station"
+
+    def group(key, label, rows, estimate=False) -> CostGroup:
+        return CostGroup(key=key, label=label, amount=sum(i.cost for i in rows), is_estimate=estimate,
+                         is_sample=not estimate, lines=[CostLine(label=i.label, amount=i.cost) for i in rows if i.cost])
+    groups = [group("out", "Journey out", [out])]
+    if plan.hotel:
+        nights = f"{plan.nights} night{'s' if plan.nights > 1 else ''}"
+        groups += [group("to_hotel", f"{stop(plan.outbound.mode)} to hotel", first, True),
+                   group("hotel", f"Hotel · {nights}", [i for i in items if i.type == "hotel"])]
+    groups += [group("entry", "Entry fees", [i for i in items if i.type == "poi"]),
+               group("local", "Local travel", local, True)]
+    if plan.hotel:
+        groups.append(group("to_station", f"Hotel to {stop(plan.inbound.mode).lower()}", last, True))
+    return [*groups, group("back", "Journey back", [back])]
 
 
 def _summary(plan: Plan) -> dict:
@@ -142,13 +158,20 @@ def plan_summary(plan: Plan) -> PlanSummary:
 
 def plan_out(db: Session, plan: Plan) -> PlanOut:
     db.expire(plan, ["items"])  # reload in time order after an edit
-    return PlanOut(**_summary(plan), budget=plan.trip.budget, trip_status=plan.trip.status,
+    return PlanOut(**_summary(plan), budget=plan.trip.budget, group_size=plan.trip.group_size,
+                   trip_status=plan.trip.status, checks=check(db, plan),
                    items=[ItemOut.model_validate(i) for i in plan.items])
 
 
+def _booked(trip: Trip) -> bool:
+    plan = next((p for p in trip.plans if p.id == trip.confirmed_plan_id), None)
+    return bool(plan and plan.steps) and all(s.done for s in plan.steps)
+
+
 def _trip_fields(trip: Trip) -> dict:
-    names = [f for f in TripOut.model_fields if f not in ("city", "city_name")]
-    return {n: getattr(trip, n) for n in names} | {"city": trip.city.slug, "city_name": trip.city.name}
+    names = [f for f in TripOut.model_fields if f not in ("city", "city_name", "booked")]
+    return {n: getattr(trip, n) for n in names} | {"city": trip.city.slug, "city_name": trip.city.name,
+                                                  "booked": _booked(trip)}
 
 
 def trip_out(trip: Trip) -> TripOut:

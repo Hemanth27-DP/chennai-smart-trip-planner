@@ -24,6 +24,7 @@ from ..schemas import (
     TransportChoice,
 )
 from .budget import rooms_needed
+from .checks import require_sound
 from .filtering import matching
 from .journeys import Journey, best_journey, usable
 from .planner import (
@@ -70,6 +71,8 @@ def save(db: Session, plan: Plan, d: Draft) -> None:
     if j.out.mode == j.back.mode:
         plan.transport_mode = j.out.mode
     store(plan, d.ctx, d.schedule, d.rests)
+    db.flush()
+    require_sound(db, plan)
     db.commit()
 
 

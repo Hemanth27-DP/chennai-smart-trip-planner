@@ -30,3 +30,5 @@ export const addMonths = (month: string, n: number) => {
 }
 const month = fmt({ month: 'long', year: 'numeric' })
 export const formatMonth = (iso: string) => month.format(asUtc(iso))
+/** "16:30" as 4:30 pm. */
+export const clock = (hhmm: string) => (hhmm === '24:00' ? 'midnight' : formatTime(`2000-01-01T${hhmm}:00`))

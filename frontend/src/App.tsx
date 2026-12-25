@@ -12,6 +12,7 @@ import { ConfirmPage } from './pages/ConfirmPage'
 import { Credits } from './pages/Credits'
 import { FeedbackPage } from './pages/FeedbackPage'
 import { Landing } from './pages/Landing'
+import { Method } from './pages/Method'
 import { MyTrips } from './pages/MyTrips'
 import { PlacesPage } from './pages/PlacesPage'
 import { PlanPage } from './pages/PlanPage'
@@ -63,7 +64,7 @@ function Header() {
         </Link>
         <nav aria-label={copy.app.menu} className="flex flex-wrap items-center gap-x-5">
           <NavLink to="/places" className={item}>{copy.nav.places}</NavLink>
-          <NavLink to="/about" className={item}>{copy.nav.about}</NavLink>
+          <NavLink to="/method" className={item}>{copy.nav.method}</NavLink>
           {session ? (
             <>
               <NavLink to="/trips" end className={item}>{copy.nav.myTrips}</NavLink>
@@ -116,6 +117,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/about" element={<About />} />
+          <Route path="/method" element={<Method />} />
           <Route path="/places" element={<PlacesPage />} />
           <Route path="/credits" element={<Credits />} />
           <Route path="/login" element={<AuthPage key="login" mode="login" />} />
@@ -147,7 +149,7 @@ export function App() {
             <p className="mt-2 text-base">{copy.footer.note}</p>
           </div>
           <nav aria-label={copy.footer.links} className="flex flex-wrap gap-x-8 md:flex-col">
-            {[['/about', copy.nav.about], ['/feedback', copy.footer.feedback], ['/credits', copy.footer.credits]].map(([to, label]) => (
+            {[['/about', copy.nav.about], ['/method', copy.nav.method], ['/feedback', copy.footer.feedback], ['/credits', copy.footer.credits]].map(([to, label]) => (
               <Link key={to} to={to} className="inline-flex min-h-11 items-center font-semibold underline decoration-saffron decoration-2 underline-offset-4">{label}</Link>
             ))}
           </nav>

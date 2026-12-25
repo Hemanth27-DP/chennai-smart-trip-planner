@@ -6,11 +6,11 @@ from functools import lru_cache
 from urllib.parse import quote
 
 from fastapi import HTTPException
-from sqlalchemy import select
+from sqlalchemy import delete, select
 from sqlalchemy.orm import Session
 
 from ..config import BACKEND
-from ..models import BookingStep, Plan, Trip
+from ..models import BookingStep, Plan, Reminder, Trip
 from ..schemas import BookingOut, BookingStepOut
 from .planner import plan_journey
 from .reminders import create_reminders
@@ -96,6 +96,19 @@ def confirm(db: Session, plan: Plan) -> BookingOut:
     trip.status, trip.confirmed_plan_id = "confirmed", plan.id
     db.commit()
     return booking(db, trip)
+
+
+def reopen(db: Session, trip: Trip) -> Trip:
+    """Undo the choice of plan so that it can be changed. The checklist is made again when a plan is chosen."""
+    if trip.status == "completed":
+        raise HTTPException(409, "This trip is over, so its plan can't be changed.")
+    if trip.status == "confirmed":
+        db.execute(delete(BookingStep).where(BookingStep.plan_id == trip.confirmed_plan_id))
+        db.execute(delete(Reminder).where(Reminder.trip_id == trip.id))
+        trip.status, trip.confirmed_plan_id = "draft", None
+        db.commit()
+        db.expire_all()  # the plan may still hold the old checklist
+    return trip
 
 
 def booking(db: Session, trip: Trip) -> BookingOut:

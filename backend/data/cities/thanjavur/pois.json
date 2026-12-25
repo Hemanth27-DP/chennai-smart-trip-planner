@@ -406,6 +406,209 @@
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Gangaikonda_Cholapuram",
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-schwartz-church",
+   "name": {"value": "Schwartz Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Thanjavur city", "status": "unverified"},
+   "lat": {"value": 10.79, "status": "unverified"},
+   "lng": {"value": 79.135, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Schwartz Church is a church situated in  Thanjavur, India. Constructed by the Danish missionary Christian Friedrich Schwarz in 1779, the church is a plain building with few distinctive features. There is a note to the effect that Major Stevens has laid a foundation stone for the church under nine feet depth.Father Schwartz has conducted regular masses in this church from April 1780.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Schwartz_Church",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-nageswaraswamy",
+   "name": {"value": "Nageswaraswamy Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kumbakonam", "status": "unverified"},
+   "lat": {"value": 10.9587, "status": "unverified"},
+   "lng": {"value": 79.3787, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Nageswaraswamy Temple is a Hindu temple to Shiva in Kumbakonam in Thanjavur district, Tamil Nadu, India. The presiding deity is revered in the 7th-century Tamil Saiva canonical work, the Tevaram and is classified as Paadal Petra Sthalam. The temple is one of the earliest Chola temples. Shiva in the guise of Nagaraja, the serpent king.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Nageswaraswamy_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-chakrapani",
+   "name": {"value": "Chakrapani Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kumbakonam", "status": "unverified"},
+   "lat": {"value": 10.9635, "status": "unverified"},
+   "lng": {"value": 79.373, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Chakrapani Temple is a Hindu temple dedicated to God Vishnu located in Kumbakonam, Tamil Nadu, India. This temple is located 2 km, away towards North West from the Kumbakonam Railway Station. Vishnu appears in the form of a discus or Chakra to put down the pride of Surya (the Sun), who subsequently became his devotee. Like Shiva, Lord Chakrapani has a third eye on His forehead. The temple is one of the prominent Vishnu temples in Kumbakonam.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chakrapani_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-thiruvidaimarudur",
+   "name": {"value": "Mahalingeswarar Temple, Thiruvidaimarudur", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kumbakonam", "status": "unverified"},
+   "lat": {"value": 10.994, "status": "unverified"},
+   "lng": {"value": 79.45, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mahalingeswaraswamy Temple, Thiruvidaimarudur is a Hindu temple dedicated to the deity Shiva, located in Tiruvidaimaruthur, a village in the South Indian state of Tamil Nadu.  It is significant to the Hindu sect of Saivism as one of the seven major Shiva temples.  Shiva is worshiped as Mahalingeswaraswamy, and is represented by the lingam, with his idol referred to as Jyothirmayalingam. His consort Mookambika is depicted as Devi Bruhatsundarakuchaambika or Bruhatsundarakuchaambigai amman. The lingam of the temple is believed to be the focal point for the seven consorts of Shiva. The presiding deity is revered in the 7th-century-CE Tamil Saiva canonical work, the Tevaram, written by Tamil poet saints known as the nayanars and classified as Paadal Petra Sthalam. The 9th-century-CE Saiva saint poet Manikkavacakar has sung praise about the temple in his works. Pattinattar, one of the revered saints visited this shrine many times .",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahalingeswarar_Temple,_Thiruvidaimarudur",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-uppiliappan",
+   "name": {"value": "Uppiliappan Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kumbakonam", "status": "unverified"},
+   "lat": {"value": 10.9616, "status": "unverified"},
+   "lng": {"value": 79.4316, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Oppiliappan Temple,  is a Hindu temple to Vishnu, located near Thirunageswaram (formerly Thiruvinnagar) a village in the outskirts of the Kumbakonam in the Indian state of Tamil Nadu. Constructed in the Dravidian style of architecture, the temple is mentioned in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is counted as the 60th of the 108 Divya Desams to Vishnu. Vishnu is worshiped as Oppiliappan and his consort Lakshmi as Bhudevi.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Oppiliappan_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-kampaheswarar",
+   "name": {"value": "Kampaheswarar Temple, Thirubuvanam", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kumbakonam", "status": "unverified"},
+   "lat": {"value": 10.987, "status": "unverified"},
+   "lng": {"value": 79.433, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Kampaheswarar Temple or kampa-hara-ishvarar ( kampa-hareswarar ) is a Hindu temple dedicated to the god Shiva. It is situated in Thirubuvanam, a village in Thanjavur district in the South Indian State of Tamil Nadu, on the Mayiladuthurai-Kumbakonam road. Shiva is worshiped as \"Kampahareswarar\" as he removed the quaking (Skt. Kampa) of a king who was being haunted by a Brahmarakshasa. It was built by Kulothunga Chola III and is considered the last of the four masterpieces built during the Medieval Chola era.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kampaheswarar_Temple,_Thirubuvanam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thanjavur-manora-fort",
+   "name": {"value": "Manora Fort", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Around Thanjavur", "status": "unverified"},
+   "lat": {"value": 10.264, "status": "unverified"},
+   "lng": {"value": 79.305, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 5, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Manora Fort is situated 20 km (12 mi) away from Pattukkottai, Tamil Nadu, India and 60 km (37 mi) away from Thanjavur. The fort was built by Maratha ruler Serfoji II in 1814–1815 to commemorate the successful advance of the British over Napoléon Bonaparte. It is an eight-storeyed, hexagonal tower, which is 23 m high overlooking the Bay of Bengal. The fort derives its name Manora, from the word Minaret.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Manora_Fort,_Thanjavur",
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

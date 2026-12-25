@@ -38,16 +38,21 @@ export function PriceCheck({ quote, budget, group, onUse, compact }: {
           <p className="rounded-xl bg-bay-100 px-4 py-2"><strong className="text-bay-700">{c.ok}.</strong> {c.okText(money(-short))}</p>
         )}
       </div>
-      <ul aria-label={c.modes} className={`mt-3 ${compact ? 'flex flex-wrap gap-x-7 gap-y-1' : 'divide-y divide-line border-y border-line'}`}>
+      <p className={`font-semibold ${compact ? 'sr-only' : 'mt-4'}`}>{c.modes}</p>
+      <ul aria-label={c.modes} className={compact ? 'mt-2 flex flex-wrap gap-x-7 gap-y-1' : 'mt-1 divide-y divide-line border-y border-line'}>
         {q.modes.map((m) => (
           <li key={m.mode} className={`flex items-center gap-2 ${compact ? '' : 'py-2'}`}>
             <Icon name={m.mode} className="size-5 text-clay" />
-            <span className={compact ? '' : 'grow'}>{copy.mode(m.mode)}</span>
+            <span className={compact ? '' : 'grow'}>
+              {copy.mode(m.mode)}
+              {!compact && m.minimum !== null && <span className="block text-base leading-snug text-muted">{c.fare(money(m.travel / group / 2))}</span>}
+            </span>
             {m.minimum === null ? (
               <span className="text-base text-muted">{c.none}</span>
             ) : (
               <span className="text-right font-semibold tabular-nums">
                 {money(m.minimum)}
+                {compact && <span className="ml-1.5 text-base font-normal text-muted">({c.fare(money(m.travel / group / 2))})</span>}
                 {!!typed && <span className={`ml-1 text-base font-normal ${m.minimum <= typed ? 'text-bay-700' : 'text-clay-dark'} ${compact ? 'sr-only' : 'block'}`}>{m.minimum <= typed ? c.fits : c.above}</span>}
               </span>
             )}

@@ -90,7 +90,11 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
     })
   }
   const save = useMutation({
-    mutationFn: (t: TripIn) => (existing ? api.updateTrip(existing.id, t) : api.createTrip(t)),
+    // With a workable budget, go straight on to the plans. Otherwise the next page says what is wrong.
+    mutationFn: async (t: TripIn) => {
+      const saved = await (existing ? api.updateTrip(existing.id, t) : api.createTrip(t))
+      return saved.feasibility.feasible ? api.generate(saved.id).catch(() => saved) : saved
+    },
     onSuccess: (t) => {
       if (!existing) clearPicks()
       qc.setQueryData(['trip', t.id], t)

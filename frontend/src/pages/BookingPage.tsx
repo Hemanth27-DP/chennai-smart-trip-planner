@@ -32,9 +32,9 @@ export function BookingPage() {
           <div className="h-full rounded-full bg-bay-700 transition-[width]" style={{ width: `${(done / steps.length) * 100}%` }} />
         </div>
         <ol className="mt-6 space-y-5">
-          {steps.map((s) => <Step key={s.id} step={s} tripId={id} />)}
+          {steps.map((s, i) => <Step key={s.id} step={s} tripId={id} title={c.step(i + 1, steps.length, c.kinds[s.kind])} />)}
         </ol>
-        <Link className="btn-text mt-6" to={`/plans/${plan.id}`}>{c.viewPlan}</Link>
+        <div className="mt-6 flex flex-wrap gap-x-6"><Link className="btn-text" to={`/plans/${plan.id}`}>{c.viewPlan}</Link> <Link className="btn-text" to={`/plans/${plan.id}`}>{copy.plan.reopen}</Link></div>
         <p className="mt-6 border-t border-line pt-5">
           {copy.feedback.prompt} <Link className="link" to="/feedback">{copy.footer.feedback}</Link>
         </p>
@@ -43,7 +43,7 @@ export function BookingPage() {
   )
 }
 
-function Step({ step: s, tripId }: { step: BookingStep; tripId: number }) {
+function Step({ step: s, tripId, title }: { step: BookingStep; tripId: number; title: string }) {
   const c = copy.booking
   const qc = useQueryClient()
   const [checked, setChecked] = useState(s.done)
@@ -51,14 +51,18 @@ function Step({ step: s, tripId }: { step: BookingStep; tripId: number }) {
     mutationFn: (done: boolean) => api.tick(s.id, done),
     scope: { id: `step-${s.id}` }, // quick double clicks are saved in order
     onError: () => setChecked(s.done),
-    onSuccess: (next) =>
-      qc.setQueryData<Booking>(['booking', tripId], (b) => b && { ...b, steps: b.steps.map((x) => (x.id === next.id ? next : x)) }),
+    onSuccess: (next) => {
+      qc.setQueryData<Booking>(['booking', tripId], (b) => b && { ...b, steps: b.steps.map((x) => (x.id === next.id ? next : x)) })
+      void qc.invalidateQueries({ queryKey: ['trips'] })
+    },
   })
   return (
     <li className={`panel p-5 sm:p-6 ${checked ? 'border-bay-700 bg-bay-100' : ''}`}>
-      <h2 className="text-2xl!">{s.label}</h2>
+      <h2 className="text-2xl!">{title}</h2>
+      <p className="font-semibold">{s.label}</p>
       <p className="mt-2 text-muted">{s.prefilled ? c.prefilled : c.notPrefilled}</p>
-      <dl aria-label={c.details} className="mt-3 grid grid-cols-[minmax(6.5rem,38%)_1fr] gap-x-4 gap-y-1">
+      <h3 className="mt-4 text-base!">{c.details}</h3>
+      <dl aria-label={c.details} className="mt-1 rounded-xl border border-line bg-white p-4 grid grid-cols-[minmax(6.5rem,38%)_1fr] gap-x-4 gap-y-1">
         {s.details.map((d) => (
           <div key={d.label} className="contents">
             <dt className="text-muted">{d.label}</dt>
@@ -68,15 +72,16 @@ function Step({ step: s, tripId }: { step: BookingStep; tripId: number }) {
       </dl>
       <div className="mt-4 flex flex-wrap items-center gap-x-8 gap-y-3">
         <a className="btn-quiet" href={s.deep_link} target="_blank" rel="noopener noreferrer">
-          {c.open(s.vendor)} <span className="sr-only">({c.newTab})</span>
+          {c.open} <span className="sr-only">: {s.vendor}, {c.newTab}</span>
         </a>
+        <span className="text-base text-muted">{c.opens(s.vendor)}</span>
         <label className="flex min-h-11 cursor-pointer items-center gap-3 font-semibold">
           <input type="checkbox" className="size-6 shrink-0 accent-bay-700" checked={checked}
             onChange={(e) => {
               setChecked(e.target.checked)
               tick.mutate(e.target.checked)
             }} />
-          {c.mark(s.label)}
+          {c.mark} <span className="sr-only">: {s.label}</span>
         </label>
       </div>
       {tick.error && <div className="mt-3"><FormError error={tick.error} /></div>}

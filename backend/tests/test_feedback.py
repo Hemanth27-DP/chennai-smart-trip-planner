@@ -35,5 +35,5 @@ def test_export_names_nobody(client, auth, db, tmp_path):
 
 def test_benchmark_covers_every_scheduler_and_scales_past_the_real_places():
     rows = [r for seed in (0, 1) for r in measure(city_folder("chennai"), "places", 2, 30, seed)]
-    assert {r["scheduler"] for r in rows} == {"genetic", "annealing", "random"}
+    assert {r["scheduler"] for r in rows} == {"genetic", "annealing", "greedy", "random"}
     assert all(s["runs"] == 2 and s["stops_mean"] > 0 for s in summarise(rows))

@@ -1,4 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
+import { Link } from 'react-router'
 import { api } from '../api/client'
 import { PageHead } from '../components/PageHead'
 import { Sample } from '../components/ui'
@@ -38,7 +39,8 @@ export function About() {
             </ul>
           </section>
         ))}
-        <p className="mt-10 border-t border-line pt-5 text-muted">{c.paper}</p>
+        <Link className="btn-quiet" to="/method">{c.methodLink}</Link>
+        <p className="mt-10 border-t border-line pt-5">{c.credits}</p>
       </div>
     </>
   )

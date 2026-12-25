@@ -57,6 +57,17 @@
    "status": "unverified"
   },
   {
+   "name": "Sannathi Street Family Hotel (sample)",
+   "area": "Sannathi Street",
+   "lat": 9.2895,
+   "lng": 79.3165,
+   "tier": "mid",
+   "price_per_night": 3500,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
    "name": "Pamban Road Grand (sample)",
    "area": "Pamban Road",
    "lat": 9.285,

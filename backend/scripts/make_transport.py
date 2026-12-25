@@ -1,8 +1,11 @@
 """Write transport.json for every city: python -m scripts.make_transport
 
-Trains use real numbers and times where data/india/trains.json has them. Everything else, and every price, is a sample
-worked out from the distance, so prices are in proportion to each other but are not real fares. Running it again gives
-the same files. Afterwards restart the app, which loads changed files."""
+Trains use real numbers and times where data/india/trains.json has them. Everything else is a sample, and so is every
+price. Prices are set to land in the range people really pay, checked on 25 December 2026 against:
+  trains   Indian Railways fare table 2025, sleeper and AC 3-tier, mail and express trains, plus the usual surcharges
+  buses    Bengaluru to Madurai: 649 to 1,300 rupees listed by EaseMyTrip and AbhiBus
+  flights  Bengaluru to Madurai from 4,355 (Cheapflights), Delhi to Chennai from 6,349 (Trip.com)
+Running it again gives the same files. Afterwards run python -m scripts.check_data and restart the app."""
 import re
 import sys
 import zlib
@@ -26,17 +29,35 @@ def clock(t: float) -> str:
     return f"{t // 60 % 24:02d}:{t % 60:02d}"
 
 
-def service(mode: str, direction: str, leaves: int, takes: float, price: float, seats: int) -> dict:
+def service(mode: str, direction: str, leaves: int, takes: float, price: float, seats: int, fare_class: str) -> dict:
     leaves, takes = round(leaves / 5) * 5, round(takes / 5) * 5
     return {"mode": mode, "direction": direction, "dep": clock(leaves), "arr": clock(leaves + takes),
             "arr_day_offset": (leaves + takes) // 1440, "price_pp": round(price / 10) * 10, "seats": seats,
-            "status": "unverified"}
+            "fare_class": fare_class, "status": "unverified"}
 
 
-def train_fare(km: float) -> float:
-    """Roughly a sleeper berth: dear per km at first, cheaper over a long distance. km is a straight line."""
-    rail = km * 1.25
-    return max(110, 90 + 0.45 * min(rail, 1000) + 0.22 * max(0, rail - 1000))
+RAIL = [0, 200, 300, 500, 750, 1000, 1500, 2000, 2500, 4000]  # km by rail
+SLEEPER = [60, 124, 183, 271, 378, 459, 596, 732, 824, 1100]  # the published base fares; the ends are extended by us
+AC_3_TIER = [180, 300, 440, 708, 990, 1196, 1532, 1868, 2075, 2700]
+
+
+def train_fare(km: float, ac: bool = False) -> float:
+    """Published base fare, plus reservation, superfast charge and the small per-km rises since. km is a straight line."""
+    rail, table = km * 1.25, AC_3_TIER if ac else SLEEPER
+    i = max(1, next((n for n, x in enumerate(RAIL) if x >= rail), len(RAIL) - 1))
+    share = (rail - RAIL[i - 1]) / (RAIL[i] - RAIL[i - 1])
+    base = table[i - 1] + share * (table[i] - table[i - 1])
+    return (base + 85) * 1.05 + 0.03 * rail if ac else base + 50 + 0.02 * rail
+
+
+def bus_fare(km: float, ac: bool) -> float:
+    road = km * 1.3
+    return 60 + 1.75 * road if ac else 30 + 1.2 * road
+
+
+def flight_fare(km: float, small: bool) -> float:
+    """What a seat costs when booked a few weeks ahead. Small airports have fewer flights, so they cost more."""
+    return 2900 + 2.0 * km + (700 if small else 0)
 
 
 def options(o: dict, hubs: dict, trains: dict, rng: Random) -> list[dict]:
@@ -46,33 +67,35 @@ def options(o: dict, hubs: dict, trains: dict, rng: Random) -> list[dict]:
             km = haversine_km(here, (hubs["train"]["lat"], hubs["train"]["lng"]))
             real = trains.get(direction, [])
             for t in real:
+                ac = bool(DEAR.search(t["name"]))
                 out.append({"mode": "train", "direction": direction, "dep": t["dep"], "arr": t["arr"],
                             "arr_day_offset": t["arr_day_offset"],
-                            "price_pp": round(train_fare(km) * (2.6 if DEAR.search(t["name"]) else 1) / 10) * 10,
+                            "price_pp": round(train_fare(km, ac) / 10) * 10, "fare_class": "AC" if ac else "Sleeper",
                             "seats": rng.randrange(40, 130, 10), "name": f"{t['number']} {t['name']}",
                             "source": "timetable", "status": "unverified"})
             if not real and km > 60:  # a sample journey, with a change of trains when it is long
                 speed = 48 if km < 700 else 44
                 for leaves in (6 * 60 + rng.randrange(0, 90), 20 * 60 + rng.randrange(0, 120)):
                     out.append(service("train", direction, leaves, km * 1.25 / speed * 60 + 30, train_fare(km),
-                                       rng.randrange(40, 130, 10)))
+                                       rng.randrange(40, 130, 10), "Sleeper"))
         if "bus" in hubs and o["bus"]:
             km = haversine_km(here, (hubs["bus"]["lat"], hubs["bus"]["lng"]))
             if 25 < km <= BUS_LIMIT_KM:
-                takes, fare = km * 1.3 / 46 * 60 + 15, 60 + 1.65 * km * 1.3
+                takes = km * 1.3 / 46 * 60 + 15
                 starts = [7 * 60, 14 * 60, 17 * 60] if takes < 300 else [7 * 60, 21 * 60 + 30]
                 for leaves in starts:
-                    out.append(service("bus", direction, leaves + rng.randrange(0, 60), takes,
-                                       fare * (1.12 if leaves > 1200 else 1), rng.randrange(24, 40, 2)))
+                    ac = leaves > 1200  # overnight buses are AC sleepers, day buses have plain seats
+                    out.append(service("bus", direction, leaves + rng.randrange(0, 60), takes, bus_fare(km, ac),
+                                       rng.randrange(24, 40, 2), "AC sleeper" if ac else "Non-AC seat"))
         if "flight" in hubs and o["flight"] and o["flight"] != hubs["flight"]["code"]:
             km = haversine_km(here, (hubs["flight"]["lat"], hubs["flight"]["lng"]))
             if km > FLIGHT_FROM_KM:
                 small = hubs["flight"]["code"] != "MAA" or o["flight"] not in BUSY
                 takes = 45 + km / 11.5 + (100 if small and km > 700 else 0)  # small airports usually mean a change
-                fare = 2100 + 2.05 * km + (700 if small else 0)
+                fare = flight_fare(km, small)
                 for leaves in (6 * 60 + 30, 12 * 60 + 30, 18 * 60):
                     out.append(service("flight", direction, leaves + rng.randrange(0, 90), takes,
-                                       fare * rng.uniform(0.93, 1.1), rng.randrange(20, 45, 5)))
+                                       fare * rng.uniform(0.97, 1.12), rng.randrange(20, 45, 5), "Economy"))
     seen, unique = set(), []
     for t in out:  # a mode has one service at a given time
         key = t["mode"], t["direction"], t["dep"]

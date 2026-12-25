@@ -60,6 +60,23 @@ start page to booking checklist, three plans from Bengaluru, start-page picks ke
 
 Photos: 170 of 201 places. Descriptions: 184 of 201. Videos: 27.
 
+## Second brief, first part (25 December 2026)
+
+| Check | Result | Seen |
+|---|---|---|
+| Backend tests | Pass | 221 |
+| Demo A: Mumbai to Chennai, 3 people, ₹15,000 | Pass | train about ₹6,500 within budget, flight about ₹37,000 over budget |
+| Demo B: the same with ₹5,000 | Pass | refused, the minimum is ₹5,060 |
+| Demo C: swap a stop, rest, earlier then later return train | Pass | every step passes the independent check |
+| Demo D: leaving in 3 days | Pass | warning shown, plans made |
+| Demo E: overnight train | Pass | nights, hotel cost and first visit follow the arrival time |
+| Demo F: Coimbatore to Madurai, no flight | Pass | only the services that exist |
+| City data check | Pass | 10 of 10 cities have 20 or more places and 8 hotels |
+| Benchmark | Pass | 1,680 runs, all valid |
+| Outside services (`start.py --apis`) | Off | none has a key, so none has been called live |
+
+The demos are in `backend/tests/test_demos.py`.
+
 ## Not tested
 
 - Live Google calls (places, travel times, photos, 360°): no keys yet.

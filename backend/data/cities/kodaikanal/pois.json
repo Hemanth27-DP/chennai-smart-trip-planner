@@ -406,6 +406,209 @@
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-silver-cascade",
+   "name": {"value": "Silver Cascade Falls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Ghat road", "status": "unverified"},
+   "lat": {"value": 10.2478, "status": "unverified"},
+   "lng": {"value": 77.5215, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["07:00", "19:00"]],
+     "tue": [["07:00", "19:00"]],
+     "wed": [["07:00", "19:00"]],
+     "thu": [["07:00", "19:00"]],
+     "fri": [["07:00", "19:00"]],
+     "sat": [["07:00", "19:00"]],
+     "sun": [["07:00", "19:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-bear-shola-falls",
+   "name": {"value": "Bear Shola Falls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Ghat road", "status": "unverified"},
+   "lat": {"value": 10.236, "status": "unverified"},
+   "lng": {"value": 77.48, "status": "unverified"},
+   "rating": {"value": 3.8, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-kurinji-andavar",
+   "name": {"value": "Kurinji Andavar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.253, "status": "unverified"},
+   "lng": {"value": 77.499, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["07:00", "19:00"]],
+     "tue": [["07:00", "19:00"]],
+     "wed": [["07:00", "19:00"]],
+     "thu": [["07:00", "19:00"]],
+     "fri": [["07:00", "19:00"]],
+     "sat": [["07:00", "19:00"]],
+     "sun": [["07:00", "19:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-chettiar-park",
+   "name": {"value": "Chettiar Park", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.251, "status": "unverified"},
+   "lng": {"value": 77.502, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 30, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-green-valley-view",
+   "name": {"value": "Green Valley View", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.215, "status": "unverified"},
+   "lng": {"value": 77.474, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-vattakanal",
+   "name": {"value": "Vattakanal", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.214, "status": "unverified"},
+   "lng": {"value": 77.486, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:30"]],
+     "tue": [["06:00", "18:30"]],
+     "wed": [["06:00", "18:30"]],
+     "thu": [["06:00", "18:30"]],
+     "fri": [["06:00", "18:30"]],
+     "sat": [["06:00", "18:30"]],
+     "sun": [["06:00", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-pine-forest",
+   "name": {"value": "Pine Forest", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.211, "status": "unverified"},
+   "lng": {"value": 77.46, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "18:00"]],
+     "tue": [["09:00", "18:00"]],
+     "wed": [["09:00", "18:00"]],
+     "thu": [["09:00", "18:00"]],
+     "fri": [["09:00", "18:00"]],
+     "sat": [["09:00", "18:00"]],
+     "sun": [["09:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

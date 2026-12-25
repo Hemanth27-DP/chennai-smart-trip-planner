@@ -38,37 +38,63 @@ export function Landing() {
           </picture>
         )}
         <div className="absolute inset-0 -z-10 bg-linear-to-b from-bay-900/85 via-bay-900/60 to-bay-900/40 sm:bg-linear-to-r sm:from-bay-900/90 sm:via-bay-900/65 sm:to-bay-900/10" />
-        <div className="mx-auto max-w-6xl px-4 pt-14 pb-10 sm:px-6 sm:pt-24 sm:pb-14">
-          <h1 className="max-w-2xl text-5xl text-white sm:text-7xl">{c.title}</h1>
-          <p className="mt-5 max-w-xl text-xl leading-relaxed text-white">{c.lead}</p>
-          <div className="mt-10 sm:mt-14">
+        <div className="mx-auto max-w-6xl px-4 pt-8 pb-8 sm:px-6 sm:pt-12 sm:pb-12">
+          <p className="w-fit rounded-full bg-saffron px-3 py-0.5 text-base font-semibold text-bay-900">{c.tag}</p>
+          <h1 className="mt-4 max-w-3xl text-4xl text-white sm:text-6xl">{c.title}</h1>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white">{c.lead}</p>
+          <a href="#how" className="mt-1 inline-flex min-h-11 items-center font-semibold text-white underline decoration-saffron decoration-2 underline-offset-4">{c.seeHow}</a>
+          <div className="mt-5">
             {meta.data && city ? (
               <Search meta={meta.data} city={city} picks={picks} choose={choose} />
             ) : meta.error ? (
               <Link to="/plan" className="btn-primary px-8 text-lg">{c.cta}</Link>
             ) : (
-              <div role="status" className="h-44 animate-pulse rounded-2xl bg-white/85 lg:h-32"><span className="sr-only">{copy.loading}</span></div>
+              <div role="status" className="h-44 animate-pulse rounded-2xl bg-white/85 lg:h-36"><span className="sr-only">{copy.loading}</span></div>
             )}
           </div>
         </div>
       </section>
-      {meta.data && city && <Cities cities={meta.data.cities} city={city} choose={choose} />}
-      {city && <Places key={city.slug} city={city} />}
-      <section className="bg-white">
+      <section id="how" className="bg-white">
         <div className="page">
           <h2>{c.stepsTitle}</h2>
           <ol className="mt-8 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {c.steps.map(([title, text], i) => (
               <li key={title}>
                 <span className="grid size-12 place-items-center rounded-full bg-saffron-100 text-clay-dark">
-                  <Icon name={(['rupee', 'calendar', 'pin', 'check'] as const)[i]} className="size-6" />
+                  <Icon name={(['calendar', 'rupee', 'swap', 'check'] as const)[i]} className="size-6" />
                 </span>
                 <h3 className="mt-3">{title}</h3>
                 <p className="mt-1 text-muted">{text}</p>
               </li>
             ))}
           </ol>
-          <div className="mt-12 rounded-2xl bg-saffron-100 p-6 sm:p-8">
+        </div>
+      </section>
+      {meta.data && city && <Cities cities={meta.data.cities} city={city} choose={choose} />}
+      {city && <Places key={city.slug} city={city} />}
+      <section className="bg-bay-900 text-bay-100">
+        <div className="page grid gap-x-14 gap-y-10 lg:grid-cols-[1.3fr_1fr]">
+          <div>
+            <h2 className="text-white">{c.featuresTitle}</h2>
+            <dl className="mt-6 divide-y divide-bay-700">
+              {c.features.map(([title, text]) => (
+                <div key={title} className="py-4 first:pt-0">
+                  <dt className="text-lg font-bold text-white">{title}</dt>
+                  <dd className="mt-0.5">{text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div className="h-fit rounded-2xl bg-white p-6 text-ink sm:p-8">
+            <h2 className="text-2xl!">{c.engineTitle}</h2>
+            <p className="mt-3">{c.engine}</p>
+            <Link to="/method" className="btn-text mt-2">{c.engineLink}</Link>
+          </div>
+        </div>
+      </section>
+      <section className="bg-white">
+        <div className="page">
+          <div className="rounded-2xl bg-saffron-100 p-6 sm:p-8">
             <h3>{c.honestTitle}</h3>
             <p className="mt-1 max-w-3xl">{c.honest}</p>
           </div>
@@ -95,8 +121,8 @@ function Search({ meta, city, picks, choose }: { meta: Meta; city: City; picks: 
     }, picks))
   }
   return (
-    <form onSubmit={submit} aria-label={c.label} className="rounded-2xl bg-white p-4 text-ink shadow-xl shadow-bay-900/25 sm:p-6">
-      <div className="grid grid-cols-2 items-end gap-4 lg:grid-cols-[1fr_1fr_1.7fr_0.6fr_0.9fr]">
+    <form onSubmit={submit} aria-label={c.label} className="rounded-2xl bg-white p-4 text-ink shadow-xl shadow-bay-900/25 sm:p-5">
+      <div className="grid grid-cols-2 items-end gap-3 lg:grid-cols-[1fr_1fr_1.9fr_0.6fr_0.9fr_auto]">
         <OriginSelect city={city} value={origin} onChange={setFrom} />
         <CitySelect cities={meta.cities} value={city.slug} onChange={choose} />
         <DateRange className="col-span-2 lg:col-span-1" value={dates} today={city.today} maxDays={meta.max_trip_days} onChange={setDates} />
@@ -113,11 +139,9 @@ function Search({ meta, city, picks, choose }: { meta: Meta; city: City; picks: 
               onChange={(e) => setBudget(Number(e.target.value.replace(/\D/g, '').slice(0, 8)))} />
           )}
         </Field>
+        <button className="btn-primary min-h-12 px-6 max-lg:col-span-2">{c.submit}</button>
       </div>
-      <div className="mt-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-4 border-t border-line pt-4">
-        <div className="min-w-0 grow basis-72"><PriceCheck compact quote={quote} budget={budget} group={group} onUse={setBudget} /></div>
-        <button className="btn-primary min-h-12 px-8 text-lg max-sm:w-full">{c.submit}</button>
-      </div>
+      <div className="mt-3 border-t border-line pt-3"><PriceCheck compact quote={quote} budget={budget} group={group} onUse={setBudget} /></div>
     </form>
   )
 }

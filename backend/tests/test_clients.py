@@ -10,6 +10,7 @@ from app.clients.cache import DbCache
 from app.clients.factory import PlacesWithFallback, RoutesWithFallback
 from app.clients.fixtures import FixtureRoutesClient
 from app.clients.live import LivePlacesClient, LiveRoutesClient, LiveTtsClient, parse_hours
+from app.config import Settings
 from app.models import ApiCache, utcnow
 
 POI = SimpleNamespace(place_id=None, slug="x", name="Marina Beach", lat=13.05, lng=80.28)
@@ -110,3 +111,20 @@ def test_azure_speech_request():
         assert b"ta-IN-PallaviNeural" in req.content and b"a &lt; b" in req.content
         return httpx.Response(200, content=b"mp3")
     assert LiveTtsClient("k", "centralindia", http(handle)).synthesize("a < b", "ta") == b"mp3"
+
+
+def test_the_connection_check_reports_each_service_and_never_a_key(capsys):
+    from scripts.check_apis import run
+
+    def answer(request: httpx.Request) -> httpx.Response:
+        if "places" in request.url.host:
+            return httpx.Response(200, json={"places": [{"id": "x"}]})
+        if "routes" in request.url.host:
+            return httpx.Response(403, json={"error": {"message": "Routes API has not been used in this project"}})
+        return httpx.Response(200, json={"status": "ZERO_RESULTS"})
+    with httpx.Client(transport=httpx.MockTransport(answer)) as http:
+        assert run(Settings(_env_file=None), http) == 0
+        assert capsys.readouterr().out.count("not set up") == 6
+        assert run(Settings(_env_file=None, google_maps_server_key="SECRET"), http) == 1
+    out = capsys.readouterr().out
+    assert out.count("connected.") == 2 and "Routes API has not been used" in out and "SECRET" not in out

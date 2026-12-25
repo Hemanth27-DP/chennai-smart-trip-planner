@@ -290,6 +290,296 @@
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adi_Jagannatha_Perumal_Temple",
    "street_view_ok": null,
    "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-villoondi-theertham",
+   "name": {"value": "Villoondi Theertham", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.302, "status": "unverified"},
+   "lng": {"value": 79.265, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 25, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-hanuman-temple",
+   "name": {"value": "Five-faced Hanuman Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.29, "status": "unverified"},
+   "lng": {"value": 79.309, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-lakshmana-theertham",
+   "name": {"value": "Lakshmana Theertham", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.288, "status": "unverified"},
+   "lng": {"value": 79.303, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-house-of-kalam",
+   "name": {"value": "House of Kalam", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.287, "status": "unverified"},
+   "lng": {"value": 79.314, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:00", "19:00"]],
+     "tue": [["08:00", "19:00"]],
+     "wed": [["08:00", "19:00"]],
+     "thu": [["08:00", "19:00"]],
+     "fri": [["08:00", "19:00"]],
+     "sat": [["08:00", "19:00"]],
+     "sun": [["08:00", "19:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 5, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-arichal-munai",
+   "name": {"value": "Arichal Munai point", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Dhanushkodi", "status": "unverified"},
+   "lat": {"value": 9.154, "status": "unverified"},
+   "lng": {"value": 79.444, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "17:00"]],
+     "tue": [["06:00", "17:00"]],
+     "wed": [["06:00", "17:00"]],
+     "thu": [["06:00", "17:00"]],
+     "fri": [["06:00", "17:00"]],
+     "sat": [["06:00", "17:00"]],
+     "sun": [["06:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-ariyaman-beach",
+   "name": {"value": "Ariyaman Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.312, "status": "unverified"},
+   "lng": {"value": 79.018, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:30"]],
+     "tue": [["06:00", "18:30"]],
+     "wed": [["06:00", "18:30"]],
+     "thu": [["06:00", "18:30"]],
+     "fri": [["06:00", "18:30"]],
+     "sat": [["06:00", "18:30"]],
+     "sun": [["06:00", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-devipattinam",
+   "name": {"value": "Navabhashanam Temple, Devipattinam", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.477, "status": "unverified"},
+   "lng": {"value": 78.9, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["05:00", "18:00"]],
+     "tue": [["05:00", "18:00"]],
+     "wed": [["05:00", "18:00"]],
+     "thu": [["05:00", "18:00"]],
+     "fri": [["05:00", "18:00"]],
+     "sat": [["05:00", "18:00"]],
+     "sun": [["05:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Devipattinam is a coastal town of Ramanathapuram district, Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Devipattinam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-uthirakosamangai",
+   "name": {"value": "Mangalanathar Temple, Uthirakosamangai", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.3167, "status": "unverified"},
+   "lng": {"value": 78.7333, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Uthirakosamangai, also known as Mangalanatha Swamy temple, is a Shiva temple situated near Ramanathapuram in the Ramanathapuram district of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Uthirakosamangai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-ervadi-dargah",
+   "name": {"value": "Ervadi Dargah", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.209, "status": "unverified"},
+   "lng": {"value": 78.71, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["05:00", "21:00"]],
+     "tue": [["05:00", "21:00"]],
+     "wed": [["05:00", "21:00"]],
+     "thu": [["05:00", "21:00"]],
+     "fri": [["05:00", "21:00"]],
+     "sat": [["05:00", "21:00"]],
+     "sun": [["05:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Erwadi is a village located in the Ramanathapuram district of Tamil Nadu, India. It falls under the jurisdiction of the Kilakarai Taluk and the town panchayat. The village is notable for housing the grave and shrine of Qutb-us-Sultan Syed Ibrahim Badshah Shaheed, a historical ruler associated with Madurai.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Erwadi",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-ramalinga-vilasam",
+   "name": {"value": "Ramalinga Vilasam Palace", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.37, "status": "unverified"},
+   "lng": {"value": 78.83, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "17:00"]],
+     "tue": [["10:00", "17:00"]],
+     "wed": [["10:00", "17:00"]],
+     "thu": [["10:00", "17:00"]],
+     "fri": [["10:00", "17:00"]],
+     "sat": [["10:00", "17:00"]],
+     "sun": [["10:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 5, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
   }
  ]
 }

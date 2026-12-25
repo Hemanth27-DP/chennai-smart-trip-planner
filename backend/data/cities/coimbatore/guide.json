@@ -226,6 +226,20 @@
      "status": "unverified"
     }
    }
+  },
+  "coimbatore-aliyar-dam": {
+   "scripts": {
+    "en": {
+     "text": "Aliyar (also spelt Azhiyar / Aaliyar) Reservoir is a 6.48 km2 (2.5 sq mi) reservoir located in Aliyar village near Pollachi town in Coimbatore District, Tamil Nadu, South India. The dam is located in the foothills of Valparai, in the Anaimalai Hills of the Western Ghats. It is about 65 kilometres (40 mi) from Coimbatore. The dam offers some ideal getaways including a park, garden, aquarium, play area and a mini Theme-Park maintained by Tamil Nadu Fisheries Corporation for visitors enjoyment. The scenery is beautiful, with mountains surrounding three quarters of the reservoir. Boating is also available.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Aliyar_Reservoir",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஆழியாறு அணை (Aliyar Reservoir) தமிழ்நாடு கோவை மாவட்டத்தில் பொள்ளாச்சி, ஆழியார் அருகே அமைந்துள்ள நீர்த்தேக்கமாகும். முன்பெல்லாம் ஆண்டு முழுவதும் வற்றாமல் பாயும் ஆழியாறு, கடல்போலக் காட்சியளிக்கும். ஆழி என்பது கடலைக் குறிக்கும். கடல்போன்ற ஆறு என்பதாலேயே இதற்கு ஆழியாறு என்று பெயர். இந்திய தர நிர்ணய அமைவன பட்டியலில் இவ்வணையானது பெரிய அணைகளின் தொகுப்பின் கீழ் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%86%E0%AE%B4%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B1%E0%AF%81_%E0%AE%85%E0%AE%A3%E0%AF%88",
+     "status": "unverified"
+    }
+   }
   }
  }
 }

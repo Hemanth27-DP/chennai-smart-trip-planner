@@ -57,6 +57,17 @@
    "status": "unverified"
   },
   {
+   "name": "Cantonment Family Hotel (sample)",
+   "area": "Cantonment",
+   "lat": 10.798,
+   "lng": 78.683,
+   "tier": "mid",
+   "price_per_night": 3500,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
    "name": "Bharathidasan Salai Grand (sample)",
    "area": "Bharathidasan Salai",
    "lat": 10.806,

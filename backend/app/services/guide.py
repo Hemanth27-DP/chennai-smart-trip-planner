@@ -1,4 +1,4 @@
-"""Place Guide content. A tab gets an embed or a track only when we know it will work; otherwise a plain reason."""
+"""Place Guide content. A tab appears only when there is something to show, or a reason that is about the place."""
 from urllib.parse import urlencode
 
 from sqlalchemy import select
@@ -13,30 +13,30 @@ LANGUAGES = {"en": "English", "ta": "தமிழ்", "hi": "हिन्दी
 STREET_VIEW = "https://www.google.com/maps/embed/v1/streetview"
 
 
-def street_view(poi: POI) -> GuideEmbed:
+def street_view(poi: POI) -> GuideEmbed | None:
     key = get_settings().google_maps_browser_key
-    if poi.street_view_ok is False:
-        return GuideEmbed(embed_url=None, reason="Google has no 360° view at this place.")
     if not key:
-        return GuideEmbed(embed_url=None, reason="360° views are not set up on this site yet.")
+        return None
+    if poi.street_view_ok is False:
+        return GuideEmbed(embed_url=None, reason="360° view isn't available for this place. Showing photos instead.")
     if poi.street_view_ok is None:
         return GuideEmbed(embed_url=None, reason="We haven't checked yet whether this place has a 360° view.")
     query = urlencode({"key": key, "location": f"{poi.lat},{poi.lng}", "source": "outdoor"})
     return GuideEmbed(embed_url=f"{STREET_VIEW}?{query}", reason=None)
 
 
-def video(poi: POI) -> GuideEmbed:
+def video(poi: POI) -> GuideEmbed | None:
     if not poi.youtube_embed_id:
-        return GuideEmbed(embed_url=None, reason="We don't have a video for this place yet.")
+        return None
     return GuideEmbed(embed_url=f"https://www.youtube-nocookie.com/embed/{poi.youtube_embed_id}", reason=None)
 
 
-def listen(db: Session, poi: POI) -> GuideListen:
+def listen(db: Session, poi: POI) -> GuideListen | None:
     rows = db.scalars(select(PlaceAudio).where(PlaceAudio.poi_id == poi.id, PlaceAudio.blob_url.is_not(None))).all()
     rows = sorted((r for r in rows if r.language in LANGUAGES), key=lambda r: list(LANGUAGES).index(r.language))
     tracks = [AudioTrack(language=r.language, language_label=LANGUAGES[r.language], url=r.blob_url,
                          script_text=r.script_text, script_source=r.script_source) for r in rows]
-    return GuideListen(tracks=tracks, reason=None if tracks else "No narration has been recorded for this place yet.")
+    return GuideListen(tracks=tracks) if tracks else None
 
 
 def guide(db: Session, poi: POI) -> GuideOut:
@@ -53,6 +53,7 @@ def guide(db: Session, poi: POI) -> GuideOut:
         text = client.facts(poi).editorial_summary
         source = "Google Maps" if text else None
     on = get_settings().feature_video_listen
-    return GuideOut(place=PlaceOut.model_validate(poi), description=text, description_source=source,
+    hours = client.facts(poi).opening_hours or poi.opening_hours
+    return GuideOut(place=PlaceOut.model_validate(poi), opening_hours=hours, description=text, description_source=source,
                     photos=GuidePhotos(items=photos, reason=reason), street_view=street_view(poi),
                     video=video(poi) if on else None, listen=listen(db, poi) if on else None)

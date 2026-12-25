@@ -11,8 +11,8 @@ also ran on PostgreSQL 16. Feature-by-feature results: `TEST-RECORD.md`. Never t
 Mumbai to Chennai, 3 travellers, morning out, night back 2 days later, heritage + temples + beach, sample fares.
 | Budget | Result |
 |---|---|
-| ₹15,000 | Train plan about ₹7,300 to ₹8,100 with 7 to 10 places, within budget. Flight plan about ₹34,000, marked over budget |
-| ₹5,000 | Refused. The minimum is ₹5,390 (train ₹4,140 + one hotel night ₹1,250) |
+| ₹15,000 | Train plan about ₹6,450 to ₹6,650 with 6 or 7 places, within budget. Flight plan about ₹37,000, marked over budget |
+| ₹5,000 | Refused. The minimum is ₹5,060 (train ₹3,660 + one hotel night ₹1,300 + rides to and from the hotel ₹100) |
 
 The figures are ranges because the algorithm is random and each trip has its own seed.
 
@@ -86,7 +86,7 @@ Google Flights and Booking.com are search sites, not the airline's or hotel's ow
 
 ## Phase 7: comparison and user study
 **Check:** read `docs/benchmark/README.md`; send feedback from the page footer, change it, then run `python -m scripts.export_feedback`.
-1. *Which method is better?* Simulated annealing scored 0.5% to 8% higher at every size, in about the same time. It can add and remove stops; the paper's mutation cannot.
+1. *Which method is better?* Simulated annealing beats the genetic algorithm in 387 of 420 draws, by up to 8% on average, in about the same time. It can add and remove stops; the paper's mutation cannot.
 2. *Then why does the app use the genetic algorithm?* The project follows the paper and compares against it. Both give valid plans in under a second.
 3. *Does higher fitness mean a better trip?* Not shown. Fitness is our formula. The feedback form is there to ask people, and nobody has answered yet.
 
@@ -112,29 +112,16 @@ cut a day short, the genetic algorithm arranges that day again and the page name
 | Information | Source | Real? |
 |---|---|---|
 | Train numbers, names, times | [datameet/railways](https://github.com/datameet/railways), CC0, around 2016 | Real, may be out of date |
-| Train fares | Distance formula | Sample |
-| Buses, flights, hotels and their prices | Written for this project | Sample |
+| Train fares | 2025 railway fare table by distance, plus a reservation charge | Sample |
+| Bus and flight prices | Rate per km, set from prices looked up on booking sites | Sample |
+| Bus and flight times, hotels and their prices | Written for this project | Sample |
 | Local rides | Distance and a rate per km | Estimate |
 | Place names and descriptions | Wikipedia | Real, not checked by us |
 | Hours, fees, visit times, ratings | General knowledge | Unverified |
 | Photos | Wikimedia Commons, credited on `/credits` | Real |
 | Videos | YouTube, linked and credited | Real, not watched by us |
 
-## Set up keys when you are ready
-Put values in `.env` in the repo root, never in chat.
-
-**`GOOGLE_MAPS_SERVER_KEY`**
-1. In https://console.cloud.google.com create a project and turn on billing.
-2. APIs & Services > Library: enable **Places API (New)**, **Routes API** and **Street View Static API** (the last one is for `python -m scripts.check_street_view`).
-3. APIs & Services > Credentials > Create credentials > API key. Restrict it to those three APIs, and to your server's IP address once it is deployed.
-4. Set a budget alert under Billing before the first call.
-
-**`GOOGLE_MAPS_BROWSER_KEY`**: enable **Maps Embed API**, create a second key, restrict it to that API and to the
-websites `http://localhost:5173/*` and your live address.
-
-**`AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`**: in https://portal.azure.com create a Speech resource, then copy Key 1
-and the region from Keys and Endpoint. Then run `python -m scripts.generate_audio`.
-
+## Google cost and terms
 **What Google will cost:** a new hotel, weekday and set of places looks up about 225 pairs for cars and 225 for bikes.
 At the [India prices](https://developers.google.com/maps/billing-and-pricing/pricing-india) read on 25 December 2026 ($3.00
 and $4.50 per 1,000) that is about $1.70 per plan, with roughly 31 such plans a month free. Repeats within 24 hours come

@@ -9,6 +9,7 @@ from app.models import Plan
 from app.services.planner import check_plan
 from app.services.seeding import DATA
 from app.services.tiers import tier_of
+from scripts import check_data
 
 from .conftest import TZ, planned
 
@@ -26,7 +27,7 @@ def test_every_state_and_union_territory_can_reach_every_city(client):
     assert [c["name"] for c in cities][0] == "Chennai"
     for c in cities:
         assert {o["state"] for o in c["origins"]} == STATES, c["name"]
-        assert c["place_count"] >= 10 and c["photo_url"] and c["tagline"]
+        assert c["place_count"] >= 20 and c["photo_url"] and c["tagline"]
 
 
 @pytest.mark.parametrize("slug", CITIES)
@@ -46,6 +47,27 @@ def test_data_is_complete_and_marked(slug):
         assert all((m, d) in ways for m, _ in ways for d in ("outbound", "return")), o["name"]
         for t in o["options"]:
             assert (t.get("source") == "timetable") == bool(t.get("name"))
+
+
+@pytest.mark.parametrize("slug", CITIES)
+def test_the_data_check_finds_nothing(slug):
+    assert check_data.city_problems(DATA / slug) == []
+
+
+def test_the_data_check_notices_mistakes(monkeypatch):
+    wrong = {n: read("madurai", n) for n in ("city", "pois", "hotels", "transport")}
+    wrong["pois"]["pois"] = wrong["pois"]["pois"][:19]
+    wrong["pois"]["pois"][0]["visit_max"]["value"] = 5
+    wrong["hotels"]["hotels"][0]["price_per_night"] = 9000
+    services = next(o for o in wrong["transport"]["origins"] if o["name"] == "Bengaluru")["options"]
+    for t in services:
+        if t["mode"] == "bus":
+            t["price_pp"] = 1500
+    services[0]["arr"], services[0]["arr_day_offset"] = services[0]["dep"], 0
+    monkeypatch.setattr(check_data, "load", lambda path: wrong.get(path.stem) or json.loads(path.read_text("utf-8")))
+    found = "\n".join(check_data.city_problems(DATA / "madurai"))
+    for part in ("only 19 places", "visit of", "doesn't match its class", "arrives before", "times the train"):
+        assert part in found
 
 
 @pytest.mark.parametrize("slug", CITIES)

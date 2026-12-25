@@ -414,6 +414,26 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/trips/{trip_id}/reopen": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Reopen
+         * @description Go back to changing the plan. Removes the booking checklist and its ticks.
+         */
+        post: operations["reopen"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/trips/{trip_id}/booking": {
         parameters: {
             query?: never;
@@ -701,7 +721,7 @@ export interface components {
              * Key
              * @enum {string}
              */
-            key: "intercity" | "hotel" | "entry" | "local";
+            key: "out" | "to_hotel" | "hotel" | "entry" | "local" | "to_station" | "back";
             /** Label */
             label: string;
             /** Amount */
@@ -805,20 +825,33 @@ export interface components {
         GuideListen: {
             /** Tracks */
             tracks: components["schemas"]["AudioTrack"][];
-            /** Reason */
-            reason: string | null;
         };
-        /** GuideOut */
+        /**
+         * GuideOut
+         * @description A part that has nothing to show is null, or says why when the reason is about the place itself.
+         */
         GuideOut: {
             place: components["schemas"]["PlaceOut"];
+            /**
+             * Opening Hours
+             * @description Opening and closing times by weekday, mon to sun
+             */
+            opening_hours: {
+                [key: string]: [
+                    string,
+                    string
+                ][];
+            };
             /** Description */
             description: string | null;
             /** Description Source */
             description_source: string | null;
             photos: components["schemas"]["GuidePhotos"];
-            street_view: components["schemas"]["GuideEmbed"];
-            /** @description null when the Video and Listen feature is off */
+            /** @description null when 360° views are not set up here */
+            street_view: components["schemas"]["GuideEmbed"] | null;
+            /** @description null when there is no video or the feature is off */
             video: components["schemas"]["GuideEmbed"] | null;
+            /** @description null when nothing is recorded or the feature is off */
             listen: components["schemas"]["GuideListen"] | null;
         };
         /** GuidePhotos */
@@ -1077,6 +1110,21 @@ export interface components {
             /** @description Short video, when we have one */
             clip: components["schemas"]["ClipOut"] | null;
         };
+        /**
+         * PlanCheck
+         * @description One rule, worked out again from the finished plan and not taken from the scheduler.
+         */
+        PlanCheck: {
+            /**
+             * Key
+             * @enum {string}
+             */
+            key: "open" | "length" | "travel" | "order" | "budget";
+            /** Ok */
+            ok: boolean;
+            /** Problems */
+            problems: string[];
+        };
         /** PlanOut */
         PlanOut: {
             /** Id */
@@ -1104,8 +1152,12 @@ export interface components {
             places: components["schemas"]["PlaceOut"][];
             /** Costs */
             costs: components["schemas"]["CostGroup"][];
+            /** Checks */
+            checks: components["schemas"]["PlanCheck"][];
             /** Budget */
             budget: number;
+            /** Group Size */
+            group_size: number;
             /**
              * Trip Status
              * @enum {string}
@@ -1356,6 +1408,11 @@ export interface components {
              */
             name: string;
             /**
+             * Fare Class
+             * @description What the price buys, for example Sleeper or Non-AC seat
+             */
+            fare_class: string;
+            /**
              * Source
              * @description Where the times come from. Prices are always samples
              * @enum {string}
@@ -1417,6 +1474,11 @@ export interface components {
             status: "draft" | "confirmed" | "completed";
             /** Confirmed Plan Id */
             confirmed_plan_id: number | null;
+            /**
+             * Booked
+             * @description Every step of the booking checklist is ticked
+             */
+            booked: boolean;
             /**
              * Created At
              * Format: date-time
@@ -1529,6 +1591,11 @@ export interface components {
             status: "draft" | "confirmed" | "completed";
             /** Confirmed Plan Id */
             confirmed_plan_id: number | null;
+            /**
+             * Booked
+             * @description Every step of the booking checklist is ticked
+             */
+            booked: boolean;
             /**
              * Created At
              * Format: date-time
@@ -2780,6 +2847,55 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["BookingOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    reopen: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                trip_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TripOut"];
                 };
             };
             /** @description Not Found */

@@ -49,11 +49,11 @@ export function PickBar({ city }: { city: string }) {
   const picks = usePicks(city)
   if (!picks.length) return null
   return (
-    <div className="sticky bottom-0 z-10 border-t border-line bg-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        <p role="status" className="min-w-0">
-          <span className="font-semibold">{c.picked(picks.length, MAX_PICKS)}</span>
-          <span className="block truncate text-base text-muted max-sm:hidden">{picks.map((p) => p.name).join(', ')}</span>
+    <div className="pointer-events-none sticky bottom-4 z-10 px-4 pb-4">
+      <div className="pointer-events-auto mx-auto flex w-fit max-w-full items-center gap-5 rounded-full bg-bay-900 py-2 pr-2 pl-6 text-white shadow-xl shadow-bay-900/40">
+        <p role="status" className="min-w-0 leading-tight">
+          <span className="font-semibold whitespace-nowrap">{c.picked(picks.length, MAX_PICKS)}</span>
+          <span className="block max-w-md truncate text-base text-bay-100 max-sm:hidden">{picks.map((p) => p.name).join(', ')}</span>
         </p>
         <Link to={planUrl({ city }, picks)} className="btn-primary shrink-0">{c.planPicked}</Link>
       </div>

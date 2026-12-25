@@ -23,6 +23,7 @@ from ..scheduler.base import (
 from ..scheduler.ga import GeneticScheduler
 from ..scheduler.validity import travel_slot, violations
 from .budget import Rate
+from .checks import require_sound
 from .filtering import matching, pick_hotel, shortlist
 from .journeys import Journey, best_journey, journey
 from .travel import legs_between
@@ -152,9 +153,12 @@ def build_items(ctx: Context, schedule: Schedule, rests: Rests) -> list[PlanItem
             detail=f"{leg.vehicles}, {leg.km:g} km, about {leg.minutes} min")
         return end
 
+    def fare(option):
+        return f" ({option.fare_class})" if option.fare_class else ""
+
     add(1 if j.out_dep.date() == p.days[0].date else 0, j.out_dep, j.out_arr, "intercity",
         f"{trip.origin} to {trip.city.name} by {j.out.mode}", cost=j.out.price_pp * group,
-        detail=f"₹{j.out.price_pp:,.0f} per person, arrives at {hub_in}")
+        detail=f"₹{j.out.price_pp:,.0f} per person{fare(j.out)}, arrives at {hub_in}")
     if ctx.hotel:
         there = ride(1, j.out_arr, HUB_IN, HOTEL, ctx.hotel.name)
         add(1, there, there + timedelta(minutes=trip.city.planning["checkin_buffer_min"]), "hotel",
@@ -194,7 +198,7 @@ def build_items(ctx: Context, schedule: Schedule, rests: Rests) -> list[PlanItem
                                        + p.legs[HOTEL, HUB_OUT].minutes)
         ride(last, leave, HOTEL, HUB_OUT, hub_out)
     add(last, j.back_dep, j.back_arr, "intercity", f"{trip.city.name} to {trip.origin} by {j.back.mode}",
-        cost=j.back.price_pp * group, detail=f"₹{j.back.price_pp:,.0f} per person, leaves from {hub_out}")
+        cost=j.back.price_pp * group, detail=f"₹{j.back.price_pp:,.0f} per person{fare(j.back)}, leaves from {hub_out}")
     return items
 
 
@@ -247,6 +251,8 @@ def generate(db: Session, trip: Trip, scheduler: Scheduler | None = None) -> Non
                     nights=ctx.nights, outbound=j.out, inbound=j.back)
         store(plan, ctx, result.schedule, {})
         db.add(plan)
+        db.flush()
+        require_sound(db, plan)
     trip.unavailable_modes = unavailable
     db.commit()
 

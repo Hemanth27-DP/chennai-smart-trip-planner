@@ -13,7 +13,8 @@
   {"slug": "heritage", "label": "Heritage"},
   {"slug": "lakes", "label": "Lakes and waterfalls"},
   {"slug": "nature", "label": "Parks and gardens"},
-  {"slug": "museums", "label": "Museums"}
+  {"slug": "museums", "label": "Museums"},
+  {"slug": "faith", "label": "Churches and mosques"}
  ],
  "hubs": {
   "train": {"name": "Thanjavur Junction", "code": "TJ", "lat": 10.7788, "lng": 79.1381, "departure_buffer_min": 40, "stations": ["TJ"]},

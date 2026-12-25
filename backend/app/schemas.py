@@ -217,7 +217,7 @@ class CostLine(BaseModel):
 
 
 class CostGroup(BaseModel):
-    key: Literal["intercity", "hotel", "entry", "local"]
+    key: Literal["out", "to_hotel", "hotel", "entry", "local", "to_station", "back"]
     label: str
     amount: float
     is_estimate: bool
@@ -243,6 +243,7 @@ class TransportOut(BaseModel):
     arrives: datetime
     price_pp: float
     name: str = Field(description="Train number and name, when known")
+    fare_class: str = Field(description="What the price buys, for example Sleeper or Non-AC seat")
     source: Literal["sample", "timetable"] = Field(description="Where the times come from. Prices are always samples")
 
 
@@ -277,8 +278,17 @@ class PlanSummary(BaseModel):
     costs: list[CostGroup]
 
 
+class PlanCheck(BaseModel):
+    """One rule, worked out again from the finished plan and not taken from the scheduler."""
+    key: Literal["open", "length", "travel", "order", "budget"]
+    ok: bool
+    problems: list[str]
+
+
 class PlanOut(PlanSummary):
+    checks: list[PlanCheck]
     budget: float
+    group_size: int
     trip_status: Literal["draft", "confirmed", "completed"]
     items: list[ItemOut]
 
@@ -300,6 +310,7 @@ class TripOut(BaseModel):
     preferences: Preferences
     status: Literal["draft", "confirmed", "completed"]
     confirmed_plan_id: int | None
+    booked: bool = Field(description="Every step of the booking checklist is ticked")
     created_at: datetime
 
 
@@ -440,17 +451,18 @@ class AudioTrack(BaseModel):
 
 class GuideListen(BaseModel):
     tracks: list[AudioTrack]
-    reason: str | None
 
 
 class GuideOut(BaseModel):
+    """A part that has nothing to show is null, or says why when the reason is about the place itself."""
     place: PlaceOut
+    opening_hours: dict[str, list[tuple[str, str]]] = Field(description="Opening and closing times by weekday, mon to sun")
     description: str | None
     description_source: str | None
     photos: GuidePhotos
-    street_view: GuideEmbed
-    video: GuideEmbed | None = Field(description="null when the Video and Listen feature is off")
-    listen: GuideListen | None
+    street_view: GuideEmbed | None = Field(description="null when 360° views are not set up here")
+    video: GuideEmbed | None = Field(description="null when there is no video or the feature is off")
+    listen: GuideListen | None = Field(description="null when nothing is recorded or the feature is off")
 
 
 class ErrorOut(BaseModel):

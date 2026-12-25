@@ -2,6 +2,7 @@ import { useQuery } from '@tanstack/react-query'
 import { type KeyboardEvent, type ReactNode, useId, useState } from 'react'
 import { api, type Guide, mediaUrl, type Place } from '../api/client'
 import { copy } from '../copy'
+import { clock, duration, money } from '../format'
 import { Credit, Dialog, ErrorState, Loading } from './ui'
 
 const c = copy.guide
@@ -42,9 +43,10 @@ function Embed({ url, title, reason }: { url: string | null; title: string; reas
 function Listen({ listen }: { listen: NonNullable<Guide['listen']> }) {
   const [language, setLanguage] = useState(listen.tracks[0]?.language)
   const track = listen.tracks.find((t) => t.language === language)
-  if (!track) return <p>{listen.reason}</p>
+  if (!track) return null
   return (
     <div className="space-y-4">
+      <h3>{c.audioTitle}</h3>
       <fieldset className="flex flex-wrap gap-x-6">
         <legend className="font-semibold">{c.language}</legend>
         {listen.tracks.map((t) => (
@@ -55,6 +57,7 @@ function Listen({ listen }: { listen: NonNullable<Guide['listen']> }) {
         ))}
       </fieldset>
       <audio key={track.url} controls preload="none" className="w-full" src={mediaUrl(track.url)} />
+      <p className="text-base text-muted">{c.audioNote}</p>
       <details>
         <summary className="link cursor-pointer">{c.script}</summary>
         <p lang={track.language} className="mt-2">{track.script_text}</p>
@@ -62,6 +65,19 @@ function Listen({ listen }: { listen: NonNullable<Guide['listen']> }) {
       <Source text={track.script_source} />
     </div>
   )
+}
+
+/** One line for every run of days with the same hours. */
+function hours(week: Guide['opening_hours']): string[] {
+  const days = Object.keys(c.week)
+  const text = (d: string) => (week[d] ?? []).map(([a, b]) => `${clock(a)} – ${clock(b)}`).join(', ') || c.closed
+  const runs: { from: string; to: string; text: string }[] = []
+  for (const d of days) {
+    const last = runs.at(-1)
+    if (last?.text === text(d)) last.to = d
+    else runs.push({ from: d, to: d, text: text(d) })
+  }
+  return runs.map((r) => `${runs.length === 1 ? c.everyDay : r.from === r.to ? c.week[r.from] : `${c.week[r.from]} – ${c.week[r.to]}`}: ${r.text}`)
 }
 
 function Body({ guide: g }: { guide: Guide }) {
@@ -79,9 +95,14 @@ function Body({ guide: g }: { guide: Guide }) {
         ))}
       </ul>
     ) : <p>{g.photos.reason}</p> },
-    { label: c.tabs.street, body: <Embed url={g.street_view.embed_url} reason={g.street_view.reason} title={c.streetTitle(g.place.name)} /> },
   ]
-  if (g.video) tabs.push({ label: c.tabs.video, body: <Embed url={g.video.embed_url} reason={g.video.reason} title={c.videoTitle(g.place.name)} /> })
+  if (g.street_view) tabs.push({ label: c.tabs.street, body: <Embed url={g.street_view.embed_url} reason={g.street_view.reason} title={c.streetTitle(g.place.name)} /> })
+  if (g.video) tabs.push({ label: c.tabs.video, body: (
+    <>
+      <Embed url={g.video.embed_url} reason={g.video.reason} title={c.videoTitle(g.place.name)} />
+      <p className="mt-2 text-base text-muted">{c.videoNote}</p>
+    </>
+  ) })
   if (g.listen) tabs.push({ label: c.tabs.listen, body: <Listen listen={g.listen} /> })
 
   const onKey = (e: KeyboardEvent) => {
@@ -101,7 +122,13 @@ function Body({ guide: g }: { guide: Guide }) {
       ) : (
         <p className="text-muted">{c.noDescription}</p>
       )}
-      <div role="tablist" aria-label={c.title} onKeyDown={onKey} className="mt-5 flex gap-6 overflow-x-auto border-b border-line">
+      <dl className="mt-4 grid gap-x-8 gap-y-3 rounded-xl bg-white p-4 sm:grid-cols-3">
+        <div><dt className="font-semibold">{c.hours}</dt>{hours(g.opening_hours).map((h) => <dd key={h}>{h}</dd>)}</div>
+        <div><dt className="font-semibold">{c.fee}</dt><dd>{g.place.entry_fee ? copy.plan.perPerson(money(g.place.entry_fee)) : copy.place.free}</dd></div>
+        <div><dt className="font-semibold">{c.time}</dt><dd>{duration(g.place.visit_min)} – {duration(g.place.visit_max)}</dd></div>
+      </dl>
+      <p className="mt-1 text-base text-muted">{copy.plan.unverified}</p>
+      {tabs.length > 1 && <div role="tablist" aria-label={c.title} onKeyDown={onKey} className="mt-5 flex gap-6 overflow-x-auto border-b border-line">
         {tabs.map(({ label }, i) => (
           <button key={label} type="button" role="tab" id={`${id}-tab-${i}`} aria-selected={i === active} aria-controls={`${id}-panel`}
             tabIndex={i === active ? 0 : -1} onClick={() => setActive(i)}
@@ -109,8 +136,8 @@ function Body({ guide: g }: { guide: Guide }) {
             {label}
           </button>
         ))}
-      </div>
-      <div role="tabpanel" id={`${id}-panel`} aria-labelledby={`${id}-tab-${active}`} tabIndex={0} className="min-h-40 pt-5">
+      </div>}
+      <div {...(tabs.length > 1 && { role: 'tabpanel', 'aria-labelledby': `${id}-tab-${active}`, tabIndex: 0 })} id={`${id}-panel`} className="min-h-40 pt-5">
         {tabs[active].body}
       </div>
     </>

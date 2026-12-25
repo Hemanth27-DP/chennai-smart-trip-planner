@@ -108,6 +108,7 @@ export const api = {
   hotels: (plan: number) => get<HotelChoice[]>(`/plans/${plan}/hotels`),
   changeHotel: (plan: number, hotel_id: number) => post<Plan>(`/plans/${plan}/hotel`, { hotel_id }),
   confirm: (plan: number) => post<Booking>(`/plans/${plan}/confirm`),
+  reopen: (trip: number) => post<Trip>(`/trips/${trip}/reopen`),
   booking: (trip: number) => get<Booking>(`/trips/${trip}/booking`),
   tick: (step: number, done: boolean) => request<BookingStep>('PATCH', `/booking-steps/${step}`, { done }),
   reminders: () => get<Reminder[]>('/reminders'),

@@ -57,6 +57,17 @@
    "status": "unverified"
   },
   {
+   "name": "RS Puram Family Hotel (sample)",
+   "area": "RS Puram",
+   "lat": 11.009,
+   "lng": 76.95,
+   "tier": "mid",
+   "price_per_night": 3650,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
    "name": "Race Course Grand (sample)",
    "area": "Race Course",
    "lat": 11.0,

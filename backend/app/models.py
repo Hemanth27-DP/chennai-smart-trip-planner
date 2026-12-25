@@ -152,6 +152,7 @@ class TransportOption(Base):
     price_pp: Mapped[float] = mapped_column(Float)
     seats: Mapped[int] = mapped_column(Integer)
     name: Mapped[str] = mapped_column(String(120), server_default="")  # train number and name, when known
+    fare_class: Mapped[str] = mapped_column(String(40), server_default="")  # what the price buys: Sleeper, AC sleeper...
     source: Mapped[str] = mapped_column(String(20), server_default="sample")  # where the times come from: sample | timetable
 
 
