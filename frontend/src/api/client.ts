@@ -1,0 +1,94 @@
+import type { components } from './schema'
+import { getToken } from '../auth'
+import { copy } from '../copy'
+
+type S = components['schemas']
+export type Meta = S['MetaOut']
+export type City = S['CityOut']
+export type Place = S['PlaceOut']
+export type TripIn = S['TripIn']
+export type Trip = S['TripOut']
+export type TripDetail = S['TripDetail']
+export type Feasibility = S['FeasibilityOut']
+export type PlanSummary = S['PlanSummary']
+export type Plan = S['PlanOut']
+export type Item = S['ItemOut']
+export type CostGroup = S['CostGroup']
+export type Alternatives = S['AlternativesOut']
+export type TransportChoice = S['TransportChoice']
+export type Transport = S['TransportOut']
+export type Booking = S['BookingOut']
+export type BookingStep = S['BookingStepOut']
+export type Reminder = S['ReminderOut']
+export type Guide = S['GuideOut']
+export type Token = S['TokenOut']
+export type Direction = 'outbound' | 'return'
+
+export const API_BASE: string = import.meta.env.VITE_API_BASE ?? ''
+
+export class ApiError extends Error {
+  status: number
+  constructor(status: number, message: string) {
+    super(message)
+    this.status = status
+  }
+}
+
+async function request<T>(method: string, path: string, body?: unknown): Promise<T> {
+  const token = getToken()
+  let res: Response
+  try {
+    res = await fetch(`${API_BASE}/api${path}`, {
+      method,
+      headers: {
+        ...(body !== undefined && { 'Content-Type': 'application/json' }),
+        ...(token && { Authorization: `Bearer ${token}` }),
+      },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    })
+  } catch {
+    throw new ApiError(0, copy.errors.offline)
+  }
+  if (res.status === 204) return undefined as T
+  const data = await res.json().catch(() => null)
+  if (!res.ok) throw new ApiError(res.status, message(res.status, data))
+  return data as T
+}
+
+function message(status: number, data: { detail?: unknown } | null): string {
+  if (typeof data?.detail === 'string' && status < 500) return data.detail
+  if (Array.isArray(data?.detail)) {
+    const first = (data.detail as { msg?: string }[])[0]?.msg
+    if (first) return first.replace(/^Value error, /, '')
+  }
+  return copy.errors.server
+}
+
+const get = <T>(path: string) => request<T>('GET', path)
+const post = <T>(path: string, body?: unknown) => request<T>('POST', path, body)
+
+export const api = {
+  signup: (b: { name: string; email: string; password: string }) => post<Token>('/auth/signup', b),
+  login: (b: { email: string; password: string }) => post<Token>('/auth/login', b),
+  meta: () => get<Meta>('/meta'),
+  places: (city: string) => get<Place[]>(`/places?city=${encodeURIComponent(city)}`),
+  trips: () => get<Trip[]>('/trips'),
+  trip: (id: number) => get<TripDetail>(`/trips/${id}`),
+  createTrip: (b: TripIn) => post<TripDetail>('/trips', b),
+  updateTrip: (id: number, b: TripIn) => request<TripDetail>('PUT', `/trips/${id}`, b),
+  generate: (id: number) => post<TripDetail>(`/trips/${id}/plans`),
+  plan: (id: number) => get<Plan>(`/plans/${id}`),
+  alternatives: (plan: number, item: number) => get<Alternatives>(`/plans/${plan}/items/${item}/alternatives`),
+  swap: (plan: number, item: number, poi_id: number) => post<Plan>(`/plans/${plan}/items/${item}/swap`, { poi_id }),
+  rest: (plan: number, item: number) => post<Plan>(`/plans/${plan}/items/${item}/rest`),
+  transport: (plan: number, direction: Direction) =>
+    get<TransportChoice[]>(`/plans/${plan}/transport?direction=${direction}`),
+  swapTransport: (plan: number, direction: Direction, option_id: number) =>
+    post<Plan>(`/plans/${plan}/transport`, { direction, option_id }),
+  confirm: (plan: number) => post<Booking>(`/plans/${plan}/confirm`),
+  booking: (trip: number) => get<Booking>(`/trips/${trip}/booking`),
+  tick: (step: number, done: boolean) => request<BookingStep>('PATCH', `/booking-steps/${step}`, { done }),
+  reminders: () => get<Reminder[]>('/reminders'),
+  dismiss: (id: number) => post<void>(`/reminders/${id}/dismiss`),
+  guide: (poi: number) => get<Guide>(`/places/${poi}/guide`),
+}

@@ -1,0 +1,21 @@
+/** Plan times are wall-clock times in the city. They are read as UTC and printed as UTC, so the
+ *  traveller's own timezone never shifts them. */
+const asUtc = (iso: string) => new Date(`${iso.length === 10 ? `${iso}T00:00:00` : iso}Z`)
+const fmt = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat('en-IN', { timeZone: 'UTC', ...o })
+
+const rupees = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 })
+const day = fmt({ weekday: 'short', day: 'numeric', month: 'short' })
+const longDay = fmt({ weekday: 'long', day: 'numeric', month: 'long' })
+const time = fmt({ hour: 'numeric', minute: '2-digit', hour12: true })
+
+export const money = (n: number) => rupees.format(Math.round(n) || 0)
+export const signedMoney = (n: number) => (Math.round(n) > 0 ? `+${money(n)}` : money(n))
+export const formatDay = (iso: string) => day.format(asUtc(iso))
+export const formatLongDay = (iso: string) => longDay.format(asUtc(iso))
+export const formatTime = (iso: string) => time.format(asUtc(iso)).replace(/\s/g, '\u00a0')
+export const addDays = (isoDate: string, n: number) => {
+  const d = asUtc(isoDate)
+  d.setUTCDate(d.getUTCDate() + n)
+  return d.toISOString().slice(0, 10)
+}
+export const daysBetween = (a: string, b: string) => Math.round((+asUtc(b) - +asUtc(a)) / 86_400_000)

@@ -1,122 +1,137 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
+import { type ReactNode, useEffect, useRef } from 'react'
+import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router'
+import { api } from './api/client'
+import { signOut, useSession } from './auth'
+import { copy } from './copy'
+import { About } from './pages/About'
+import { AuthPage } from './pages/AuthPage'
+import { BookingPage } from './pages/BookingPage'
+import { ConfirmPage } from './pages/ConfirmPage'
+import { Landing } from './pages/Landing'
+import { MyTrips } from './pages/MyTrips'
+import { PlanPage } from './pages/PlanPage'
+import { TripFormPage } from './pages/TripFormPage'
+import { TripPage } from './pages/TripPage'
 
-function App() {
-  const [count, setCount] = useState(0)
+function RequireAuth({ children }: { children: ReactNode }) {
+  const session = useSession()
+  const { pathname } = useLocation()
+  return session ? children : <Navigate to="/login" replace state={{ from: pathname }} />
+}
 
+function Reminders() {
+  const qc = useQueryClient()
+  const { data } = useQuery({ queryKey: ['reminders'], queryFn: api.reminders })
+  const dismiss = useMutation({
+    mutationFn: api.dismiss,
+    onSuccess: () => qc.invalidateQueries({ queryKey: ['reminders'] }),
+  })
+  if (!data?.length) return null
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+    <aside aria-label={copy.reminders.label} className="bg-saffron-100">
+      <ul className="mx-auto max-w-6xl px-4 sm:px-6">
+        {data.map((r) => (
+          <li key={r.id} className="flex flex-wrap items-center gap-x-5 border-b border-saffron/40 py-1 last:border-0">
+            <span className="grow font-semibold">{r.message}</span>
+            <Link className="btn-text" to={`/trips/${r.trip_id}/booking`}>{copy.reminders.open}</Link>
+            <button type="button" className="btn-text" disabled={dismiss.isPending} onClick={() => dismiss.mutate(r.id)}>
+              {copy.reminders.dismiss}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </aside>
   )
 }
 
-export default App
+function Header() {
+  const session = useSession()
+  const qc = useQueryClient()
+  const item = ({ isActive }: { isActive: boolean }) =>
+    `inline-flex min-h-11 items-center font-semibold underline-offset-8 decoration-2 decoration-saffron hover:underline ${isActive ? 'underline' : ''}`
+  return (
+    <header className="bg-bay-900 text-white">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 px-4 py-2 sm:px-6">
+        <Link to="/" className="mr-auto inline-flex min-h-11 items-center font-display text-xl">{copy.app.name}</Link>
+        <nav aria-label={copy.app.menu} className="flex flex-wrap items-center gap-x-5">
+          <NavLink to="/about" className={item}>{copy.nav.about}</NavLink>
+          {session ? (
+            <>
+              <NavLink to="/trips" end className={item}>{copy.nav.myTrips}</NavLink>
+              <button
+                type="button"
+                className={item({ isActive: false })}
+                onClick={() => {
+                  signOut()
+                  qc.clear()
+                }}
+              >
+                {copy.nav.logOut}
+              </button>
+            </>
+          ) : (
+            <NavLink to="/login" className={item}>{copy.nav.logIn}</NavLink>
+          )}
+        </nav>
+      </div>
+    </header>
+  )
+}
+
+/** Move focus and scroll to the top when the page changes, as a full page load would. */
+function useRouteFocus() {
+  const { pathname } = useLocation()
+  const main = useRef<HTMLElement>(null)
+  const first = useRef(true)
+  useEffect(() => {
+    if (first.current) {
+      first.current = false
+      return
+    }
+    window.scrollTo(0, 0)
+    main.current?.focus({ preventScroll: true })
+  }, [pathname])
+  return main
+}
+
+export function App() {
+  const session = useSession()
+  const main = useRouteFocus()
+  const guard = (el: ReactNode) => <RequireAuth>{el}</RequireAuth>
+  return (
+    <div className="flex min-h-dvh flex-col">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">{copy.app.skip}</a>
+      <Header />
+      {session && <Reminders />}
+      <main id="main" ref={main} tabIndex={-1} className="grow outline-none focus-visible:shadow-none">
+        <Routes>
+          <Route path="/" element={<Landing />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/login" element={<AuthPage key="login" mode="login" />} />
+          <Route path="/signup" element={<AuthPage key="signup" mode="signup" />} />
+          <Route path="/plan" element={guard(<TripFormPage key="new" />)} />
+          <Route path="/trips" element={guard(<MyTrips />)} />
+          <Route path="/trips/:id" element={guard(<TripPage />)} />
+          <Route path="/trips/:id/edit" element={guard(<TripFormPage key="edit" />)} />
+          <Route path="/trips/:id/booking" element={guard(<BookingPage />)} />
+          <Route path="/plans/:id" element={guard(<PlanPage />)} />
+          <Route path="/plans/:id/confirm" element={guard(<ConfirmPage />)} />
+          <Route
+            path="*"
+            element={
+              <div className="page">
+                <h1>{copy.errors.notFoundTitle}</h1>
+                <p className="mt-3">{copy.errors.notFound}</p>
+                <Link className="btn-primary mt-6" to="/">{copy.errors.home}</Link>
+              </div>
+            }
+          />
+        </Routes>
+      </main>
+      <footer className="border-t border-line">
+        <p className="mx-auto max-w-6xl px-4 py-6 text-base text-muted sm:px-6">{copy.footer}</p>
+      </footer>
+    </div>
+  )
+}
