@@ -17,7 +17,7 @@ No keys are needed: the app uses sample data until you add some.
 ```bash
 git clone https://github.com/Hemanth27-DP/chennai-smart-trip-planner.git
 cd chennai-smart-trip-planner
-python3 start.py        # Windows: py start.py
+python3 start.py        # Windows: double-click start.bat, or type py start.py
 ```
 It installs what it needs, starts everything and opens http://localhost:5173. Stop with Ctrl+C.
 
@@ -71,7 +71,7 @@ The browser tests start their own API and web server. Activate the backend virtu
 ## Layout
 | Path | What it holds |
 |---|---|
-| `start.py` | Installs and runs the whole app on your computer |
+| `start.py` | Installs and runs the whole app on your computer. `start.bat` does it on Windows with a double-click |
 | `backend/app/scheduler` | Genetic algorithm, the validity rules, and the `Scheduler` interface |
 | `backend/app/clients` | Places, Routes and TTS interfaces, each with fixture and live versions, and the cache |
 | `backend/app/services` | Feasibility, filtering, budget, planning, edits, booking, reminders, Place Guide |
