@@ -125,8 +125,10 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
 
   // Rest instead of a place never costs more
   const before = await rupees(page)
+  await page.getByRole('button', { name: 'Close' }).click()
   await page.getByRole('button', { name: /^Rest instead: / }).last().click()
-  await expect(page.getByRole('button', { name: 'Add a place' })).toBeVisible()
+  await expect(page.getByText('Plan updated.')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Add a place' })).toHaveCount(2)
   expect(await rupees(page)).toBeLessThanOrEqual(before)
 
   // Transport: the current service is marked, and choices that don't fit say why
