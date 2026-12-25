@@ -26,7 +26,7 @@ def stop(message: str) -> None:
 
 
 def check_tools() -> tuple[str, str]:
-    if sys.version_info < (3, 12):
+    if sys.version_info < (3, 12):  # noqa: UP036 - this runs before anything is installed
         stop(f"Python 3.12 or newer is needed. This is {sys.version.split()[0]}. Get it from https://www.python.org/downloads/")
     node, npm = shutil.which("node"), shutil.which("npm")
     if not node or not npm:
@@ -45,7 +45,7 @@ def install(name: str, folder: Path, source: Path, command: list[str]) -> None:
         return
     print(f"Installing the {name} packages. This can take a few minutes the first time.", flush=True)
     if subprocess.run(command, cwd=source.parent).returncode:
-        stop(f"Installing the {name} packages failed. Check your internet connection and the messages above, then try again.")
+        stop(f"Installing the {name} packages failed. Check your internet connection and the messages above.")
     stamp.write_text(wanted, encoding="utf-8")
 
 
@@ -81,7 +81,8 @@ def main() -> None:
     if not PYTHON.exists():
         print("Preparing Python.", flush=True)
         venv.create(VENV, with_pip=True)
-    install("Python", VENV, BACKEND / "requirements.txt", [str(PYTHON), "-m", "pip", "install", "-q", "-r", "requirements.txt"])
+    pip = [str(PYTHON), "-m", "pip", "install", "-q", "--disable-pip-version-check", "-r", "requirements.txt"]
+    install("Python", VENV, BACKEND / "requirements.txt", pip)
     install("web", FRONTEND / "node_modules", FRONTEND / "package-lock.json", [npm, "ci", "--no-audit", "--no-fund"])
 
     running: list[subprocess.Popen] = []
