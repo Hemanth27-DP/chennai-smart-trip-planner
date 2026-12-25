@@ -1,0 +1,759 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "marina-beach",
+   "name": {"value": "Marina Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "lat": {"value": 13.05, "status": "unverified"},
+   "lng": {"value": 80.2824, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "elliots-beach",
+   "name": {"value": "Elliot's Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "lat": {"value": 12.999, "status": "unverified"},
+   "lng": {"value": 80.272, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thiruvanmiyur-beach",
+   "name": {"value": "Thiruvanmiyur Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "lat": {"value": 12.983, "status": "unverified"},
+   "lng": {"value": 80.268, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "covelong-beach",
+   "name": {"value": "Covelong Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "lat": {"value": 12.787, "status": "unverified"},
+   "lng": {"value": 80.254, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:30"]],
+     "tue": [["06:00", "18:30"]],
+     "wed": [["06:00", "18:30"]],
+     "thu": [["06:00", "18:30"]],
+     "fri": [["06:00", "18:30"]],
+     "sat": [["06:00", "18:30"]],
+     "sun": [["06:00", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kapaleeshwarar-temple",
+   "name": {"value": "Kapaleeshwarar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "lat": {"value": 13.0337, "status": "unverified"},
+   "lng": {"value": 80.2698, "status": "unverified"},
+   "rating": {"value": 4.7, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "tue": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "wed": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "thu": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "fri": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "sat": [["05:30", "12:00"], ["16:00", "21:00"]],
+     "sun": [["05:30", "12:00"], ["16:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "parthasarathy-temple",
+   "name": {"value": "Parthasarathy Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "lat": {"value": 13.0539, "status": "unverified"},
+   "lng": {"value": 80.277, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "tue": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "wed": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "thu": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "fri": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "sat": [["06:00", "12:00"], ["16:00", "21:00"]],
+     "sun": [["06:00", "12:00"], ["16:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ashtalakshmi-temple",
+   "name": {"value": "Ashtalakshmi Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "lat": {"value": 12.9925, "status": "unverified"},
+   "lng": {"value": 80.27, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "tue": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "wed": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "thu": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "fri": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "sat": [["06:30", "12:00"], ["16:00", "20:30"]],
+     "sun": [["06:30", "12:00"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "vadapalani-murugan-temple",
+   "name": {"value": "Vadapalani Murugan Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "lat": {"value": 13.0525, "status": "unverified"},
+   "lng": {"value": 80.2122, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "tue": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "wed": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "thu": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "fri": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "sat": [["06:00", "12:30"], ["16:00", "21:00"]],
+     "sun": [["06:00", "12:30"], ["16:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 40, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "marundeeswarar-temple",
+   "name": {"value": "Marundeeswarar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "lat": {"value": 12.9855, "status": "unverified"},
+   "lng": {"value": 80.261, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:00"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:00"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 40, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "fort-museum",
+   "name": {"value": "Fort Museum, Fort St. George", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 13.0796, "status": "unverified"},
+   "lng": {"value": 80.2875, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 5, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "san-thome-basilica",
+   "name": {"value": "San Thome Basilica", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 13.0336, "status": "unverified"},
+   "lng": {"value": 80.2779, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "20:00"]],
+     "tue": [["06:00", "20:00"]],
+     "wed": [["06:00", "20:00"]],
+     "thu": [["06:00", "20:00"]],
+     "fri": [["06:00", "20:00"]],
+     "sat": [["06:00", "20:00"]],
+     "sun": [["06:00", "20:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "vivekananda-house",
+   "name": {"value": "Vivekananda House", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 13.0496, "status": "unverified"},
+   "lng": {"value": 80.2806, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["10:00", "12:30"], ["15:00", "19:00"]],
+     "wed": [["10:00", "12:30"], ["15:00", "19:00"]],
+     "thu": [["10:00", "12:30"], ["15:00", "19:00"]],
+     "fri": [["10:00", "12:30"], ["15:00", "19:00"]],
+     "sat": [["10:00", "12:30"], ["15:00", "19:00"]],
+     "sun": [["10:00", "12:30"], ["15:00", "19:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "valluvar-kottam",
+   "name": {"value": "Valluvar Kottam", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 13.0544, "status": "unverified"},
+   "lng": {"value": 80.2418, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:00", "17:30"]],
+     "tue": [["08:00", "17:30"]],
+     "wed": [["08:00", "17:30"]],
+     "thu": [["08:00", "17:30"]],
+     "fri": [["08:00", "17:30"]],
+     "sat": [["08:00", "17:30"]],
+     "sun": [["08:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 3, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "st-thomas-mount",
+   "name": {"value": "St. Thomas Mount", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 13.0063, "status": "unverified"},
+   "lng": {"value": 80.1928, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "20:00"]],
+     "tue": [["06:00", "20:00"]],
+     "wed": [["06:00", "20:00"]],
+     "thu": [["06:00", "20:00"]],
+     "fri": [["06:00", "20:00"]],
+     "sat": [["06:00", "20:00"]],
+     "sun": [["06:00", "20:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "dakshinachitra",
+   "name": {"value": "DakshinaChitra Museum", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 12.823, "status": "unverified"},
+   "lng": {"value": 80.243, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "18:00"]],
+     "tue": [],
+     "wed": [["10:00", "18:00"]],
+     "thu": [["10:00", "18:00"]],
+     "fri": [["10:00", "18:00"]],
+     "sat": [["10:00", "18:00"]],
+     "sun": [["10:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 120, "status": "unverified"},
+   "visit_max": {"value": 210, "status": "unverified"},
+   "entry_fee": {"value": 150, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "shore-temple",
+   "name": {"value": "Shore Temple, Mahabalipuram", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "lat": {"value": 12.6166, "status": "unverified"},
+   "lng": {"value": 80.1993, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 40, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "government-museum",
+   "name": {"value": "Government Museum, Egmore", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "lat": {"value": 13.0705, "status": "unverified"},
+   "lng": {"value": 80.257, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:30", "17:00"]],
+     "tue": [["09:30", "17:00"]],
+     "wed": [["09:30", "17:00"]],
+     "thu": [["09:30", "17:00"]],
+     "fri": [],
+     "sat": [["09:30", "17:00"]],
+     "sun": [["09:30", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 180, "status": "unverified"},
+   "entry_fee": {"value": 15, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "birla-planetarium",
+   "name": {"value": "B. M. Birla Planetarium", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "lat": {"value": 13.0115, "status": "unverified"},
+   "lng": {"value": 80.244, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["10:00", "17:45"]],
+     "wed": [["10:00", "17:45"]],
+     "thu": [["10:00", "17:45"]],
+     "fri": [["10:00", "17:45"]],
+     "sat": [["10:00", "17:45"]],
+     "sun": [["10:00", "17:45"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 60, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rail-museum",
+   "name": {"value": "Chennai Rail Museum", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "lat": {"value": 13.1, "status": "unverified"},
+   "lng": {"value": 80.209, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["10:00", "18:00"]],
+     "wed": [["10:00", "18:00"]],
+     "thu": [["10:00", "18:00"]],
+     "fri": [["10:00", "18:00"]],
+     "sat": [["10:00", "18:00"]],
+     "sun": [["10:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 40, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "guindy-national-park",
+   "name": {"value": "Guindy National Park", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "lat": {"value": 13.004, "status": "unverified"},
+   "lng": {"value": 80.237, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:30"]],
+     "tue": [],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 60, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "semmozhi-poonga",
+   "name": {"value": "Semmozhi Poonga", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "lat": {"value": 13.0508, "status": "unverified"},
+   "lng": {"value": 80.252, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "19:30"]],
+     "tue": [["10:00", "19:30"]],
+     "wed": [["10:00", "19:30"]],
+     "thu": [["10:00", "19:30"]],
+     "fri": [["10:00", "19:30"]],
+     "sat": [["10:00", "19:30"]],
+     "sun": [["10:00", "19:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 15, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "vandalur-zoo",
+   "name": {"value": "Arignar Anna Zoological Park", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "lat": {"value": 12.879, "status": "unverified"},
+   "lng": {"value": 80.0815, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 150, "status": "unverified"},
+   "visit_max": {"value": 240, "status": "unverified"},
+   "entry_fee": {"value": 200, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "crocodile-bank",
+   "name": {"value": "Madras Crocodile Bank", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "lat": {"value": 12.744, "status": "unverified"},
+   "lng": {"value": 80.24, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["09:00", "17:30"]],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 75, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 60, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "theosophical-society",
+   "name": {"value": "Theosophical Society Gardens", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "lat": {"value": 13.0105, "status": "unverified"},
+   "lng": {"value": 80.268, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "tue": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "wed": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "thu": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "fri": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "sat": [["08:30", "10:00"], ["14:00", "16:00"]],
+     "sun": []
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "pondy-bazaar",
+   "name": {"value": "Pondy Bazaar, T. Nagar", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "lat": {"value": 13.04, "status": "unverified"},
+   "lng": {"value": 80.237, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "21:30"]],
+     "tue": [["10:00", "21:30"]],
+     "wed": [["10:00", "21:30"]],
+     "thu": [["10:00", "21:30"]],
+     "fri": [["10:00", "21:30"]],
+     "sat": [["10:00", "21:30"]],
+     "sun": [["10:00", "21:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "express-avenue",
+   "name": {"value": "Express Avenue Mall", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "lat": {"value": 13.0588, "status": "unverified"},
+   "lng": {"value": 80.2641, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "22:00"]],
+     "tue": [["10:00", "22:00"]],
+     "wed": [["10:00", "22:00"]],
+     "thu": [["10:00", "22:00"]],
+     "fri": [["10:00", "22:00"]],
+     "sat": [["10:00", "22:00"]],
+     "sun": [["10:00", "22:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "photo_refs": [],
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}
