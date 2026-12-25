@@ -1,6 +1,6 @@
-# Build report, Phases 0 to 5b
+# Build report, Phases 0 to 5b and 7
 
-Checked on 25 December 2026: 147 backend tests pass, and 8 browser tests pass (4 flows, each at desktop and phone
+Checked on 25 December 2026: 161 backend tests pass, and 10 browser tests pass (5 flows, each at desktop and phone
 size, with automatic accessibility checks). GitHub runs the same checks and builds the Docker image on every push. The demo
 also ran on PostgreSQL 16. Feature-by-feature results: `TEST-RECORD.md`. Never tried: any live Google, Azure or email call.
 
@@ -85,6 +85,14 @@ Google Flights and Booking.com are search sites, not the airline's or hotel's ow
 
 **Improve:** record the audio (low, high); supply text for the 4 missing places (low, medium); native speakers check pronunciation (low, medium).
 
+## Phase 7: comparison and user study
+**Check:** read `docs/benchmark/README.md`; send feedback from the page footer, change it, then run `python -m scripts.export_feedback`.
+1. *Which method is better?* Simulated annealing scored 0.5% to 8% higher at every size, in about the same time. It can add and remove stops; the paper's mutation cannot.
+2. *Then why does the app use the genetic algorithm?* The project follows the paper and compares against it. Both give valid plans in under a second.
+3. *Does higher fitness mean a better trip?* Not shown. Fitness is our formula. The feedback form is there to ask people, and nobody has answered yet.
+
+**Improve:** let mutation add and remove stops (low, high); run the study with 15 to 20 people (medium, high); tune both methods (medium, medium).
+
 ## Redesign
 The layout takes pickyourtrail.com as its example (photo start page with a trip search, filterable place cards, photo plan
 cards, day tabs). No text, images or branding were copied, and there are no invented reviews or customer numbers.
@@ -97,8 +105,8 @@ Put values in `.env` in the repo root, never in chat.
 
 **`GOOGLE_MAPS_SERVER_KEY`**
 1. In https://console.cloud.google.com create a project and turn on billing.
-2. APIs & Services > Library: enable **Places API (New)** and **Routes API**.
-3. APIs & Services > Credentials > Create credentials > API key. Restrict it to those two APIs, and to your server's IP address once it is deployed.
+2. APIs & Services > Library: enable **Places API (New)**, **Routes API** and **Street View Static API** (the last one is for `python -m scripts.check_street_view`).
+3. APIs & Services > Credentials > Create credentials > API key. Restrict it to those three APIs, and to your server's IP address once it is deployed.
 4. Set a budget alert under Billing before the first call.
 
 **`GOOGLE_MAPS_BROWSER_KEY`**: enable **Maps Embed API**, create a second key, restrict it to that API and to the

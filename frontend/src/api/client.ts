@@ -22,6 +22,7 @@ export type Booking = S['BookingOut']
 export type BookingStep = S['BookingStepOut']
 export type Reminder = S['ReminderOut']
 export type Guide = S['GuideOut']
+export type Feedback = S['FeedbackIn']
 export type Token = S['TokenOut']
 export type Direction = 'outbound' | 'return'
 
@@ -92,5 +93,7 @@ export const api = {
   tick: (step: number, done: boolean) => request<BookingStep>('PATCH', `/booking-steps/${step}`, { done }),
   reminders: () => get<Reminder[]>('/reminders'),
   dismiss: (id: number) => post<void>(`/reminders/${id}/dismiss`),
+  feedback: () => get<Feedback | null>('/feedback'),
+  sendFeedback: (b: Feedback) => request<Feedback>('PUT', '/feedback', b),
   guide: (poi: number) => get<Guide>(`/places/${poi}/guide`),
 }

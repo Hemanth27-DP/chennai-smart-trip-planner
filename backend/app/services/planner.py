@@ -30,6 +30,7 @@ from .travel import legs_between
 HUB_IN, HUB_OUT = "hub_in", "hub_out"
 MAX_PLACES = {"fixture": 30, "google": 12}  # live route lookups are billed per pair of places
 LOCAL_RESERVE = 0.15  # share of the money left after intercity fares that the hotel may not use
+DEFAULT_SCHEDULER = GeneticScheduler  # a project rule: the app schedules with the genetic algorithm only
 MODE_ORDER = ["train", "bus", "flight"]
 
 Rests = dict[int, list[tuple[int, int]]]  # day -> [(start, end)]
@@ -203,7 +204,7 @@ def store(plan: Plan, ctx: Context, schedule: Schedule, rests: Rests) -> None:
 
 def generate(db: Session, trip: Trip, scheduler: Scheduler | None = None) -> None:
     """One plan per transport mode sold from the origin. Replaces any earlier plans for the trip."""
-    scheduler = scheduler or GeneticScheduler()
+    scheduler = scheduler or DEFAULT_SCHEDULER()
     options, hotels = transport_for(db, trip), _load(db, Hotel, trip)
     pois = matching(_load(db, POI, trip), trip.interests)
     trip.plans.clear()

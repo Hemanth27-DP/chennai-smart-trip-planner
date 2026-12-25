@@ -325,3 +325,15 @@ class GuideOut(BaseModel):
 
 class ErrorOut(BaseModel):
     detail: str
+
+
+Rating = Annotated[int, Field(ge=1, le=5, description="1 = strongly disagree, 5 = strongly agree")]
+
+
+class FeedbackIn(Out):
+    easy: Rating
+    interests: Rating
+    realistic: Rating
+    costs: Rating
+    reuse: Rating
+    comment: Annotated[str, StringConstraints(strip_whitespace=True, max_length=1000)] = ""

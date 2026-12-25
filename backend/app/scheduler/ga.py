@@ -50,6 +50,68 @@ def fitness(p: Problem, s: Schedule) -> float:
     return total
 
 
+def random_schedule(p: Problem, rng: random.Random) -> Schedule:
+    """Fill each day from the start with random places that fit. May still break a rule, so check it."""
+    unused = list(p.places)
+    rng.shuffle(unused)
+    unused.sort(key=lambda i: i not in p.must_see)
+    left = p.spend_cap
+    out: Schedule = []
+    for w in p.days:
+        visits: list[Visit] = []
+        prev, prev_end, spent = HOTEL, w.start, 0.0
+        for _ in range(rng.randint(1, VISITS_PER_DAY + 1)):
+            for pid in unused:
+                place = p.places[pid]
+                after = prev_end + rng.choice([0, 0, 0, 15, 30])
+                v = fit_visit(p, place, w, prev, prev_end, HOTEL, w.end, bounds=(after, w.end),
+                              length=rng.randrange(place.visit_min, place.visit_max + 1, STEP))
+                if v is None:
+                    continue
+                if left is not None and spend(p, [[*visits, v]]) > left:
+                    continue
+                visits.append(v)
+                unused.remove(pid)
+                prev, prev_end, spent = pid, v.end, spend(p, [visits])
+                break
+            else:
+                break
+        if left is not None:
+            left -= spent
+        out.append(visits)
+    return out
+
+
+def cross(p: Problem, a: Schedule, b: Schedule) -> Schedule:
+    """Keep a's events up to its middle one, then take b's events that start later."""
+    events = [(d, v) for d, visits in enumerate(a) for v in visits]
+    if not events:
+        return b
+    cut_day, cut = events[(len(events) - 1) // 2]
+    return [a[d] if d < cut_day else b[d] if d > cut_day else
+            [v for v in a[d] if v.start <= cut.start] + [v for v in b[d] if v.start >= cut.end]
+            for d in range(len(p.days))]
+
+
+def replace_one(p: Problem, s: Schedule, rng: random.Random) -> Schedule:
+    """Swap one visit for an unused place in the same gap. Returns s unchanged if it does not fit."""
+    spots = [(d, i) for d, visits in enumerate(s) for i in range(len(visits))]
+    used = {v.place_id for visits in s for v in visits}
+    unused = [i for i in p.places if i not in used]
+    if not spots or not unused:
+        return s
+    d, i = rng.choice(spots)
+    place = p.places[rng.choice(unused)]
+    w, visits, old = p.days[d], s[d], s[d][i]
+    prev, prev_end = (visits[i - 1].place_id, visits[i - 1].end) if i else (HOTEL, w.start)
+    nxt, nxt_start = (visits[i + 1].place_id, visits[i + 1].start) if i + 1 < len(visits) else (HOTEL, w.end)
+    v = fit_visit(p, place, w, prev, prev_end, nxt, nxt_start, prefer=old.start,
+                  length=rng.randrange(place.visit_min, place.visit_max + 1, STEP))
+    if v is None:
+        return s
+    return [visits[:i] + [v] + visits[i + 1:] if k == d else day for k, day in enumerate(s)]
+
+
 class GeneticScheduler:
     name = "genetic"
 
@@ -69,17 +131,17 @@ class GeneticScheduler:
         for _ in range(self.population * 5):
             if len(pop) >= self.population:
                 break
-            consider(self._random(problem, rng))
+            consider(random_schedule(problem, rng))
         consider([[] for _ in problem.days])  # staying in is always valid, so there is always an answer
         ranked = self._rank(pop)
         for _ in range(self.generations):
             parents = ranked
             for _ in range(self.population):
                 a, b = self._roulette(parents, rng), self._roulette(parents, rng)
-                child = self._cross(problem, a, b) if rng.random() < self.crossover else a
+                child = cross(problem, a, b) if rng.random() < self.crossover else a
                 consider(child)
                 if rng.random() < self.mutation:
-                    consider(self._mutate(problem, child, rng))
+                    consider(replace_one(problem, child, rng))
             ranked = self._rank(pop)
             pop = {tuple(map(tuple, s)): (f, s) for f, s in ranked}
         best = ranked[0]
@@ -92,63 +154,3 @@ class GeneticScheduler:
     def _roulette(ranked: list[tuple[float, Schedule]], rng: random.Random) -> Schedule:
         low = min(0, ranked[-1][0])
         return rng.choices([s for _, s in ranked], [f - low + 1e-6 for f, _ in ranked])[0]
-
-    @staticmethod
-    def _random(p: Problem, rng: random.Random) -> Schedule:
-        unused = list(p.places)
-        rng.shuffle(unused)
-        unused.sort(key=lambda i: i not in p.must_see)
-        left = p.spend_cap
-        out: Schedule = []
-        for w in p.days:
-            visits: list[Visit] = []
-            prev, prev_end, spent = HOTEL, w.start, 0.0
-            for _ in range(rng.randint(1, VISITS_PER_DAY + 1)):
-                for pid in unused:
-                    place = p.places[pid]
-                    after = prev_end + rng.choice([0, 0, 0, 15, 30])
-                    v = fit_visit(p, place, w, prev, prev_end, HOTEL, w.end, bounds=(after, w.end),
-                                  length=rng.randrange(place.visit_min, place.visit_max + 1, STEP))
-                    if v is None:
-                        continue
-                    if left is not None and spend(p, [[*visits, v]]) > left:
-                        continue
-                    visits.append(v)
-                    unused.remove(pid)
-                    prev, prev_end, spent = pid, v.end, spend(p, [visits])
-                    break
-                else:
-                    break
-            if left is not None:
-                left -= spent
-            out.append(visits)
-        return out
-
-    @staticmethod
-    def _cross(p: Problem, a: Schedule, b: Schedule) -> Schedule:
-        """Keep a's events up to its middle one, then take b's events that start later."""
-        events = [(d, v) for d, visits in enumerate(a) for v in visits]
-        if not events:
-            return b
-        cut_day, cut = events[(len(events) - 1) // 2]
-        return [a[d] if d < cut_day else b[d] if d > cut_day else
-                [v for v in a[d] if v.start <= cut.start] + [v for v in b[d] if v.start >= cut.end]
-                for d in range(len(p.days))]
-
-    @staticmethod
-    def _mutate(p: Problem, s: Schedule, rng: random.Random) -> Schedule:
-        spots = [(d, i) for d, visits in enumerate(s) for i in range(len(visits))]
-        used = {v.place_id for visits in s for v in visits}
-        unused = [i for i in p.places if i not in used]
-        if not spots or not unused:
-            return s
-        d, i = rng.choice(spots)
-        place = p.places[rng.choice(unused)]
-        w, visits, old = p.days[d], s[d], s[d][i]
-        prev, prev_end = (visits[i - 1].place_id, visits[i - 1].end) if i else (HOTEL, w.start)
-        nxt, nxt_start = (visits[i + 1].place_id, visits[i + 1].start) if i + 1 < len(visits) else (HOTEL, w.end)
-        v = fit_visit(p, place, w, prev, prev_end, nxt, nxt_start, prefer=old.start,
-                      length=rng.randrange(place.visit_min, place.visit_max + 1, STEP))
-        if v is None:
-            return s
-        return [visits[:i] + [v] + visits[i + 1:] if k == d else day for k, day in enumerate(s)]

@@ -213,6 +213,27 @@ test('details from the start page survive signing up', async ({ page }) => {
   await accessible(page)
 })
 
+test('feedback can be sent, seen again and changed', async ({ page }) => {
+  await signUp(page)
+  await page.getByRole('link', { name: 'Give feedback' }).click()
+  await page.getByRole('button', { name: 'Send feedback' }).click()
+  await expect(page.getByText('Choose a rating.')).toHaveCount(5)
+  await expect(page.getByRole('radio').first()).toBeFocused()
+  const pick = (question: string, n: string) => page.getByRole('group', { name: question }).getByText(n, { exact: true }).click()
+  for (const q of ['easy to use', 'matched what I like', 'in real life', 'costs were clear']) await pick(q, '4')
+  await pick('plan a trip', '5')
+  await page.getByLabel('Anything else?').fill('Clear costs.')
+  await shot(page, 'feedback')
+  await accessible(page)
+  await page.getByRole('button', { name: 'Send feedback' }).click()
+  await expect(page.getByText('Your feedback is saved')).toBeVisible()
+  await page.reload()
+  await expect(page.getByLabel('Anything else?')).toHaveValue('Clear costs.')
+  await pick('easy to use', '2')
+  await page.getByRole('button', { name: 'Update my feedback' }).click()
+  await expect(page.getByText('Your feedback is saved')).toBeVisible()
+})
+
 test('errors are explained and can be retried', async ({ page }) => {
   await signUp(page)
   await page.route('**/api/trips', (r) => r.fulfill({ status: 500, body: 'oops' }))

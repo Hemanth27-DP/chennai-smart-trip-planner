@@ -30,6 +30,8 @@ To start clean, stop the API and delete `backend/var/app.db`.
 Run from `backend` with the virtual environment active.
 | Command | What it does |
 |---|---|
+| `python -m scripts.benchmark` | Compare the schedulers, see `docs/benchmark` |
+| `python -m scripts.export_feedback` | Save the user study answers as CSV, without names |
 | `python -m scripts.seed` | Load `data/cities` into the database |
 | `python -m scripts.fetch_wikipedia` | Copy descriptions and narration text from Wikipedia, word for word |
 | `python -m scripts.check_street_view` | Record which places have 360° imagery |

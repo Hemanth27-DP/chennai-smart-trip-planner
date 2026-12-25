@@ -353,6 +353,24 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/feedback": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** My Feedback */
+        get: operations["my_feedback"];
+        /** Send Feedback */
+        put: operations["send_feedback"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -511,6 +529,39 @@ export interface components {
             nights: number;
             /** Warnings */
             warnings: string[];
+        };
+        /** FeedbackIn */
+        FeedbackIn: {
+            /**
+             * Easy
+             * @description 1 = strongly disagree, 5 = strongly agree
+             */
+            easy: number;
+            /**
+             * Interests
+             * @description 1 = strongly disagree, 5 = strongly agree
+             */
+            interests: number;
+            /**
+             * Realistic
+             * @description 1 = strongly disagree, 5 = strongly agree
+             */
+            realistic: number;
+            /**
+             * Costs
+             * @description 1 = strongly disagree, 5 = strongly agree
+             */
+            costs: number;
+            /**
+             * Reuse
+             * @description 1 = strongly disagree, 5 = strongly agree
+             */
+            reuse: number;
+            /**
+             * Comment
+             * @default
+             */
+            comment: string;
         };
         /** GuideEmbed */
         GuideEmbed: {
@@ -2060,6 +2111,59 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    my_feedback: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FeedbackIn"] | null;
+                };
+            };
+        };
+    };
+    send_feedback: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FeedbackIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FeedbackIn"];
                 };
             };
             /** @description Validation Error */
