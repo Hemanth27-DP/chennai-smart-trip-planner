@@ -1,4 +1,5 @@
 import { type ReactNode, useEffect, useId, useRef } from 'react'
+import type { Photo } from '../api/client'
 import { copy } from '../copy'
 
 export function Tag({ tone = 'sand', children }: { tone?: 'sand' | 'bay' | 'clay' | 'saffron'; children: ReactNode }) {
@@ -14,10 +15,21 @@ export function Tag({ tone = 'sand', children }: { tone?: 'sand' | 'bay' | 'clay
 export const Sample = () => <Tag>{copy.tags.sample}</Tag>
 export const Est = () => <span className="text-sm text-muted">{copy.tags.est}</span>
 
+/** Who took a photo, where it is from and its licence. Free licences require all three. */
+export function Credit({ photo: p }: { photo: Pick<Photo, 'author' | 'author_url' | 'source' | 'licence' | 'licence_url'> }) {
+  const out = { className: 'underline underline-offset-2', target: '_blank', rel: 'noreferrer' }
+  return (
+    <p className="text-sm text-muted">
+      {copy.credits.by(p.author)}, {p.author_url ? <a {...out} href={p.author_url}>{p.source}</a> : p.source}
+      {p.licence && <>, {p.licence_url ? <a {...out} href={p.licence_url}>{p.licence}</a> : p.licence}</>}
+    </p>
+  )
+}
+
 export function Notice({ tone = 'saffron', children, role }: { tone?: 'saffron' | 'clay' | 'bay'; children: ReactNode; role?: string }) {
   const tones = { saffron: 'bg-saffron-100', clay: 'bg-clay-100', bay: 'bg-bay-100' }
   return (
-    <div role={role} className={`rounded-md px-4 py-3 ${tones[tone]}`}>
+    <div role={role} className={`rounded-xl px-4 py-3 ${tones[tone]}`}>
       {children}
     </div>
   )
@@ -94,7 +106,7 @@ export function Dialog({ title, onClose, children, wide }: { title: string; onCl
       aria-labelledby={id}
       onClose={onClose}
       onClick={(e) => e.target === ref.current && ref.current?.close()}
-      className={`max-h-[90dvh] w-[calc(100vw-2rem)] rounded-lg bg-sand p-0 text-ink ${wide ? 'max-w-3xl' : 'max-w-xl'}`}
+      className={`max-h-[90dvh] w-[calc(100vw-2rem)] rounded-2xl bg-sand p-0 text-ink ${wide ? 'max-w-3xl' : 'max-w-xl'}`}
     >
       <div className="p-5 sm:p-7">
         <div className="mb-4 flex items-start justify-between gap-4">

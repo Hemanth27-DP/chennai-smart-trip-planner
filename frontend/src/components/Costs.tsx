@@ -11,6 +11,16 @@ export function BudgetTag({ plan }: { plan: PlanSummary }) {
   )
 }
 
+/** How much of the budget the plan uses. The words next to it say the same thing. */
+export function BudgetBar({ plan }: { plan: PlanSummary }) {
+  const budget = plan.total_cost + plan.remaining
+  return (
+    <div aria-hidden="true" className="h-2 overflow-hidden rounded-full bg-bay-100">
+      <div className={`h-full rounded-full ${plan.within_budget ? 'bg-bay-700' : 'bg-clay'}`} style={{ width: `${Math.min(100, (plan.total_cost / budget) * 100)}%` }} />
+    </div>
+  )
+}
+
 /** Itemised costs, always in the same order. */
 export function Costs({ plan, budget, detailed }: { plan: PlanSummary; budget?: number; detailed?: boolean }) {
   return (

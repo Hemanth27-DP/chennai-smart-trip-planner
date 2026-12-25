@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
 import { api, type Trip } from '../api/client'
+import { PageHead } from '../components/PageHead'
 import { ErrorState, Loading, Tag } from '../components/ui'
 import { copy } from '../copy'
 import { formatDay, money } from '../format'
@@ -9,12 +10,11 @@ export function MyTrips() {
   const c = copy.trips
   const trips = useQuery({ queryKey: ['trips'], queryFn: api.trips })
   return (
-    <div className="page max-w-4xl">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1>{c.title}</h1>
-        {!!trips.data?.length && <Link className="btn-primary" to="/plan">{copy.nav.plan}</Link>}
-      </div>
-      <div className="mt-8">
+    <>
+      <PageHead title={c.title} width="max-w-4xl">
+        {!!trips.data?.length && <Link className="btn-primary mt-2" to="/plan">{copy.nav.plan}</Link>}
+      </PageHead>
+      <div className="page max-w-4xl">
         {trips.error ? (
           <ErrorState error={trips.error} retry={() => void trips.refetch()} />
         ) : !trips.data ? (
@@ -29,7 +29,7 @@ export function MyTrips() {
           <ul className="space-y-4">{trips.data.map((t) => <Row key={t.id} trip={t} />)}</ul>
         )}
       </div>
-    </div>
+    </>
   )
 }
 
@@ -42,13 +42,19 @@ function Row({ trip: t }: { trip: Trip }) {
   }[t.status]
   const name = copy.trip.heading(t.origin, t.city_name)
   return (
-    <li className="panel flex flex-wrap items-center justify-between gap-x-6 gap-y-3 p-5">
-      <div>
-        <h2 className="text-2xl!">{name}</h2>
-        <p className="mt-1">{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}, {money(t.budget)}</p>
-        <p className="mt-2"><Tag tone={t.status === 'confirmed' ? 'bay' : t.status === 'draft' ? 'saffron' : 'sand'}>{c.status[t.status]}</Tag></p>
+    <li className="panel flex overflow-hidden">
+      <p aria-hidden="true" className="grid w-20 shrink-0 content-center border-r-2 border-dashed border-white bg-bay-900 text-center text-white sm:w-28">
+        <span className="font-display text-4xl leading-none sm:text-5xl">{Number(t.depart_date.slice(8))}</span>
+        <span className="mt-1 font-semibold">{formatDay(t.depart_date).split(' ').at(-1)}</span>
+      </p>
+      <div className="flex grow flex-wrap items-center justify-between gap-x-6 gap-y-3 p-4 sm:p-5">
+        <div>
+          <h2 className="text-2xl!">{name}</h2>
+          <p className="mt-1">{formatDay(t.depart_date)} – {formatDay(t.return_date)}, {copy.people(t.group_size)}, {money(t.budget)}</p>
+          <p className="mt-2"><Tag tone={t.status === 'confirmed' ? 'bay' : t.status === 'draft' ? 'saffron' : 'sand'}>{c.status[t.status]}</Tag></p>
+        </div>
+        <Link className="btn-quiet" to={to} aria-label={`${label}: ${name}, ${formatDay(t.depart_date)}`}>{label}</Link>
       </div>
-      <Link className="btn-quiet" to={to} aria-label={`${label}: ${name}, ${formatDay(t.depart_date)}`}>{label}</Link>
     </li>
   )
 }

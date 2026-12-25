@@ -31,6 +31,7 @@ def read(client, auth, poi):
 
 def test_without_keys_or_content_every_tab_explains_itself(client, auth, db, poi):
     poi.youtube_embed_id = poi.description_text = None
+    poi.photo_refs = []
     db.query(PlaceAudio).delete()
     db.commit()
     g = read(client, auth, poi)
@@ -41,6 +42,17 @@ def test_without_keys_or_content_every_tab_explains_itself(client, auth, db, poi
     assert g["description"] is None and g["description_source"] is None
     assert client.get("/api/places/99999/guide", headers=auth).status_code == 404
     assert client.get(f"/api/places/{poi.id}/guide").status_code == 401
+
+
+def test_seeded_photos_are_served_with_their_credit(client, auth, poi):
+    for p in client.get("/api/places").json():
+        if p["photo"] is None:
+            continue
+        assert p["photo"]["author"] and p["photo"]["licence"] and p["photo"]["author_url"].startswith("https://commons.")
+        assert client.get(p["photo"]["url"]).headers["content-type"] == "image/webp"
+        assert client.get(p["photo"]["thumb_url"]).status_code == 200
+    photos = read(client, auth, poi)["photos"]
+    assert len(photos["items"]) == 2 and photos["reason"] is None and photos["items"][0]["caption"]
 
 
 def test_street_view_only_embeds_when_checked(client, auth, db, poi, monkeypatch):

@@ -648,12 +648,26 @@ export interface components {
         PhotoOut: {
             /** Url */
             url: string;
+            /**
+             * Thumb Url
+             * @description Small version for cards
+             */
+            thumb_url?: string | null;
+            /** Caption */
+            caption?: string | null;
             /** Author */
             author: string;
-            /** Author Url */
+            /**
+             * Author Url
+             * @description Where the photo or its author can be found
+             */
             author_url: string | null;
             /** Source */
             source: string;
+            /** Licence */
+            licence?: string | null;
+            /** Licence Url */
+            licence_url?: string | null;
         };
         /** PlaceOut */
         PlaceOut: {
@@ -678,6 +692,8 @@ export interface components {
              * @description False while the seed values are unverified
              */
             verified: boolean;
+            /** @description Cover photo, freely licensed; the credit must be shown */
+            photo: components["schemas"]["PhotoOut"] | null;
         };
         /** PlanOut */
         PlanOut: {

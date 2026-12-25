@@ -2,6 +2,7 @@ import { useMutation, useQuery } from '@tanstack/react-query'
 import { api, type Direction, type Item, type Plan } from '../api/client'
 import { copy } from '../copy'
 import { formatDay, formatTime, money, signedMoney } from '../format'
+import { PlacePhoto } from './Photo'
 import { Dialog, ErrorState, FormError, Loading, Sample } from './ui'
 
 const c = copy.plan
@@ -28,8 +29,9 @@ export function SwapDialog({ plan, item, onDone, onClose }: { plan: Plan; item: 
           <p className="text-muted">{c.swapLead}</p>
           <ul className="mt-4 space-y-3">
             {options.data.options.map((o) => (
-              <li key={o.poi.id} className="panel flex flex-wrap items-center justify-between gap-3 p-4">
-                <div>
+              <li key={o.poi.id} className="panel flex flex-wrap items-center gap-4 p-3">
+                <PlacePhoto place={o.poi} className="size-20 shrink-0 rounded-xl" />
+                <div className="min-w-0 grow basis-40">
                   <h3>{o.poi.name}</h3>
                   <p className="text-base text-muted">
                     {formatTime(o.start)} – {formatTime(o.end)}. {c.fromPrevious(o.travel_minutes)}.

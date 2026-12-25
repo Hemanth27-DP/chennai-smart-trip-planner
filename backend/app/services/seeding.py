@@ -10,7 +10,7 @@ from ..models import POI, City, Hotel, LocalRate, PlaceAudio, TransportOption
 
 DATA = BACKEND / "data" / "cities"
 MARKED = ["name", "category", "lat", "lng", "rating", "opening_hours", "visit_min", "visit_max", "entry_fee"]
-PLAIN = ["place_id", "photo_refs", "description_text", "description_source", "street_view_ok", "youtube_embed_id"]
+PLAIN = ["place_id", "description_text", "description_source", "street_view_ok", "youtube_embed_id"]
 
 
 def _read(folder: Path, name: str) -> dict:
@@ -32,12 +32,25 @@ def _without(d: dict, *keys: str) -> dict:
     return {k: v for k, v in d.items() if k not in keys}
 
 
+def _photos(folder: Path) -> dict[str, list[dict]]:
+    """Photos are optional for a city. Each keeps its credit next to its address."""
+    if not (folder / "photos.json").exists():
+        return {}
+    base = f"/media/cities/{folder.name}/photos"
+    return {slug: [{"url": f"{base}/{p['file']}.webp", "thumb_url": f"{base}/{p['file']}-small.webp",
+                    "caption": p["caption"], "author": p["author"], "author_url": p["source_url"],
+                    "source": "Wikimedia Commons", "licence": p["licence"], "licence_url": p["licence_url"]} for p in photos]
+            for slug, photos in _read(folder, "photos")["photos"].items()}
+
+
 def seed_city(db: Session, folder: Path) -> City:
     transport = _read(folder, "transport")["origins"]
     city = _upsert(db, City, {"slug": folder.name}, _without(_read(folder, "city"), "slug", "status", "_note")
                    | {"origins": [{"name": o["name"], "codes": o["codes"]} for o in transport]})
+    photos = _photos(folder)
     for p in _read(folder, "pois")["pois"]:
         values = {f: p[f]["value"] for f in MARKED} | {f: p[f] for f in PLAIN}
+        values["photo_refs"] = photos.get(p["slug"], [])
         values["verified"] = all(p[f]["status"] == "verified" for f in MARKED)
         _upsert(db, POI, {"slug": p["slug"]}, values | {"city_id": city.id})
     for h in _read(folder, "hotels")["hotels"]:
