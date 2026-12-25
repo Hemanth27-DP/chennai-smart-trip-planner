@@ -6,69 +6,368 @@
     "value": "jURmiTbbmas",
     "status": "unverified",
     "title": "How to spend a day in Chennai l Marina Beach l Lighthouse l Food Tour l Tamil Nadu Tourism"
+   },
+   "scripts": {
+    "en": {
+     "text": "Marina Beach, or simply the Marina, is a natural urban beach in Chennai, Tamil Nadu, India, along the Bay of Bengal. The beach runs from near Fort St. George in the north to Foreshore Estate in the south, a distance of 6.0 km (3.7 mi), It is a prominent landmark in Chennai.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Marina_Beach",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மெரீனா அல்லது மெரீனா கடற்கரை (Marina Beach) இந்தியாவின் சென்னை நகரில் அமைந்துள்ள ஒரு நகர்ப்புறக் கடற்கரை ஆகும். இதன் நீளம் 13 கி.மீ. ஆகும். இந்தியாவின் கிழக்குக் கடற்பகுதியில் அமைந்துள்ள மெரீனா, இந்திய மாநகரங்களில் ஒன்றான சென்னையின் கடல் எல்லையை வரைவு செய்வதாயும் அதன் அடையாளங்களில் ஒன்றாகவும் அமைந்துள்ளது. இது இந்தியாவின் மிக நீளமான நகர்ப்புற கடற்கரை ஆகும். மும்பை நகரின் பாறைகள் நிறைந்த ஜுகு கடற்கரையைப் போன்று அல்லாமல், மெரீனா கடற்கரை மணற்பாங்காக உள்ளது. இக்கடற்கரையை ஒட்டி புகழ்பெற்றோரின் உருவச்சிலைகள், நினைவிடங்கள், சமாதிகள் அமைந்துள்ளதால், இது சென்னை நகரின் சுற்றுலா தலங்களில் ஒன்றாகவும் விளங்குகிறது. 2017 சல்லிக்கட்டு ஆதரவு போராட்டங்களுக்குப் பிறகு இங்கு அனுமதியின்றிப் போராட்டங்கள் நடத்துவதற்கு சென்னை மாநகர காவல்துறை தடை விதித்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AF%86%E0%AE%B0%E0%AF%80%E0%AE%A9%E0%AE%BE_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "मरीना बीच दक्षिण भारत का चेन्नै महानगर में एक बीच है। ये बीच विश्व के सबसे लम्बे तट (बीच) में से एक है। यह भारत का सबसे बड़ा और दुनिया का दूसरा समुद्र तटो में गिना जाता है। मरीना बीच भारत के बंगाल की खाड़ी के साथ चेन्नई, तमिलनाडु में एक प्राकृतिक शमरी समुद्र तट रहा हैै। यह तट 13 किमी. रेतीली नदी दक्षिण के वाइस नगर से उत्तर में फोर्ट सेंट जॉर्ज तक फैैला हुआ हैै। मरीना तट मुख्य रुप से रेपीली, चट्टनों संरचनाओं के विपरित रेतीला है जो मुंबई के जुहू समुद्र तट को दर्शता है। समुद्र तट की औसत चौड़ाई 300 मी. (980 फीट) जबकि पश्चमि चौड़ाई 437 मी. (1,434) फीट है। मरीना बीच के खतारों को देखते हुए स्नान तथा तैराकी पर प्रतिबंध लगाया गया है। यह देश के उन सबसे भीड़भाड़ वाले समुद्र तटों में आते है जहां सप्तााह में 3,000 और छुट्टियों के दिनों लगभग 50.000 के करीब दर्शनार्थि आकर्षण के केन्द्र होते है। यहाँ गर्मियों के महिनों फ़रवरी, नंम्बर में बिशेष रुप से 15.000 से 20,000 दर्शनार्थि को आकर्षित करते  है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B0%E0%A5%80%E0%A4%A8%E0%A4%BE_%E0%A4%AC%E0%A5%80%E0%A4%9A_(%E0%A4%9A%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%88)",
+     "status": "unverified"
+    }
    }
   },
   "elliots-beach": {
-   "youtube_embed_id": {
-    "value": "QHpVwpWNe6k",
-    "status": "unverified",
-    "title": "Edward Elliot's Beach, Chennai, India."
+   "youtube_embed_id": {"value": "QHpVwpWNe6k", "status": "unverified", "title": "Edward Elliot's Beach, Chennai, India."},
+   "scripts": {
+    "en": {
+     "text": "Edward Elliot's Beach, simply called as Elliot's Beach and popularly known as Besant Nagar Beach or the Bessie, is a natural urban beach located in the Besant Nagar neighbourhood of Chennai, Tamil Nadu, India. It is located next to the southern tip of the Marina Beach, and was named after Edward Elliot, a chief magistrate and superintendent of police of the Madras Presidency in colonial India. It has the Shrine of Our Lady of Good Health—also known as Annai Vailankanni Church—on its shore, and the Ashtalakshmi Temple nearby.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Edward_Elliot%27s_Beach",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "எலியட்ஸ் கடற்கரை சென்னையின் பெசன்ட் நகர் பகுதியில் அமைந்த கடற்கரை ஆகும். மெரீனா கடற்கரையின் தெற்கில் அமைந்த இக்கடற்கரை அருகில் அஷ்டலட்சுமி கோயிலும் வேளாங்கன்னி தேவாலயமும் அமைந்துள்ளன. ஆங்கிலேயர் ஆட்சிக்காலத்தில் இக்கடற்கரை வெள்ளையர்கள் மட்டுமே வரக்கூடியதாக இருந்தது.முந்தைய சென்னை ஆளுனர் எட்வர்ட் எலியட்டின் பெயரால் வழங்கப்பட்ட இந்தக் கடற்கரை பரவலாக பெசன்ட் நகர் கடற்கரை என்றே அறியப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8E%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%9F%E0%AF%8D%E0%AE%B8%E0%AF%8D_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "एडवर्ड एलियट बीच (Edward Elliot's Beach) भारतीय राज्य तमिल्नाडु की राजधानी चेन्नई के मोहल्ले बेसंत नगर पर स्थित एक समुद्र तट है। इस तट के प्रचलित नाम एलियट बीच (Elliot's Beach) और बेसंत नगर समुद्र तट (Besant Nagar Beach) अथवा बेस्सी (Bessie) हैं। यह मरीना बीच के दक्षिण में स्थित है और इसका नामकरण उपनिवेशी भारत की मद्रास प्रैज़िडन्सी के मुख्य मजिस्ट्रेट और पुलिस अधीक्षक एडवर्ड एलिएट के नाम पर किया गया। इसके तट पर आवर लेडी ऑफ गुड हेल्थ का तीर्थस्थल है जिसे अन्नाई वैलंकन्नी चर्च के नाम से भी जाना जाता है और इसके निकट अष्टलक्ष्मी मंदिर है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%8F%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%9F_%E0%A4%AC%E0%A5%80%E0%A4%9A",
+     "status": "unverified"
+    }
    }
   },
   "kapaleeshwarar-temple": {
-   "youtube_embed_id": {
-    "value": "WEZv3mM1Lxg",
-    "status": "unverified",
-    "title": "Kapaleeshwarar Temple, Mylapore, Chennai, Tamil Nadu"
+   "youtube_embed_id": {"value": "WEZv3mM1Lxg", "status": "unverified", "title": "Kapaleeshwarar Temple, Mylapore, Chennai, Tamil Nadu"},
+   "scripts": {
+    "en": {
+     "text": "The Kapaleeshwarar Temple is a Hindu temple dedicated to the god Shiva. It is located in Mylapore, Chennai in the Indian state of Tamil Nadu. The temple was built around the 17th century A.D. and is an example of South Indian Architecture.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kapaleeshwarar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கபாலீசுவரர் கோவில்  (Kapaleeshwarar Temple) இந்திய மாநிலம் தமிழ்நாட்டின் தலைநகர் சென்னையில் மயிலாப்பூரில் அமைந்துள்ள சிவன் கோவில் ஆகும்.  பாடல் பெற்ற தலங்களில் தொண்டை நாட்டுத் தலங்களில் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%80%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "कपालीश्वर मंदिर चेन्नई का एक मंदिर है। यहाँ पार्वती का जो रूप पूजित है, उसे तमिल में 'कर्पागम्बल' कहते हैं, जिसका अर्थ है- 'कृपा वृक्ष'। यह मन्दिर द्रविड शैली में है और इसकी स्थापना ७वीं शताब्दी के आसपास हुई थी।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
    }
   },
   "parthasarathy-temple": {
-   "youtube_embed_id": {
-    "value": "FqiP8SRAGgM",
-    "status": "unverified",
-    "title": "Great Parthasarathi Temple, Triplicane."
+   "youtube_embed_id": {"value": "FqiP8SRAGgM", "status": "unverified", "title": "Great Parthasarathi Temple, Triplicane."},
+   "scripts": {
+    "en": {
+     "text": "The Parthasarathy Temple is a 6th-century Hindu Vaishnavite temple dedicated to Vishnu in Chennai, India. Located in the neighbourhood of Thiruvallikeni, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil literature canon of the Alvar saints from the 6th to 9th centuries CE and is classified as among the 108 Divya Desams dedicated to Vishnu. The name 'Parthasarathy' means the 'charioteer of Arjuna', referring to Krishna's role as a charioteer to Arjuna in the epic Mahabharata.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Chennai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பார்த்தசாரதி கோயில் (ஆங்கிலம்: Tiruvallikkeni Parthasarathy Temple) பொ.ஊ. 8-ஆம் நூற்றாண்டின் இந்து வைஷ்ணவக் கோயில்களில் ஒன்றாகும். வைணவர்களின் 108 திவ்விய தேசங்களில் ஒன்றான, கோயில் கோபுரங்களும் மண்டபங்களும், நுட்பமான சிற்பக் கலைகளும் நிறைந்த இக்கோவில் சென்னையில் உள்ள திருவல்லிக்கேணியில் உள்ளது.  இத்தலத்து எம்பெருமான் மகாபாரதப் போரின்போது பார்த்தனுக்குத் (அர்ஜுனன்) தேரோட்டிய (சாரதி) வடிவில் காட்சி அளிக்கிறார். இத்தலத்து மூலவரின் பெயர் வேங்கட கிருஷ்ணர் என்ற போதிலும் உற்சவராகிய பார்த்தசாரதியின் பெயரிலே புகழப்பெற்றுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A3%E0%AE%BF_%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%9A%E0%AE%BE%E0%AE%B0%E0%AE%A4%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "पार्थसारथी मंदिर  भारत के चेन्नई के तिरुवल्लिकेनी में स्थित भगवान विष्णु को समर्पित एक आठवीं शताब्दी मंदिर है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%A5%E0%A5%80_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
    }
   },
   "ashtalakshmi-temple": {
-   "youtube_embed_id": {
-    "value": "g7Nllgbr5OU",
-    "status": "unverified",
-    "title": "Ashtalakshmi Temple Besant Nagar Chennai"
+   "youtube_embed_id": {"value": "g7Nllgbr5OU", "status": "unverified", "title": "Ashtalakshmi Temple Besant Nagar Chennai"},
+   "scripts": {
+    "en": {
+     "text": "The Ashtalakshmi Kovil is a Hindu temple, which lies on the shorelines near the Elliot's beach, in Chennai, India. The temple is dedicated to the goddess Lakshmi, and  her eight primary forms – the Ashtalakshmi – the giver of all eight forms of wealth, namely, offspring, success, prosperity, wealth, courage, bravery, food, and knowledge. The sanctorums are depicted on a multi-tier complex in such a way that visitors could visit all the shrines without stepping over any of the sanctorums.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ashtalakshmi_Temple,_Chennai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அஷ்டலட்சுமி கோயில் (Ashtalakshmi Kovil) என்பது சென்னையின் பெசன்ட் நகர் பகுதியில் எலியட்ஸ் கடற்கரையின் இறுதியில் உள்ளது.  அஷ்டலெட்சுமிகளுக்காக அமைக்கப்பட்ட இக்கோயில் நான்கு நிலைகள் கொண்ட கோபுரங்களுடன் கூடியதாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%B7%E0%AF%8D%E0%AE%9F%E0%AE%B2%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AF%81%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D,_%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
    }
   },
   "fort-museum": {
-   "youtube_embed_id": {
-    "value": "kS3uwzEcubc",
-    "status": "unverified",
-    "title": "Inside Fort St George Museum, Chennai"
-   }
+   "youtube_embed_id": {"value": "kS3uwzEcubc", "status": "unverified", "title": "Inside Fort St George Museum, Chennai"}
   },
   "san-thome-basilica": {
-   "youtube_embed_id": {
-    "value": "cY_T_ZWiUTg",
-    "status": "unverified",
-    "title": "Santhome Church - Virtual Tour|St.Thomas Cathedral Basilica"
+   "youtube_embed_id": {"value": "cY_T_ZWiUTg", "status": "unverified", "title": "Santhome Church - Virtual Tour|St.Thomas Cathedral Basilica"},
+   "scripts": {
+    "en": {
+     "text": "San Thome Church, officially known as the National Shrine of St. Thomas Cathedral Basilica, is a church of the Catholic Church in India, at the Santhome neighbourhood of Chennai, in Tamil Nadu. It is the cathedral of the Archdiocese of Madras-Mylapore, and a minor basilica dedicated to Saint Thomas the Apostle. The present structure dates back to 1523 AD, when it was built by the Portuguese over the tomb of Thomas. In 1896, it was renovated in the Madras province according to neo-Gothic designs, as was favoured by British architects in the late 19th century. On April 1, 1896, it was solemnly consecrated by Bishop Reed da Silva of Madras, assisted by the Bishop of Dhaka, Peter Joseph Hurth.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Thomas_Cathedral_Basilica,_Chennai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சாந்தோம் பசிலிக்கா (Santhome Basilica) இந்தியாவின் சென்னையில் சாந்தோம் பகுதியில் அமைந்துள்ள ஓர் இளம் பேராலய (Minor Basilica) வகையைச் சேர்ந்த ரோமன் கத்தோலிக்க தேவாலயமாகும். இவ்வாலயம், சென்னை-மயிலை உயர்மறைமாவட்டத்தின் தலைமை ஆலயம் ஆகும். இது 16ஆம் நூற்றாண்டில் போர்த்துகீசிய குடியேற்றத்தவரால் கட்டப்பட்டு பின்னர் 1893ஆம் ஆண்டு பிரித்தானியர் குடியேற்றக் காலத்தில் விரிவாக்கப்பட்டு மீளவும் கட்டப்பட்டது. கோத்திக் கட்டட வடிவமைப்பில் எழுப்பபட்ட அந்தக் கட்டடமே தற்போது உள்ளது.  இது 19ஆம் நூற்றாண்டில் பிரித்தானிய கட்டடப் பொறியிலாளர்கள் பயன்படுத்திய கோத்திக் மறுமலர்ச்சி வகையாக அமைக்கப்பட்டுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%9A%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%8B%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
    }
   },
   "dakshinachitra": {
-   "youtube_embed_id": {
-    "value": "v6zCKukv_hg",
-    "status": "unverified",
-    "title": "DakshinaChitra Museum Tour"
+   "youtube_embed_id": {"value": "v6zCKukv_hg", "status": "unverified", "title": "DakshinaChitra Museum Tour"},
+   "scripts": {
+    "en": {
+     "text": "DakshinaChitra (\"a picture of the south\") is a living-history museum in the Indian state of Tamil Nadu, dedicated to South Indian heritage and culture. It is located 25 kilometres (16 mi) to the south of Chennai. Opened to the public on 14 December 1996, the museum was founded and is being managed by the Madras Craft Foundation (MCF). The MCF was established in 1984. Deborah Thiagarajan, an Indian art historian of American origin, governs the museum. The museum is built on 10 acres (4.0 ha) of land taken on a 33-year lease from the Government of Tamil Nadu. Located at Muttukadu, on the East Coast Road connecting Chennai and Pondicherry, the site overlooks Bay of Bengal.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/DakshinaChitra",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தட்சிண சித்ரா தென்னிந்திய கலாச்சாரம், நுண்கலை, கட்டடக்கலை மற்றும் மக்களின் வாழ்க்கைமுறை ஆகியவற்றை விளக்கும் மையம் ஆகும். இது தமிழ்நாட்டில் சென்னையிலிருந்து புதுச்சேரி செல்லும் கிழக்கு கடற்கரை சாலையில் முட்டுக்காட்டில் அமைந்திருக்கிறது. சென்னையிலிருந்து சுமார் 25 கிலோமீட்டர் தொலைவில் அமைந்திருக்கும் இந்த பண்பாட்டு கலாச்சார மையம் சுமாராக 10 ஏக்கர் பரப்பளவில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%A3_%E0%AE%9A%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%B0%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "दक्षिणचित्र  भारत के तमिलनाडु राज्य में स्थित एक जीवंत-इतिहास संग्रहालय है, जो दक्षिण भारतीय विरासत और संस्कृति को समर्पित है। यह चेन्नै के दक्षिण में २५ किमी की दूरी पर स्थित है और 14 दिसंबर 1996 को जनता के लिए खोला गया था। इस संग्रहालय की स्थापना और प्रबंधन मद्रास क्राफ्ट फाउंडेशन (MCF) द्वारा किया जा रहा है। MCF की स्थापना 1984 में हुई थी। अमेरिकी मूल की भारतीय कला इतिहासकार, डेबोरा त्यागराजन, इस संग्रहालय का संचालन करती हैं। यह संग्रहालय १० एकड़ भूमि में बना है जो तमिलनाडु सरकार से 33 साल के पट्टे पर ली गई है। चेन्नई और पांडिचेरी को जोड़ने वाले ईस्ट कोस्ट रोड पर मुत्तुकाडु में स्थित इस जगह से बंगाल की खाड़ी का नज़ारा दिखता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A3%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+     "status": "unverified"
+    }
    }
   },
   "shore-temple": {
-   "youtube_embed_id": {
-    "value": "W526yGDIIg0",
-    "status": "unverified",
-    "title": "Dakshin Diaries- Shore Temple Mamallapuram"
+   "youtube_embed_id": {"value": "W526yGDIIg0", "status": "unverified", "title": "Dakshin Diaries- Shore Temple Mamallapuram"},
+   "scripts": {
+    "en": {
+     "text": "The Shore Temple (c. 725 AD) is a complex of temples and shrines that overlooks the shore of the Bay of Bengal. It is located in Mahabalipuram, about 60 kilometres (37 mi) south of Chennai in Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Shore_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மாமல்லபுரம் கடற்கரைக் கோயில் (Shore Temple) என்பது தமிழ்நாட்டில் முதன் முதலில் அமைக்கப்பட்ட கட்டுமானக் கோயில் ஆகும். இது இரண்டாம் நரசிம்மவர்ம பல்லவனால் கட்டப்பட்டது. தமிழ்நாட்டில் தொல்பொருள் துறையினரால் பாதுகாக்கப்பட்டு வரும் 440 புராதன சின்னங்களுள் ஒன்றான இக்கோயில் 45 அடி உயரம் கொண்டது. இக்கோயிலில் லிங்க வடிவத்தில் காட்சி தரும் சோமாசுகந்தர் மற்றும் பள்ளிக்கொண்ட நிலையில் ஜலசயன பெருமாள் சேதமடைந்த நிலையில் காட்சியளிக்கின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तट मंदिर (ल॰ 725 ई.) विभिन्न मंदिरों और का परिसर है, जो बंगाल की खाड़ी के तट पर स्थित हैं। इस मंदिर को दक्षिण भारत के सबसे प्राचीन मंदिरों में माना जाता है जिसका संबंध आठवीं शताब्दी से है। यह मंदिर द्रविड वास्तुकला का बेहतरीन नमूना है। यहां तीन मंदिर हैं। बीच में भगवान विष्णु का मंदिर है जिसके दोनों तरफ से शिव मंदिर हैं। मंदिर से टकराती सागर की लहरें एक अनोखा दृश्य उपस्थित करती हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AC%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%AE_%E0%A4%95%E0%A5%87_%E0%A4%A4%E0%A4%9F_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
    }
   },
   "government-museum": {
-   "youtube_embed_id": {
-    "value": "5CQx4i26nMo",
-    "status": "unverified",
-    "title": "Government Museum Chennai I Second Oldest Museum in India"
+   "youtube_embed_id": {"value": "5CQx4i26nMo", "status": "unverified", "title": "Government Museum Chennai I Second Oldest Museum in India"},
+   "scripts": {
+    "en": {
+     "text": "The Government Museum, Chennai, or the Madras Museum, is a museum of human history and culture located in the Government Museum Complex in the neighbourhood of Egmore in Chennai, India. Started in 1851, it is the second oldest museum in India after the Indian Museum in Kolkata. It has among the largest collections of Roman currency outside Europe. The Museum Theatre is a central landmark of the museum. The National Art Gallery is also present in the museum premises. Built in Indo-Saracenic style, it houses rare European and Asian paintings by renowned artists, including Raja Ravi Varma. It had 600,000 visitors in 2018. It has a large collection of bronze idols, 500 of them dating to 1000 BCE, in Asia.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Museum,_Chennai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சென்னை அரசு அருங்காட்சியகம் (Government Museum) சென்னையின் எழும்பூர்ப் பகுதியில் அமைந்துள்ளது. 1851 ஆம் ஆண்டில் நிறுவப்பட்ட இந்த அருங்காட்சியகத் தொகுதி இன்று, 16.25 ஏக்கர் (66,000 சதுர மீட்டர்) பரப்பளவுள்ள நிலத்தில் அமைந்த ஆறு கட்டிடங்களுடனும் அவற்றில் அடங்கிய 46 காட்சிக்கூடங்களுடனும் விளங்குகிறது. தொல்லியல், நாணயவியல், விலங்கியல், இயற்கை அறிவியல், சிற்பம் ஆகிய துறைகளைச் சேர்ந்த ஏராளமான பொருட்கள் இங்கே காட்சிக்கு வைக்கப்பட்டுள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D,_%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "covelong-beach": {
+   "scripts": {
+    "en": {
+     "text": "Kovalam (Covelong) is a fishing village in Chennai, India, 40 kilometres south of Chennai, on the East Coast Road en route to Mahabalipuram. Kovalam (Cabelon in French = Kovalam) was a port town developed in the 1720s by the Ostend Company on a place provided by the Nawab of Carnatic Saadat Ali (the port was then also known as Sa‘adat Pattan, or Sadatpatnam, according to the name of the nawab). The factory was inaugurated in 1719 by Sir Godefroid Gollet de La Merveille (a Frenchman), and the building of a fort started at that time. After the closing down of the Imperial Company in 1731, the port was taken over by the French in 1746, and destroyed by the British in 1752.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Covelong",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கோவளம் (Covelong அல்லது Kovalam) என்பது சென்னைக்கு அருகில் உள்ள ஒரு மீனவ கிராமமாகும். இது சென்னையில் இருந்து 40 கிலோமீட்டர் தெற்கில், கிழக்கு கடற்கரைச் சாலையில் மாமல்லபுரம் செல்லும் வழியில் உள்ளது.  கோவலத்தை ஒரு துறைமுக நகராக ஆர்காடு நவாப்  சாதித் அலி வளர்த்தார். இது 1746 இல் பிரஞ்ச்சுக்கார்களால் கைப்பற்றப்பட்டு, பின் 1752 இல் ஆங்கிலேயர்களால் அழிக்கப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%B3%E0%AE%AE%E0%AF%8D,_%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "vadapalani-murugan-temple": {
+   "scripts": {
+    "en": {
+     "text": "Vadapalani Andavar Temple is a Hindu temple dedicated to Lord Muruga. It is located in Vadapalani, Chennai, Tamil Nadu, India. It was renovated in the 1920s and a Rajagopuram was built during that time. The temple has grown in popularity, which is believed to be in part due to the patronage of cinema stars.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vadapalani_Andavar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வடபழனி ஆண்டவர் கோவில் (Vadapalani Andavar Temple) என்பது சென்னைக்கு மேற்கே அமைந்திருக்கும் வடபழனியில் அமைந்திருக்கும் ஒரு புகழ் பெற்ற முருகன் கோவில் ஆகும். இக் கோவில் 1920இல் புதுப்பிக்கப்பட்டு இராஜ கோபுரம் கட்டப்பட்டது. மேலும், இது தமிழ்நாட்டின் கோடம்பாக்கத்தில் (கோலிவுட்) அமைந்துள்ளதாலும் தமிழ் திரைப்படத்துறையினர் வருகை அதிகமிருப்பதாலும் மக்களிடையே பிரபலமான கோவிலாக உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%9F%E0%AE%AA%E0%AE%B4%E0%AE%A9%E0%AE%BF_%E0%AE%86%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "marundeeswarar-temple": {
+   "scripts": {
+    "en": {
+     "text": "Marundeeswarar Temple  is a temple of the Hindu deity Shiva, located in Thiruvanmiyur, Chennai. It is one of the 275 Paadal Petra Sthalams where two of the most revered Nayanars (Saivite Saints), Appar and Tirugnana Sambandar, mentioned the temple in their verses during the 7th century CE. The temple has been widely expanded by Chola kings during the 11th century CE. The temple has two seven-tiered gateway towers, a huge tank, with the overall temple area covering 1 acre.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Marundeeswarar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவான்மியூர் மருந்தீசுவரர் கோயில் (Marundeesuwarar Temple) சென்னை—புதுச்சேரி கிழக்கு கடற்கரை சாலையில் திருவான்மியூர் பேருந்து நிலையத்திற்கு அருகில், சென்னை புறநகர் பேருந்து நிலையத்திலிருந்து சுமார் 18 கி.மீ தொலைவில் அமைந்துள்ளது. இது  பாடல் பெற்ற தலங்களில் தொண்டை நாட்டுத் தலங்களில் ஒன்றாகும். திருவான்மியூர் மருந்தீஸ்வரர் சிவன் கோவில் பொ.ஊ. 11-ஆம் நூற்றாண்டில் ராஜேந்திர சோழன் காலத்தில் கட்டப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%A9%E0%AF%8D%E0%AE%AE%E0%AE%BF%E0%AE%AF%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%B0%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%80%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "vivekananda-house": {
+   "scripts": {
+    "en": {
+     "text": "Vivekanandar Illam, earlier known as Ice House or Castle Kernan, is a historical building in Chennai, India. It was constructed in 1842 by Frederic Tudor. Indian Saint Swami Vivekananda stayed in the building when he visited Chennai in 1897, and it was later renamed in his honor. It is currently maintained by Ramakrishna Math and houses an exhibition on the life of Vivekananda.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vivekanandar_Illam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "விவேகானந்தர் இல்லம் தமிழகத்தின் தலைநகரமான சென்னையில் திருவல்லிக்கேணியில் உள்ளது. இதன் பழைய பெயர் \"ஐஸ் ஹவுஸ்\" (Ice House) என்றாலும், தற்போதும் இப்பெயர் பொது வழக்கில் உள்ளது. இந்த இல்லத்தில் சுவாமி விவேகானந்தர் 1897 ஆம் ஆண்டு ஒன்பது நாட்கள் தங்கியிருந்தார். இப்போது இது தமிழ்நாட்டின் மிகவும் முக்கியமான சுற்றுலாத் தலமாக விளங்குகின்றது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BF%E0%AE%B5%E0%AF%87%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%87%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "valluvar-kottam": {
+   "scripts": {
+    "en": {
+     "text": "Valluvar Kottam (Tamil: வள்ளுவர் கோட்டம்) is a monument in Chennai, dedicated to the classical Tamil poet philosopher Valluvar. It is the city's biggest Tamil cultural centre.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Valluvar_Kottam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வள்ளுவர் கோட்டம், திருவள்ளுவருக்காகக் கட்டப்பட்ட ஒரு நினைவகம் ஆகும். இது சென்னையில், கோடம்பாக்கம் பெருந்தெரு, வில்லேஜ் தெருக்கள் சந்திப்புக்கு அண்மையில் அமைந்துள்ளது. இந் நினைவகம், 1973 ஆம் ஆண்டு ஏப்ரல் திங்கள் 27ஆம் நாள் அப்போதைய முதல்வர் மு. கருணாநிதியால் அடிக்கல் நாட்டப்பட்டு, 1976 ஆம் ஆண்டில் முடிக்கப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "वल्लुवर कोट्टम चेन्नई में स्थित एक स्मारक है, जिसे तिरुवल्लुवर नामक एक तमिल कवि के स्मृति में बनाया गया है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%81%E0%A4%B5%E0%A4%B0_%E0%A4%95%E0%A5%8B%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A4%AE",
+     "status": "unverified"
+    }
+   }
+  },
+  "st-thomas-mount": {
+   "scripts": {
+    "en": {
+     "text": "St. Thomas Mount (also known as Parangimalai) is a small hillock in the Chennai district of Tamil Nadu, India, near the neighbourhood of Guindy and close to Chennai International Airport. By extension, it is also the name of the neighbourhood surrounding the hillock.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Thomas_Mount",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பரங்கி மலை (St. Thomas Mount) என்பது தமிழ்நாட்டின் செங்கல்பட்டு மாவட்டம், தாம்பரம் வட்டத்தில் அமைந்த தாமஸ் மலை ஊராட்சி ஒன்றியத்தில் அமைந்துள்ள ஒரு பகுதியாகும். இது சென்னை நகரின் வெளிப்புறத்தில் ஒரு சிறு மலை ஆகும். இம்மலை சென்னை நகரின் கிண்டி பகுதியில், சென்னை விமான நிலையத்திற்கு வெகு அருகில் உள்ளது. இது புனித தாமஸ் மலை என்னும் பெயராலும் வழங்கப்பட்டு வருகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF_%E0%AE%AE%E0%AE%B2%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "सेंट थॉमस माउंट तमिल नाडु की राजधानी चेन्नई का एक क्षेत्र है। यहां चेन्नई उपनगरीय रेलवे का एक स्टेशन है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F_%E0%A4%A5%E0%A5%89%E0%A4%AE%E0%A4%B8_%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F",
+     "status": "unverified"
+    }
+   }
+  },
+  "rail-museum": {
+   "scripts": {
+    "en": {
+     "text": "The Chennai Rail Museum is a railway museum in Chennai, Tamil Nadu, India. The museum opened on 16 April 2002 in the Furnishing Division of the Integral Coach Factory (ICF) near Perambur. The 6.25-acre (2.53 ha) museum has technical and heritage exhibits, with a sizable collection of steam engines from the British Raj. It also has vintage coaches (such as Ooty trains), which were endemic on Indian railways. Most of the older models were manufactured by the North British Locomotive Company, with some trains in the collection dating back more than a century. Toy-train rides are available. There are 3 air-conditioned Indoor Galleries (ICF Gallery, Rail History Gallery, Art Gallery, 2 Other Non-airconditioned Galleries, a 90-seater air-conditioned Dolby Digital Movie Theatre (Railway and Railway Heritage Films), Natyarangam, Amphitheatre, a Number of Metal Sculptures made from scrap, 3D MURAL at the entrance, Cartoon Hero Characters better viewed from the Joyous Toy Train Ride, Rail Coach Restaurant, Eco Green Park, Lust Green vegetation, etc., The museum is managed and maintained by the ICF.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chennai_Rail_Museum",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சென்னை இரயில் அருங்காட்சியகம் (Chennai Rail Museum) என்பது இந்தியாவின் தமிழ்நாட்டிலுள்ள சென்னையில் அமைந்துள்ள ஓர் இரயில் அருங்காட்சியகமாகும். பெரம்பூரிலுள்ள இரயில்பெட்டி இணைப்புத் தொழிற்சாலைக்கு அருகிலுள்ள ஒருங்கிணைந்த பயிற்சியாளர் தொழிற்சாலையின் அலங்காரப் பிரிவில் இந்த அருங்காட்சியகம் அமைந்துள்ளது. சென்னை இரயில் அருங்காட்சியகம் அருங்காட்சியகம் 2002 ஆம் ஆண்டு ஏப்ரல் மாதம் 16 ஆம் தேதி ஆரம்பிக்கப்பட்டது. இது 6.25 ஏக்கர் (2.53 எக்டேர்) பரப்பளவு கொண்டதாகும். அருங்காட்சியகத்தில் தொழில்நுட்ப மற்றும் பாரம்பரிய கண்காட்சிகள் உள்ளன.  இதில் பிரித்தானிய இந்தியப் பேரரசு காலத்தில் பயன்படுத்திய  நீராவிப்பொறி காட்சிக்கு வைக்கப்பட்டுள்ளது. பழைய ஊட்டி இரயில்கள் போன்றவை வைக்கப்பட்டுள்ளன. இந்திய இரயில்வேயில் காணப்படுகின்ற பழைய மாதிரிகளில் பெரும்பாலானவை வடக்கு பிரித்தானியாவின் பொறியியல் நிறுவனத்தால் தயாரிக்கப்பட்டவையாகும். இந்த சேகரிப்பில் சில இரயில்கள் பல நூற்றாண்டுகளுக்கும் மேலானவையாக உள்ளன. பொம்மை-இரயில் சவாரி வசதியும் இங்கு அமைக்கப்பட்டுள்ளது. மேலும் புதுப்பிக்கப்பட்ட உட்புற கலைக்கூடம் பொதுமக்களுக்காக திறக்கப்பட்டுள்ளது. இந்த அருங்காட்சியகத்தை இரயில்பெட்டி இணைப்புத் தொழிற்சாலை நிர்வகித்தும்  பராமரித்தும் வருகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%87%E0%AE%B0%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "guindy-national-park": {
+   "scripts": {
+    "en": {
+     "text": "Guindy National Park is a protected area, located in Chennai, India. Spread across 2.70 km2 (1.04 sq mi), it is one of the smallest National Parks in India and one of the few national parks situated inside a metropolitan area. The park is an extension of the grounds surrounding Raj Bhavan, the official residence of the Governor of Tamil Nadu and encloses forests, scrub lands, lakes and streams.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Guindy_National_Park",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கிண்டி தேசியப் பூங்கா சென்னை மாநகராட்சியில் அமைந்துள்ள ஒரு தேசியப் பூங்கா. இது, இந்தியாவில் எட்டாவது சிறிய தேசியப் பூங்காவாகும். ஒரு மாநகரின் எல்லைக்குள் அமைந்திருக்கும் அரிய வகை தேசியப் பூங்காக்களில் இப்பூங்காவும் ஒன்று. இப்பகுதி பரங்கியர் காலத்தில் கில்பெர்ட் ரோடிரிக்கிசு (Gilbert Rodericks) என்பவரின் சொந்த வேட்டையாடும் பகுதியாக  ‘கிண்டி லாட்ஜ்’ எனப்பட்டது. இதை, 1821 ஆம் ஆண்டில் அன்றைய மதராஸ் அரசு ரோட்ரிக்ஸிடம் இருந்து அந்த இடத்தை அன்றைய மதிப்பில் 35,000 ரூபாய்க்கு வாங்கியது. இந்த காட்டுப் பகுதியைக் காப்பாற்றுவதற்காக, 1910 இல் மொத்த 505 எக்டர் நிலத்தையும் அரசு காப்புக் காடாக அறிவித்தது. பின்னர் 1958-இல் தமிழ் நாடு வனத்துறையின் கண்காணிப்பிற்கு மாற்றப்பட்டது. இருந்தாலும் 1961 இல் இருந்து 1977 க்குள் 172 எக்டர் நிலம் ஐ.ஐ.டி., காந்தி மண்டபம் போன்றவற்றின் பயன்பாட்டுக்காக எடுத்துக்கொள்ளப்பட்டது. எஞ்சியிருந்த 270.57 எக்டேர் காட்டுப் பகுதியை 1978 ஆம் ஆண்டு தேசியப் பூங்காவாக அரசு அறிவித்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BF%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "गुइंडी राष्ट्रीय उद्यान भारत के तमिल नाडु राज्य की राजधानी चेन्नई में स्थित एक राष्ट्रीय उद्यान है जिसका क्षेत्रफल २.८२ वर्ग कि॰मी॰ है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8",
+     "status": "unverified"
+    }
+   }
+  },
+  "semmozhi-poonga": {
+   "scripts": {
+    "en": {
+     "text": "Semmozhi Poonga, variously spelled as Semmoli Poonga (literally translated to \"Classical Language Park\"), is a botanical garden in Chennai set up jointly by the Horticulture and Agricultural Engineering department of the Government of Tamil Nadu. The garden was opened on 24 November 2010 by then chief Minister M. Karunanidhi and is the first botanical garden in the city. The garden is located in the Cathedral Road–Anna Salai junction, opposite the American Consulate, on the erstwhile Drive-in Woodlands Hotel. Encompassing an area of 20 acres (320 grounds), it was built at a cost of ₹ 80 million. More than 500 species of plants are being grown in the area, in addition to the 80 trees that were already in existence during the development of the park, some of them being more than 100 years old. The garden houses some of the popular exotic flora and rare plant species, medicinal and aromatic herbs. Many of the exotic plants are imported from countries like China and Thailand, including a plethora of bonsai varieties of ficus microcarpa and ficus ginseng.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Semmozhi_Poonga",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "செம்மொழிப் பூங்கா (ஆங்கிலம்:Semmozhi Poonga) சென்னை நகரின் மையத்தில் அமைந்துள்ள ஒரு பூங்கா. இது சென்னை அண்ணா மேம்பாலம் (ஜெமினி மேம்பாலம்) அருகே டாக்டர் ராதாகிருஷ்ணன் சாலையில் 8 ஏக்கர் பரப்பளவில் அமைக்கப்பட்டுள்ள தாவரவியல் பூங்காவாகும். தமிழக அரசின் தோட்டக்கலைத்துறைக்குச் சொந்தமான அந்த இடத்தில் முன்பு டிரைவின் உட்லண்ட்ஸ் ஓட்டல் இருந்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%8A%E0%AE%B4%E0%AE%BF%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "vandalur-zoo": {
+   "scripts": {
+    "en": {
+     "text": "Arignar Anna Zoological Park, also known as the Vandalur Zoo, is a zoological garden in Chennai, India. It is located at Vandalur in the south-western part of the city, about 32 km (20 mi) from the city center. Spread over an area of 602 ha (1,490 acres), it is among the largest zoos in South Asia. The park is open for public viewing.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Arignar_Anna_Zoological_Park",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அறிஞர் அண்ணா உயிரியல் பூங்கா (Arignar Anna Zoological Park) என்பது வண்டலூர் உயிரியல் பூங்கா என்றும் அழைக்கப்படுகிறது. இது தமிழ்நாட்டின் வண்டலூரில் அமைந்துள்ள ஒரு விலங்கியல் பூங்கா ஆகும். இந்தப் பூங்கா தமிழ்நாட்டின் சென்னையின் தென்மேற்குப் பகுதியில் அமைந்துள்ளது. சென்னை மத்தியத் தொடருந்து நிலையத்திலிருந்து சுமார் 31 கிலோமீட்டர் (19 மைல்), சென்னை பன்னாட்டு வானூர்தி நிலையத்திலிருந்து 15 கிலோமீட்டர் தொலைவில் அமைந்துள்ளது. இந்த விலங்குக்காட்சிச் சாலை 1855 இல் நிறுவப்பட்டது. இது இந்தியாவின் முதல் பொது உயிரியல் பூங்காவாகும். இப்பூங்கா, மத்திய உயிரியல் பூங்கா ஆணையத்துடன் இணைக்கப்பட்டுள்ளது. சுமார் 92.45-ஹெக்டேர் (228.4-ஏக்கர்) பரப்பளவில் மீட்பு மற்றும் மறுவாழ்வு பகுதி உட்பட 602 ஹெக்டேர் (1,490 ஏக்கர்) பரப்பளவில் பரவியுள்ள இந்தப் பூங்கா, இந்தியாவின் மிகப்பெரிய விலங்கியல் பூங்காவாகும். விலங்குக்காட்சிசாலையில் 1,265 ஏக்கர் (512 ஹெக்டேர்) பரப்பளவில் 2,553 வகையான தாவரங்கள் மற்றும் விலங்கினங்கள் உள்ளன. 2012ஆம் ஆண்டு நிலவரப்படி, பூங்காவில் சுமார் 1,500 காட்டு இனங்கள் உள்ளன. இதில் 46 அழிந்து வரும் உயிரினங்கள் உட்பட, இதன் 160 சிற்றினங்கள் பாதுகாப்புப் பகுதிகளில் உள்ளன.  2010ஆம் ஆண்டு நிலவரப்படி, பூங்காவில் சுமார் 47 வகையான பாலூட்டிகள், 63 வகையான பறவைகள், 31 வகையான ஊர்வன, 5 வகையான நீர்நில வாழ்வன, 28 வகையான மீன்கள் மற்றும் 10 வகையான பூச்சிகள் இருந்தன. இந்தப் பூங்கா, மாநிலத்தின் விலங்கினங்களின் களஞ்சியமாக இருக்க வேண்டும் என்ற நோக்கத்துடன், முதுமலை தேசியப் பூங்காவிற்கு அடுத்தபடியாக தமிழ்நாட்டின் இரண்டாவது வனவிலங்கு சரணாலயம் என்ற பெருமையைப் பெற்றுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%9E%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AE%BE_%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "crocodile-bank": {
+   "scripts": {
+    "en": {
+     "text": "The Madras Crocodile Bank Trust is a nonprofit organization that runs a herpetology research station near Chennai, Tamil Nadu, India. The center is located on a 8.5 acres (3.4 ha) site covered by coastal sand forests, along the coast of Bay of Bengal, approximately 40 km (25 mi) south of Chennai and is one of the largest reptile zoos in the world. It is a recognized zoo as per the provisions of the Wild Life (Protection) Act, 1972, coming under the purview of the Central Zoo Authority, Ministry of Environment, Forest and Climate Change, Government of India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madras_Crocodile_Bank_Trust",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சென்னை முதலைக் காப்பகம் அறக்கட்டளை தமிழ் நாட்டின் சென்னையிலிருந்து 40 கி மீ தொலைவில் அமைந்திருக்கும் ஒரு ஊர்வன காப்பு மையமாகும். இங்கு  ஊர்வனவியல் தொடர்புடைய பல்வேறு ஆராய்ச்சிகளும் நடைபெறுகின்றது. இந்த அறக்கட்டளை இந்தியாவில் காணப்படும் மிகவும் அச்சுறுத்தலுக்குள்ளாகியிருக்கும் மூன்று முதலை இனங்களை காப்பதற்காக 1976லில்  ரோமுலேசு விட்டேக்கர் என்பவரால் தொடங்கப்பட்டதாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "pondy-bazaar": {
+   "scripts": {
+    "en": {
+     "text": "Pondy Bazaar, officially called Soundarapandianar Angadi, is an indian market situated on Sir Theagaraya Road in T. Nagar, Chennai. Along with Ranganathan Street and Panagal Park, it makes up one of the principal shopping districts of Chennai.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pondy_Bazaar",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பாண்டி பஜார்  (Pondy Bazaar) (அதிகாரப்பூர்வமாக சௌந்தரபண்டியனார் அங்காடி) சென்னையின் தி. நகரில் ஒரு சந்தை ஆகும். இச்சந்தையில் பல கடைகளும், உணவகங்களும் உள்ளன. இச்சந்தை சென்னையில் ஒரு முக்கியமான வணிக இடம். பனகல் பூங்காவையும் அண்ணா சாலையையும் இணைக்கும் தியாகராய சாலை பாண்டி பஜார் வழியாக போகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%AA%E0%AE%9C%E0%AE%BE%E0%AE%B0%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "express-avenue": {
+   "scripts": {
+    "en": {
+     "text": "Express Avenue is a shopping mall in Chennai promoted by Express Infrastructure, a division of Express Newspapers Pvt. Ltd. which is bought by Ramnath Goenka from the monies of tha capitalists partner Raja Mohan Prasad and is held in trust by the current legal heirs for the family of Raja Mohan Prasad as per the trust deed given by Ramnath Goenka to Raja Mohan Prasad and is home to the largest gaming arcade in South India. Built at a cost of ₹7,500 million (US$80 million), the mall is spread over 1,750,000-square-foot (163,000 m2), including 900,000-square-foot (84,000 m2) of leasable (retail) area. The mall has 8 anchor tenants and 150 vanilla tenants.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Express_Avenue",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "எக்ஸ்பிரஸ் அவென்யூ (ஆங்கில மொழி:Express Avenue) சென்னையில் உள்ள ஒரு பேரங்காடியாகும். இது இந்தியன் எக்ஸ்பிரஸ் குழுமத்தை சார்ந்ததாகும். இது  900,000 சதுர அடி இட வசதியைக் கொண்ட சென்னையின் மிகப் பெரிய பேரங்காடியாக உள்ளது. மற்றும் தென் இந்தியாவின் மிக பெரிய விளையாட்டு அரங்கின் தாயகமாகவும் விளங்குகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8E%E0%AE%95%E0%AF%8D%E0%AE%B8%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%B8%E0%AF%8D_%E0%AE%85%E0%AE%B5%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%AF%E0%AF%82",
+     "status": "unverified"
+    }
    }
   }
  }

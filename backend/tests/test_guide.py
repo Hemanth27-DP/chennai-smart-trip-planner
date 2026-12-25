@@ -1,7 +1,7 @@
 import re
 import shutil
 from types import SimpleNamespace
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, urlparse
 
 import httpx
 import pytest
@@ -174,16 +174,23 @@ def test_street_view_check_updates_the_data_file(folder):
 
 def test_wikipedia_text_is_copied_word_for_word(folder, db):
     def handle(req):
-        if req.url.path == "/w/api.php":
-            has = req.url.params["titles"] == "Marina Beach" and req.url.params["lllang"] == "ta"
-            return httpx.Response(200, json={"query": {"pages": [{"langlinks": [{"title": "மெரீனா"}] if has else []}]}})
-        lang, title = req.url.host.split(".")[0], unquote(req.url.path.rsplit("/", 1)[1])
-        if title == "St._Thomas_Mount":
-            return httpx.Response(200, json={"type": "disambiguation", "extract": "May refer to"})
-        if title == "Express_Avenue":
-            return httpx.Response(404)
-        return httpx.Response(200, json={"type": "standard", "extract": f"{lang} text about {title}.", "content_urls": {
-            "desktop": {"page": f"https://{lang}.wikipedia.org/wiki/{title}"}}})
+        lang, q = req.url.host.split(".")[0], req.url.params
+        pages = []
+        for title in q["titles"].split("|"):
+            page = {"title": "Marina" if title == "Marina Beach" else title}
+            if title == "Express Avenue":
+                page["missing"] = True
+            elif title == "St. Thomas Mount":
+                page["pageprops"] = {"disambiguation": ""}
+            elif "langlinks" in q["prop"]:
+                if title == "Marina Beach" and q["lllang"] == "ta":
+                    page["langlinks"] = [{"title": "மெரீனா"}]
+            else:
+                page["extract"] = f"{lang} text about {title}.\nSecond paragraph."
+            pages.append(page)
+        assert len(pages) <= 20
+        return httpx.Response(200, json={"query": {
+            "redirects": [{"from": "Marina Beach", "to": "Marina"}], "pages": pages}})
     # start from empty files, so this test does not depend on what has been fetched already
     from scripts.datafiles import save
     pois, guide = load(folder / "pois.json"), load(folder / "guide.json")
@@ -203,7 +210,7 @@ def test_wikipedia_text_is_copied_word_for_word(folder, db):
     assert {"st-thomas-mount: no en article", "express-avenue: no en article"} <= set(missing)
     seed_city(db, folder)
     row = db.query(POI).filter_by(slug="marina-beach").one()
-    assert row.description_text == "en text about Marina_Beach." and "CC BY-SA" in row.description_source
+    assert row.description_text == "en text about Marina Beach." and "CC BY-SA" in row.description_source
 
 
 def test_unverified_videos_are_never_seeded_in_production(db, monkeypatch):
