@@ -1,20 +1,20 @@
 # Progress
 
 ## Done
-- **Phase 0**: repo layout, rules, CI file (not yet run: there is no GitHub repository).
+- **Phase 0**: repo layout, rules, CI on GitHub (tests, builds, Docker image).
 - **Phase 1**: models, seed data for Chennai with 5 origin cities, fixture and live clients, database cache, feasibility, filtering, budget.
 - **Phase 2**: genetic scheduler, validity checker, plan generation, frozen contract in `docs/openapi.json`.
 - **Phase 3**: web app: landing, login, trip form, budget result, plan comparison, plan detail.
 - **Phase 4**: place swap, rest time, transport change, Place Guide with Photos and 360° tabs.
 - **Phase 5**: confirm screen, booking checklist, My Trips, in-app reminders, optional email script (off).
 - **Phase 5b**: Video and Listen tabs behind `FEATURE_VIDEO_LISTEN`, recording script, local and Azure Blob storage. 10 videos seeded: YouTube allows embedding all of them, but nobody has watched them. English descriptions and narration text for 22 places, Tamil for 22, Hindi for 9, copied from Wikipedia and unverified. No audio recorded yet.
+- **Redesign** (25 December 2026): photo-led screens inspired by pickyourtrail.com, 24 credited Wikimedia Commons cover photos, trip search and place picks on the start page, `/credits`. Every feature re-tested: `docs/TEST-RECORD.md`.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.
 2. Add Google keys, then make the first live calls. The live clients have only been tested against fake responses.
 3. Add Azure Speech, then `python -m scripts.generate_audio`.
-4. Push to GitHub (see open questions) and get CI green. CI has never run, and the Docker image has never been built.
-5. Phase 6 (Azure). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
+4. Phase 6 (Azure). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
 
 ## Decisions
 - "Return" date and time mean when the group leaves Chennai. Each service within 4 hours of the requested time is considered and the cheapest wins.
@@ -37,5 +37,4 @@
 ## Open questions
 - Is `street_view_ok` by script acceptable (one more Google API on the server key), or will you set it by hand?
 - UI copy has not arrived. All text is in `frontend/src/copy.ts`, ready to be replaced.
-- GitHub: the owner chose `Hemanth27-DP/chennai-smart-trip-planner`. Nothing is pushed: the GitHub account is not linked yet. Look at what the repository holds before pushing, and use a branch.
 - Every value in `backend/data/cities/chennai` needs your check.

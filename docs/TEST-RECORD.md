@@ -1,0 +1,53 @@
+# Feature test record
+
+Run on 25 December 2026 against the running app with a new database and sample data. Every plan was also re-checked separately:
+no overlaps, no repeated place, lunch hour free, visits inside opening hours, and costs that add up.
+
+| Feature | Result | Seen |
+|---|---|---|
+| Sign up | Pass | account created, token issued |
+| Sign up twice with the same email is refused | Pass |  |
+| Log in; wrong password refused | Pass |  |
+| Pages with trips need a login | Pass |  |
+| 26 places, 24 photos load with credit | Pass | 26 places, 24 with photos |
+| Bad trips refused (past date, return before departure, no interests, too long) | Pass |  |
+| Budget too low: refused with the amount needed | Pass | minimum ₹5390 |
+| Demo: Mumbai, 3 people, ₹15,000 | Pass | train ₹7804, 8 places, flight ₹33782, 7 places |
+| Plans from Mumbai | Pass | train ₹5559 (10 places), flight ₹26760 (9 places) |
+| Plans from Bengaluru | Pass | train ₹7635 (13 places), bus ₹8187 (11 places), flight ₹19255 (7 places) |
+| Plans from Hyderabad | Pass | train ₹5400 (8 places), bus ₹8380 (9 places), flight ₹22594 (12 places) |
+| Plans from Coimbatore | Pass | train ₹5983 (12 places), bus ₹6517 (10 places), flight ₹19700 (10 places) |
+| Plans from Delhi | Pass | train ₹5689 (5 places), flight ₹32831 (10 places) |
+| Interest: Heritage | Pass | 5 places, all heritage |
+| Interest: Temples | Pass | 5 places, all temples |
+| Interest: Beaches | Pass | 4 places, all beaches |
+| Interest: Museums | Pass | 3 places, all museums |
+| Interest: Nature | Pass | 3 places, all nature |
+| Interest: Shopping | Pass | 2 places, all shopping |
+| Group sizes 1 and 12 | Pass | 1: 1 room(s), 12: 6 room(s) |
+| Hotel type is respected | Pass | budget ₹7570, mid ₹12685, premium ₹13424 |
+| Pace changes the number of stops | Pass | {'relaxed': [4, 3, 5], 'packed': [9, 13, 12]} |
+| Must-see places are included when they fit | Pass | [2, 2] of 2 |
+| Same-day, 1-day and longest trips | Pass | 0 nights: 3 plans, 1 nights: 3 plans, 6 nights: 3 plans |
+| Swap a place | Pass | the cost change shown beforehand matched |
+| Rest instead of a place, then add a place back | Pass | rested and refilled |
+| Change arrival and departure service | Pass | 13 changes made on trips from Bengaluru, Coimbatore and Hyderabad, each with the promised cost; 21 others refused with a reason |
+| Place guide for all 26 places | Pass | photos 24, descriptions 22, videos 10, narration 0, 360° 0 (needs key) |
+| Another account cannot see or change the trip | Pass |  |
+| Choose a plan, then it is locked | Pass |  |
+| Booking checklist: links and ticks saved | Pass | IRCTC, IRCTC, Booking.com |
+| Reminders appear the day before, and can be dismissed | Pass | Your trip to Chennai starts tomorrow. |
+| Changing a trip removes its old plans | Pass |  |
+| My trips lists drafts and chosen trips | Pass | 28 drafts, 2 chosen |
+
+In a real browser, at desktop and phone size, with an accessibility scan on each screen (`frontend/e2e/flow.spec.ts`): the full demo from
+start page to booking checklist, three plans from Bengaluru, start-page picks kept through sign-up, and error messages with retry. All 8 pass.
+
+## Not tested
+
+- Live Google calls (places, travel times, photos, 360°): no keys yet.
+- Voice recording: no Azure Speech key yet.
+- Sending reminder emails: switched off.
+- What the booking sites show after a link opens.
+- Watching the 10 videos.
+- Whether the sample hours, fees, fares and hotels are right.
