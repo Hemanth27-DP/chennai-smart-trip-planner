@@ -1,0 +1,411 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "kodaikanal-lake",
+   "name": {"value": "Kodaikanal Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.2344, "status": "unverified"},
+   "lng": {"value": 77.4863, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kodaikanal Lake, also known as Kodai Lake, is a manmade lake located in the Kodaikanal city in Dindigul district in Tamil Nadu, India. Sir Vere Henry Levinge, the then Collector of Madurai,  was instrumental in creating the lake in 1863, amidst the Kodaikanal town which was developed by the British and early missionaries from USA. The lake is said to be Kodaikanal's most popular geographic landmark and tourist attraction.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-coakers-walk",
+   "name": {"value": "Coaker's Walk", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.2318, "status": "unverified"},
+   "lng": {"value": 77.494, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-bryant-park",
+   "name": {"value": "Bryant Park", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.232, "status": "unverified"},
+   "lng": {"value": 77.492, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-solar-observatory",
+   "name": {"value": "Kodaikanal Solar Observatory", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.2321, "status": "unverified"},
+   "lng": {"value": 77.4646, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Kodaikanal Solar Observatory is a solar observatory owned and operated by the Indian Institute of Astrophysics. It is on the southern tip of the Palani Hills 4 kilometres (2.5 mi) from Kodaikanal.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Solar_Observatory",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-shembaganur-museum",
+   "name": {"value": "Shembaganur Museum of Natural History", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Kodaikanal town", "status": "unverified"},
+   "lat": {"value": 10.23, "status": "unverified"},
+   "lng": {"value": 77.5, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:30"]],
+     "tue": [],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Shembaganur Museum of Natural History is a natural history museum located in the Kodaikanal region of Dindigul district, Tamil Nadu, South India. Established in 1895, the museum houses an extensive collection of exhibits across the fields of anthropology, botany, zoology, and handicrafts.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Shembaganur_Museum_of_Natural_History",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-pillar-rocks",
+   "name": {"value": "Pillar Rocks", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.2106, "status": "unverified"},
+   "lng": {"value": 77.4646, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-guna-caves",
+   "name": {"value": "Guna Caves", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.2105, "status": "unverified"},
+   "lng": {"value": 77.4614, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Guna Caves, also known as Devil's Kitchen, is a set of cavernous passages and narrow crevices leading to deep and alleged bottomless pits located in Kodaikanal, Dindigul District, Tamil Nadu. It is one of the most prominent attractions for tourists who visit the place. The 1991 Tamil film Gunaa starring Kamal Haasan was filmed here, with this location being pivotal to the background of the film. Hence, the area was subsequently named after the film. The location gained popularity after the film's release which has attracted huge amounts of tourists since. Subsequently, other movies were also shot here, including the climax of the Malayalam film Shikkar (2010),  and some shots of the Malayalam film Manjummel Boys (2024).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Guna_Caves",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-berijam-lake",
+   "name": {"value": "Berijam Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.18333, "status": "unverified"},
+   "lng": {"value": 77.39556, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:30", "15:00"]],
+     "tue": [["09:30", "15:00"]],
+     "wed": [["09:30", "15:00"]],
+     "thu": [["09:30", "15:00"]],
+     "fri": [["09:30", "15:00"]],
+     "sat": [["09:30", "15:00"]],
+     "sun": [["09:30", "15:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Berijam Lake is a reservoir near Kodaikanal town in Dindigul district of Tamil Nadu, South India. It is at the old site of \"Fort Hamilton\", in the upper Palani hills.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Berijam_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-thalaiyar-falls",
+   "name": {"value": "Thalaiyar Falls viewpoint", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Ghat road", "status": "unverified"},
+   "lat": {"value": 10.22361, "status": "unverified"},
+   "lng": {"value": 77.59833, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Thalaiyar Falls, also known as Rat Tail Falls or Eli Vaal Aruvi, is a waterfall in Dindigul District, located on the Manjalar River, one of the tributaries of Vaigai river which flows in the south of Tamil Nadu State, South India. It is 297 m (974 ft) tall and is the highest waterfall in Tamil Nadu, the eighth highest waterfall in India and the 267th highest in the world.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thalaiyar_Falls",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-perumal-peak",
+   "name": {"value": "Perumal Peak", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Ghat road", "status": "unverified"},
+   "lat": {"value": 10.30028, "status": "unverified"},
+   "lng": {"value": 77.56583, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 120, "status": "unverified"},
+   "visit_max": {"value": 180, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Perumal Peak or Perumal Malai Peak is a high peak at Kodaikanal in the Palani hills, that are a part of the greater Western Ghat mountain range in Tamil Nadu, India, having an elevation of 2,234 metres (7,329 ft). It is a favourite spot for trekkers. This peak divides the upper Palani hills to the west and the lower Palani hills to the east. The Kodaikanal forest department have their communications repeater atop the peak.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Perumal_Peak",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-poombarai",
+   "name": {"value": "Poombarai village", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Western villages", "status": "unverified"},
+   "lat": {"value": 10.25639, "status": "unverified"},
+   "lng": {"value": 77.40722, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Poombarai is a hill station and village in Kodaikanal taluk, Dindigul district, in the Indian state of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Poombarai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-mannavanur",
+   "name": {"value": "Mannavanur", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Western villages", "status": "unverified"},
+   "lat": {"value": 10.23333, "status": "unverified"},
+   "lng": {"value": 77.33333, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mannavanur (Mannavanor, Mannavannur), is a farming village of 1437 households in Mannavanor Panchayat, Dindigul district, Tamil Nadu, India, 35 kilometres (22 mi) west from Kodaikanal",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mannavanur",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-kodai-wildlife",
+   "name": {"value": "Kodaikanal Wildlife Sanctuary", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "Forest road", "status": "unverified"},
+   "lat": {"value": 10.215, "status": "unverified"},
+   "lng": {"value": 77.42, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kodaikanal Wildlife Sanctuary is a wildlife sanctuary located near Kodaikanal in Dindigul district of the Indian state of Tamil Nadu. The sanctuary was created in 2013 to preserve the biodiversity and various species endemic to the Western Ghats region, which is recognised as one of the world's biodiversity hotspots.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Wildlife_Sanctuary",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kodaikanal-palani-temple",
+   "name": {"value": "Dhandayuthapani Swamy Temple, Palani", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Palani", "status": "unverified"},
+   "lat": {"value": 10.43881, "status": "unverified"},
+   "lng": {"value": 77.52026, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "20:30"]],
+     "tue": [["06:00", "20:30"]],
+     "wed": [["06:00", "20:30"]],
+     "thu": [["06:00", "20:30"]],
+     "fri": [["06:00", "20:30"]],
+     "sat": [["06:00", "20:30"]],
+     "sun": [["06:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Dhandayuthapani Swamy Temple is a Hindu temple dedicated to Murugan situated atop a hillock amidst the Palani Hills in Palani, Dindigul district of Tamil Nadu. It is one of the Six Abodes of Murugan. The temple is managed by the Hindu Religious and Charitable Endowments Department of the Government of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

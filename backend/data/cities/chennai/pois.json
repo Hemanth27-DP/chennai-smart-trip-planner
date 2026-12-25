@@ -613,7 +613,7 @@
   {
    "slug": "vandalur-zoo",
    "name": {"value": "Arignar Anna Zoological Park", "status": "unverified"},
-   "category": {"value": "nature", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
    "area": {"value": "Outside the city", "status": "unverified"},
    "lat": {"value": 12.879, "status": "unverified"},
    "lng": {"value": 80.0815, "status": "unverified"},
@@ -642,7 +642,7 @@
   {
    "slug": "crocodile-bank",
    "name": {"value": "Madras Crocodile Bank", "status": "unverified"},
-   "category": {"value": "nature", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
    "area": {"value": "Outside the city", "status": "unverified"},
    "lat": {"value": 12.744, "status": "unverified"},
    "lng": {"value": 80.24, "status": "unverified"},
@@ -752,6 +752,847 @@
    "place_id": null,
    "description_text": "Express Avenue is a shopping mall in Chennai promoted by Express Infrastructure, a division of Express Newspapers Pvt. Ltd. which is bought by Ramnath Goenka from the monies of tha capitalists partner Raja Mohan Prasad and is held in trust by the current legal heirs for the family of Raja Mohan Prasad as per the trust deed given by Ramnath Goenka to Raja Mohan Prasad and is home to the largest gaming arcade in South India. Built at a cost of ₹7,500 million (US$80 million), the mall is spread over 1,750,000-square-foot (163,000 m2), including 900,000-square-foot (84,000 m2) of leasable (retail) area. The mall has 8 anchor tenants and 150 vanilla tenants.",
    "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Express_Avenue",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kalakshetra",
+   "name": {"value": "Kalakshetra", "status": "unverified"},
+   "category": {"value": "arts", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 12.9881, "status": "unverified"},
+   "lng": {"value": 80.265, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "16:30"]],
+     "tue": [["09:00", "16:30"]],
+     "wed": [["09:00", "16:30"]],
+     "thu": [["09:00", "16:30"]],
+     "fri": [["09:00", "16:30"]],
+     "sat": [["09:00", "16:30"]],
+     "sun": []
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 100, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kalakshetra Foundation, formerly simply Kalakshetra, is an arts and cultural academy dedicated to the preservation of traditional values in Indian art and crafts, especially in the field of Bharatanatyam dance and Gandharvaveda music. Based in Chennai, India, the academy was founded in January 1936 by Rukmini Devi Arundale and her husband George Arundale. Under Arundale's guidance, the institution achieved national and international recognition for its unique style and perfectionism. In 1962, Kalakshetra moved to a new 40-hectare campus in Besant Nagar, Chennai.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kalakshetra_Foundation",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "cholamandal-artists-village",
+   "name": {"value": "Cholamandal Artists' Village", "status": "unverified"},
+   "category": {"value": "arts", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 12.92222, "status": "unverified"},
+   "lng": {"value": 80.25194, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 30, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Cholamandal Artists' Village is an artists' commune in Chennai, the capital of Tamil Nadu, India. Established in 1966, it is the largest artists' commune in India. The community is located in the southern coastal neighborhood of Injambakkam. Its artists are credited for the Madras Movement of Art (1950s–1980s), which brought modernism to art in South India. Their work is widely recognized as some of the best art produced in postwar India and is shown regularly in galleries across the country. Several Cholamandal artists have also shown in Europe, the United States and South America.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Cholamandal_Artists%27_Village",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madras-music-academy",
+   "name": {"value": "Madras Music Academy", "status": "unverified"},
+   "category": {"value": "arts", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.04588, "status": "unverified"},
+   "lng": {"value": 80.25949, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "16:30"]],
+     "tue": [["09:00", "16:30"]],
+     "wed": [["09:00", "16:30"]],
+     "thu": [["09:00", "16:30"]],
+     "fri": [["09:00", "16:30"]],
+     "sat": [["09:00", "16:30"]],
+     "sun": []
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Madras Music Academy is one of the earliest established music academies in South India. It was a gathering for elite musicians simply called (and is still more commonly referred to as) Music Academy (Tamil: சங்கீத வித்வத் சபை, sangeetha vidhwadh sabai) It plays an important role in encouraging and promoting primarily the Carnatic Music Indian art form. It played a vital role in the revival of the Indian classical dance form of Bharatnatyam in the 1930s when it faced near extinction due to a negative connotation caused by conservative colonial standards.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madras_Music_Academy",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "chennai-lighthouse",
+   "name": {"value": "Chennai Lighthouse", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 13.0397, "status": "unverified"},
+   "lng": {"value": 80.2795, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["10:00", "13:00"], ["15:00", "17:30"]],
+     "wed": [["10:00", "13:00"], ["15:00", "17:30"]],
+     "thu": [["10:00", "13:00"], ["15:00", "17:30"]],
+     "fri": [["10:00", "13:00"], ["15:00", "17:30"]],
+     "sat": [["10:00", "13:00"], ["15:00", "17:30"]],
+     "sun": [["10:00", "13:00"], ["15:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "There have been at least four lighthouses named Chennai Lighthouse (Tamil: சென்னை கலங்கரை விளக்கம்) or Madras Lighthouse, which face the Bay of Bengal on the east coast of the Indian subcontinent in Chennai, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chennai_Lighthouse",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thousand-lights-mosque",
+   "name": {"value": "Thousand Lights Mosque", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.055, "status": "unverified"},
+   "lng": {"value": 80.255, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Thousand Lights Mosque (Tamil: ஆயிரம்விளக்கு மசூதி) is a Shi'ite mosque in Anna Salai in Chennai, in the state of Tamil Nadu, India. It is one of the largest mosques in the country and is a revered place of worship and azadari for Shia Muslims.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thousand_Lights_Mosque",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "wallajah-mosque",
+   "name": {"value": "Triplicane Big Mosque", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.06, "status": "unverified"},
+   "lng": {"value": 80.27, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Triplicane Big Mosque, also known as the  Wallajah Mosque, is a mosque and dargah complex, located on Triplicane High Road, in the Triplicane neighbourhood of Chennai, in the state of Tamil Nadu, South India. Constructed in the Mughal style, the mosque was completed in 1795 by the family of Muhammad Ali Khan Wallajah, the Nawab of Arcot. It has a large prayer hall, a tank and a large courtyard. The entire structure is constructed with granite without the use of iron or wood.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Triplicane_Big_Mosque",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "st-andrews-church",
+   "name": {"value": "St. Andrew's Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0798, "status": "unverified"},
+   "lng": {"value": 80.2637, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "St. Andrew's Church (Tamil: புனித அந்திரேயா கோவில்) in Egmore, Chennai, India was built to serve the Scottish community in Chennai. Building started 6 April 1818 and the church was consecrated in 1821. It is one of the oldest churches in Madras. Its design was modelled on St Martin-in-the-Fields and along with St. George's Church, Dublin, it is considered one of the finest stylistic \"daughter\" churches to the famous Trafalgar Square structure.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Andrew%27s_Church,_Chennai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "armenian-church",
+   "name": {"value": "Armenian Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "North Chennai", "status": "unverified"},
+   "lat": {"value": 13.0891, "status": "unverified"},
+   "lng": {"value": 80.2873, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Saint Mary Church of Chennai (Armenian: Սուրբ Աստվածածին Եկեղեցի), constructed in 1712  and reconstructed in 1772, is one of the oldest churches of the Indian subcontinent, located in Chennai. It is famous for its belfry of six. The Church, also called the Armenian Church of Virgin Mary, is located on the Armenian Street in the neighbourhood of George Town.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Armenian_Church,_Chennai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "st-georges-cathedral",
+   "name": {"value": "St. George's Cathedral", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0518, "status": "unverified"},
+   "lng": {"value": 80.2525, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "St. George's Cathedral is a Church of South India (previously Church of England and Anglican) cathedral in Chennai, India. The cathedral was built in 1815. St. George's occupies an important place in the history of Christianity in India, as the Church of South India was inaugurated here on 27 September 1947. It marked the breaking down of ecclesiastical barriers between Protestants of various traditions.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._George%27s_Cathedral,_Chennai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "st-marys-church-fort",
+   "name": {"value": "St. Mary's Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0795, "status": "unverified"},
+   "lng": {"value": 80.2868, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "C.S.I. St. Mary's Church is the Anglican church located at Fort St George in Chennai, Tamil Nadu, India and is the oldest British building in India. The church is popularly known as 'Westminster Abbey of the East'.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Mary%27s_Church,_Chennai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "fort-st-george",
+   "name": {"value": "Fort St. George", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.07972, "status": "unverified"},
+   "lng": {"value": 80.28694, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "17:30"]],
+     "tue": [["10:00", "17:30"]],
+     "wed": [["10:00", "17:30"]],
+     "thu": [["10:00", "17:30"]],
+     "fri": [],
+     "sat": [["10:00", "17:30"]],
+     "sun": [["10:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Fort St. George (or historically, White Town) is a fortress at the coastal city of Chennai, India. Founded in 1639, it was the first English (later British) fortress in India. The construction of the fort provided the impetus for further settlements and trading activity, in what was originally an uninhabited land. Thus, it is a feasible contention to say that the city (named Madras since before the arrival of the Europeans until July 1996) evolved around the fortress. The fort currently houses the Tamil Nadu legislative assembly and other official buildings.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Fort_St._George",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ripon-building",
+   "name": {"value": "Ripon Building", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0817, "status": "unverified"},
+   "lng": {"value": 80.2716, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 15, "status": "unverified"},
+   "visit_max": {"value": 30, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Ripon Building is the seat and headquarters of the Greater Chennai Corporation in Chennai, Tamil Nadu. It is an example of neoclassical architecture, a combination of Ionic and Corinthian styles. The Ripon Building is an all-white structure and is located near the Chennai Central railway station.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ripon_Building",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "senate-house",
+   "name": {"value": "Senate House", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.06508, "status": "unverified"},
+   "lng": {"value": 80.28291, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Senate House is the administrative centre of the University of Madras in Chennai, India. It is situated in Wallajah Road, along Marina Beach. Constructed by Robert Chisholm between 1874 and 1879, the Senate building is considered to be one of the best and oldest examples of Indo-Saracenic architecture in India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Senate_House_(University_of_Madras)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "anna-memorial",
+   "name": {"value": "Anna Memorial", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0656, "status": "unverified"},
+   "lng": {"value": 80.2844, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Anna Memorial, officially Perarignar Anna Memorial, is a memorial dedicated to the former chief minister of Tamil Nadu C. N. Annadurai (Anna), where a black marble platform was raised on the spot of Anna's cremation in February 1969. The memorial lies on a footpath that leads to the two-semicircle house-shaped platform around the memorial. The cemetery consists of an eternal flame at one end, with the sword pillar topped with a spherical-shaped doom light. Located on Kamarajar Promenade, on the northern end of Marina Beach in Chennai, Tamil Nadu, India, abutting the M.G.R. and Amma Memorial, the memorial of former chief ministers of Tamil Nadu M. G. Ramachandran and J. Jayalalithaa. Later, on 8 August 2018, the Anna Memorial Complex was expanded to include a memorial for another former chief minister of Tamil Nadu, M. Karunanidhi.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Anna_Memorial",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "victory-war-memorial",
+   "name": {"value": "Victory War Memorial", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.07333, "status": "unverified"},
+   "lng": {"value": 80.28556, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Victory War Memorial, formerly called the Cupid's bow, is an obelisk memorial in Chennai, India, originally constructed to commemorate the victory of the Allied Armies during World War I (1914–1918) and later became the victory war memorial for World War II (1939–1945), erected in the memory of those from the Madras presidency who died in the wars. Later additions include inscriptions for the Indo-Pakistani war of 1947–1948 and the Sino-Indian War.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Victory_War_Memorial",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "vgp-universal-kingdom",
+   "name": {"value": "VGP Universal Kingdom", "status": "unverified"},
+   "category": {"value": "family", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 12.91422, "status": "unverified"},
+   "lng": {"value": 80.25057, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 150, "status": "unverified"},
+   "visit_max": {"value": 300, "status": "unverified"},
+   "entry_fee": {"value": 700, "status": "unverified"},
+   "place_id": null,
+   "description_text": "VGP Universal Kingdom is an amusement park located along the East Coast Road in Chennai. It was established by V. G. Panneerdas in 1997.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/VGP_Universal_Kingdom",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mgm-dizzee-world",
+   "name": {"value": "MGM Dizzee World", "status": "unverified"},
+   "category": {"value": "family", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 12.82646, "status": "unverified"},
+   "lng": {"value": 80.24365, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 180, "status": "unverified"},
+   "visit_max": {"value": 300, "status": "unverified"},
+   "entry_fee": {"value": 1000, "status": "unverified"},
+   "place_id": null,
+   "description_text": "MGM Dizzee World is an amusement park located on East Coast Road in Chennai, Tamil Nadu, India. The park has 47 rides, including a log flume, a Ferris wheel, a roller coaster, and bumper cars. It also has a water park, with sections for kids and adults. It also hosts special seasonal shows.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/MGM_Dizzee_World",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "phoenix-marketcity",
+   "name": {"value": "Phoenix Marketcity", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 12.99, "status": "unverified"},
+   "lng": {"value": 80.21, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Phoenix Marketcity is a shopping mall developed by Phoenix Mills Limited located in Chennai, Tamil Nadu, India. It was opened in January 2013 and is the 2nd largest mall in the city. It was the fourth largest mall in India in 2018.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Phoenix_Marketcity_(Chennai)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "spencer-plaza",
+   "name": {"value": "Spencer Plaza", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.061, "status": "unverified"},
+   "lng": {"value": 80.261, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Spencer Plaza (Tamil: ஸ்பென்சர் பிளாசா) is a shopping mall located on Anna Salai in Chennai, Tamil Nadu, India, and is one of the  modern landmarks of the city. Originally built during the period of the British Raj and reconstructed in 1985 on the site of the original Spencer's department store, it is the oldest shopping mall in India and was one of the biggest shopping malls in South Asia when it was built. It is one of the earliest Grade A commercial projects of the city, which were developed in the second half of the 1990s. As of March 2010, it is the 11th largest mall in the country, with a gross leasable (retail) area of 530,000 sq ft.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Spencer_Plaza",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "vr-chennai",
+   "name": {"value": "VR Chennai", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "West Chennai", "status": "unverified"},
+   "lat": {"value": 13.07958, "status": "unverified"},
+   "lng": {"value": 80.19564, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "VR Chennai is a shopping mall located on Jawaharlal Nehru Road in Anna Nagar West, Chennai, Tamil Nadu, India. This mall was opened to the public on 18 June 2018. It is one of the largest malls in Chennai by area, occupying 1,840,000 square feet (171,000 m2) built-up area with 1,000,000 square feet (93,000 m2) of retail space.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/VR_Chennai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "higginbothams",
+   "name": {"value": "Higginbothams bookshop", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.0652, "status": "unverified"},
+   "lng": {"value": 80.2664, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Higginbotham's is an Indian bookstore chain and publisher based in the city of Chennai. The company's first bookstore at Mount Road, Chennai is India's oldest bookshop still in existence, founded in 1844. The company's second bookstore in Bangalore, located at M. G. Road, opened in 1905 and is the oldest existing bookstore in the city. Since 1949, Higginbotham's has been owned by the Amalgamations Group. In the late 19th century, the company published books under the name Higginbotham & Co.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Higginbotham%27s",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "connemara-library",
+   "name": {"value": "Connemara Public Library", "status": "unverified"},
+   "category": {"value": "arts", "status": "unverified"},
+   "area": {"value": "Central Chennai", "status": "unverified"},
+   "lat": {"value": 13.07056, "status": "unverified"},
+   "lng": {"value": 80.25667, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Connemara Public Library at Egmore in Chennai, Tamil Nadu, India, is one of the four National Depository Libraries which receive a copy of all books, newspapers and periodicals published in India. Established in 1890, and opened for public in 1896, the library is a repository of century-old publications, wherein lie some of the most respected works and collections in the history of the country. It also serves as a depository library for the United Nations. It is located in the Government Museum Complex on Pantheon Road, Egmore, which also houses the Government Museum and the National Art Gallery.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Connemara_Public_Library",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "tholkappia-poonga",
+   "name": {"value": "Tholkappia Poonga", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 13.0193, "status": "unverified"},
+   "lng": {"value": 80.2647, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Tholkappia Poonga or Adyar Eco Park (also known as Adyar Poonga) is an ecological park set up by the Government of Tamil Nadu in the Adyar estuary area of Chennai, India. According to the government, the project, conceived based on the master plan for the restoration of the vegetation of the freshwater ecosystems of the Coromandel Coast, especially the fragile ecosystem of the Adyar estuary and creek, was expected to cost around ₹ 1,000 million which will include the beautification of 358 acres (1.45 square kilometres) of land. The park's ecosystem consists of tropical dense evergreen forest, predominantly comprising trees and shrubs that have thick dark green foliage throughout the year, with over 160 woody species, and comprises six vegetative elements such as trees, shrubs, lianas, epiphytes, herbs and tuberous species. The park was opened to public by Chief Minister M. Karunanidhi on 22 January 2011 and named after the renowned Tamil scholar Tholkappiar. About 65 percent of the park is covered by water and artefacts and signages. In the first 2 months of its inauguration, nearly 4,000 children from several schools in the city and the nearby Kancheepuram and Tiruvallur districts have visited the park to learn about wetland conservation, eco-restoration and water management. While the first phase of the ecopark covered about 4.16 acres of CRZ-III area, the entire area covered under the second phase falls under this category.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tholkappia_Poonga",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "muttukadu-boat-house",
+   "name": {"value": "Muttukadu Boat House", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 12.8058, "status": "unverified"},
+   "lng": {"value": 80.242, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 150, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Muttukadu Boat House (Tamil: முட்டுக்காடு படகுக் குழாம்) is a water sport facility on the East Coast Road at Muttukadu village in Kanchipuram district of Tamil Nadu and comes under Chennai Metropolitan Area. It is a coastal suburb located in Chennai City. It offers rowing, wind surfing, water skiing, and speedboat riding. It is a backwater area of the Bay of Bengal located 36 km (22 mi) from the city centre and 23 km (14 mi) from Adyar and is on the way to Mamallapuram from Chennai. The boat house was inaugurated in 1984 and has 15 row boats, 27 speedboats and 9 pedal boats, besides two high-speed aqua scooters. The water depth varies between 3 ft and 6 ft. It is owned and operated by the Tamil Nadu Tourism Development Corporation (TTDC). The boating spot receives more than 4,000 visitors every weekend.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Muttukadu_boat_house",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "porur-lake",
+   "name": {"value": "Porur Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "West Chennai", "status": "unverified"},
+   "lat": {"value": 13.03422, "status": "unverified"},
+   "lng": {"value": 80.15065, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Porur Lake is located on the fringes of the Porur neighbourhood in south-west Chennai and is a primary water resource for the residents of Chennai. It is a temporary catchment area connected with Chembarambakkam Lake. It is spread over 200 acres with a capacity of 46 million cubic feet (mcft).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Porur_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "snake-park",
+   "name": {"value": "Chennai Snake Park", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 13.0063, "status": "unverified"},
+   "lng": {"value": 80.2345, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:30"]],
+     "tue": [],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Chennai Snake Park, officially the Chennai Snake Park Trust, is a not-for-profit non-governmental organization constituted in 1972 by herpetologist Romulus Whitaker and is India's first reptile park. Also known as the Guindy Snake Park, it is located next to the Children's Park in the Guindy National Park campus. Located on the former home of the Madras Crocodile Bank Trust, the park is home to a wide range of snakes such as adders, pythons, vipers, cobras and other reptiles. The park gained statutory recognition as a medium zoo from the Central Zoo Authority in 1995.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chennai_Snake_Park",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "pallikaranai-marsh",
+   "name": {"value": "Pallikaranai Marsh", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "South Chennai", "status": "unverified"},
+   "lat": {"value": 12.9377, "status": "unverified"},
+   "lng": {"value": 80.2153, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Pallikaranai Marsh is a freshwater marsh in the city of Chennai, India. It is situated adjacent to the Bay of Bengal, about 20 kilometres (12 mi) south of the city centre, and has a geographical area of 80 square kilometres (31 sq mi). Pallikaranai marshland is the only surviving wetland ecosystem of the city and is among the few and last remaining natural wetlands of South India. It is one of the 94 identified wetlands under National Wetland Conservation and Management Programme (NWCMP) operationalised by the Government of India in 1985–86 and one of the three in the state of Tamil Nadu, the other two being Point Calimere and Kazhuveli. It is also one of the prioritised wetlands of Tamil Nadu. The topography of the marsh is such that it always retains some storage, thus forming an aquatic ecosystem. A project on 'Inland Wetlands of India' commissioned by the Ministry of Environment and Forests, Government of India had prioritised Pallikaranai marsh as one of the most significant wetlands of the country. The marsh contains several rare or endangered and threatened species and acts as a forage and breeding ground for thousands of migratory birds from various places within and outside the country. The number of bird species sighted in the wetland is significantly higher than the number at Vedanthangal Bird Sanctuary.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pallikaranai_Marsh",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kalikambal-temple",
+   "name": {"value": "Kalikambal Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "North Chennai", "status": "unverified"},
+   "lat": {"value": 13.09455, "status": "unverified"},
+   "lng": {"value": 80.2891, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Kālikāmbal Temple is a Hindu temple dedicated to Shri Kāligāmbāl (Kāmākshi) and Lord Kamadeswarar, located in Parry's corner (Old: George Town) locality of the city of Chennai, Tamil Nadu, India. The temple is located in Thambu Chetty Street, a prominent financial street at Georgetown, running parallel to Rajaji Salai.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kalikambal_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "thyagaraja-temple",
+   "name": {"value": "Thyagaraja Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "North Chennai", "status": "unverified"},
+   "lat": {"value": 13.1609, "status": "unverified"},
+   "lng": {"value": 80.2992, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Thyagaraja Temple (also called as Vadivudai Amman Temple) is a Hindu temple dedicated to Hindu god Shiva. It is located in Tiruvottiyur in the northern part of Chennai, Tamil Nadu, India. The temple is revered by the Tevaram hymns of Saiva nayanars, the 7th century Tamil saint poets and classified as Paadal Petra Sthalam. All the Three of Thevaram Moovar (Appar, Samandar and Sundarar) has rendered Thevaram songs in this temple. The temple is closely associated with the saint poet Sundarar and Pattinathar. The temple has been in vogue from the Pallava times of the 7th century and widely expanded by Chola kings during the 11th century. The temple has a seven tiered gateway tower, a tank, with the overall temple area covering 1 acre. The temple is administered by the Hindu Religious and Endowment Board of the Government of Tamil Nadu. The temple draws parallel with the Thygaraja temple in Tiruvarur as both the temples were expanded by Rajendra Chola I and both have the same dance poses of Shiva. The temple is one of the 51 Sakthi Peetams in the country.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Tiruvottiyur",
    "street_view_ok": null,
    "youtube_embed_id": null
   }

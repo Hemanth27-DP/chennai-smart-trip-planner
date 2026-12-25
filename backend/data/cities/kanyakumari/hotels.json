@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Beach Road Lodge (sample)",
+   "area": "Beach Road",
+   "lat": 8.08,
+   "lng": 77.55,
+   "tier": "budget",
+   "price_per_night": 1050,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Main Road Stay (sample)",
+   "area": "Main Road",
+   "lat": 8.085,
+   "lng": 77.547,
+   "tier": "budget",
+   "price_per_night": 1300,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Kovalam Road Residency (sample)",
+   "area": "Kovalam Road",
+   "lat": 8.083,
+   "lng": 77.533,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Nagercoil Comfort Rooms (sample)",
+   "area": "Nagercoil",
+   "lat": 8.178,
+   "lng": 77.434,
+   "tier": "mid",
+   "price_per_night": 2500,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Vivekanandapuram Hotel (sample)",
+   "area": "Vivekanandapuram",
+   "lat": 8.096,
+   "lng": 77.551,
+   "tier": "mid",
+   "price_per_night": 3100,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Sunset Point Grand (sample)",
+   "area": "Sunset Point",
+   "lat": 8.079,
+   "lng": 77.536,
+   "tier": "premium",
+   "price_per_night": 5200,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Railway station area Resort (sample)",
+   "area": "Railway station area",
+   "lat": 8.087,
+   "lng": 77.546,
+   "tier": "premium",
+   "price_per_night": 6800,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

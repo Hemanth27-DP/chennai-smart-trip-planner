@@ -1,0 +1,295 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "rameswaram-ramanathaswamy",
+   "name": {"value": "Ramanathaswamy Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.28811, "status": "unverified"},
+   "lng": {"value": 79.31728, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "tue": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "wed": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "thu": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "fri": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "sat": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "sun": [["05:00", "13:00"], ["15:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Ramanathaswamy Temple (Rāmanātasvāmi Kōyil) is a Hindu temple dedicated to the Hindu god Shiva located on Rameswaram island in the state of Tamil Nadu, India. It is one of the twelve Jyotirlinga temples. It is one of the 276 Paadal Petra Sthalams, the sacred sites glorified by the Nayanars (Shaivite poet-saints), Appar, Sundarar, and Sambandar, with their songs. According to tradition, the lingam (an aniconic form of Shiva) of the Ramanathaswamy Temple was established and worshipped by Rama before he crossed the bridge called Rama Setu to the island kingdom of Lanka, identified with Sri Lanka. It is one of the Char Dham pilgrimage sites. The temple was expanded during the 12th century by the Pandya Dynasty, and its principal shrine’s sanctum was renovated by Jeyaveera Cinkaiariyan and his successor Gunaveera Cinkaiariyan, monarchs of the Jaffna kingdom. The temple has the longest corridor among all the Hindu temples of India. It was built by King Muthuramalinga Sethupathy. The temple is considered a pilgrimage site for Shaivites, Vaishnavites, and Smartas.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-dhanushkodi",
+   "name": {"value": "Dhanushkodi", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Dhanushkodi", "status": "unverified"},
+   "lat": {"value": 9.15201, "status": "unverified"},
+   "lng": {"value": 79.44585, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Dhanushkodi (Tamil: [d̪ɐnuʃkoɖi]) is an abandoned town at the south-eastern tip of Pamban Island of the state of Tamil Nadu in India. It is south-east of Pamban and is about 24 kilometres (15 mi) west of Talaimannar in Sri Lanka. The town was destroyed during the 1964 Rameswaram cyclone and remains uninhabited in the aftermath. Although devoid of inhabitants, Dhanushkodi remains a tourist attraction due to its historical and mythological relevance.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dhanushkodi",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-agnitheertham",
+   "name": {"value": "Agnitheertham", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.2883, "status": "unverified"},
+   "lng": {"value": 79.3185, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-new-pamban-bridge",
+   "name": {"value": "Pamban Bridge viewpoint", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Pamban", "status": "unverified"},
+   "lat": {"value": 9.28257, "status": "unverified"},
+   "lng": {"value": 79.20164, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The New Pamban Bridge (pronounced: /pɑːmbən/ romanised: pāmban, (Tamil: [paːmbɐn])) is a vertical lift railway sea bridge that connects the town of Mandapam in mainland India with Rameswaram on Pamban Island. The new bridge is constructed parallel to the old Pamban Bridge opened in 1914 and was planned to replace the same. The bridge stretches across a length of 2.07 km (1.29 mi) and is the first vertical lift sea bridge in India. It consists of 100 spans including a 72 m (236 ft) vertical lifting central section. The construction of the bridge was completed in 2024 and the bridge was opened for traffic in April 2025.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/New_Pamban_Bridge",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-pamban-lighthouse",
+   "name": {"value": "Pamban Lighthouse", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Pamban", "status": "unverified"},
+   "lat": {"value": 9.28815, "status": "unverified"},
+   "lng": {"value": 79.21855, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Pamban Lighthouse is a lighthouse on the Pamban Island in the Indian state of Tamil Nadu. The original tower commissioned in 1846 was 41 ft (12 m) tall and used coconut oil based wick lamps. The current 66 ft (20 m)-high tower was constructed in 1902 into a 66-foot cylindrical tower with a fourth order Fresnel lens. The lighthouse served as a navigational aid for ships transiting the Pamban canal. It was modernized in 2019, and features a solar powered LED-based flash lamp, along with satellite-based communication and response systems.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pamban_Lighthouse",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-kalam-memorial",
+   "name": {"value": "Dr. A. P. J. Abdul Kalam Memorial", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.2815, "status": "unverified"},
+   "lng": {"value": 79.276, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Dr. A. P. J. Abdul Kalam Memorial is a memorial dedicated to the former president of the Republic of India A. P. J. Abdul Kalam located in Peikarumbu, Rameswaram, Tamil Nadu, India. The memorial was designed and constructed by the Defence Research and Development Organisation (DRDO) as a tribute to Kalam and to display the cultural heritage and ethnic diversity of India. It was officially inaugurated by the prime minister of the Republic of India Narendra Modi on 22 July 2017. A symbol of national integration, the memorial is an amalgamation of Mughal and Indian architecture.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dr._A._P._J._Abdul_Kalam_Memorial",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-gandhamadana",
+   "name": {"value": "Gandhamadana Parvatham", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Rameswaram town", "status": "unverified"},
+   "lat": {"value": 9.3055, "status": "unverified"},
+   "lng": {"value": 79.299, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-kothandaramar-temple",
+   "name": {"value": "Kothandaramar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Dhanushkodi", "status": "unverified"},
+   "lat": {"value": 9.2245, "status": "unverified"},
+   "lng": {"value": 79.3485, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-gulf-of-mannar",
+   "name": {"value": "Gulf of Mannar Marine National Park", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "Mandapam", "status": "unverified"},
+   "lat": {"value": 9.279, "status": "unverified"},
+   "lng": {"value": 79.14, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 200, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Gulf of Mannar Marine National Park is a protected area of India consisting of 21 small islands (islets) and adjacent coral reefs in the Gulf of Mannar & Adams Bridge in the Indian Ocean. It lies 1 to 10 km away from the east coast of Tamil Nadu, India for 160 km between Thoothukudi (Tuticorin) and Dhanushkodi. It is the core area of the Gulf of Mannar Biosphere Reserve which includes a 10 km buffer zone around the park, including the populated coastal area. The park has a high diversity of plants and animals in its marine, intertidal and near shore habitats. Public access inside the park is limited to glass-bottom boat rides. It was established as a National Park in 1980. The Srilankan section of the Rama's Bridge is the part of Adam's Bridge Marine National Park which is established in 2015.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gulf_of_Mannar_Marine_National_Park",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "rameswaram-adi-jagannatha-temple",
+   "name": {"value": "Adi Jagannatha Perumal Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Mainland", "status": "unverified"},
+   "lat": {"value": 9.28275, "status": "unverified"},
+   "lng": {"value": 78.82444, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Adi Jagannatha Temple is a South Indian Hindu temple in Thiruppullani, a village in the outskirts of Ramanathapuram in the South Indian state of Tamil Nadu, is dedicated to the Hindu god Vishnu. It is believed that Rama used grass ('pul' in Tamil as a pillow (thalai annai in Tamil) to sleep and hence the village attained the name Thiruppullani. Constructed in the Cholan style of architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desam dedicated to Vishnu, who is worshipped as Adi Jagannatha and his consort Lakshmi as Padmasini.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adi_Jagannatha_Perumal_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

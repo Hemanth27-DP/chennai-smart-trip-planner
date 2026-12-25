@@ -1,0 +1,256 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "tiruchirappalli-rock-fort": {
+   "youtube_embed_id": {
+    "value": "KZc1_vWmoLg",
+    "status": "unverified",
+    "title": "View of Trichy rockford mountain and srirangam temple",
+    "channel": "gdineshcse"
+   },
+   "scripts": {
+    "en": {
+     "text": "Tiruchirappalli Rock Fort, locally known as Malaikottai, is a historic fortification and temple complex built on an ancient rock. It is located in the city of Tiruchirappalli, on the banks of river Kaveri, Tamil Nadu, India. It is constructed on an 83 metres (272 ft) high rock.  There are two Hindu temples inside, the Ucchi Pillayar Temple, Rockfort and the Thayumanaswami Temple, Rockfort. Other local tourist attractions include the famous Pallava-era Ganesha temple and the Madurai Nayak-era fort. The fort complex has witnessed fierce battles between the Madurai Nayakas and Adil Shahi dynasty of Bijapur, Carnatic region and Maratha Imperial forces. The fort played an important part during the Carnatic Wars, helping lay the foundations of the British Empire in India. The Rockfort is the most prominent landmark of the city.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tiruchirappalli_Rock_Fort",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருச்சிராப்பள்ளி மலைக்கோட்டை (Tiruchirapalli Rock Fort) ஒரு தொல்பழங்கால மலைப்பாறை ஒன்றன்மீது கட்டப்பட்ட கோட்டை, கோயில்கள் என்பவற்றைக் கொண்ட ஒரு தொகுதி ஆகும். நடுவில் ஒரு மலையும், அதைச் சுற்றி கோட்டையும் கொண்டு அமைந்துள்ளதால் மலைக்கோட்டை என்று அழைக்கப்படுகிறது. இது இந்தியாவின் தமிழ்நாடு மாநிலத்தில் திருச்சிராப்பள்ளி மாவட்டத்தில்  காவிரியின் தென்கரையில் அமைந்துள்ளது. திருச்சி மாநகரின் அடையாளச் சின்னமாகத் திகழ்வது இந்த மலைக்கோட்டையாகும். இது அமைந்துள்ள மலைப்பாறை 273 அடி உயரம் கொண்டது. நிலவியல் அடிப்படையில், இப்பாறை ஒரு பில்லியன் ஆண்டுகளுக்கு மேற்பட்ட பழமையானது. இம்மலைக் கோட்டையுள் அமைந்துள்ள கோயில்கள் உச்சிப் பிள்ளையார் கோயில், சிவன் கோயில்கள் ஆகும். இக்கோட்டை பல வரலாற்று நிகழ்வுகளின் களமாக இருந்துள்ளது. இதற்குள் பல்லவர் காலக் குடைவரைக் கோயில் ஒன்றும், நாயக்கர் காலக் கோட்டை ஒன்றும் உள்ளன. இக்கோட்டை, நாயக்கர்களுக்கும் பிஜாப்பூர், கர்நாடகம்,குரும்பர், மராத்திய ஆகிய அரசுகளுக்கும் இடையே இடம்பெற்ற பல போர்களைக் கண்டுள்ளது. இந்தியாவில் பிரித்தானியப் பேரரசு காலூன்றுவதற்கு அடிப்படையாக அமைந்த கர்நாடகப் போர்களில் இக்கோட்டை முக்கியப் பங்கு வகித்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%AE%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-srirangam": {
+   "youtube_embed_id": {
+    "value": "W9IheC2Ey2k",
+    "status": "unverified",
+    "title": "Sri Ranganatha Swamy Temple Srirangam | Full Temple Tour & Inside Darshan | Trichy Vlog",
+    "channel": "The Indian Travel Vlog"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Ranganathaswamy Temple, also known as Arulmigu Ranganathar Thirukovil, is a Hindu temple dedicated to Ranganathar (a form of Vishnu) and his consort Ranganayaki (a form of Lakshmi). The temple is located in Srirangam, Tiruchirappalli, Tamil Nadu, India. Constructed in the Tamil architectural style, the temple is glorified by the Tamil poet-saints called the Alvars in their canon, the Naalayira Divya Prabhandham, and has the unique distinction of being the foremost among the 108 Divya Desams dedicated to the god Vishnu. The Srirangam temple stands as the largest functioning religious complex in the world in active worship with a continuous historical presence as a Hindu temple. Some of these structures have been renovated, expanded, and rebuilt over the centuries as a living temple. The latest addition is the outer rajagopuram (tower) that is approximately 73 metres (240 ft) tall, which was completed in 1987 with support from the Ahobila Mutt among others. The temple is a thriving Hindu house of worship and follows the Thenkalai tradition of Sri Vaishnavism, based on the Pancharatra Agama. The annual 21-day festival conducted during the Tamil month of Margazhi (December–January) attracts one million visitors. The temple complex has been nominated as a UNESCO World Heritage Site and is in UNESCO's tentative list. In 2017, the temple won the UNESCO Asia-Pacific Award of Merit for cultural heritage conservation, making it the first temple in Tamil Nadu to receive the award from UNESCO. The temple is notable for its vibrant colors; the BBC ranked it as \"one of the most colorful buildings in the world.\" ",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவரங்கம் அரங்கநாத பெருமாள் கோயில் (Srirangam Ranganathaswamy Temple) 108 வைணவத் திருத்தலங்களுள் முதல் திருத்தலம். சோழ நாட்டு திருப்பதிகளில் முதன்மை தலமாகவும், திருவரங்கம் பூலோக வைகுண்டம் என அழைக்கப்படுகிறது. காவிரி மற்றும் கொள்ளிடம் ஆறுகளால் சூழப்பட்ட தீவில், சிறப்புமிக்க 108 வைணவத் திருத்தலங்களுள் முதன்மையான மிகப் பெரிய அரங்கநாத பெருமாள் கோயிலின் ஏழு சுற்று மதில்களுக்குள் அமைந்துள்ளதுமான திருவரங்கம் (ஸ்ரீரங்கம்) என்னும் ஊர், 600 ஏக்கர் பரப்பளவு கொண்ட ஒரு தீவு நகரம் ஆகும். இச்சுற்று மதில்களில் வாயில்களாக 21 கோபுரங்கள் அமைக்கப்பட்டுள்ளன. இவற்றுள் மிகப் பெரிதான இராசகோபுரம், 72 மீட்டர் (236 அடி) உயரத்துடன், தென்னிந்தியாவிலேயே பெரிய கோபுரமாக விளங்குகின்றது. இது 17-ஆம் நூற்றாண்டைச் சேர்ந்ததாயினும், 1987-ஆம் ஆண்டு முழுமையாகக் கட்டி முடிக்கப்பட்டது. சோழ நாட்டு காவிரி ஆற்று கரையில் அமைந்துள்ள முதல் திவ்விய தேச தலம்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%A8%E0%AE%BE%E0%AE%A4_%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "श्रीरंगम का यह मन्दिर श्री रंगनाथ स्वामी  (श्री विष्णु) को समर्पित है, जहां सव्यंम् श्री विष्णु (भगवान् श्री हरि विष्णु शेषनाग शैय्या पर विराजे हुए )  हैं। यह द्रविण शैली में निर्मित है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80_%E0%A4%B0%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%A5%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A5%80_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0,_%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%82%E0%A4%97%E0%A4%AE",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-ucchi-pillayar": {
+   "scripts": {
+    "en": {
+     "text": "The Ucchi Pillayar Temple is a 7th-century-CE Hindu temple, one dedicated to Ganesha located a top of Rock Fort, Trichy, Tamil Nadu, India. According to legend, this rock is the place where Ganesha ran from King Vibishana, after establishing the Ranganathaswamy deity in Srirangam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ucchi_Pillayar_Temple,_Rockfort",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "உச்சிப்பிள்ளையார் கோயில் (Ucchi Pillayar Temple) தென்னிந்திய மாநிலமான தமிழகத்தின் திருச்சி நகரத்தில் உள்ள பிள்ளையார் கோயில் ஆகும். 3 பில்லியன் ஆண்டுகள் பழமை வாய்ந்த பாறையின் உச்சியில் இந்த கோயில் அமைந்துள்ளதால் உச்சிப்பிள்ளையார் கோயில் என்று இதற்கு பெயர் வந்தது. (இப்பாறைக்கு மலைக் கோட்டை எனவும் பெயர் உண்டு.)",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%89%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-thayumanavar": {
+   "scripts": {
+    "en": {
+     "text": "The Thayumanavar Temple is a temple situated in the Rockfort complex (Malaikottai மலைக்கோட்டை) in the city of Tiruchirappalli, India. Shiva is worshipped as Thayumanavar, and is represented by the lingam and his consort Parvati is depicted as Mattuvar Kuzhalammai. The presiding deity is revered in the 7th-century-CE Tamil Saiva canonical work, the Tevaram, written by Tamil saint poets known as the nayanars and classified as Paadal Petra Sthalam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thayumanaswami_Temple,_Rockfort",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருச்சிராப்பள்ளி தாயுமானவர் கோயில் (Rockfort Thayumanaswami Temple) சம்பந்தர், அப்பர் பாடல் பெற்ற சிவாலயமாகும். இது திருச்சி மாவட்டத்தில் அமைந்துள்ளது. இறைவன் பெண்ணுக்கு மகப்பேறு காலத்தில் தாயாக வந்து உதவிய தலமென்பது தொன்நம்பிக்கை (ஐதிகம்). தேவாரப் பாடல் பெற்ற தலங்களில் சோழ நாடு காவிரி தென்கரைத் தலங்களில் அமைந்துள்ள ஆறாவது சிவத்தலமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF_%E0%AE%A4%E0%AE%BE%E0%AE%AF%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%A9%E0%AE%B5%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-jambukeswarar": {
+   "scripts": {
+    "en": {
+     "text": "Jambukeswarar Temple, Thiruvanaikaval (also Thiruvanaikal, Jambukeswaram) is a temple of Shiva in Tiruchirapalli district, in the state of Tamil Nadu, India. It is one of the five major Shiva Temples of Tamil Nadu representing the Mahābhūta or five elements; this temple represents the element of water, or neer in Tamil. The sanctum of Jambukeswara has an underground stream. In the temple, Shiva is worshipped as Jambukeshwarar and his consort Parvati as Akilandeswari.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Jambukeswarar_Temple,_Thiruvanaikaval",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவானைக்காவல், அல்லது திருஆனைக்கா எனப்படும் திருவானைக்கோவில் (Thiruvanaikaval Jambukeswarar Temple) திருச்சி மாநகரில் அமைந்துள்ள காவேரி ஆற்றின் ஆற்றங்கரையில் அமைந்திருக்கும் மாபெரும் சிவன் கோவில் நகரமாகும். இதனைத் திருவானைக்காவல் என்றும் அழைப்பர். சிலர் திருவானைக்கா என்றும் அழைக்கின்றனர். அப்பர், திருஞானசம்பந்தர், சுந்தரர், அருணகிரிநாதர், தாயுமானவர், ஐயடிகள் காடவர்கோன் ஆகியோரால் பாடல் பெற்றதால் இதைப் பாடல் பெற்ற தலம் என்பர். இச்சிவாலயம் சிவனின் பஞ்சபூத தலங்களில் ஒன்றான நீருக்கு உரியது. தேவாரப் பாடல் பெற்ற தலங்களில் சோழ நாடு காவிரி வடகரைத் தலங்களில் அமைந்துள்ள 60-ஆவது சிவன் தலமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%A9%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B5%E0%AE%B2%E0%AF%8D_%E0%AE%9C%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AF%87%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तिरुवनैकवल  (तिरुवनैकल भी कहा जाता है) एक प्रसिद्ध शिव मंदिर है। यह तिरुचिरापल्ली (त्रिची), तमिल नाडु में स्थित है। यह मंदिर आरंभिक चोल राजा, कोचेन्गनन चोल, ने १८०० वर्ष पूर्व निर्माण करवाया था। यह श्रीरंगम के श्रीरंगनाथस्वामी मंदिर के निकट ही स्थित है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%80_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0,_%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%A8%E0%A5%88%E0%A4%95%E0%A4%B5%E0%A4%B2",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-lourdes-church": {
+   "scripts": {
+    "en": {
+     "text": "The Our Lady of Lourdes Church is located in the city of Tiruchirapalli in the state of Tamil Nadu, India. Built in the Gallo-Catholic design, the Church is devoted to Our Lady of Lourdes. The church is considered one of oldest of the 22 churches in the city which are older than 100 years. The church is located in the premises of St. Joseph's College Higher Secondary School, Trichy.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Church,_Tiruchirappalli",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-st-marys-cathedral": {
+   "scripts": {
+    "en": {
+     "text": "St. Mary's Cathedral, Tiruchirappalli is a Roman Catholic church situated in Tiruchirappalli district of Tamil Nadu state in the peninsular India. This cathedral is dedicated to St. Mary who is also called as 'Mother of Good Health' here. This church was started building in the year 1839 and completed and dedicated in the year 1841. This cathedral lies at the heart of the city of Tiruchirapalli. The church is constructed in a combination of Gothic and Romanesque styles. This cathedral is the episcopal seat of the Diocese of Tiruchirapalli.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral,_Tiruchirappalli",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "புனித மரியன்னை பேராலயம் என்பது இந்தியாவின் தமிழ்நாடு மாநிலத்தில் திருச்சிராப்பள்ளி மாவட்டத்தின் மேலப்புதூர் புறநகர்ப் பகுதியில் அமையப் பெற்றுள்ள ஒரு கிறித்தவத் தேவாலயம் ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%A9%E0%AE%BF%E0%AE%A4_%E0%AE%AE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-government-museum": {
+   "scripts": {
+    "en": {
+     "text": "The Government Museum, Tiruchirappalli is a heritage centre at Tiruchirappalli, Tamil Nadu.It is situated at Rani Mangammal Mahal in Bharathidasan town, near the super bazaar. The nearest landmark is Rockfort temple.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Museum,_Tiruchirappalli",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருச்சிராப்பள்ளி அரசு அருங்காட்சியகம் (Government Museum, Tiruchirappalli) தமிழ்நாடு மாநிலம் திருச்சிராப்பள்ளியில் உள்ள",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF_%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-science-centre": {
+   "scripts": {
+    "en": {
+     "text": "Anna Science Centre is established for the cause of educating young generation and general public on the objectives of Tamil Nadu Science and Technology Centre. The centre hosts Science and Technology Halls with various exhibitions and also a planetarium.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Anna_Science_Centre,_Tiruchirappalli",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அண்ணா அறிவியல்  மையம் என்ற கோளரங்கம் இந்தியாவின் திருச்சிராப்பள்ளியில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AE%BE_%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-erumbeeswarar": {
+   "scripts": {
+    "en": {
+     "text": "Erumbeeswarar Temple in Thiruverumbur, Tamil Nadu, India, is a Hindu temple dedicated to the deity Shiva. Built on a 60-foot (18 m) tall hill, it is accessible via a flight of steps. The temple's main shrines and its two prakarams (outer courtyards) are on top of the hill, while a hall and the temple tank are located at the foothills. Shiva is believed to have transformed himself into an ant hill and tilted his head at this place to enable ants to climb up and worship him. Erumbeeswarar is revered in the canonical 7th-century Tamil Saiva work the Tevaram, written by Tamil saint poets known as nayanmars and classified as Paadal Petra Sthalam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Erumbeeswarar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவெறும்பூர் என்று தற்போது அழைக்கப்பெறும் திருஎறும்பூர்  தமிழ் நாட்டின் பெரும் நகரங்களுள் ஒன்றான திருச்சிராப்பள்ளியிலிருந்து தஞ்சை செல்லும் பாதையில் 13 கிலோமீட்டர்கள் தொலைவில் உள்ள ஒரு சிவத்தலமாகும். திருவெறும்பூர் எறும்பீஸ்வரர் கோயில் திருநாவுக்கரசரால் பாடல் பெற்ற சிவாலயமாகும்.  இது திருச்சி மாவட்டத்தில்அமைந்துள்ளது. இக்கோவில் ஒரு சிறு குன்றின் மீது  உள்ளது. இந்திரனும் தேவர்களும் எறும்பு வடிவங் கொண்டு வழிபட்ட தலமென்பது தொன்நம்பிக்கை (ஐதிகம்). தேவாரப் பாடல் பெற்ற தலங்களில்  சோழ நாடு காவிரி தென்கரைத் தலங்களில் அமைந்துள்ள ஏழாவது சிவத்தலமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AF%86%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%8E%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%80%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-vayalur": {
+   "scripts": {
+    "en": {
+     "text": "The Vayalur Murugan Temple  is a Hindu temple to Muruga, son of Shiva and Parvati, in the village of Kumaravayalur in Tiruchirapalli district, Tamil Nadu, India. The temple is believed to have been initiated during the period of Medieval Cholas during the 9th century. The temple is maintained and administered by the Hindu Religious and Charitable Endowments Department of the Government of Tamil Nadu. The presiding deity is Shiva and the temple is known for the Murugan shrine. The temple is associated with the Hindu writer Kirupanandha Variyar.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vayalur_Murugan_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வயலூர் குமாரசுப்ரமணியர் சுவாமி கோயில் (ஆங்கிலம்: Vayalur Kumarasubramaniyar Swamy Temple) என்பது தமிழ்நாட்டின், திருச்சிராப்பள்ளி மாநகரிலிருந்து 11 கி.மீ. தொலைவில் குமார வயலூர் என்ற ஊரில் உள்ள கோயிலாகும்.  இக்கோயில் சிவன், பார்வதி மகனான முருகப் பெருமானுக்கான ஒரு கோயிலாகும். ஒன்பதாம் நூற்றாண்டில் இடைக்காலச் சோழர்கள் இந்த கோயில் கட்டப்பட்டதாகக் கருதப்படுகிறது. தமிழ்நாடு அரசின் இந்து சமய அறநிலையத் துறையின் மூலம் இக்கோயில் பராமரிக்கப்பட்டு நிர்வகிக்கப்படுகிறது. கருவறையின் முதன்மை தெய்வம் சிவன் என்றாலும், இக்கோயில் முருகன் கோயிலாக புகழ்பெற்றுள்ளது. இக்கோயில் கௌமார வழிபாட்டுத் தலங்களில் ஒன்றாக முருகப் பெருமானின் அடியாரான அருணகிரிநாதர் பாடிய தலமாகவும் திருமுருக கிருபானந்த வாரியார் போற்றிய தலமாகவும் விளங்குகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%AF%E0%AE%B2%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-upper-anaicut": {
+   "scripts": {
+    "en": {
+     "text": "The Upper Anaicut (alternatively Upper Anicut), also known as Mukkombu, is a dam built on the Kaveri River in the state of Tamil Nadu in southern India. The regulator dam was constructed between 1836 and 1838 by Sir Arthur Cotton, a British irrigation engineer who was inspired by the architectural beauty of Grand Anaicut canal built by Karikala Chola in Kallanai of Thanjavur district in the second century.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Upper_Anaicut",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மேலணை, முக்கொம்பு அணை’ (Upper Anaicut, Mukkombu Anai) என்பது காவிரி ஆற்றின் குறுக்கே முக்கொம்பு என்னுமிடத்தில் உள்ள அணையாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AE%A3%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-samayapuram": {
+   "scripts": {
+    "en": {
+     "text": "Arulmigu Sri Mariamman Temple, Samayapuram is an ancient Hindu temple in Tiruchirappalli district in Tamil Nadu, India. The main deity, Samayapuram Mariamman, a form of Adi Parashakti and Mariamman, is made of sand and clay with extractions of medicinal herbs unlike many of the traditional stone idols and is considered as most powerful Goddess, and hence unlike many other Hindu deities there are no abhishekams (sacred bathing) conducted to the main deity, but instead the \"abishekam\" is done to the small stone statue in front of it.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mariamman_Temple,_Samayapuram",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சமயபுரம் மாரியம்மன் கோயில்தமிழ் நாட்டில் திருச்சிராப்பள்ளிக்கு வடக்கே காவிரியின் வட கரையிலிருந்து சுமார் 15 கிலோமீட்டர் தூரத்தில் உள்ள மாரியம்மன் கோயிலாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%AE%E0%AE%AF%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-gunaseelam": {
+   "scripts": {
+    "en": {
+     "text": "Gunaseelam Vishnu Temple (Abhimana Sthalam) is a Hindu temple dedicated to Vishnu located in Gunaseelam village, 20 km (12 mi) from Trichy, in the South Indian state of Tamil Nadu. It is located on the banks of river Kaveri. It is Classified one among the 108 Abhimana Kshethram of Vaishnavate tradition. A visit to the temple is believed to be a cure for the mentally challenged people, who are taken to the temple and kept in the temple premises for 48 days. At the end of the 48 days it is believed that their illness is cured by the grace of the presiding deity, Prasanna Venkatachalapathi. The temple has set up a mental health rehabilitation centre that has the official stamp of the Tamil Nadu Government license, the first of its kind in Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Prasanna_Venkatachalapathy_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "குணசீலம் பிரசன்ன வெங்கடாசலபதி கோயில் (ஆங்கிலம் :Prasanna Venkatachalapathy Temple) என்பது இந்தியாவின் தமிழ்நாட்டில், திருச்சிராப்பள்ளி மாவட்டம் குணசீலம் என்னும் ஊரில் அமைந்துள்ள விஷ்ணு கோயிலாகும். இக்கோயில் காவிரி ஆற்றின் வடகரையில் அமைந்துள்ளது. இக்கோயிலின் மூலவர் பிரசன்ன வெங்கடாசலபதி ஆவார். இக்கோயில் தலவரலாற்றின்படி குணசீல மகரிஷியின் தவத்திற்காகத் திருமால் இத்தலத்தில் காட்சியளித்ததாக நம்பப்படுகிறது. மனநலப் பாதிப்புகளுக்கு உள்ளானவர்கள் இக்கோயிலில் 48 நாட்கள் தங்கியிருந்து வழிபடும் மரபும் இத்தலத்தின் சிறப்புகளில் ஒன்றாகக் குறிப்பிடப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%A3%E0%AE%9A%E0%AF%80%E0%AE%B2%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%BF%E0%AE%B0%E0%AE%9A%E0%AE%A9%E0%AF%8D%E0%AE%A9_%E0%AE%B5%E0%AF%86%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AE%BE%E0%AE%9A%E0%AE%B2%E0%AE%AA%E0%AE%A4%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-viralimalai": {
+   "scripts": {
+    "en": {
+     "text": "Viralimalai is a developing town and Suburb of city of Tiruchirappalli, located in Pudukkottai District,  28 km from Tiruchirappalli in Tamil Nadu, India. The famous Lord Shanmuganathar temple is situated on the top of the granite hill at Viralimalai. The temple was once a renowned seat of the Bharatanatyam dance form and boasted of a separate dancer for each of the 32 adavus (dance movements).Arunagirinathar vizha(festival) also takes place each year in the Tamil month of aadi.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Viralimalai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "விராலிமலை (Viralimalai) என்பது தமிழ்நாட்டின், புதுக்கோட்டை மாவட்டம், விராலிமலை வட்டம், விராலிமலை ஊராட்சி ஒன்றியத்தில் உள்ள ஒரு சிறப்பு நிலை பேரூராட்சி ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AE%BE%E0%AE%B2%E0%AE%BF%E0%AE%AE%E0%AE%B2%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "विरालिमलई (Viralimalai) भारत के तमिल नाडु राज्य के पुदुकोट्टई ज़िले में स्थित एक शहर है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%B2%E0%A4%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "tiruchirappalli-sittanavasal": {
+   "scripts": {
+    "en": {
+     "text": "Sittanavasal Cave (also, Arivar Koil) is a 2nd-century Tamil Śramaṇa complex of caves in Sittanavasal village in Pudukottai district of Tamil Nadu, India. Its name is a distorted form of Sit-tan-na-va-yil, a Tamil word which means \"the abode of great saints\" (Tamil: சித்தன்னவாசல்).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sittanavasal_Cave",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சித்தன்னவாசல் குகை என்பது இந்தியாவின் மாநிலமான தமிழ்நாட்டின் புதுக்கோட்டை மாவட்டத்தில் உள்ள சித்தன்னவாசல் என்ற கிராமத்தில் அமைந்துள்ள ஒரு குகையாகும். இது குடைவரை ஓவியங்கள் மற்றும் குகை ஓவியங்களுக்கும் மிகப் புகழ் பெற்றது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "सित्तनवासल गुफाएँ (Sittanavasal Caves) या अरिवर कोइल (Arivar Koil) भारत के तमिल नाडु राज्य के पुदुकोट्टई ज़िले के सित्तनवासल गाँव में स्थित एक द्वितीय शताब्दी में निर्मित एक तमिल श्रमण परिसर है। यह पत्थर तराश कर बना एक मठ या मन्दिर है। जैन धर्म से सम्बन्धित अरिहंतों के इस मन्दिर में सातवी शताब्दी के चित्रों के अवशेष मिलते हैं, जिनको काला, हरा, पीला, नारंगी, नीला और श्वेत रंगों से बनाया गया था, जो वनस्पति व खनिज पदार्थों से बने थे।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%A8%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%B2_%E0%A4%97%E0%A5%81%E0%A4%AB%E0%A4%BE%E0%A4%8F%E0%A4%81",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

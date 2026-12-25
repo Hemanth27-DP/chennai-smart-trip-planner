@@ -1,0 +1,440 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "coimbatore-adiyogi",
+   "name": {"value": "Adiyogi Shiva bust", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Western foothills", "status": "unverified"},
+   "lat": {"value": 10.97242, "status": "unverified"},
+   "lng": {"value": 76.7406, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Adiyogi Shiva bust is a 34-metre-tall (112 ft), 45-metre-long (147 ft) and 25-metre-wide (82 ft) steel bust of Shiva with Thirunamam at Coimbatore, Tamil Nadu. It is recognized by the Guinness World Records as the \"Largest Bust Sculpture” in the world. Designed by Sadhguru, the founder and head of the Isha Foundation, the statue weighs around 500 tonnes (490 long tons; 550 short tons).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adiyogi_Shiva_bust",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-perur-temple",
+   "name": {"value": "Perur Pateeswarar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "West Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.97583, "status": "unverified"},
+   "lng": {"value": 76.91472, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Perur Pateeswarar Temple is a Hindu temple dedicated to Lord Shiva located at Perur, in western part of Coimbatore in state of Tamil Nadu in India. The temple was built by Karikala Chola in 2nd century CE. The temple is located on the bank of the Noyyal River and has been patronized by poets like Arunagirinathar and Kachiappa Munivar. Patteeswarar (Shiva) is the presiding deity of this temple together with his consort Pachainayaki (Parvati). The main deity is a Swayambu Lingam.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Perur_Pateeswarar_Temple,_Coimbatore",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-marudamalai",
+   "name": {"value": "Marudamalai Murugan Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Western foothills", "status": "unverified"},
+   "lat": {"value": 11.04611, "status": "unverified"},
+   "lng": {"value": 76.85194, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "20:30"]],
+     "tue": [["06:00", "20:30"]],
+     "wed": [["06:00", "20:30"]],
+     "thu": [["06:00", "20:30"]],
+     "fri": [["06:00", "20:30"]],
+     "sat": [["06:00", "20:30"]],
+     "sun": [["06:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Marudhamalai Murugan Temple, or the Maruthamalai Marudhachalamurthy Temple, is a 12th-century hill temple situated in Coimbatore, Tamil Nadu, India. Built by Tamil kings during the Sangam period as indicated in the Purananuru, the temple is dedicated to Murugan, a form of Kartikeya. It is traditionally regarded to be the seventh in the list of the Six Abodes of Murugan.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Maruthamalai_Marudhachalamurthy_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-eachanari-temple",
+   "name": {"value": "Eachanari Vinayagar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "South Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.91667, "status": "unverified"},
+   "lng": {"value": 76.98333, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "20:30"]],
+     "tue": [["06:00", "20:30"]],
+     "wed": [["06:00", "20:30"]],
+     "thu": [["06:00", "20:30"]],
+     "fri": [["06:00", "20:30"]],
+     "sat": [["06:00", "20:30"]],
+     "sun": [["06:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Eachanari Vinayagar Temple is a temple dedicated to Hindu god Vinayagar, situated in the village Eachanari near Coimbatore, Tamil Nadu, India. The temple is situated about 12 km from the city of Coimbatore on NH 209.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Eachanari_Vinayagar_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-gedee-car-museum",
+   "name": {"value": "Gedee Car Museum", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Central Coimbatore", "status": "unverified"},
+   "lat": {"value": 11.00662, "status": "unverified"},
+   "lng": {"value": 76.978, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["09:30", "18:00"]],
+     "wed": [["09:30", "18:00"]],
+     "thu": [["09:30", "18:00"]],
+     "fri": [["09:30", "18:00"]],
+     "sat": [["09:30", "18:00"]],
+     "sun": [["09:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 150, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Gedee Car Museum is a private vintage car museum in Coimbatore, India. It is part of the GD Museums complex, which also includes the GD Science Museum (established in 1950) and the Experimenta Science Centre (established in 2023).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gedee_Car_Museum",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-gass-museum",
+   "name": {"value": "Gass Forest Museum", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "West Coimbatore", "status": "unverified"},
+   "lat": {"value": 11.01361, "status": "unverified"},
+   "lng": {"value": 76.94583, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "16:30"]],
+     "tue": [["09:00", "16:30"]],
+     "wed": [["09:00", "16:30"]],
+     "thu": [["09:00", "16:30"]],
+     "fri": [["09:00", "16:30"]],
+     "sat": [["09:00", "16:30"]],
+     "sun": []
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 15, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Gass Forest Museum is a government run natural history museum situated at Coimbatore, Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gass_Forest_Museum",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-tnau",
+   "name": {"value": "Tamil Nadu Agricultural University", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "West Coimbatore", "status": "unverified"},
+   "lat": {"value": 11.01236, "status": "unverified"},
+   "lng": {"value": 76.93559, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Tamil Nadu Agricultural University (TNAU) is the state owned Public agricultural university of Tamil Nadu headquartered in Coimbatore, Tamil Nadu, India. It is the first State Agriculture University (SAU) of India to be recognised by the Indian Council of Agricultural Research (ICAR).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tamil_Nadu_Agricultural_University",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-siruvani",
+   "name": {"value": "Siruvani Waterfalls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Western foothills", "status": "unverified"},
+   "lat": {"value": 10.93801, "status": "unverified"},
+   "lng": {"value": 76.68718, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:30", "15:00"]],
+     "tue": [["09:30", "15:00"]],
+     "wed": [["09:30", "15:00"]],
+     "thu": [["09:30", "15:00"]],
+     "fri": [["09:30", "15:00"]],
+     "sat": [["09:30", "15:00"]],
+     "sun": [["09:30", "15:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 60, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Siruvani Waterfalls (and the dam named after it) is located 36 km (22 mi) west of Coimbatore in the Western Ghats in India. The reservoir at Siruvani was built by the Indian government for Tamil Nadu, and funded by the Tamil Nadu government, to meet the drinking water requirements of Coimbatore. The gateways on either side of the road across the dam showcase typical Kerala and Tamil architectural styles. Siruvani is also home to indigenous tribes like the Mudugar and Irulas. The area has become a popular spot for ecotourism.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Siruvani_Waterfalls",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-ukkadam-lake",
+   "name": {"value": "Ukkadam Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "South Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.98167, "status": "unverified"},
+   "lng": {"value": 76.95472, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Ukkadam Lake (Tamil: Ukkadam Periyakulam) is a lake in Ukkadam, Coimbatore, South India. It is spread over an area of 1.295 km2 (0.500 sq mi) and has an average depth of 5.82 m (19.1 ft). In 2010, the lake was taken over by Coimbatore Corporation on a 90-year lease from the Public Works Department of the Government of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ukkadam_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-valankulam-lake",
+   "name": {"value": "Valankulam Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Central Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.99169, "status": "unverified"},
+   "lng": {"value": 76.97217, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Valankulam Lake is one of the lakes in Coimbatore, South India. It is situated between Trichy Road and Sungam bypass road connecting with Ukkadam A railway track connecting Coimbatore Junction and Podanur passes over the lake. Various birds including little grebes and purple moorhen can be seen in this lake.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Valankulam_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-singanallur-lake",
+   "name": {"value": "Singanallur Lake", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "East Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.98905, "status": "unverified"},
+   "lng": {"value": 77.02274, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Singanallur Lake is a lake in Singanallur, Coimbatore, South India. It is spread over an area of 1.153 km2 (0.445 sq mi) and has an average depth of 4.25 m (13.9 ft). It is one of the 9 large lakes in the city.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Singanallur_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-kovai-kondattam",
+   "name": {"value": "Kovai Kondattam", "status": "unverified"},
+   "category": {"value": "family", "status": "unverified"},
+   "area": {"value": "West Coimbatore", "status": "unverified"},
+   "lat": {"value": 10.975, "status": "unverified"},
+   "lng": {"value": 76.899, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 180, "status": "unverified"},
+   "visit_max": {"value": 300, "status": "unverified"},
+   "entry_fee": {"value": 700, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kovai Kondattam is a water theme park 2 km away from Perur Pateeswarar Temple on Siruvani Main Road and around 9.5 km from Coimbatore city. It is operated by Kovai Kondattam Amusement Park Pvt Ltd and features various attractions and facilities aimed at providing entertainment and leisure.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kovai_Kondattam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-black-thunder",
+   "name": {"value": "Black Thunder theme park", "status": "unverified"},
+   "category": {"value": "family", "status": "unverified"},
+   "area": {"value": "Mettupalayam road", "status": "unverified"},
+   "lat": {"value": 11.32806, "status": "unverified"},
+   "lng": {"value": 76.91167, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 180, "status": "unverified"},
+   "visit_max": {"value": 300, "status": "unverified"},
+   "entry_fee": {"value": 850, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Black Thunder Theme Park (P) Ltd is a theme park in Tamil Nadu, India. It is located on the National Highway (Mettupalayam-Ooty) on the foothills of Nilgiris. It is situated in Coimbatore city, 40 km north of the city and occupies an area of about 60 acres (24 ha). The nearest airport is in Coimbatore and the nearest railway station is at Mettupalayam.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Black_Thunder_(theme_park)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-brookefields",
+   "name": {"value": "Brookefields Mall", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "Central Coimbatore", "status": "unverified"},
+   "lat": {"value": 11.00838, "status": "unverified"},
+   "lng": {"value": 76.95984, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Brookefields is a shopping mall located on Brookebond Road (Krishnasamy Road) in Coimbatore, India. It was opened in May 2009. The mall has outlets from major clothing and apparel brands, a six-screen multiplex cinema, and a food court serving multi-cuisine dishes.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Brookefields_Mall",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "coimbatore-fun-republic",
+   "name": {"value": "Fun Republic Mall", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "East Coimbatore", "status": "unverified"},
+   "lat": {"value": 11.02444, "status": "unverified"},
+   "lng": {"value": 77.01062, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Fun Republic Mall is a shopping mall in Peelamedu, Coimbatore, India. This shopping mall was inaugurated on 19 August 2012 and Managed by E-city Ventures which is part of the Essel Group. It is located on the arterial Avinashi Road on a 3.5-acre site, with 6 levels and a total area of 3.25 lakh sq.ft. Shoppers Stop is its anchor store and occupies over 79,000 sq. ft. The mall also features a five screen multiplex operated by Cinépolis theatre with a capacity of 1,119 seats, and a McDonald's restaurant spread over 3,470 sq. ft on two floors in addition to its food court.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Fun_Republic_Mall_(Coimbatore)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

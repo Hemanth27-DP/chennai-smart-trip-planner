@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Anna Salai Lodge (sample)",
+   "area": "Anna Salai",
+   "lat": 10.236,
+   "lng": 77.492,
+   "tier": "budget",
+   "price_per_night": 1250,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Seven Roads Stay (sample)",
+   "area": "Seven Roads",
+   "lat": 10.235,
+   "lng": 77.489,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Naidupuram Residency (sample)",
+   "area": "Naidupuram",
+   "lat": 10.249,
+   "lng": 77.494,
+   "tier": "budget",
+   "price_per_night": 1850,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Lake Road Comfort Rooms (sample)",
+   "area": "Lake Road",
+   "lat": 10.233,
+   "lng": 77.486,
+   "tier": "mid",
+   "price_per_night": 3000,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Laws Ghat Road Hotel (sample)",
+   "area": "Laws Ghat Road",
+   "lat": 10.241,
+   "lng": 77.501,
+   "tier": "mid",
+   "price_per_night": 3700,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Coaker's Walk Grand (sample)",
+   "area": "Coaker's Walk",
+   "lat": 10.232,
+   "lng": 77.494,
+   "tier": "premium",
+   "price_per_night": 6250,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Observatory Road Resort (sample)",
+   "area": "Observatory Road",
+   "lat": 10.235,
+   "lng": 77.47,
+   "tier": "premium",
+   "price_per_night": 8150,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

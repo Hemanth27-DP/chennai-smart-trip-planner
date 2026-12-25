@@ -1,8 +1,9 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
-import { useLocation } from 'react-router'
+import { useLocation, useNavigate, useSearchParams } from 'react-router'
 import { api, type City, type Place } from '../api/client'
 import { useSession } from '../auth'
+import { CitySelect } from '../components/Journey'
 import { GuideDialog } from '../components/GuideDialog'
 import { PageHead } from '../components/PageHead'
 import { PickBar, PlaceCard } from '../components/PlaceCard'
@@ -14,7 +15,8 @@ const c = copy.places
 export function PlacesPage() {
   const { key } = useLocation() // following a link to this page starts again from its address
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta })
-  const city = meta.data?.cities[0]
+  const wanted = useSearchParams()[0].get('city')
+  const city = meta.data?.cities.find((x) => x.slug === wanted) ?? meta.data?.cities[0]
   const places = useQuery({ queryKey: ['places', city?.slug], queryFn: () => api.places(city!.slug), enabled: !!city })
   const error = meta.error ?? places.error
   return (
@@ -24,17 +26,18 @@ export function PlacesPage() {
         {error ? (
           <ErrorState error={error} retry={() => void (meta.error ? meta.refetch() : places.refetch())} />
         ) : city && places.data ? (
-          <Browse key={key} city={city} places={places.data} />
+          <Browse key={key} cities={meta.data!.cities} city={city} places={places.data} />
         ) : (
           <Loading rows={4} />
         )}
       </div>
-      <PickBar />
+      {city && <PickBar city={city.slug} />}
     </>
   )
 }
 
-function Browse({ city, places }: { city: City; places: Place[] }) {
+function Browse({ cities, city, places }: { cities: City[]; city: City; places: Place[] }) {
+  const navigate = useNavigate()
   const { pathname, search } = useLocation()
   const [filters, setFilters] = useState(search)
   const params = new URLSearchParams(filters)
@@ -66,7 +69,8 @@ function Browse({ city, places }: { city: City; places: Place[] }) {
   return (
     <>
       <div className="panel p-4 sm:p-6">
-        <div className="grid gap-4 sm:grid-cols-[1fr_16rem_auto] sm:items-end">
+        <div className="grid gap-4 sm:grid-cols-2 sm:items-end lg:grid-cols-[14rem_1fr_16rem_auto]">
+          <CitySelect cities={cities} value={city.slug} label={c.city} onChange={(slug) => void navigate(`/places?city=${slug}`)} />
           <Field label={c.search}>
             {(p) => <input {...p} type="search" className="input" autoComplete="off" value={get('q')} onChange={(e) => set('q', e.target.value)} />}
           </Field>
@@ -96,7 +100,7 @@ function Browse({ city, places }: { city: City; places: Place[] }) {
         </fieldset>
       </div>
       <p role="status" className={found ? 'sr-only' : 'mt-8 text-lg'}>{found ? c.found(found) : c.none}</p>
-      {!found && <button type="button" className="btn-quiet mt-4" onClick={() => apply(new URLSearchParams())}>{c.clear}</button>}
+      {!found && <button type="button" className="btn-quiet mt-4" onClick={() => apply(new URLSearchParams({ city: city.slug }))}>{c.clear}</button>}
       {groups.map((g) => (
         <section key={g.slug} className="mt-10" aria-labelledby={`type-${g.slug}`}>
           <h2 id={`type-${g.slug}`}>{g.label} <span className="ml-1 font-sans text-lg text-muted">{c.found(g.places.length)}</span></h2>

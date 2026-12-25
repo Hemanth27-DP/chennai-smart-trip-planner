@@ -1,0 +1,71 @@
+{
+ "_note": "Freely licensed photos from Wikimedia Commons, resized and cropped. The first photo of a place is its cover. Not checked on site.",
+ "photos": {
+  "rameswaram-ramanathaswamy": [
+   {
+    "file": "rameswaram-ramanathaswamy-1",
+    "caption": "Ramanathaswamy Temple",
+    "author": "Ssriram mt",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_temple7.JPG",
+    "status": "unverified"
+   }
+  ],
+  "rameswaram-dhanushkodi": [
+   {
+    "file": "rameswaram-dhanushkodi-1",
+    "caption": "Dhanushkodi",
+    "author": "Unknown author",
+    "licence": "Attribution",
+    "licence_url": null,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Final_Dhanush_002.jpg",
+    "status": "unverified"
+   }
+  ],
+  "rameswaram-new-pamban-bridge": [
+   {
+    "file": "rameswaram-new-pamban-bridge-1",
+    "caption": "Pamban Bridge viewpoint",
+    "author": "Prime Minister's Office",
+    "licence": "GODL-India",
+    "licence_url": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_New_Pamban_Bridge.jpg",
+    "status": "unverified"
+   }
+  ],
+  "rameswaram-pamban-lighthouse": [
+   {
+    "file": "rameswaram-pamban-lighthouse-1",
+    "caption": "Pamban Lighthouse",
+    "author": "Drajay1976",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pamban_lighthouse,_Rameswaram.jpg",
+    "status": "unverified"
+   }
+  ],
+  "rameswaram-kalam-memorial": [
+   {
+    "file": "rameswaram-kalam-memorial-1",
+    "caption": "Dr. A. P. J. Abdul Kalam Memorial",
+    "author": "Maskaravivek",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_APJ_Abdul_Kalam_Memorial_.jpg",
+    "status": "unverified"
+   }
+  ],
+  "rameswaram-adi-jagannatha-temple": [
+   {
+    "file": "rameswaram-adi-jagannatha-temple-1",
+    "caption": "Adi Jagannatha Perumal Temple",
+    "author": "Mohan Krishnan (talk)",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tirupullani1.jpg",
+    "status": "unverified"
+   }
+  ]
+ }
+}

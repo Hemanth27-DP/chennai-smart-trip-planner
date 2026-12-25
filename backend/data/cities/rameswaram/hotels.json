@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Sannathi Street Lodge (sample)",
+   "area": "Sannathi Street",
+   "lat": 9.288,
+   "lng": 79.315,
+   "tier": "budget",
+   "price_per_night": 1050,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Bus stand area Stay (sample)",
+   "area": "Bus stand area",
+   "lat": 9.288,
+   "lng": 79.301,
+   "tier": "budget",
+   "price_per_night": 1300,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Thangachimadam Residency (sample)",
+   "area": "Thangachimadam",
+   "lat": 9.285,
+   "lng": 79.242,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Olaikuda Comfort Rooms (sample)",
+   "area": "Olaikuda",
+   "lat": 9.308,
+   "lng": 79.328,
+   "tier": "mid",
+   "price_per_night": 2500,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "North Car Street Hotel (sample)",
+   "area": "North Car Street",
+   "lat": 9.29,
+   "lng": 79.317,
+   "tier": "mid",
+   "price_per_night": 3100,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Pamban Road Grand (sample)",
+   "area": "Pamban Road",
+   "lat": 9.285,
+   "lng": 79.29,
+   "tier": "premium",
+   "price_per_night": 5200,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Sangumal Resort (sample)",
+   "area": "Sangumal",
+   "lat": 9.293,
+   "lng": 79.321,
+   "tier": "premium",
+   "price_per_night": 6800,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

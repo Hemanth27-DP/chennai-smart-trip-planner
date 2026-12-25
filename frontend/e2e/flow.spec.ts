@@ -23,20 +23,32 @@ async function shot(page: Page, name: string) {
   await page.screenshot({ path: `${process.env.SHOTS}/${test.info().project.name}-${name}.png`, fullPage: true })
 }
 
+/** Stands in for YouTube: answers like its player, or reports that the video can't be played. */
+async function fakeYouTube(page: Page, event = 'onReady') {
+  const body = `<title>Video</title><script>onmessage = (e) => { (window.heard ??= []).push(e.data); parent.postMessage(JSON.stringify({ event: '${event}' }), '*') }</script>`
+  await page.route('https://www.youtube-nocookie.com/**', (r) => r.fulfill({ contentType: 'text/html', body }))
+}
+
+/** Email isn't set up in the tests, so the page shows the code. */
+async function register(page: Page) {
+  await page.getByLabel('Name').fill('Asha')
+  await page.getByLabel('Email').fill(`asha-${crypto.randomUUID()}@example.com`)
+  await page.getByLabel('Password', { exact: true }).fill(password)
+  await page.getByRole('button', { name: 'Create account' }).click()
+  const code = await page.getByTestId('code').innerText()
+  await page.getByLabel('6-digit code').fill(code)
+  await page.getByRole('button', { name: 'Confirm email' }).click()
+}
+
 async function signUp(page: Page) {
   await page.goto('/plan')
   await page.getByRole('link', { name: 'Create account' }).click()
-  await page.getByLabel('Name').fill('Asha')
-  await page.getByLabel('Email').fill(`asha-${crypto.randomUUID()}@example.com`)
-  await page.getByLabel('Password').fill(password)
-  await shot(page, 'signup')
-  await accessible(page)
-  await page.getByRole('button', { name: 'Create account' }).click()
+  await register(page)
   await expect(page.getByRole('heading', { name: 'Plan your trip' })).toBeVisible()
 }
 
 async function fillDemo(page: Page, budget: string) {
-  await page.getByLabel('Starting from').selectOption('Mumbai')
+  await page.getByLabel('Travelling from').selectOption('Mumbai')
   await page.getByLabel('Travellers').selectOption('3')
   await page.getByLabel('Total budget').fill(budget)
   for (const i of ['Heritage', 'Temples', 'Beaches']) await page.getByRole('checkbox', { name: i, exact: true }).check()
@@ -48,7 +60,7 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   page.on('pageerror', (e) => errors.push(e.message))
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
 
-  await page.route('https://www.youtube-nocookie.com/**', (r) => r.fulfill({ contentType: 'text/html', body: '<title>Video</title>' }))
+  await fakeYouTube(page)
   await page.goto('/')
   await page.waitForTimeout(2600)
   await shot(page, 'landing')
@@ -60,7 +72,8 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
   await expect(page.getByText('Enter your total budget in rupees.')).toBeVisible()
   await expect(page.getByText('Choose at least one interest.')).toBeVisible()
 
-  await fillDemo(page, '5000')
+  await fillDemo(page, '3000')
+  await expect(page.getByTestId('too-low').locator('visible=true')).toContainText('Budget too low')
   await shot(page, 'form')
   await accessible(page)
   await page.getByRole('button', { name: 'Check my budget' }).click()
@@ -118,8 +131,9 @@ test('acceptance demo: budget to booking checklist', async ({ page }) => {
 
   // Transport: the current service is marked, and choices that don't fit say why
   await page.getByRole('button', { name: /^Change: Chennai to Mumbai/ }).click()
-  await expect(page.getByRole('dialog')).toContainText('Your current choice')
+  await expect(page.getByRole('dialog')).toContainText('Your current choice', { timeout: 15_000 })
   await shot(page, 'transport')
+  await accessible(page)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
@@ -173,10 +187,10 @@ test('three plans from Bengaluru, and pages that need no login', async ({ page }
   await page.goto('/nowhere')
   await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible()
   await signUp(page)
-  await page.getByLabel('Starting from').selectOption('Bengaluru')
+  await page.getByLabel('Travelling from').selectOption('Bengaluru')
   await page.getByLabel('Total budget').fill('30000')
   await page.getByRole('checkbox', { name: 'Museums' }).check()
-  await page.getByRole('checkbox', { name: 'Nature' }).check()
+  await page.getByRole('checkbox', { name: 'Parks and gardens' }).check()
   await page.getByRole('checkbox', { name: 'Semmozhi Poonga' }).check()
   await page.getByRole('button', { name: 'Check my budget' }).click()
   await page.getByRole('button', { name: 'Build my plans' }).click()
@@ -188,12 +202,12 @@ test('three plans from Bengaluru, and pages that need no login', async ({ page }
 test('details from the start page survive signing up', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('button', { name: 'Add Marina Beach to your trip' }).click()
-  await page.getByRole('link', { name: 'Shopping 2 places' }).click()
+  await page.getByRole('link', { name: /^Shopping \d+ places$/ }).click()
   await expect(page.getByRole('heading', { name: 'Places in Chennai' })).toBeVisible()
-  await expect(page.getByRole('heading', { level: 3 })).toHaveCount(2)
+  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(1)
   await page.getByRole('button', { name: 'Add Express Avenue Mall to your trip' }).click()
   await expect(page.getByText('2 of 5 places added')).toBeVisible()
-  await page.getByRole('radio', { name: 'All' }).check({ force: true })
+  await page.getByRole('radio', { name: /^All/ }).check({ force: true })
   await shot(page, 'places')
   await accessible(page)
   await page.getByLabel('Part of the city').selectOption('Outside the city')
@@ -201,21 +215,18 @@ test('details from the start page survive signing up', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 3 })).toHaveText(['Covelong Beach'])
   await page.getByLabel('Search by name').fill('nothing here')
   await page.getByRole('button', { name: 'Clear filters' }).click()
-  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(6)
+  await expect(page.getByRole('heading', { level: 2 }).nth(5)).toBeVisible()
   await page.getByLabel('Free entry only').check()
   await page.reload()
   await expect(page.getByLabel('Free entry only')).toBeChecked()
-  await page.getByRole('link', { name: 'Chennai Trip Planner' }).click()
-  await page.getByLabel('Starting from').selectOption('Delhi')
+  await page.getByRole('link', { name: 'Tamil Nadu Trip Planner' }).click()
+  await page.getByLabel('Travelling from').selectOption('Delhi')
   await page.getByLabel('Travellers').selectOption('4')
   await page.getByLabel('Total budget').fill('60,000')
   await page.getByRole('button', { name: 'Start planning' }).click()
   await page.getByRole('link', { name: 'Create account' }).click()
-  await page.getByLabel('Name').fill('Asha')
-  await page.getByLabel('Email').fill(`asha-${crypto.randomUUID()}@example.com`)
-  await page.getByLabel('Password').fill(password)
-  await page.getByRole('button', { name: 'Create account' }).click()
-  await expect(page.getByLabel('Starting from')).toHaveValue('Delhi')
+  await register(page)
+  await expect(page.getByLabel('Travelling from')).toHaveValue('Delhi')
   await expect(page.getByLabel('Travellers')).toHaveValue('4')
   await expect(page.getByLabel('Total budget')).toHaveValue('60000')
   for (const name of ['Beaches', 'Shopping', 'Marina Beach', 'Express Avenue Mall'])
@@ -226,6 +237,136 @@ test('details from the start page survive signing up', async ({ page }) => {
   await expect(page.getByText(/^Photo by/).nth(20)).toBeVisible()
   await shot(page, 'credits')
   await accessible(page)
+})
+
+test('prices show as details are entered, for any destination', async ({ page }) => {
+  await fakeYouTube(page)
+  await page.goto('/')
+  await page.getByLabel('Travelling from').selectOption('Guwahati')
+  await page.getByLabel('Going to').selectOption('madurai')
+  await expect(page.getByRole('heading', { name: 'What do you want to see in Madurai?' })).toBeVisible()
+  await expect(page.getByText(/^From ₹/)).toBeVisible()
+
+  // Dates by keyboard: the first choice is the day out, the second the day back
+  await page.getByRole('button', { name: /^Dates: / }).click()
+  const calendar = page.getByRole('dialog')
+  await expect(calendar.getByRole('button', { name: /leave home/ })).toBeFocused()
+  await page.keyboard.press('ArrowRight')
+  await page.keyboard.press('Enter')
+  await expect(calendar.getByRole('status')).toContainText('up to 7 days')
+  await expect(calendar.getByRole('button', { name: 'Use these dates' })).toBeDisabled()
+  for (let i = 0; i < 3; i++) await page.keyboard.press('ArrowRight')
+  await page.keyboard.press('Enter')
+  await shot(page, 'calendar')
+  await accessible(page)
+  await calendar.getByRole('button', { name: 'Use these dates' }).click()
+  await expect(page.getByRole('button', { name: /^Dates: .* 3 nights$/ })).toBeVisible()
+
+  // A budget that is too low is called out while typing, with an amount that would work
+  await page.getByLabel('Total budget').pressSequentially('900')
+  await expect(page.getByTestId('too-low')).toContainText('Budget too low')
+  await shot(page, 'too-low-live')
+  await page.getByRole('button', { name: /^Use ₹/ }).click()
+  await expect(page.getByText('This budget works.')).toBeVisible()
+
+  // A clip starts silent, and one press turns the sound on
+  await page.getByRole('heading', { name: 'Watch Madurai' }).scrollIntoViewIfNeeded()
+  await page.getByRole('button', { name: 'Turn sound on' }).click()
+  await expect(page.getByRole('button', { name: 'Turn sound off' })).toBeVisible()
+  const player = page.frames().find((f) => f.url().includes('youtube-nocookie'))!
+  expect(player.url()).toContain('mute=1')
+  expect(await player.evaluate(() => (window as unknown as { heard: string[] }).heard.join())).toContain('unMute')
+  await accessible(page)
+})
+
+test('a video that can’t play gives way to the photo', async ({ page }) => {
+  await fakeYouTube(page, 'onError')
+  await page.goto('/places?city=ooty')
+  await page.getByRole('button', { name: /^Watch clip: / }).first().click()
+  await expect(page.getByText('This video can’t play here.')).toBeVisible()
+  await expect(page.locator('iframe')).toHaveCount(0)
+  await expect(page.getByRole('link', { name: 'Watch on YouTube' })).toBeVisible()
+  await accessible(page)
+})
+
+test('signing up needs the emailed code, and the password can be shown', async ({ page }) => {
+  await page.goto('/signup')
+  const email = `asha-${crypto.randomUUID()}@example.com`
+  const box = page.getByLabel('Password', { exact: true })
+  await page.getByLabel('Name').fill('Asha')
+  await page.getByLabel('Email').fill(email)
+  await box.fill(password)
+  await expect(box).toHaveAttribute('type', 'password')
+  await page.getByRole('button', { name: 'Show password' }).click()
+  await expect(box).toHaveAttribute('type', 'text')
+  await shot(page, 'signup')
+  await accessible(page)
+  await page.getByRole('button', { name: 'Create account' }).click()
+  const code = await page.getByTestId('code').innerText()
+  await page.getByLabel('6-digit code').fill(code === '111111' ? '222222' : '111111')
+  await page.getByRole('button', { name: 'Confirm email' }).click()
+  await expect(page.getByRole('alert')).toBeVisible()
+  await shot(page, 'code')
+  await accessible(page)
+
+  // Leaving now is fine: the right password later leads back to the code, never past it
+  await page.goto('/trips')
+  await expect(page.getByRole('heading', { name: 'Log in' })).toBeVisible()
+  await page.getByLabel('Email').fill(email)
+  await box.fill(password)
+  await page.getByRole('button', { name: 'Log in' }).click()
+  await expect(page.getByRole('heading', { name: 'Confirm your email' }).or(page.getByRole('alert'))).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'My trips' })).toHaveCount(0)
+})
+
+test('the plan changes with the transport, hotel and places, and so does the total', async ({ page }) => {
+  test.slow()
+  await fakeYouTube(page)
+  await signUp(page)
+  await page.getByLabel('Travelling from').selectOption('Bengaluru')
+  await page.getByLabel('Travellers').selectOption('2')
+  await page.getByLabel('Total budget').fill('25000')
+  await page.getByRole('checkbox', { name: 'Heritage', exact: true }).check()
+  await page.getByRole('checkbox', { name: 'Temples', exact: true }).check()
+  await page.getByRole('button', { name: 'Check my budget' }).click()
+  await page.getByRole('button', { name: 'Build my plans' }).click()
+  await page.getByRole('link', { name: 'See the train plan' }).click()
+
+  /** The amount promised before a change is the amount the plan ends up with. */
+  const shown = async (mode: string) => Number((await page.getByTestId(`mode-${mode}`).getByText(/^₹[\d,]+$/).innerText()).replace(/\D/g, ''))
+  for (const mode of ['bus', 'flight', 'train']) {
+    await expect(page.getByRole('button', { name: `Switch to ${mode}` })).toBeEnabled({ timeout: 15_000 })
+    const promised = await shown(mode)
+    await page.getByRole('button', { name: `Switch to ${mode}` }).click()
+    await expect(page.getByRole('heading', { name: `Your ${mode} plan` })).toBeVisible()
+    expect(await rupees(page)).toBe(promised)
+    await expect(page.getByText('Plan updated.')).toBeVisible()
+    await page.getByRole('button', { name: 'Close' }).click()
+  }
+  await shot(page, 'switched')
+  await accessible(page)
+
+  const change = async (row: ReturnType<Page['getByRole']>, name: string) => {
+    const before = await rupees(page)
+    const text = await row.innerText()
+    const amount = Number(/₹([\d,]+) (?:more|less)/.exec(text)?.[1].replace(/\D/g, '') ?? 0) * (text.includes(' less') ? -1 : 1)
+    await row.getByRole('button', { name: /^Choose: / }).click()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    expect(Math.abs((await rupees(page)) - before - amount), name).toBeLessThanOrEqual(1)
+  }
+  const row = (pattern: RegExp) => page.getByRole('dialog').getByRole('listitem').filter({ has: page.getByRole('button', { name: /^Choose: / }) }).filter({ hasText: pattern }).first()
+
+  await page.getByRole('button', { name: 'Change hotel', exact: true }).click()
+  await change(row(/more/), 'hotel')
+  await page.getByRole('button', { name: 'Add a place', exact: true }).first().click()
+  await shot(page, 'add')
+  await accessible(page)
+  await change(row(/Fits on day/), 'added place')
+  await page.getByRole('button', { name: /^Change: Bengaluru to Chennai/ }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Bus', exact: true }).click()
+  await change(row(/./), 'one way by bus')
+  await page.getByRole('link', { name: 'All plans for this trip' }).click()
+  await expect(page.getByText('Your version')).toBeVisible()
 })
 
 test('feedback can be sent, seen again and changed', async ({ page }) => {

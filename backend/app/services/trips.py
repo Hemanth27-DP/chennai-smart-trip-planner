@@ -1,4 +1,6 @@
 """Trip rules and the shapes returned by the API."""
+from datetime import datetime
+
 from fastapi import HTTPException
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -20,7 +22,7 @@ from ..schemas import (
     TripOut,
 )
 from .journeys import at, cheapest_trip
-from .planner import plan_journey, transport_for
+from .planner import local_rates, plan_journey, transport_for
 
 MAX_TRIP_DAYS = 7
 MAX_DAYS_AHEAD = 365
@@ -54,22 +56,37 @@ def refresh_status(db: Session, trip: Trip) -> Trip:
     return trip
 
 
+def date_problem(data, now: datetime) -> str | None:
+    if data.return_date < data.depart_date:
+        return "Return date must be on or after the departure date."
+    if at(data.depart_date, data.depart_time) <= now:
+        return "Departure must be in the future."
+    if (data.depart_date - now.date()).days > MAX_DAYS_AHEAD:
+        return "Departure must be within the next year."
+    if (data.return_date - data.depart_date).days + 1 > MAX_TRIP_DAYS:
+        return f"Trips can be up to {MAX_TRIP_DAYS} days long."
+    return None
+
+
+def date_warnings(trip, now: datetime) -> list[str]:
+    if 0 <= (trip.depart_date - now.date()).days < SHORT_NOTICE_DAYS:
+        return ["You leave in under 7 days. Seats and rooms may be scarce or cost more."]
+    return []
+
+
 def apply_inputs(db: Session, trip: Trip, data: TripIn) -> Trip:
     city = db.scalar(select(City).filter_by(slug=data.city))
     if city is None:
         raise HTTPException(422, "We don't cover that destination yet.")
     if data.origin not in [o["name"] for o in city.origins]:
-        raise HTTPException(422, "We don't have sample transport from that city yet.")
+        raise HTTPException(422, "We don't have transport from that city yet.")
     known = {i["slug"] for i in city.interests}
     if not set(data.interests) <= known:
         raise HTTPException(422, "Choose interests from the list.")
     now = clock.now_in(city.timezone)
-    if at(data.depart_date, data.depart_time) <= now:
-        raise HTTPException(422, "Departure must be in the future.")
-    if (data.depart_date - now.date()).days > MAX_DAYS_AHEAD:
-        raise HTTPException(422, "Departure must be within the next year.")
-    if (data.return_date - data.depart_date).days + 1 > MAX_TRIP_DAYS:
-        raise HTTPException(422, f"Trips can be up to {MAX_TRIP_DAYS} days long.")
+    problem = date_problem(data, now)
+    if problem:
+        raise HTTPException(422, problem)
     if data.must_see_poi_ids:
         ok = set(db.scalars(select(POI.id).where(POI.id.in_(data.must_see_poi_ids), POI.city_id == city.id,
                                                  POI.category.in_(data.interests))))
@@ -82,21 +99,19 @@ def apply_inputs(db: Session, trip: Trip, data: TripIn) -> Trip:
 
 
 def feasibility(db: Session, trip: Trip) -> FeasibilityOut:
-    best = cheapest_trip(trip, transport_for(db, trip), list(db.scalars(select(Hotel).filter_by(city_id=trip.city_id))))
-    warnings = []
-    days = (trip.depart_date - clock.today_in(trip.city.timezone)).days
-    if 0 <= days < SHORT_NOTICE_DAYS:
-        warnings.append("You leave in under 7 days. Seats and rooms may be scarce or cost more.")
+    best = cheapest_trip(trip, transport_for(db, trip), list(db.scalars(select(Hotel).filter_by(city_id=trip.city_id))),
+                         local_rates(db, trip))
+    warnings = date_warnings(trip, clock.now_in(trip.city.timezone))
     if best is None:
         return FeasibilityOut(feasible=False, possible=False, minimum=None, shortfall=0, mode=None, intercity=0,
-                              hotel=0, nights=0, warnings=warnings)
+                              hotel=0, local=0, nights=0, warnings=warnings)
     return FeasibilityOut(feasible=trip.budget >= best["minimum"], possible=True,
                           shortfall=max(0, best["minimum"] - trip.budget), warnings=warnings, **best)
 
 
 def transport_out(o: TransportOption, departs, arrives) -> TransportOut:
     return TransportOut(id=o.id, mode=o.mode, direction=o.direction, departs=departs, arrives=arrives,
-                        price_pp=o.price_pp)
+                        price_pp=o.price_pp, name=o.name, source=o.source)
 
 
 def cost_groups(plan: Plan) -> list[CostGroup]:
@@ -113,7 +128,7 @@ def cost_groups(plan: Plan) -> list[CostGroup]:
 def _summary(plan: Plan) -> dict:
     j = plan_journey(plan)
     return dict(id=plan.id, trip_id=plan.trip_id, transport_mode=plan.transport_mode, total_cost=plan.total_cost,
-                within_budget=plan.within_budget, remaining=plan.trip.budget - plan.total_cost,
+                within_budget=plan.within_budget, edited=plan.edited, remaining=plan.trip.budget - plan.total_cost,
                 nights=plan.nights, rooms=plan.rooms,
                 hotel=HotelOut.model_validate(plan.hotel) if plan.hotel else None,
                 outbound=transport_out(j.out, j.out_dep, j.out_arr), inbound=transport_out(j.back, j.back_dep, j.back_arr),

@@ -2,9 +2,10 @@
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta
 
+from ..clients.base import haversine_km
 from ..models import City, Hotel, TransportOption, Trip
 from ..scheduler.base import minutes
-from .budget import rooms_needed
+from .budget import Rate, cheapest_ride, rooms_needed
 
 CLOSE_ENOUGH = 240  # minutes either side of the requested time
 
@@ -62,20 +63,32 @@ def best_journey(trip: Trip, options: list[TransportOption], mode: str) -> Journ
     return min((j for j in pairs if usable(j, trip.city)), key=lambda j: j.fare(trip.group_size), default=None)
 
 
-def cheapest_trip(trip: Trip, options: list[TransportOption], hotels: list[Hotel]) -> dict | None:
-    """The least anyone could pay: round trip plus the cheapest rooms. Local rides and entry fees come on top."""
-    group, best = trip.group_size, None
-    room_rate = min((h.price_per_night * rooms_needed(group, h.room_capacity) for h in hotels), default=None)
+def cheapest_trip(trip: Trip, options: list[TransportOption], hotels: list[Hotel], rates: list[Rate],
+                  mode: str | None = None) -> dict | None:
+    """The least anyone could pay: round trip, the cheapest rooms, and the rides between the station and the hotel.
+    The hotel ride matters because the nearest station or airport can be hours away. Entry fees come on top."""
+    group, city, best = trip.group_size, trip.city, None
+    factor = city.fixture_travel["road_factor"]
     outs = [o for o in options if o.direction == "outbound" and o.seats >= group]
     backs = [o for o in options if o.direction == "return" and o.seats >= group]
+
+    def rides(hub: dict, h: Hotel) -> float:
+        km = haversine_km((hub["lat"], hub["lng"]), (h.lat, h.lng)) * factor
+        ride = cheapest_ride(group, {r.mode: km for r in rates}, rates)
+        return round(ride[0]) * 2 if ride else 0
+    stays = {m: [(h.price_per_night * rooms_needed(group, h.room_capacity), rides(hub, h)) for h in hotels]
+             for m, hub in city.hubs.items()}
     for o in outs:
         for b in backs:
-            j = journey(trip, o, b)
-            if o.mode != b.mode or not usable(j, trip.city) or (j.nights and room_rate is None):
+            if o.mode != b.mode or mode not in (None, o.mode):
                 continue
-            hotel = j.nights * (room_rate or 0)
-            total = j.fare(group) + hotel
+            j = journey(trip, o, b)
+            if not usable(j, city) or (j.nights and not hotels):
+                continue
+            nightly, local = min(stays[o.mode], key=lambda s: s[0] * j.nights + s[1]) if j.nights else (0, 0)
+            hotel = j.nights * nightly
+            total = j.fare(group) + hotel + local
             if best is None or total < best["minimum"]:
-                best = {"minimum": total, "mode": o.mode, "intercity": j.fare(group), "hotel": hotel,
+                best = {"minimum": total, "mode": o.mode, "intercity": j.fare(group), "hotel": hotel, "local": local,
                         "nights": j.nights}
     return best

@@ -11,6 +11,13 @@
 - **Redesign** (25 December 2026): photo-led screens inspired by pickyourtrail.com, 24 credited Wikimedia Commons cover photos, trip search and place picks on the start page, `/credits`. Every feature re-tested: `docs/TEST-RECORD.md`.
 - **Phase 7**: simulated annealing behind the Scheduler interface (comparison only, the app still uses the genetic algorithm), `scripts/benchmark.py` with results in `docs/benchmark/`, feedback form at `/feedback`, `scripts/export_feedback.py`.
 - **Browsing** (25 December 2026): places sorted by type and part of the city (`area` in `pois.json`, unverified), `/places` page with search and filters, must-see list by type, My Trips by stage, `start.py` to run everything locally.
+- **All India to Tamil Nadu** (25 December 2026):
+  - 57 starting cities covering all 28 states and 8 union territories; 10 destinations with 201 places in 12 types.
+  - Trains: real numbers, names and times from the public timetable at github.com/datameet/railways (CC0, around 2016). Fares, buses, flights and hotels are still sample data.
+  - Change was broken: any service that moved a day was refused (22 of 104 could be chosen). Now the genetic algorithm fits the stops around the new times (103 of 104), and transport mode and hotel can be switched and places added. Each shows the price change first.
+  - `POST /api/quote` gives the lowest price per mode and hotel class while the form is filled in.
+  - Sign-up needs a 6-digit code (10 minutes, 5 tries, 30 seconds between codes). Password boxes have a show button.
+  - Clips play without sound first, from YouTube. Photos and texts for the new cities are from Wikimedia Commons and Wikipedia, unverified.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.
@@ -19,8 +26,8 @@
 4. Phase 6 (free cloud, provider to be chosen). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
 
 ## Decisions
-- "Return" date and time mean when the group leaves Chennai. Each service within 4 hours of the requested time is considered and the cheapest wins.
-- The minimum budget covers the round trip and hotel only, as specified. Local rides and entry fees come on top, so a budget at exactly the minimum gives plans marked over budget.
+- "Return" date and time mean when the group leaves the destination. Each service within 4 hours of the requested time is considered and the cheapest wins.
+- The minimum budget covers the round trip, the hotel, and rides between the station or airport and the hotel. Sightseeing rides and entry fees come on top.
 - An over-budget plan is still shown, marked as such, and only suggests places that are free to enter.
 - Vehicle mix (bike/auto/cab) is the cheapest that seats the group. The ride time is that of the slowest vehicle.
 - One travel-time matrix is used per plan (10:00 on Day 1), not one per hour. Doing it per hour would multiply Google costs.
@@ -32,7 +39,8 @@
 - With live routes the shortlist is 12 places instead of 30, because each pair of places is billed.
 
 ## Known weaknesses
-- Swap often has little to offer: in 12 demo trips, 36% of stops had no alternative and 37% had three. Places are few and temples close at midday. More places in the data is the fix.
+- Real fares and room prices need a paid or approved partner service. None is connected.
+- Buses are listed only for cities up to 620 km away in a straight line. Flights go to the nearest airport.
 - A plan with the same inputs differs between trips (7 to 10 places by train in 12 runs), because the algorithm is random and the paper's settings are small.
 - Login tokens are kept in localStorage, and there is no rate limit or password reset.
 
@@ -40,4 +48,4 @@
 - `street_view_ok`: the owner agreed on 25 December 2026 to use the Street View Static API. Run `scripts/check_street_view.py` once the server key is set.
 - The benchmark shows that letting mutation add and remove stops should improve the genetic algorithm. Not done, because the brief fixes the paper's operators.
 - UI copy has not arrived. All text is in `frontend/src/copy.ts`, ready to be replaced.
-- Every value in `backend/data/cities/chennai` needs your check.
+- Every value in `backend/data/cities` needs your check.

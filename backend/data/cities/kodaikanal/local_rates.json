@@ -1,0 +1,8 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "rates": [
+  {"mode": "bike", "rate_per_km": 8, "min_fare": 30, "max_pax": 1, "max_km": 25, "status": "unverified"},
+  {"mode": "auto", "rate_per_km": 20, "min_fare": 60, "max_pax": 3, "max_km": 30, "status": "unverified"},
+  {"mode": "cab", "rate_per_km": 24, "min_fare": 110, "max_pax": 4, "max_km": null, "status": "unverified"}
+ ]
+}

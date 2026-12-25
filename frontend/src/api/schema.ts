@@ -13,8 +13,45 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Signup */
+        /**
+         * Signup
+         * @description Creates the account and sends a 6-digit code to the email. /verify finishes signing up.
+         */
         post: operations["signup"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/verify": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Verify */
+        post: operations["verify"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/auth/resend": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Resend Code */
+        post: operations["resend_code"];
         delete?: never;
         options?: never;
         head?: never;
@@ -30,7 +67,10 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Login */
+        /**
+         * Login
+         * @description 403 = the password is right, but the email still has to be confirmed.
+         */
         post: operations["login"];
         delete?: never;
         options?: never;
@@ -100,6 +140,26 @@ export interface paths {
         get: operations["places"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/quote": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Get Quote
+         * @description Lowest possible price for a journey. Saves nothing.
+         */
+        post: operations["get_quote"];
         delete?: never;
         options?: never;
         head?: never;
@@ -233,6 +293,24 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/plans/{plan_id}/places": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Add Choices */
+        get: operations["add_choices"];
+        put?: never;
+        /** Add Place */
+        post: operations["add_place"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/plans/{plan_id}/transport": {
         parameters: {
             query?: never;
@@ -245,6 +323,74 @@ export interface paths {
         put?: never;
         /** Swap Transport */
         post: operations["swap_transport"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/plans/{plan_id}/modes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Mode Choices */
+        get: operations["mode_choices"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/plans/{plan_id}/mode": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Change Mode */
+        post: operations["change_mode"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/plans/{plan_id}/hotels": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Hotel Choices */
+        get: operations["hotel_choices"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/plans/{plan_id}/hotel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /** Change Hotel */
+        post: operations["change_hotel"];
         delete?: never;
         options?: never;
         head?: never;
@@ -375,6 +521,21 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        /** AddChoice */
+        AddChoice: {
+            poi: components["schemas"]["PlaceOut"];
+            /** Matches */
+            matches: boolean;
+            /**
+             * Day
+             * @description Day it fits without moving anything. null = a day has to be rearranged
+             */
+            day: number | null;
+            /** Cost Change */
+            cost_change: number | null;
+            /** Over Budget */
+            over_budget: boolean;
+        };
         /** Alternative */
         Alternative: {
             poi: components["schemas"]["PlaceOut"];
@@ -392,6 +553,21 @@ export interface components {
             travel_minutes: number;
             /** Cost Change */
             cost_change: number;
+            /**
+             * Matches
+             * @description It is one of the traveller's interests
+             */
+            matches: boolean;
+            /**
+             * Over Budget
+             * @description Choosing it takes the trip over the budget
+             */
+            over_budget: boolean;
+            /**
+             * Rearranges
+             * @description Other stops that day move to make room
+             */
+            rearranges: boolean;
         };
         /** AlternativesOut */
         AlternativesOut: {
@@ -464,10 +640,60 @@ export interface components {
              * Format: date
              */
             today: string;
+            /** Tagline */
+            tagline: string;
+            /** Photo Url */
+            photo_url: string | null;
+            /** Lat */
+            lat: number;
+            /** Lng */
+            lng: number;
+            /** Place Count */
+            place_count: number;
             /** Interests */
             interests: components["schemas"]["InterestOut"][];
             /** Origins */
-            origins: string[];
+            origins: components["schemas"]["OriginOut"][];
+        };
+        /**
+         * ClipOut
+         * @description Plays without sound first, with a button to turn the sound on.
+         */
+        ClipOut: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "file" | "youtube";
+            /**
+             * Src
+             * @description file: address of the video. youtube: the video's id
+             */
+            src: string;
+            /** Title */
+            title: string;
+            /** Author */
+            author: string | null;
+            /** Source */
+            source: string;
+            /** Source Url */
+            source_url: string;
+            /** Licence */
+            licence: string | null;
+            /** Licence Url */
+            licence_url: string | null;
+        };
+        /** CodeSentOut */
+        CodeSentOut: {
+            /** Email */
+            email: string;
+            /**
+             * Sent
+             * @description False = email isn't set up on this server, so the code is in this answer
+             */
+            sent: boolean;
+            /** Code */
+            code: string | null;
         };
         /** CostGroup */
         CostGroup: {
@@ -525,6 +751,11 @@ export interface components {
             intercity: number;
             /** Hotel */
             hotel: number;
+            /**
+             * Local
+             * @description Estimated rides between the station or airport and the hotel, both ways
+             */
+            local: number;
             /** Nights */
             nights: number;
             /** Warnings */
@@ -602,6 +833,20 @@ export interface components {
             /** Detail */
             detail?: components["schemas"]["ValidationError"][];
         };
+        /** HotelChoice */
+        HotelChoice: {
+            hotel: components["schemas"]["HotelOut"];
+            /** Rooms */
+            rooms: number;
+            /** Selected */
+            selected: boolean;
+            /** Cost Change */
+            cost_change: number;
+            /** Over Budget */
+            over_budget: boolean;
+            /** Drops */
+            drops: string[];
+        };
         /** HotelOut */
         HotelOut: {
             /** Id */
@@ -618,6 +863,27 @@ export interface components {
             room_capacity: number;
             /** Breakfast Included */
             breakfast_included: boolean;
+        };
+        /** HotelSwapIn */
+        HotelSwapIn: {
+            /** Hotel Id */
+            hotel_id: number;
+        };
+        /** HotelTierOut */
+        HotelTierOut: {
+            /** Slug */
+            slug: string;
+            /** Label */
+            label: string;
+            /** Price From */
+            price_from: number;
+            /**
+             * Price Below
+             * @description null = no upper limit
+             */
+            price_below: number | null;
+            /** About */
+            about: string;
         };
         /** InterestOut */
         InterestOut: {
@@ -681,6 +947,8 @@ export interface components {
             max_trip_days: number;
             /** Max Group Size */
             max_group_size: number;
+            /** Hotel Tiers */
+            hotel_tiers: components["schemas"]["HotelTierOut"][];
             /** Feature Video Listen */
             feature_video_listen: boolean;
             /** Live Places */
@@ -688,12 +956,68 @@ export interface components {
             /** Live Routes */
             live_routes: boolean;
         };
+        /**
+         * ModeChoice
+         * @description Travelling both ways by this kind of transport.
+         */
+        ModeChoice: {
+            /** Mode */
+            mode: string;
+            /** Selected */
+            selected: boolean;
+            /**
+             * Reason
+             * @description Why it can't be chosen
+             */
+            reason: string | null;
+            /** Total */
+            total?: number | null;
+            /**
+             * Cost Change
+             * @default 0
+             */
+            cost_change: number;
+            /**
+             * Over Budget
+             * @default false
+             */
+            over_budget: boolean;
+            outbound?: components["schemas"]["TransportOut"] | null;
+            inbound?: components["schemas"]["TransportOut"] | null;
+            /**
+             * Nights
+             * @default 0
+             */
+            nights: number;
+            /**
+             * Places
+             * @default 0
+             */
+            places: number;
+            /**
+             * Drops
+             * @default []
+             */
+            drops: string[];
+        };
+        /** ModeSwapIn */
+        ModeSwapIn: {
+            /** Mode */
+            mode: string;
+        };
         /** ModeUnavailable */
         ModeUnavailable: {
             /** Mode */
             mode: string;
             /** Reason */
             reason: string;
+        };
+        /** OriginOut */
+        OriginOut: {
+            /** Name */
+            name: string;
+            /** State */
+            state: string;
         };
         /** PhotoOut */
         PhotoOut: {
@@ -750,6 +1074,8 @@ export interface components {
             verified: boolean;
             /** @description Cover photo, freely licensed; the credit must be shown */
             photo: components["schemas"]["PhotoOut"] | null;
+            /** @description Short video, when we have one */
+            clip: components["schemas"]["ClipOut"] | null;
         };
         /** PlanOut */
         PlanOut: {
@@ -763,6 +1089,8 @@ export interface components {
             total_cost: number;
             /** Within Budget */
             within_budget: boolean;
+            /** Edited */
+            edited: boolean;
             /** Remaining */
             remaining: number;
             /** Nights */
@@ -798,6 +1126,8 @@ export interface components {
             total_cost: number;
             /** Within Budget */
             within_budget: boolean;
+            /** Edited */
+            edited: boolean;
             /** Remaining */
             remaining: number;
             /** Nights */
@@ -834,6 +1164,89 @@ export interface components {
              * @default 1
              */
             fewer_transfers: number;
+        };
+        /**
+         * QuoteIn
+         * @description What the form knows so far. No account is needed and nothing is saved.
+         */
+        QuoteIn: {
+            /**
+             * City
+             * @default chennai
+             */
+            city: string;
+            /** Origin */
+            origin: string;
+            /**
+             * Depart Date
+             * Format: date
+             */
+            depart_date: string;
+            /**
+             * Depart Time
+             * @default 08:00
+             */
+            depart_time: string;
+            /**
+             * Return Date
+             * Format: date
+             */
+            return_date: string;
+            /**
+             * Return Time
+             * @default 21:00
+             */
+            return_time: string;
+            /** Group Size */
+            group_size: number;
+        };
+        /** QuoteMode */
+        QuoteMode: {
+            /** Mode */
+            mode: string;
+            /**
+             * Minimum
+             * @description null = no service fits
+             */
+            minimum: number | null;
+            /** Travel */
+            travel: number;
+            /** Hotel */
+            hotel: number;
+            /** Local */
+            local: number;
+            /** Nights */
+            nights: number;
+        };
+        /**
+         * QuoteOut
+         * @description The least this trip can cost: round trip, rooms and rides to and from the hotel. Sightseeing comes on top.
+         */
+        QuoteOut: {
+            /** Minimum */
+            minimum: number | null;
+            /** Mode */
+            mode: string | null;
+            /** Nights */
+            nights: number;
+            /** Modes */
+            modes: components["schemas"]["QuoteMode"][];
+            /**
+             * Tiers
+             * @description The minimum when the hotel has to be in this class
+             */
+            tiers: components["schemas"]["QuoteTier"][];
+            /** Problem */
+            problem: string | null;
+            /** Warnings */
+            warnings: string[];
+        };
+        /** QuoteTier */
+        QuoteTier: {
+            /** Tier */
+            tier: string;
+            /** Minimum */
+            minimum: number;
         };
         /** ReminderOut */
         ReminderOut: {
@@ -899,6 +1312,20 @@ export interface components {
             reason: string | null;
             /** Cost Change */
             cost_change: number;
+            /** Over Budget */
+            over_budget: boolean;
+            /**
+             * Rearranges
+             * @description The days are arranged again around the new times
+             */
+            rearranges: boolean;
+            /**
+             * Drops
+             * @description Places that no longer fit
+             */
+            drops: string[];
+            /** Nights */
+            nights: number;
         };
         /** TransportOut */
         TransportOut: {
@@ -923,6 +1350,17 @@ export interface components {
             arrives: string;
             /** Price Pp */
             price_pp: number;
+            /**
+             * Name
+             * @description Train number and name, when known
+             */
+            name: string;
+            /**
+             * Source
+             * @description Where the times come from. Prices are always samples
+             * @enum {string}
+             */
+            source: "sample" | "timetable";
         };
         /** TransportSwapIn */
         TransportSwapIn: {
@@ -1119,6 +1557,18 @@ export interface components {
             /** Context */
             ctx?: Record<string, never>;
         };
+        /** VerifyIn */
+        VerifyIn: {
+            /**
+             * Email
+             * Format: email
+             */
+            email: string;
+            /** Password */
+            password: string;
+            /** Code */
+            code: string;
+        };
     };
     responses: never;
     parameters: never;
@@ -1147,7 +1597,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["TokenOut"];
+                    "application/json": components["schemas"]["CodeSentOut"];
                 };
             };
             /** @description Conflict */
@@ -1166,6 +1616,117 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+        };
+    };
+    verify: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["VerifyIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TokenOut"];
+                };
+            };
+            /** @description Bad Request */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Unauthorized */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    resend_code: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LoginIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CodeSentOut"];
+                };
+            };
+            /** @description Unauthorized */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
                 };
             };
         };
@@ -1194,6 +1755,15 @@ export interface operations {
             };
             /** @description Unauthorized */
             401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Forbidden */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -1293,6 +1863,39 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["PlaceOut"][];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    get_quote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["QuoteIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuoteOut"];
                 };
             };
             /** @description Validation Error */
@@ -1749,6 +2352,108 @@ export interface operations {
             };
         };
     };
+    add_choices: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AddChoice"][];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    add_place: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SwapIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlanOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
     transport_choices: {
         parameters: {
             query: {
@@ -1812,6 +2517,210 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": components["schemas"]["TransportSwapIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlanOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    mode_choices: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModeChoice"][];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    change_mode: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ModeSwapIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlanOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    hotel_choices: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelChoice"][];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    change_hotel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["HotelSwapIn"];
             };
         };
         responses: {

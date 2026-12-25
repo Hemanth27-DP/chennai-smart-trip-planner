@@ -31,10 +31,10 @@ def test_acceptance_demo(client, auth, db):
         assert all(a[1] <= b[0] for a, b in zip(times, times[1:])), "items overlap"
 
 
-def test_5000_rupees_is_refused_with_the_minimum(client, auth):
-    trip = client.post("/api/trips", json=demo_trip(budget=5000), headers=auth).json()
+def test_a_low_budget_is_refused_with_the_minimum(client, auth):
+    trip = client.post("/api/trips", json=demo_trip(budget=3000), headers=auth).json()
     f = trip["feasibility"]
-    assert not f["feasible"] and f["possible"] and f["minimum"] == f["intercity"] + f["hotel"] > 5000
+    assert not f["feasible"] and f["possible"] and f["minimum"] == f["intercity"] + f["hotel"] + f["local"] > 3000
     assert client.post(f"/api/trips/{trip['id']}/plans", headers=auth).status_code == 409
     # paying exactly the minimum is allowed
     exact = demo_trip(budget=f["minimum"])
@@ -79,7 +79,7 @@ def test_short_notice_warns_and_past_dates_fail(client, auth, monkeypatch):
     for bad in ({"depart_date": "2027-01-10", "return_date": "2027-01-12"},
                 {"depart_date": "2027-02-01", "return_date": "2027-01-30"},
                 {"depart_date": "2027-02-01", "return_date": "2027-02-09"}, {"interests": ["golf"]},
-                {"origin": "Paris"}, {"city": "goa"}, {"group_size": 0}, {"must_see_poi_ids": [999]}):
+                {"origin": "Paris"}, {"city": "atlantis"}, {"group_size": 0}, {"must_see_poi_ids": [999]}):
         assert client.post("/api/trips", json=demo_trip(**bad), headers=auth).status_code == 422, bad
 
 
@@ -109,16 +109,16 @@ def test_accounts(client, auth):
 
 
 def test_adding_a_city_is_only_data(client, auth, db, tmp_path):
-    folder = tmp_path / "madurai"
+    folder = tmp_path / "twin"
     shutil.copytree(DATA / "chennai", folder)
     city = json.loads((folder / "city.json").read_text())
-    (folder / "city.json").write_text(json.dumps(city | {"name": "Madurai"}))
+    (folder / "city.json").write_text(json.dumps(city | {"name": "Twin"}))
     pois = json.loads((folder / "pois.json").read_text())
     for p in pois["pois"]:
-        p["slug"] = "madurai-" + p["slug"]
+        p["slug"] = "twin-" + p["slug"]
     (folder / "pois.json").write_text(json.dumps(pois))
     seed_city(db, folder)
     db.commit()
-    assert db.scalar(select(City).filter_by(slug="madurai")) and db.scalar(select(TransportOption.id).limit(1))
-    trip = planned(client, auth, city="madurai")
-    assert trip["city_name"] == "Madurai" and trip["plans"][0]["places"]
+    assert db.scalar(select(City).filter_by(slug="twin")) and db.scalar(select(TransportOption.id).limit(1))
+    trip = planned(client, auth, city="twin")
+    assert trip["city_name"] == "Twin" and trip["plans"][0]["places"]

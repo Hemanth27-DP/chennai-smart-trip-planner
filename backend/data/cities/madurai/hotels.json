@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Town Hall Road Lodge (sample)",
+   "area": "Town Hall Road",
+   "lat": 9.9187,
+   "lng": 78.115,
+   "tier": "budget",
+   "price_per_night": 1050,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Periyar Stay (sample)",
+   "area": "Periyar",
+   "lat": 9.915,
+   "lng": 78.1115,
+   "tier": "budget",
+   "price_per_night": 1300,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Mattuthavani Residency (sample)",
+   "area": "Mattuthavani",
+   "lat": 9.944,
+   "lng": 78.154,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "KK Nagar Comfort Rooms (sample)",
+   "area": "KK Nagar",
+   "lat": 9.933,
+   "lng": 78.144,
+   "tier": "mid",
+   "price_per_night": 2500,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Simmakkal Hotel (sample)",
+   "area": "Simmakkal",
+   "lat": 9.925,
+   "lng": 78.12,
+   "tier": "mid",
+   "price_per_night": 3100,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Alagarkoil Road Grand (sample)",
+   "area": "Alagarkoil Road",
+   "lat": 9.948,
+   "lng": 78.137,
+   "tier": "premium",
+   "price_per_night": 5200,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Pasumalai Resort (sample)",
+   "area": "Pasumalai",
+   "lat": 9.896,
+   "lng": 78.079,
+   "tier": "premium",
+   "price_per_night": 6800,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

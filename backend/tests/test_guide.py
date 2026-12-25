@@ -230,5 +230,5 @@ def test_unverified_videos_are_never_seeded_in_production(db, monkeypatch):
     from app.services.seeding import DATA, seed_city
     assert db.query(POI).filter(POI.youtube_embed_id.is_not(None)).count() > 0
     monkeypatch.setattr(get_settings(), "app_env", "prod")
-    seed_city(db, DATA / "chennai")
-    assert db.query(POI).filter(POI.youtube_embed_id.is_not(None)).count() == 0
+    city = seed_city(db, DATA / "chennai")
+    assert db.query(POI).filter(POI.city_id == city.id, POI.youtube_embed_id.is_not(None)).count() == 0

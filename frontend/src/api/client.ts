@@ -24,6 +24,16 @@ export type Reminder = S['ReminderOut']
 export type Guide = S['GuideOut']
 export type Feedback = S['FeedbackIn']
 export type Token = S['TokenOut']
+export type CodeSent = S['CodeSentOut']
+export type Clip = S['ClipOut']
+export type Hotel = S['HotelOut']
+export type HotelTier = S['HotelTierOut']
+export type HotelChoice = S['HotelChoice']
+export type ModeChoice = S['ModeChoice']
+export type AddChoice = S['AddChoice']
+export type QuoteIn = S['QuoteIn']
+export type Quote = S['QuoteOut']
+export type Credentials = { email: string; password: string }
 export type Direction = 'outbound' | 'return'
 
 export const API_BASE: string = import.meta.env.VITE_API_BASE ?? ''
@@ -71,10 +81,13 @@ const get = <T>(path: string) => request<T>('GET', path)
 const post = <T>(path: string, body?: unknown) => request<T>('POST', path, body)
 
 export const api = {
-  signup: (b: { name: string; email: string; password: string }) => post<Token>('/auth/signup', b),
-  login: (b: { email: string; password: string }) => post<Token>('/auth/login', b),
+  signup: (b: { name: string; email: string; password: string }) => post<CodeSent>('/auth/signup', b),
+  verify: (b: Credentials & { code: string }) => post<Token>('/auth/verify', b),
+  resend: (b: Credentials) => post<CodeSent>('/auth/resend', b),
+  login: (b: Credentials) => post<Token>('/auth/login', b),
   meta: () => get<Meta>('/meta'),
   places: (city: string) => get<Place[]>(`/places?city=${encodeURIComponent(city)}`),
+  quote: (b: QuoteIn) => post<Quote>('/quote', b),
   trips: () => get<Trip[]>('/trips'),
   trip: (id: number) => get<TripDetail>(`/trips/${id}`),
   createTrip: (b: TripIn) => post<TripDetail>('/trips', b),
@@ -88,6 +101,12 @@ export const api = {
     get<TransportChoice[]>(`/plans/${plan}/transport?direction=${direction}`),
   swapTransport: (plan: number, direction: Direction, option_id: number) =>
     post<Plan>(`/plans/${plan}/transport`, { direction, option_id }),
+  addChoices: (plan: number) => get<AddChoice[]>(`/plans/${plan}/places`),
+  addPlace: (plan: number, poi_id: number) => post<Plan>(`/plans/${plan}/places`, { poi_id }),
+  modes: (plan: number) => get<ModeChoice[]>(`/plans/${plan}/modes`),
+  changeMode: (plan: number, mode: string) => post<Plan>(`/plans/${plan}/mode`, { mode }),
+  hotels: (plan: number) => get<HotelChoice[]>(`/plans/${plan}/hotels`),
+  changeHotel: (plan: number, hotel_id: number) => post<Plan>(`/plans/${plan}/hotel`, { hotel_id }),
   confirm: (plan: number) => post<Booking>(`/plans/${plan}/confirm`),
   booking: (trip: number) => get<Booking>(`/trips/${trip}/booking`),
   tick: (step: number, done: boolean) => request<BookingStep>('PATCH', `/booking-steps/${step}`, { done }),

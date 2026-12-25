@@ -1,0 +1,141 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "rameswaram-ramanathaswamy": {
+   "youtube_embed_id": {
+    "value": "WP-ce_VlTgY",
+    "status": "unverified",
+    "title": "rameswaram train bridge || Rameswaram Temple Drone View || pamban bridge || Rameswaram Trip",
+    "channel": "Toxy Lemon "
+   },
+   "scripts": {
+    "en": {
+     "text": "Ramanathaswamy Temple (Rāmanātasvāmi Kōyil) is a Hindu temple dedicated to the Hindu god Shiva located on Rameswaram island in the state of Tamil Nadu, India. It is one of the twelve Jyotirlinga temples. It is one of the 276 Paadal Petra Sthalams, the sacred sites glorified by the Nayanars (Shaivite poet-saints), Appar, Sundarar, and Sambandar, with their songs. According to tradition, the lingam (an aniconic form of Shiva) of the Ramanathaswamy Temple was established and worshipped by Rama before he crossed the bridge called Rama Setu to the island kingdom of Lanka, identified with Sri Lanka. It is one of the Char Dham pilgrimage sites. The temple was expanded during the 12th century by the Pandya Dynasty, and its principal shrine’s sanctum was renovated by Jeyaveera Cinkaiariyan and his successor Gunaveera Cinkaiariyan, monarchs of the Jaffna kingdom. The temple has the longest corridor among all the Hindu temples of India. It was built by King Muthuramalinga Sethupathy. The temple is considered a pilgrimage site for Shaivites, Vaishnavites, and Smartas.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "இராமேசுவரம் இராமநாதசுவாமி திருக்கோயில் (Ramanathaswamy Temple) தேவாரப் பாடல் பெற்ற தலங்களில் பாண்டிய நாட்டுத் தலங்களில் ஒன்றாகும். இராமேஸ்வரம் இராமநாதசுவாமி கோவில் ஒரு சிவன் கோவில். சம்பந்தர், அப்பர் ஆகியோரின் பாடல் பெற்ற இத்தலம் தமிழ்நாட்டின் இராமநாதபுரம் மாவட்டத்தில், ராமேஸ்வரத்தில் அமைந்துள்ளது. இந்தியாவில் உள்ள 12 ஜோதிர்லிங்கத் தலங்களுள் ஒன்றாகக் கருதப்படுகிறது. இத்தலத்தில் இராவணனைக் கொன்ற பாவம் தீர இராமன் வழிபட்டார். இக்கோயிலின் மூலவர் பெயர் ராமநாதசுவாமி, அம்மன் பெயர் பர்வத வர்த்தினி.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%A8%E0%AE%BE%E0%AE%A4%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "रामेश्वरम हिंदुओं का एक पवित्र तीर्थ है। यह तमिलनाडु के रामनाथपुरम जिले में स्थित है। यह तीर्थ हिन्दुओं के चार धामों में से एक है। इसके अलावा यहां स्थापित शिवलिंग बारह द्वादश ज्योतिर्लिंगों में से एक माना जाता है। भारत के उत्तर मे काशी की जो मान्यता है, वही दक्षिण में रामेश्वरम् की है। रामेश्वरम चेन्नई से लगभग सवा चार सौ मील दक्षिण-पूर्व में है। यह हिंद महासागर और बंगाल की खाड़ी से चारों ओर से घिरा हुआ एक सुंदर शंख आकार द्वीप है। बहुत पहले यह द्वीप भारत की मुख्य भूमि के साथ जुड़ा हुआ था, परन्तु बाद में सागर की लहरों ने इस मिलाने वाली कड़ी को काट डाला, जिससे वह चारों ओर पानी से घिरकर टापू बन गया। यहां भगवान राम ने लंका पर चढ़ाई करने से पूर्व पत्थरों के सेतु का निर्माण करवाया था, जिसपर चढ़कर वानर सेना लंका पहुंची व वहां विजय पाई। बाद में राम ने विभीषण के अनुरोध पर धनुषकोटि नामक स्थान पर यह सेतु तोड़ दिया था। आज भी इस ३० मील (४८ कि.मी) लंबे आदि-सेतु के अवशेष सागर में दिखाई देते हैं। यहां के मंदिर के तीसरे प्रकार का गलियारा विश्व का सबसे लंबा गलियारा है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%AE_%E0%A4%A4%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A5",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-dhanushkodi": {
+   "youtube_embed_id": {
+    "value": "0OhasN0f5d8",
+    "status": "unverified",
+    "title": "Drone Footage of Dhanushkodi, Pamban Bridge Rameshwaram & Kanyakumari | Tamil Nadu Aerial Views",
+    "channel": "Off the Road"
+   },
+   "scripts": {
+    "en": {
+     "text": "Dhanushkodi (Tamil: [d̪ɐnuʃkoɖi]) is an abandoned town at the south-eastern tip of Pamban Island of the state of Tamil Nadu in India. It is south-east of Pamban and is about 24 kilometres (15 mi) west of Talaimannar in Sri Lanka. The town was destroyed during the 1964 Rameswaram cyclone and remains uninhabited in the aftermath. Although devoid of inhabitants, Dhanushkodi remains a tourist attraction due to its historical and mythological relevance.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dhanushkodi",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தனுஷ்கோடி (Dhanushkodi) இந்தியாவின், தமிழ்நாட்டில், இராமநாதபுரம் மாவட்டம், பாம்பன் தீவின் தென்கிழக்கு பகுதியில் உள்ள புயலால் அழிந்த ஒரு நகரம் ஆகும். இது பாம்பனுக்கு தென் கிழக்கே, இராமேஸ்வரத்திலிருந்து 25 கி.மீ., தொலைவில் உள்ளது. இலங்கையுடன் கடல்வாணிபம் புரிய தனுஷ்கோடி சிறந்த துறைமுகமாக விளங்கியது. தனுஷ்கோடி நகரம் முந்தைய மதுரை மாவட்டத்தில் ஒரு பகுதியாக இருந்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%A9%E0%AF%81%E0%AE%B7%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AE%BF",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "धनुषकोडी (Dhanushkodi), जिसे धनुषकोटी या दनुशकोडी भी कहा जाता है, भारत के तमिल नाडु राज्य के रामनाथपुरम ज़िले में रामेश्वरम द्वीप के दक्षिणपूर्वी कोने में स्थित एक भूतपूर्व नगर है। यह पाम्बन से दक्षिणपूर्व में और श्रीलंका में तलैमन्नार से 24 किलोमीटर (15 मील) पश्चिम में स्थित है। धनुषकोडी नगर 1964 रामेश्वरम चक्रवात में ध्वस्त हो गया था और इसे फिर नहीं बसाया गया। धनुषकोडी और भारत की मुख्यभूमि के बीच पाक जलसंधि है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A7%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%95%E0%A5%8B%E0%A4%A1%E0%A5%80",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-new-pamban-bridge": {
+   "youtube_embed_id": {
+    "value": "IUkoFINAPPY",
+    "status": "unverified",
+    "title": "New Pamban Bridge Like Never Before: Stunning Drone Views You Can’t Miss | Rameshwaram",
+    "channel": "Rameswaram Tourism"
+   },
+   "scripts": {
+    "en": {
+     "text": "The New Pamban Bridge (pronounced: /pɑːmbən/ romanised: pāmban, (Tamil: [paːmbɐn])) is a vertical lift railway sea bridge that connects the town of Mandapam in mainland India with Rameswaram on Pamban Island. The new bridge is constructed parallel to the old Pamban Bridge opened in 1914 and was planned to replace the same. The bridge stretches across a length of 2.07 km (1.29 mi) and is the first vertical lift sea bridge in India. It consists of 100 spans including a 72 m (236 ft) vertical lifting central section. The construction of the bridge was completed in 2024 and the bridge was opened for traffic in April 2025.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/New_Pamban_Bridge",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "புதிய பாம்பன் பாலம் என்பது இந்தியாவின் முதன்மை நிலப்பரப்பில் உள்ள மண்டபம் நகரத்தை பாம்பன் தீவில் உள்ள ராமேஸ்வரம் உடன் இணைக்கும் புதிய இருவழி இருப்புப் பாதை பாலமாகும். இந்தப் புதிய பாலம் 1914 இல் திறக்கப்பட்ட பாம்பன் பாலத்திற்கு அருகில் கட்டப்பட்டது. 2.07 கிலோ மீட்டர் நீளம் கொண்ட இந்த புதிய பாலம் ஏறத்தாழ 100  தூண்களைக் கொண்டுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AE%BF%E0%AE%AF_%E0%AE%AA%E0%AE%BE%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%A9%E0%AF%8D_%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-pamban-lighthouse": {
+   "scripts": {
+    "en": {
+     "text": "The Pamban Lighthouse is a lighthouse on the Pamban Island in the Indian state of Tamil Nadu. The original tower commissioned in 1846 was 41 ft (12 m) tall and used coconut oil based wick lamps. The current 66 ft (20 m)-high tower was constructed in 1902 into a 66-foot cylindrical tower with a fourth order Fresnel lens. The lighthouse served as a navigational aid for ships transiting the Pamban canal. It was modernized in 2019, and features a solar powered LED-based flash lamp, along with satellite-based communication and response systems.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pamban_Lighthouse",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பாம்பன் கலங்கரை விளக்கம் (Pamban Lighthouse)  என்பது தமிழ்நாட்டின் இராமேசுவரம் தீவில் உள்ள மூன்று கலங்கரை விளக்கங்களில்  ஒன்றாகும்.  இது பாம்பன் வாய்கால் வடமேற்கு முனை கலங்கரை விளக்கம் என்றும் அழைக்கப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BE%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88_%E0%AE%B5%E0%AE%BF%E0%AE%B3%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "पम्बन प्रकाशस्तम्भ भारत के तमिल नाडु राज्य के रामेश्वरम द्वीप पर स्थित दो प्रकाशस्तम्भों में से एक है। सरकारी स्रोतों में यह \"पम्बन चैनल पश्चिमोत्तरी बिन्दु प्रकाशस्तम्भ\" भी कहलाता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A5%8D%E0%A4%AD",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-kalam-memorial": {
+   "scripts": {
+    "en": {
+     "text": "Dr. A. P. J. Abdul Kalam Memorial is a memorial dedicated to the former president of the Republic of India A. P. J. Abdul Kalam located in Peikarumbu, Rameswaram, Tamil Nadu, India. The memorial was designed and constructed by the Defence Research and Development Organisation (DRDO) as a tribute to Kalam and to display the cultural heritage and ethnic diversity of India. It was officially inaugurated by the prime minister of the Republic of India Narendra Modi on 22 July 2017. A symbol of national integration, the memorial is an amalgamation of Mughal and Indian architecture.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dr._A._P._J._Abdul_Kalam_Memorial",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அப்துல் கலாம் மணிமண்டபம் என்பது தமிழ்நாட்டின், இராமநாதபுரம் மாவட்டம், இராமேசுவரம்  தீவில் பேக்கரும்பு என்ற இடத்தில் அமைந்துள்ள அப்துல் கலாம் நினைவிடத்தில் அமைக்கப்பட்டுள்ள ஒரு நினைவு மண்டபமாகும். இது சுமார் மூன்றரை ஏக்கர் பரப்பளவில் அமைக்கப்பட்டுள்ளது இதன் தோற்றம், டெல்லியில் உள்ள குடியரசுத் தலைவர் மாளிகையை பிரதிபலிப்பது போன்று அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%AA%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF_%E0%AE%A8%E0%AE%BF%E0%AE%A9%E0%AF%88%E0%AE%B5%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-gulf-of-mannar": {
+   "scripts": {
+    "en": {
+     "text": "The Gulf of Mannar Marine National Park is a protected area of India consisting of 21 small islands (islets) and adjacent coral reefs in the Gulf of Mannar & Adams Bridge in the Indian Ocean. It lies 1 to 10 km away from the east coast of Tamil Nadu, India for 160 km between Thoothukudi (Tuticorin) and Dhanushkodi. It is the core area of the Gulf of Mannar Biosphere Reserve which includes a 10 km buffer zone around the park, including the populated coastal area. The park has a high diversity of plants and animals in its marine, intertidal and near shore habitats. Public access inside the park is limited to glass-bottom boat rides. It was established as a National Park in 1980. The Srilankan section of the Rama's Bridge is the part of Adam's Bridge Marine National Park which is established in 2015.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gulf_of_Mannar_Marine_National_Park",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மன்னார் வளைகுடா தேசிய கடல்சார் உயிரியல் பூங்கா (Gulf of Mannar Marine National Park) இந்தியாவின் ஒரு பாதுகாக்கப்பட்ட பகுதியாகும். இது 21 சிறிய தீவுகளையும், மன்னார் வளைகுடாவில் உள்ள பவளப் பாறைகளையம் உள்ளடக்கிய பகுதியாகும். தமிழகத்தின் கிழக்குக் கடற்கரையில் இருந்து 1 முதல் 10 கி.மீ தூரத்தில் அமைந்துள்ள இப்பூங்கா, தூத்துக்குடியில் இருந்து தனுட்கோடி வரையிலான கடற்பகுதியில் 160 கி.மீ நீளத்திற்குப் பரந்துள்ளது. பல்வகை தாவரங்களையும் விலங்குகளையும் இப்பூங்கா இதன் கடற்பரப்பிலும் கரையோரங்களிலும் கொண்டுள்ளது. பூங்காவின் உள்ளே பொதுமக்கள் கண்ணாடிப் படகுகளில் மட்டுமே அனுமதிக்கப்படுகிறார்கள்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B3%E0%AF%88%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AE%BE_%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF_%E0%AE%95%E0%AE%9F%E0%AE%B2%E0%AF%8D%E0%AE%9A%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "समुद्री राष्ट्रीय उद्यान, मन्नार की खाड़ी (तमिल:கல்ஃப் ஆஃப் மன்னார் மரைன் நேஷனல் பார்க்) भारत के तमिल नाडु राज्य में रामनाथपुरम जिले में मन्नार की खाड़ी में २१ (अब १९) द्वीपों पर आधारित एक राष्ट्रीय उद्यान है जिसका कुल क्षेत्रफल ६.२३ वर्ग कि॰मी॰ है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%B0%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8,_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A8%E0%A4%BE%E0%A4%B0_%E0%A4%95%E0%A5%80_%E0%A4%96%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80",
+     "status": "unverified"
+    }
+   }
+  },
+  "rameswaram-adi-jagannatha-temple": {
+   "scripts": {
+    "en": {
+     "text": "The Adi Jagannatha Temple is a South Indian Hindu temple in Thiruppullani, a village in the outskirts of Ramanathapuram in the South Indian state of Tamil Nadu, is dedicated to the Hindu god Vishnu. It is believed that Rama used grass ('pul' in Tamil as a pillow (thalai annai in Tamil) to sleep and hence the village attained the name Thiruppullani. Constructed in the Cholan style of architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desam dedicated to Vishnu, who is worshipped as Adi Jagannatha and his consort Lakshmi as Padmasini.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adi_Jagannatha_Perumal_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருப்புல்லாணி ஆதிஜெகந்நாதப்பெருமாள் கோயில் (அல்லது ஸ்ரீ ஆதிஜெகநாத பெருமாள் கோயில்)  தமிழ்நாட்டில் இராமநாதபுரம் மாவட்டம், திருப்புல்லாணி என்னும் ஊரில் அமைந்துள்ள பெருமாள் கோயிலாகும். இது 108 வைணவத் திருத்தலங்களில் ஒன்று. இராமாயண வரலாற்றுடன் தொடர்புடையதான திருக்கோயில். இத்திருத்தலத்திலிருந்து நான்கு கி.மீ. தொலைவில் சேதுக்கரை உள்ளது. இராமர் அவதாரம் புரிய அருள் புரிந்த பெருமாளும், சயனராமரும் அமைந்துள்ளனர். இத்திருக்கோயில் சிவகங்கை சமஸ்தானம் தேவஸ்தானத்தின் கீழ் நிர்வகிக்கப்படும் கோவில்களில் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BE%E0%AE%A3%E0%AE%BF_%E0%AE%86%E0%AE%A4%E0%AE%BF%E0%AE%9C%E0%AF%86%E0%AE%95%E0%AE%A8%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%A4%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

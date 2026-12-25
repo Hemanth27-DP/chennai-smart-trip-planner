@@ -1,0 +1,31 @@
+{
+ "slug": "thanjavur",
+ "name": "Thanjavur",
+ "position": 7,
+ "tagline": "Great Chola temples and royal art",
+ "cover": "thanjavur-big-temple",
+ "lat": 10.787,
+ "lng": 79.1378,
+ "timezone": "Asia/Kolkata",
+ "country": "India",
+ "interests": [
+  {"slug": "temples", "label": "Temples"},
+  {"slug": "heritage", "label": "Heritage"},
+  {"slug": "lakes", "label": "Lakes and waterfalls"},
+  {"slug": "nature", "label": "Parks and gardens"},
+  {"slug": "museums", "label": "Museums"}
+ ],
+ "hubs": {
+  "train": {"name": "Thanjavur Junction", "code": "TJ", "lat": 10.7788, "lng": 79.1381, "departure_buffer_min": 40, "stations": ["TJ"]},
+  "bus": {"name": "New bus stand", "code": "", "lat": 10.7516, "lng": 79.1126, "departure_buffer_min": 30},
+  "flight": {"name": "Tiruchirappalli Airport", "code": "TRZ", "lat": 10.7654, "lng": 78.7097, "departure_buffer_min": 90}
+ },
+ "planning": {"day_start": "08:30", "day_end": "20:30", "lunch_start": "13:00", "lunch_end": "14:00", "checkin_buffer_min": 45},
+ "fixture_travel": {
+  "road_factor": 1.3,
+  "speed_kmh": {"bike": 30, "auto": 26, "cab": 38},
+  "pickup_min": 5
+ },
+ "status": "unverified",
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value."
+}

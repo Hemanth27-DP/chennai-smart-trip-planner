@@ -62,6 +62,10 @@ def transport_for(db: Session, trip: Trip) -> list[TransportOption]:
     return [o for o in _load(db, TransportOption, trip) if o.origin == trip.origin]
 
 
+def local_rates(db: Session, trip: Trip) -> list[Rate]:
+    return [Rate(r.mode, r.rate_per_km, r.min_fare, r.max_pax, r.max_km) for r in _load(db, LocalRate, trip)]
+
+
 def _windows(trip: Trip, j: Journey, legs: dict[tuple, Leg], has_hotel: bool) -> list[DayWindow]:
     plan, hubs = trip.city.planning, trip.city.hubs
     first, last = j.out_arr.date(), j.back_dep.date()
@@ -90,18 +94,27 @@ def fixed_costs(trip: Trip, j: Journey, hotel: Hotel | None, rooms: int, legs: d
 
 
 def build_context(db: Session, trip: Trip, j: Journey, hotel: Hotel | None, rooms: int,
-                  keep: set[int] = frozenset()) -> Context:
+                  keep: set[int] = frozenset(), wider: bool = False, only: set[int] | None = None) -> Context:
+    """keep: places that must stay available. wider: offer every place in the city, not only the chosen interests
+    (sample travel times only, because live lookups are billed). only: offer nothing but these places."""
     city = trip.city
     hub_in, hub_out = city.hubs[j.out.mode], city.hubs[j.back.mode]
     base = (hotel.lat, hotel.lng) if hotel else (hub_in["lat"], hub_in["lng"])
     must = set(trip.must_see_poi_ids or [])
-    pois = {p.id: p for p in matching(_load(db, POI, trip), trip.interests) if p.id}
+    pois = {p.id: p for p in _load(db, POI, trip)}
     routes = routes_client(db, city)
-    places = shortlist(list(pois.values()), places_client(db), base, MAX_PLACES[routes.source], must | set(keep))
+    limit, asked = MAX_PLACES[routes.source], must | set(keep)
+    if only is not None:
+        choice = [pois[i] for i in only]
+    elif wider and routes.source == "fixture":
+        choice, limit = list(pois.values()), len(pois)
+    else:
+        choice = [p for p in pois.values() if p.category in trip.interests or p.id in asked]
+    places = shortlist(choice, places_client(db), base, limit, asked)
 
     points = {HOTEL: base, HUB_IN: (hub_in["lat"], hub_in["lng"]), HUB_OUT: (hub_out["lat"], hub_out["lng"])}
     points |= {p.id: (pois[p.id].lat, pois[p.id].lng) for p in places}
-    rates = [Rate(r.mode, r.rate_per_km, r.min_fare, r.max_pax) for r in _load(db, LocalRate, trip)]
+    rates = local_rates(db, trip)
     typical = datetime.combine(j.out_arr.date(), time(10))
     legs = legs_between(points, routes, rates, trip.group_size, typical)
 
@@ -112,7 +125,7 @@ def build_context(db: Session, trip: Trip, j: Journey, hotel: Hotel | None, room
         places={p.id: p for p in places}, days=_windows(trip, j, legs, hotel is not None), legs=legs,
         lunch=(minutes(city.planning["lunch_start"]), minutes(city.planning["lunch_end"])),
         group=trip.group_size, spend_cap=left if left > 0 else None,
-        must_see=frozenset(must), weights=Weights(**trip.preferences))
+        must_see=frozenset(must & {p.id for p in places}), weights=Weights(**trip.preferences))
     return Context(trip, j, hotel, rooms, problem, pois)
 
 
@@ -202,6 +215,12 @@ def store(plan: Plan, ctx: Context, schedule: Schedule, rests: Rests) -> None:
     plan.within_budget = plan.total_cost <= ctx.trip.budget
 
 
+def choose_hotel(trip: Trip, j: Journey, hotels: list[Hotel], pois: list[POI]) -> tuple[Hotel, int]:
+    hub = trip.city.hubs[j.out.mode]
+    affordable = (trip.budget - j.fare(trip.group_size)) * (1 - LOCAL_RESERVE)
+    return pick_hotel(hotels, trip.hotel_tier, trip.group_size, j.nights, affordable, (hub["lat"], hub["lng"]), pois)
+
+
 def generate(db: Session, trip: Trip, scheduler: Scheduler | None = None) -> None:
     """One plan per transport mode sold from the origin. Replaces any earlier plans for the trip."""
     scheduler = scheduler or DEFAULT_SCHEDULER()
@@ -216,12 +235,9 @@ def generate(db: Session, trip: Trip, scheduler: Scheduler | None = None) -> Non
         if j is None:
             unavailable.append({"mode": mode, "reason": "No sample service fits your dates and group size."})
             continue
-        hub = trip.city.hubs[mode]
         hotel, rooms = None, 0
         if j.nights:
-            affordable = (trip.budget - j.fare(trip.group_size)) * (1 - LOCAL_RESERVE)
-            hotel, rooms = pick_hotel(hotels, trip.hotel_tier, trip.group_size, j.nights, affordable,
-                                      (hub["lat"], hub["lng"]), pois)
+            hotel, rooms = choose_hotel(trip, j, hotels, pois)
         ctx = build_context(db, trip, j, hotel, rooms)
         result = scheduler.schedule(ctx.problem, seed=trip.id * 31 + len(mode))
         problems = violations(ctx.problem, result.schedule)
@@ -258,9 +274,9 @@ def plan_journey(plan: Plan, out: TransportOption | None = None, back: Transport
     return journey(plan.trip, out or plan.outbound, back or plan.inbound)
 
 
-def context_of(db: Session, plan: Plan, j: Journey | None = None) -> Context:
+def context_of(db: Session, plan: Plan, j: Journey | None = None, wider: bool = False) -> Context:
     used = {i.poi_id for i in plan.items if i.type == "poi"}
-    return build_context(db, plan.trip, j or plan_journey(plan), plan.hotel, plan.rooms, keep=used)
+    return build_context(db, plan.trip, j or plan_journey(plan), plan.hotel, plan.rooms, keep=used, wider=wider)
 
 
 def check_plan(db: Session, plan: Plan) -> list[str]:

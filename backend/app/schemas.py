@@ -25,6 +25,16 @@ class LoginIn(BaseModel):
     password: str = Field(max_length=128)
 
 
+class VerifyIn(LoginIn):
+    code: Annotated[str, StringConstraints(strip_whitespace=True, pattern=r"^\d{6}$")]
+
+
+class CodeSentOut(BaseModel):
+    email: str
+    sent: bool = Field(description="False = email isn't set up on this server, so the code is in this answer")
+    code: str | None
+
+
 class UserOut(Out):
     id: int
     name: str
@@ -37,9 +47,22 @@ class TokenOut(BaseModel):
     user: UserOut
 
 
+class OriginOut(BaseModel):
+    name: str
+    state: str
+
+
 class InterestOut(BaseModel):
     slug: str
     label: str
+
+
+class HotelTierOut(BaseModel):
+    slug: str
+    label: str
+    price_from: float
+    price_below: float | None = Field(description="null = no upper limit")
+    about: str
 
 
 class CityOut(BaseModel):
@@ -47,14 +70,20 @@ class CityOut(BaseModel):
     name: str
     timezone: str
     today: date
+    tagline: str
+    photo_url: str | None
+    lat: float
+    lng: float
+    place_count: int
     interests: list[InterestOut]
-    origins: list[str]
+    origins: list[OriginOut]
 
 
 class MetaOut(BaseModel):
     cities: list[CityOut]
     max_trip_days: int
     max_group_size: int
+    hotel_tiers: list[HotelTierOut]
     feature_video_listen: bool
     live_places: bool
     live_routes: bool
@@ -71,6 +100,18 @@ class PhotoOut(Out):
     licence_url: str | None = None
 
 
+class ClipOut(Out):
+    """Plays without sound first, with a button to turn the sound on."""
+    kind: Literal["file", "youtube"]
+    src: str = Field(description="file: address of the video. youtube: the video's id")
+    title: str
+    author: str | None
+    source: str
+    source_url: str
+    licence: str | None
+    licence_url: str | None
+
+
 class PlaceOut(Out):
     id: int
     name: str
@@ -83,6 +124,7 @@ class PlaceOut(Out):
     visit_max: int
     verified: bool = Field(description="False while the seed values are unverified")
     photo: PhotoOut | None = Field(description="Cover photo, freely licensed; the credit must be shown")
+    clip: ClipOut | None = Field(description="Short video, when we have one")
 
 
 class Preferences(BaseModel):
@@ -123,7 +165,44 @@ class FeasibilityOut(BaseModel):
     mode: str | None
     intercity: float
     hotel: float
+    local: float = Field(description="Estimated rides between the station or airport and the hotel, both ways")
     nights: int
+    warnings: list[str]
+
+
+class QuoteIn(BaseModel):
+    """What the form knows so far. No account is needed and nothing is saved."""
+    city: str = "chennai"
+    origin: str
+    depart_date: date
+    depart_time: HHMM = "08:00"
+    return_date: date
+    return_time: HHMM = "21:00"
+    group_size: int = Field(ge=1, le=12)
+
+
+class QuoteMode(BaseModel):
+    mode: str
+    minimum: float | None = Field(description="null = no service fits")
+    travel: float
+    hotel: float
+    local: float
+    nights: int
+
+
+class QuoteTier(BaseModel):
+    tier: str
+    minimum: float
+
+
+class QuoteOut(BaseModel):
+    """The least this trip can cost: round trip, rooms and rides to and from the hotel. Sightseeing comes on top."""
+    minimum: float | None
+    mode: str | None
+    nights: int
+    modes: list[QuoteMode]
+    tiers: list[QuoteTier] = Field(description="The minimum when the hotel has to be in this class")
+    problem: str | None
     warnings: list[str]
 
 
@@ -163,6 +242,8 @@ class TransportOut(BaseModel):
     departs: datetime
     arrives: datetime
     price_pp: float
+    name: str = Field(description="Train number and name, when known")
+    source: Literal["sample", "timetable"] = Field(description="Where the times come from. Prices are always samples")
 
 
 class ItemOut(Out):
@@ -185,6 +266,7 @@ class PlanSummary(BaseModel):
     transport_mode: str
     total_cost: float
     within_budget: bool
+    edited: bool
     remaining: float
     nights: int
     rooms: int
@@ -233,6 +315,9 @@ class Alternative(BaseModel):
     end: datetime
     travel_minutes: int
     cost_change: float
+    matches: bool = Field(description="It is one of the traveller's interests")
+    over_budget: bool = Field(description="Choosing it takes the trip over the budget")
+    rearranges: bool = Field(description="Other stops that day move to make room")
 
 
 class AlternativesOut(BaseModel):
@@ -250,11 +335,55 @@ class TransportChoice(BaseModel):
     fits: bool
     reason: str | None
     cost_change: float
+    over_budget: bool
+    rearranges: bool = Field(description="The days are arranged again around the new times")
+    drops: list[str] = Field(description="Places that no longer fit")
+    nights: int
 
 
 class TransportSwapIn(BaseModel):
     direction: Direction
     option_id: int
+
+
+class ModeChoice(BaseModel):
+    """Travelling both ways by this kind of transport."""
+    mode: str
+    selected: bool
+    reason: str | None = Field(description="Why it can't be chosen")
+    total: float | None = None
+    cost_change: float = 0
+    over_budget: bool = False
+    outbound: TransportOut | None = None
+    inbound: TransportOut | None = None
+    nights: int = 0
+    places: int = 0
+    drops: list[str] = []
+
+
+class ModeSwapIn(BaseModel):
+    mode: str
+
+
+class HotelChoice(BaseModel):
+    hotel: HotelOut
+    rooms: int
+    selected: bool
+    cost_change: float
+    over_budget: bool
+    drops: list[str]
+
+
+class HotelSwapIn(BaseModel):
+    hotel_id: int
+
+
+class AddChoice(BaseModel):
+    poi: PlaceOut
+    matches: bool
+    day: int | None = Field(description="Day it fits without moving anything. null = a day has to be rearranged")
+    cost_change: float | None
+    over_budget: bool
 
 
 class DetailLine(BaseModel):

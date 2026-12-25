@@ -1,0 +1,232 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "thanjavur-big-temple": {
+   "youtube_embed_id": {
+    "value": "L_ssIud_Yww",
+    "status": "unverified",
+    "title": "Brihadeeswara Temple | UNESCO World Heritage Site in Thanjavur, India",
+    "channel": "Travelling Foodie"
+   },
+   "scripts": {
+    "en": {
+     "text": "Brihadisvara Temple, called Rajarajesvaram (lit. 'Lord of Rajaraja') by its builder, and known locally as Thanjai Periya Kovil (lit. 'Thanjavur Big Temple') and Peruvudaiyar Kovil (lit. 'Temple of the great lord'), is a Shaivite Hindu temple built in a Chola architectural style located on the south bank of the Cauvery river in Thanjavur, Tamil Nadu, India. It is one of the largest Hindu temples and an exemplar of Tamil architecture. It is also called Dakshina Meru (Meru of the South). Built by Chola emperor Rajaraja I between 1003 and 1010 CE, the temple is a part of the UNESCO World Heritage Site known as the \"Great Living Chola Temples\", along with the Chola-era Gangaikonda Cholapuram temple and Airavatesvara temple, which are about 70 kilometres (43 mi) and 40 kilometres (25 mi) to its northeast respectively.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தஞ்சைப் பெருவுடையார்  கோயில் (Big temple) அல்லது தஞ்சைப் பெரிய கோயில் (Peruvudayar Temple) (சமசுகிருதம்: பிரகதீசுவரர் கோவில், Birahadeeswarar Temple) என்றும் அறியப்படும் தலம் தமிழ்நாட்டில், தஞ்சாவூரிலுள்ள, சோழ நாட்டு காவிரி ஆற்றின் தென்கரையில் அமைந்துள்ள திருவிசைப்பா பாடல் பெற்ற ஒரு சிவன் கோயிலாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%88%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "बृहदीश्वर (या वृहदीश्वर) मन्दिर या राजराजेश्वरम् तमिलनाडु के तंजौर में स्थित एक हिंदू मंदिर है जो 11वीं सदी के आरम्भ में बनाया गया था। इसे पेरुवुटैयार कोविल भी कहते हैं।  यह मंदिर पूरी तरह से ग्रेनाइट नि‍र्मि‍त है। विश्व में यह अपनी तरह का पहला और एकमात्र मंदिर है जो कि ग्रेनाइट का बना हुआ है। यह अपनी भव्यता, वास्‍तुशिल्‍प और केन्द्रीय गुम्बद से लोगों को आकर्षित करता है। इस मंदिर को यूनेस्को ने विश्व धरोहर घोषित किया है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A6%E0%A5%80%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-maratha-palace": {
+   "scripts": {
+    "en": {
+     "text": "The Thanjavur Maratha Palace, known locally as Aranmanai (« the Palace » in Tamil), is the official residence of the Bhonsle family that ruled Tanjore from 1674 to 1855. Located at the heart of the historical city of Thanjavur, Tamil Nadu, this palace has served as the residence of the successive rulers of the kingdom from at least the 16th century.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thanjavur_Maratha_Palace",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தஞ்சை அரண்மனை (Thanjavur Palace) என்பது தமிழ்நாட்டின், தஞ்சாவூர் மாவட்டம், தஞ்சாவூர் நகரில் உள்ள ஒரு அரண்மனை ஆகும். இந்த அரண்மனை [[தஞ்சாவூர் நாயக்க மன்னர்களால் கட்டப்பட்டது. பின்னர் பொ.ஊ. 1674 இல் இருந்து 1855 வரை தஞ்சாவூர் மராத்திய அரசின் கைவசம் இருந்தது. இந்த அரண்மனை வளாகத்தில்தான் சரஸ்வதி மகால் நூலகம், தஞ்சைக் கலைக்கூடம், தஞ்சை தீயணைப்பு நிலையம், தஞ்சை மேற்கு காவல் நிலையம், அரசுப் பொறியியல் கல்லூரி, சரபோஜி மேல்நிலைப் பள்ளி, தொல்லியல்துறை அலுவலகம் போன்றவை அமைந்துள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%88_%E0%AE%85%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-saraswathi-mahal": {
+   "scripts": {
+    "en": {
+     "text": "Saraswathi Mahal Library, also called Thanjavur Maharaja Serfoji's Saraswathi Mahal Library is a library located in Thanjavur (Tanjore), Tamil Nadu, India. It is one of the oldest subsisting libraries in Asia established during 16th century by the Nayak kings of Thanjavur and has on display a rare collection of Palm leaf manuscripts and paper written in Tamil and Sanskrit and a few other indigenous languages of india (especially southern regional languages). The collection comprises well over 49,000 volumes, though only a tiny fraction of these are on display. The library has a complete catalog of holdings, which is being made available online. Some rare holdings can be viewed on site by prior arrangement. Encyclopedia Britannica mentions the library as the \"Most remarkable library of India\".",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Saraswathi_Mahal_Library",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தஞ்சை சரசுவதிமகால் நூலகம் என்பது இந்திய ஒன்றியம் தமிழ்நாட்டின், தஞ்சாவூரின், தஞ்சை அரண்மனை வளாகத்தில் அமைந்துள்ள ஒரு நூலகம் ஆகும். இது உலகில் உள்ள தொன்னூலகங்களில் ஒன்றாக சிறப்பாகக் கருதப்படுகின்றது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AF%88_%E0%AE%9A%E0%AE%B0%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%A4%E0%AE%BF%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%B2%E0%AF%8D_%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "सरस्वती महल पुस्तकालय तंजौर में स्थित है। यहां पांडुलिपियों का महत्वपूर्ण संग्रह है। इसकी स्थापना 1700 ईसवी के आस-पास की गई थी। इस संग्रहालय में भारतीय और यूरोपीयन भाषाओं में लिखी हुई 44000 से ज्यादा ताम्रपत्र और कागज की पांडुलिपियां देखने को मिलती हैं। इनमें से 80 प्रतिशत से अधिक पांडुलिपियां संस्कृत में लिखी हुई हैं। कुछ पांडुलिपियां तो बहुत ही दुर्लभ हैं। इनमें तमिल में लिखी औषधि विज्ञान की पांडुलिपियां भी शामिल हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A5%80_%E0%A4%AE%E0%A4%B9%E0%A4%B2_%E0%A4%AA%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A4%AF,_%E0%A4%A4%E0%A4%82%E0%A4%9C%E0%A5%8C%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-sivaganga-park": {
+   "scripts": {
+    "en": {
+     "text": "Sivaganga Park is a recreational park in the city of Thanjavur in Tamil Nadu, India. It adjoins the Brihadeeswarar Temple, a popular tourist destination.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sivaganga_Park",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சிவகங்கை பூங்கா தமிழ்நாட்டில் தஞ்சாவூரில் பெரிய கோயிலின் அருகே அமைந்துள்ள, பிரசித்தி பெற்ற பொழுதுபோக்குப் பூங்கா ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%B5%E0%AE%95%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%88_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-punnainallur": {
+   "scripts": {
+    "en": {
+     "text": "The Punnai Nallur Mariamman Temple, temple of goddess Mariamman, is a Hindu temple located at Punnainallur near Thanjavur in the state of Tamil Nadu, India. Situated on the outskirts of Thanjavur, Punnainallur popularly known as Thanjavur Mariamman Kovil has derived considerable importance from time immemorial in both legend and history. The temple attracts thousands of devotees from all parts of the district throughout the year. Thanks to the munificence of its devotees, the temple has been given a facelift in the recent past.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Punnainallur_Mariamman_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "புன்னைநல்லூர் மாரியம்மன் கோயில், தமிழ்நாடு, தஞ்சாவூர் மாவட்டம், மாரியம்மன்கோயில் ஊராட்சியில் புன்னைநல்லூர் கிராமத்தில் அமைந்துள்ளது. இங்கு மாரியம்மன் புற்று வடிவில் அருள்பாலிக்கிறார்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-aiyarappar-temple": {
+   "scripts": {
+    "en": {
+     "text": "Aiyarappar  is a Hindu temple dedicated to Shiva located in the village of Tiruvaiyaru, Tamil Nadu, India. Shiva is worshiped as Aiyarappar, and is represented by the lingam and his consort Parvati is depicted as AramValarthaNaayagi. The presiding deity is revered in the 7th century CE Tamil Shaiva canonical work, the Tevaram, written by Tamil poet saints known as the nayanars and classified as Paadal Petra Sthalam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Aiyarappar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவையாறு ஐயாறப்பர் கோயில் (Aiyarappar Temple) என்ற சிவன் கோயில், தமிழ்நாட்டில், தஞ்சாவூர் மாவட்டம் திருவையாற்றில் காவிரி கரையில் அமைந்துள்ளது. இக் கோயில் திருஞானசம்பந்தர், திருநாவுக்கரசர், சுந்தரர் ஆகிய மூவராலும்தேவாரம் பாடல் பெற்ற சிவத்தலமாகும். அதோடு மாணிக்கவாசகரால் இயற்றப்பட்ட திருவாசகம் பாடல் பெற்ற தலங்களில் ஒன்று எனும் பெருமையைக் கொண்டது. தேவாரப் பாடல் பெற்ற தலங்களில்  சோழ நாடு காவிரி வடகரைத் தலங்களில் அமைந்துள்ள 51வது சிவத்தலமாகும். இச்சிவாலயத்தின் மூலவர் ஐயாறப்பர், இறைவியின் பெயர் அறம்வளர்த்தநாயகி (வடமொழியில் தர்மசம்வர்தினி). இத்தலத்தில் தான் சிவபெருமான் திருநாவுக்கரசு நாயனாருக்குத் திருக்கயிலாய காட்சி கொடுத்தருளினார் என்பது தொன்நம்பிக்கை.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B1%E0%AF%81_%E0%AE%90%E0%AE%AF%E0%AE%BE%E0%AE%B1%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-kallanai": {
+   "scripts": {
+    "en": {
+     "text": "Kallanai (literally “stone dam”, also known as the Grand Anicut) is an ancient dam built by Karikala of Chola dynasty in 150 CE. It was built (in running water) across the Kaveri river flowing from Tiruchirapalli District to Thanjavur district, Tamil Nadu, India. The dam is located in Thanjavur district, 15 km from Tiruchirapalli and 45 km from Thanjavur. It is the fourth oldest water-diversion or water-regulator structure in the world and the oldest in India that is still in use.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kallanai_Dam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கல்லணை (Kallanai, ஆங்கிலம்: Grand Anicut) இந்தியாவின், தமிழ்நாட்டில் உள்ள உலக பழமை வாய்ந்த அணையாகும். இந்த அணை கரிகால் சோழனால் பொ.ஊ. முதலாம் நூற்றாண்டில் காவிரி ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது. இது திருச்சிக்கு மிக அருகில் உள்ளது. இந்த அணை தஞ்சாவூர் மாவட்டத்தில், பூதலூர் வட்டத்தில் உள்ள கல்லணை - தோகூர் கிராமத்தில் அமைந்துள்ளது. திருச்சியில் அகண்ட காவேரி என அறியப்படும் காவிரி ஆறு முக்கொம்பில் வடபுறமாகக் கொள்ளிடம், தென்புறமாகக் காவிரி என இரண்டாகப் பிரிகிறது. இவ்விடத்தில் ஆங்கிலேயர் ஆட்சியில் மேலணை கட்டப்பட்டுள்ளது. காவிரிக்கும் கொள்ளிடத்துக்கும் இடையில் திருவரங்கம் ஆற்றுத்தீவு உள்ளது. அங்கிருந்து காவிரி ஆற்றுக் கிளை, கல்லணையை வந்தடைகிறது. அங்குக் காவிரி ஆறானது உள்ளாறு (கொள்ளிடம்), காவிரி, வெண்ணாறு, புது ஆறு என 4 ஆகப் பிரிகிறது. உள்ளாறு (கொள்ளிடம்) மீண்டும் கொள்ளிடத்தில் இணைகிறது. காவிரி இவ்வாறு பிரியுமிடத்தில்தான் கல்லணை கட்டப்பட்டுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%A3%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "कल्लणै, कावेरी नदी पर बना एक प्राचीन बांध है जो तमिलनाडु के  तंजावुर जिले में स्थित है।   यह तिरुचिरापल्ली से 15 किमी की दूरी पर तथा तंजावुर से 45 किमी की दूरी पर स्थित है। इस बांध का निर्माण मूलतः चोल राजा करिकालन के शासनकाल में 150 ई में हुआ था।    यह विश्व में चौथा सबसे पुराना जल मोड़ या जल-नियामक संरचना है और भारत में सबसे पुराना है। यह अब भी उपयोग में है।   अपनी भव्य वास्तुकला के कारण यह तमिलनाडु के प्रमुख पर्यटन स्थलों में से एक है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A4%A3%E0%A5%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-airavatesvara": {
+   "scripts": {
+    "en": {
+     "text": "Airavatesvara Temple is a Hindu temple of Chola architecture located in Darasuram, a suburb of Kumbakonam, Thanjavur District in the South Indian state of Tamil Nadu. This temple, built by Chola emperor Rajaraja II in the 12th century CE is a UNESCO World Heritage Site, along with the Brihadeeswara Temple at Thanjavur, the Gangaikondacholisvaram Temple at Gangaikonda Cholapuram that are referred to as the Great Living Chola Temples.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Airavatesvara_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஐராவதேசுவரர் கோயில் (Airavatesvara Temple), தமிழ்நாட்டில் உள்ள தஞ்சாவூர் மாவட்டம், கும்பகோணத்தின் புறநகர்ப் பகுதியான தாராசுரத்தில் அமைந்துள்ள சோழர் கால கட்டிடக்கலையைக் கொண்ட ஒரு இந்து கோயிலாகும். கி.பி. 12 ஆம் நூற்றாண்டில் சோழப் பேரரசர் இரண்டாம் ராஜராஜனால் கட்டப்பட்ட இந்தக் கோயில், தஞ்சாவூரில் உள்ள பிரகதீசுவரர் கோயில் மற்றும் கங்கைகொண்ட சோழபுரத்தில் உள்ள கங்கைகொண்டசோழீசுவரர் கோயில் ஆகியவற்றுடன் சேர்ந்து யுனெஸ்கோவின் உலக பாரம்பரிய தளமாகும். இவை 'சிறந்த வாழும் சோழர் கோயில்கள்' என்று குறிப்பிடப்படுகின்றன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%90%E0%AE%B0%E0%AE%BE%E0%AE%B5%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "ऐरावतेश्वर मंदिर, द्रविड़ वास्तुकला का एक हिंदू मंदिर है जो दक्षिणी भारत के तमिलनाड़ु राज्य में कुंभकोणम के पास दारासुरम में स्थित है। 12वीं सदी में राजराजा चोल द्वितीय द्वारा निर्मित इस मंदिर को तंजावुर के बृहदीश्वर मंदिर तथा गांगेयकोंडा चोलापुरम के गांगेयकोंडाचोलीश्वरम मंदिर के साथ यूनेस्को द्वारा वैश्विक धरोहर स्थल बनाया गया है। इन मंदिरों को महान जीवंत चोल मंदिरों के रूप में जाना जाता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%90%E0%A4%B0%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-sarangapani": {
+   "scripts": {
+    "en": {
+     "text": "The Sharngapani Temple, also known as Thirukudanthai or Kumbakonam koyil, is a Hindu temple dedicated to Vishnu, located in Kumbakonam, Tamil Nadu, India. It is one of the Divya Desams, the 108 temples of Vishnu revered in Nalayira Divya Prabandham by the 12 poet-saints, or Alvars.  Situated along the Kaveri river, it is counted among the Pancharanga Kshetrams.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sarangapani_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சாரங்கபாணி சுவாமி கோயில் (ஆங்கிலம்: Sarangapani Temple) அல்லது திருக்குடந்தை என்பது தமிழ்நாட்டின் தஞ்சாவூர் மாவட்டம் கும்பகோணம் நகரில் அமைந்துள்ளது. இது 108 திவ்ய தேசங்களில் ஸ்ரீரங்கம், திருப்பதிக்கு அடுத்ததாகப் போற்றப்படுகிறது. சோழ நாட்டு பன்னிரெண்டாவது திருத்தலம் ஆகும். இக்கோயில் நாலாயிரத் திவ்ய பிரபந்தம் விளைந்த திருத்தலமாகக் கருதப்படும் பெருமையுடையது. ஆழ்வார்கள் தம் பிரபந்தங்களில் இப்பெருமானை குடந்தைக் கிடந்தான் என்று அழகுற அழைக்கின்றனர். இக்கோவிலில் மூலவராக ஆராவமுதன் எனும் சாரங்கபாணி பெருமாள் எழுந்தருளியுள்ளார். திருவரங்கனின் புகழைக் கூறும் பஞ்சரங்க திருத்தலங்களில் ஒன்றாகவும் இக்கோயில் விளங்குகின்றது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AF%8B%E0%AE%A3%E0%AE%AE%E0%AF%8D_%E0%AE%9A%E0%AE%BE%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AE%BF_%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-kumbeswarar": {
+   "scripts": {
+    "en": {
+     "text": "Adi Kumbeswarar Temple, Kumbakonam is a Hindu temple to Shiva in the town of Kumbakonam in Thanjavur District, Tamil Nadu, India. Shiva is worshiped as Adi Kumbeswarar, and is represented by the lingam. His consort Parvati is depicted as Mangalambigai Amman. The presiding deity is mentioned in the 7th-century-CE Tamil Saiva canonical work the Tevaram and it is classified as Paadal Petra Sthalam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adi_Kumbeswarar_Temple,_Kumbakonam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கும்பேசுவரர் கோயில் (Kumbakonam Adi Kumbeswarar Temple) தஞ்சை மாவட்டம், கும்பகோணத்தில் அமைந்துள்ளது. இது சம்பந்தர், அப்பர் பாடல் பெற்ற சிவாலயமாகும். பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை நிகழும் மகாமகம் இத்தலத்தில் சிறப்பாக நடைபெறுகிறது. இக்கோயில் 30,181 சதுர அடி (2,803.9 சதுர மீட்டர்) பரப்பளவுடையது. மேலும் 1300 ஆண்டுகள் பழமையானது. தேவாரப் பாடல் பெற்ற தலங்களில் சோழ நாடு  காவிரி தென்கரைத் தலங்களில் அமைந்துள்ள 26-ஆவது சிவத்தலமாகும். கல் நாதசுவரம் உள்ள பெருமையினையும் இக்கோயில் பெற்றுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AF%8B%E0%AE%A3%E0%AE%AE%E0%AF%8D_%E0%AE%86%E0%AE%A4%E0%AE%BF_%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%87%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-ramaswamy-temple": {
+   "scripts": {
+    "en": {
+     "text": "Ramaswamy Temple is a Hindu temple dedicated to Rama, an avatar (incarnation) of Vishnu, in Kumbakonam, Tamil Nadu, India. It is one of the prominent temples in the town and also one of the most prominent temples dedicated to Rama in India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ramaswamy_Temple,_Kumbakonam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கும்பகோணம் இராமசுவாமி கோயில் என்பது தமிழ்நாடு மாநிலத்தின் கும்பகோணத்தில் அமைந்துள்ள கலைச்சிறப்பு மிக்க பழைமையான ஒரு வைணவத் திருத்தலம் ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AF%8B%E0%AE%A3%E0%AE%AE%E0%AF%8D_%E0%AE%87%E0%AE%B0%E0%AE%BE%E0%AE%AE%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-mahamaham-tank": {
+   "scripts": {
+    "en": {
+     "text": "Mahamaham tank is a huge temple tank located in Kumbakonam, Tamil Nadu, India. It is considered to be the foremost and one of the largest temple tanks in Tamil Nadu. The Masimaham festival held in the tank has 100,000 visitors and the once-in-12-year Mahamaham festival has close to 2 million visitors.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahamaham_tank",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கும்பகோணம் மகாமகக் குளம், இந்தியாவில் தமிழ்நாட்டிலுள்ள, தஞ்சாவூர் மாவட்டம், கும்பகோணத்தில் அமைந்துள்ள ஒரு பெரிய கோவில் குளம் ஆகும். இது தமிழ் நாட்டில் உள்ள பெரிய கோவில் குளங்களில் முக்கியமான ஒன்றாகக் கருதப்படுகிறது. இதை சாரங்கபாணி பெருமாள் கோவிலுக்கு சொந்தமான குளம் என நம்பப்படுகிறது. வருடந்தோறும் நடைபெறும் மாசி மகத் திருவிழாவில் 1 லட்சம் மக்களும், 12 ஆண்டுகளுக்கு ஒரு முறை நடக்கும் மகாமக திருவிழாவில் கிட்டத்தட்ட 10 லட்சம் பேரும் பங்கு பெறுகிறார்கள்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AF%8B%E0%AE%A3%E0%AE%AE%E0%AF%8D_%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%AE%E0%AE%95_%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-swamimalai": {
+   "scripts": {
+    "en": {
+     "text": "Swaminatha Swamy Temple is a Hindu temple dedicated to god Murugan. It is located on the banks of a tributary of river Kaveri in Swamimalai near Kumbakonam, Thanjavur district, Tamil Nadu, India. The temple is one of the Six Abodes of Murugan (Arupadaiveedugal). The temple is located atop a 60 ft (18 m)-high hillock with the shrines dedicated to Shiva (Sundareswarar) and Meenakshi (Parvati) is located at the foothill. The temple has three gopurams (gateway towers), and consists of three precincts. Sixty steps, each one named after the sixty Tamil years, lead atop the temple.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Swaminatha_Swamy_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சுவாமிமலை சுவாமிநாதசுவாமி திருக்கோயில் (Swamimalai Swaminathaswamy Temple) முருகனின் ஆறுபடை வீடுகளில், நான்காம் படை வீடாகத் திகழ்கின்றது. இது தமிழ்நாடு மாநிலத்தில், தஞ்சாவூர் மாவட்டம், கும்பகோணத்திற்கு வடகிழக்கில் 6 கி.மீ தொலைவில் காவேரி ஆற்றின் கரையில் அமைந்துள்ளது. இக்கோயிலில் மீனாட்சி சுந்தரேசுவரர் எழுந்தருளியுள்ளதால் சுந்தரேசுவரசுவாமி கோயில் என்றும் அழைக்கப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF%E0%AE%AE%E0%AE%B2%E0%AF%88_%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF%E0%AE%A8%E0%AE%BE%E0%AE%A4%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "thanjavur-gangaikonda": {
+   "scripts": {
+    "en": {
+     "text": "The Brihadisvara Temple is a Hindu temple dedicated to Shiva in Gangaikonda Cholapuram, Jayankondam, in the South Indian state of Tamil Nadu. Completed in 1035 CE by Rajendra Chola I as a part of his new capital, this Chola dynasty era temple is similar in design, and has a similar name, as the older 11th century, Brihadeeswarar Temple about 70 kilometres (43 mi) to the southwest in Thanjavur. The Gangaikonda Cholapuram Temple is smaller yet more refined than the Thanjavur Temple. Both are among the largest Shiva temples in South India and examples of Dravidian style temples. The temple is also referred to in texts as Gangaikonda Cholapuram Temple or Gangaikondacholeeswaram Temple",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Gangaikonda_Cholapuram",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கங்கைகொண்ட சோழீசுவரர் கோயில் (Brihadisvara Temple, Gangaikonda Cholapuram) என்ற சிவன் கோயில், தமிழ்நாட்டின் அரியலூர் மாவட்டத்தில் உள்ளது. இது கங்கை கொண்ட சோழபுரம் என்ற ஊரில் முதலாம் இராசேந்திர சோழனால் கட்டப்பட்டது. கங்கை ஆறு வரை படையெடுத்துச் சென்று வெற்றி பெற்றதன் நினைவாக, கங்கை கொண்ட சோழபுரம் என்ற நகரத்தை முதலாம் இராசேந்திரன் அமைத்து அங்கு இக்கோவிலையும் கட்டினான். இக்கோவில், ஐராவதேஸ்வரர் கோயில், பெருவுடையார் கோயில் ஆகிய மூன்றும் சேர்த்து அழியாத சோழர் பெருங்கோயில்கள் எனப்படுகின்றன. இத்தலம் திருவிசைப்பா திருப்பல்லாண்டு திருத்தலங்களில் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8A%E0%AE%A3%E0%AF%8D%E0%AE%9F_%E0%AE%9A%E0%AF%8B%E0%AE%B4%E0%AF%80%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "बृहदीश्वर मन्दिर (Brihadisvara Temple) भारत के अरियलूर ज़िले के गंगैकोण्ड चोलपुरम ऐतिहासिक स्थल पर स्थित शिव जी को समर्पित एक हिन्दू मन्दिर है। यह सन् 1035 में तत्कालीन चोल सम्राट राजेन्द्र चोल प्रथम द्वारा गंगैकोण्ड चोलपुरम को चोल साम्राज्य की राजधानी घोषित करने के अवसर पर स्थापित करा गया था। इसकी रूपरेखा व नाम यहाँ से 70 किमी दक्षिणपश्चिम में तंजावूर के बृहदीश्वर मन्दिर से मिलता-जुलता है। यह मन्दिर तंजावूर के मन्दिर से थोड़ा छोटा लेकिन और भी अधिक महीन कला वाला है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A6%E0%A5%80%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0,_%E0%A4%97%E0%A4%82%E0%A4%97%E0%A5%88%E0%A4%95%E0%A5%8B%E0%A4%A3%E0%A5%8D%E0%A4%A1_%E0%A4%9A%E0%A5%8B%E0%A4%B2%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%AE",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

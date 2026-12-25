@@ -1,0 +1,257 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "kanyakumari-thiruvalluvar-statue": {
+   "youtube_embed_id": {
+    "value": "qO6JSxraI9U",
+    "status": "unverified",
+    "title": "Thiruvalluvar Statue in Kanyakumari | Exclusive video of Thiruvalluvar Statue | Thiruvalluvar Statue",
+    "channel": "Electro Tech"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Thiruvalluvar Statue, or Valluvar Statue, is a 40.6-metre-tall (133 ft) stone sculpture of Tamil poet and philosopher Valluvar, known as Thiruvalluvar, the author of the Thirukkural, an ancient Tamil work on morality. It is atop a small island near the town of Kanniyakumari on the southernmost point of the Indian peninsula in the state of Tamil Nadu, India, where the Bay of Bengal, the Arabian Sea and the Indian Ocean meet. The statue was sculpted by Indian sculptor V. Ganapati Sthapati, who also created the Iraivan Temple, and was unveiled on the millennium day of 1 January 2000 by then Chief Minister M. Karunanidhi. It is currently the 25th tallest statue in India. During its silver jubilee celebrations on 1 January 2025, the Government of Tamil Nadu declared the statue as the \"Statue of Wisdom\".",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thiruvalluvar_Statue",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கன்னியாகுமரி திருவள்ளுவர் சிலை (Kanyakumari Thiruvalluvar Statue) என்பது திருக்குறள் எழுதிய திருவள்ளுவருக்குத் தமிழக அரசுகுமரிக் கடலில், கடல் நடுவே, நீர் மட்டத்திலிருந்து 30 அடி உயரமுள்ள பாறை மீது அமைத்த 133 அடி உயரச் சிலை ஆகும். இந்தச் சிலை அமைக்கும் பணி 1990, செப்டம்பர் 6-இல் தொடங்கப்பட்டு 2000, சனவரி 1-இல் திறக்கப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AF%8D_%E0%AE%9A%E0%AE%BF%E0%AE%B2%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तिरुवल्लुवर प्रतिमा या वल्लुवर प्रतिमा, तमिल कवि और दार्शनिक तिरुवल्लुवर की एक 41 मीटर ऊंची (133 फीट) पत्थर की मूर्ति है। यह प्रतिमा भारत के तमिलनाडु राज्य में भारतीय प्रायद्वीप के सबसे दक्षिणी छोर पर कन्याकुमारी शहर के पास एक छोटे से द्वीप के ऊपर स्थित है, जहाँ दो समुद्र (बंगाल की खाड़ी और अरब सागर) और एक महासागर हिन्द महासागर  मिलते हैं। इस मूर्ति को एक भारतीय मूर्तिकार वी. गणपति स्थपति ने बनाया था, जिन्होंने इरावन मंदिर भी बनाया था।  इसका अनावरण 1 जनवरी 2000 को सहस्राब्दी दिवस पर तत्कालीन मुख्यमंत्री एम. करुणानिधि ने किया था। यह वर्तमान में भारत की 25वीं सबसे ऊंची मूर्ति है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%B2%E0%A5%8D%E0%A4%B2%E0%A5%81%E0%A4%B5%E0%A4%B0_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AE%E0%A4%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-vivekananda-rock": {
+   "scripts": {
+    "en": {
+     "text": "Vivekananda Rock Memorial is a monument and popular tourist attraction in Kanyakumari, India's southernmost tip. The memorial stands on one of the two rocks located about 500 meters off mainland of Vavathurai, Tamil Nadu. It was built in 1970 in honour of Swami Vivekananda, who is said to have attained enlightenment on the rock.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "விவேகானந்தர் நினைவு மண்டபம் தமிழ்நாட்டின் தென்கோடி எல்லையான கன்னியாகுமரியில் இருக்கும் விவேகானந்தர் பாறையின் மேல் அமைந்துள்ளது. 1892ம் ஆண்டு டிசம்பர் மாதம் 25ம் தேதி கன்னியாகுமரி வந்த விவேகானந்தர் கடலுக்குள் நீந்திச் சென்று அங்கிருந்த பாறையில் மூன்று நாட்கள் கடும் தவம் இருந்த இடத்தில் இம்மண்டபம் 2 செப்டம்பர் 1970 அன்று அமைக்கப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BF%E0%AE%B5%E0%AF%87%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%8D_%E0%AE%A8%E0%AE%BF%E0%AE%A9%E0%AF%88%E0%AE%B5%E0%AF%81_%E0%AE%AE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%AA%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "विवेकानन्द स्मारक शिला (Vivekananda Rock Memorial) भारत के तमिलनाडु के कन्याकुमारी में समुद्र में स्थित एक स्मारक है। यह एक प्रसिद्ध पर्यटन स्थल बन गया है। इसे भूमि-तट से लगभग ५०० मीटर अन्दर समुद्र में स्थित दो चट्टानों में से एक के उपर निर्मित किया गया है। एकनाथ रानडे ने विवेकानंद शिला पर विवेकानंद स्मारक मन्दिर बनाने में विशेष कार्य किया। वे राष्ट्रीय स्वयंसेवक संघ के सरकार्यवाह थे।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%95%E0%A4%BE%E0%A4%A8%E0%A4%A8%E0%A5%8D%E0%A4%A6_%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95_%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A4%BE",
+     "status": "unverified"
+    }
+   },
+   "youtube_embed_id": {
+    "value": "AWifegtGBtU",
+    "status": "unverified",
+    "title": "Vivekananda Rock Memorial & Thiruvalluvar statue Kanyakumari | India's End Point | 4K",
+    "channel": "Solo Journey"
+   }
+  },
+  "kanyakumari-our-lady-of-ransom": {
+   "scripts": {
+    "en": {
+     "text": "Our Lady of Ransom Church is a Catholic church located at Kanyakumari, Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Our_Lady_of_Ransom_Church,_Kanyakumari",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-vattakottai-fort": {
+   "scripts": {
+    "en": {
+     "text": "Vattakottai Fort (or 'Circular Fort') is a seaside fort near Kanyakumari, Tamil Nadu, at the southern tip of India. It was built in the 18th century as a coastal defence fortification and barracks in the former Travancore kingdom.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vattakottai_Fort",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வட்டக் கோட்டை (அல்லது 'வட்ட வடிவத்தில் அமைந்த கோட்டை') (Vattakottai Fort) என்பது தமிழ்நாட்டில்  கன்னியாகுமரிக்கு அருகில் அமைந்துள்ள கோட்டையாகும். திருவிதாங்கூர் அரசின் கரை ஓரங்களைக் கண்காணிக்கவும் கடல் வழியாக அந்நியர்களின் படையெடுப்புகளில் இருந்து நாட்டை பாதுகாக்கும் நோக்கத்துடனும் படைவீடுகளுடன் இந்தக்கோட்டை 18-ஆம் நூற்றாண்டில் கட்டப்பட்டது. எதிரிகளை வீழ்த்துவதற்காக 3.5 ஏக்கர் நிலத்தில் 25 மீட்டர் உயரத்தில் இக்கோட்டை கட்டப்பட்டுள்ளது. இந்தக் கோட்டையானது கன்னியாகுமரியில் இருந்து சுமார் 7 கிலோமீட்டர் தொலைவில் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "वट्टकोट्टाई दुर्ग (या किला जिसे सर्कुलर फ़ोर्ट भी कहते हैं)  भारत के दक्षिणतम राज्य तमिल नाडु राज्य के कन्याकुमारी शहर के उत्तर पूर्व में लगभग 6 किमी की दूरी पर है। इस किले का निर्माण १८वीं शताब्दी में किया गया था और त्रावणकोर राजाओं द्वारा बनवाये गए तटीय किलों में तह अन्तिम किला था। वट्टाकोट्टाई किले की दीवारों की ऊँचाई लगभग २५ फीट है और आगे की ओर मोटाई २९ फीट है। इस किले को डच जलसेना अधिकारी डी लेनॉय द्वारा बनाया गया था। यह किला पाषाण शिलाओं का बना है और इसमें आरामकक्ष, निगरानी मीनार और आयुधकक्ष स्थित है। किले के अन्दर की दीवारों पर मछलियों की आकृतियाँ बनी हैं जो पाण्ड्य राजाओं का राजचिह्न हुआ करता था।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A4%95%E0%A5%8B%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A4%88_%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-thanumalayan-temple": {
+   "scripts": {
+    "en": {
+     "text": "The Thanumalayan Temple, also called Sthanumalayan Temple, is an important Hindu temple located in Suchindram in the Kanyakumari district of Tamil Nadu, India. The Thanumalayan Temple is of importance to both Shaivaite and Vaishnavite sects of Hinduism, as the name Stanumalaya denotes the Trimurti; \"Stanu\" means Shiva; \"Mal\" means Vishnu; and the \"Ayan\" means Brahma. It counts among the Abhimana Kshetrams in Vaishnavite traditions. It is one of the 108 Shiva Temples revered by the Kerala Hindu culture, though this temple is now in Tamil Nadu, after Kanyakumari District was merged into Tamil Nadu from Travancore.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thanumalayan_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கன்னியாகுமரி மாவட்டம், சுசீந்திரம் எனும் ஊரில் அமைந்துள்ளது தாணுமாலயன் கோயில். சிவன், விஷ்ணு, பிரம்மா ஆகிய முப்பெருங்கடவுள்களும் ஒன்றின் மேல் ஒன்றாக அமைந்துள்ள இக்கோயில் தாணுமாலயன் கோயில் என அழைக்கப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%81%E0%AE%9A%E0%AF%80%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%BE%E0%AE%A3%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-nagaraja-temple": {
+   "scripts": {
+    "en": {
+     "text": "Nagaraja Temple is an ancient large temple found in the city of Nagercoil (Nagarkōyil) near the southern tip of Tamil Nadu, India. Its dating is uncertain but likely pre-12th-century. This was originally a Jain temple, prior to its conversion into Hindu temple. The present day main sanctum is dedicated to the Nagaraja – the king of serpents. Since the 17th-century, new Hindu shrines have been added to the temple complex attracting devotees of Krishna (Vishnu), as well as Shaiva and Shakti Hindus.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Nagaraja_Temple,_Nagercoil",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "நாகராஜா கோவில் என்பது கன்னியாகுமரி மாவட்டம், நாகர்கோவில் புறநகர்ப் பகுதியில் உள்ளது. இக்கோயிலின் பெயரிலேயே ஊர் நாகர்கோவில் என்றழைக்கப்படுகிறது. இது கேரள பாரம்பரியக் கோவில் ஆகும். இங்கு மூலஸ்தானத்தில் ஐந்துதலை நாகராஜர் அருள்பாலிக்கிறார். இந்த கோவிலைச் சுற்றி ஏராளமான பாம்புச் சிலைகள் உள்ளன. பொதுமக்கள் ஆவணிமாதத்தில் இச்சிலைகளுக்குப் பாலூற்றி அபிஷேகம் செய்வதை சிறப்பாகக் கருதுகின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A8%E0%AE%BE%E0%AE%95%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AE%BE_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-xavier-cathedral": {
+   "scripts": {
+    "en": {
+     "text": "St. Francis Xavier's Cathedral, Kottar, also known as St. Xavier Church, is a Roman Catholic Latin Rite shrine in Kottar, Nagercoil, in the Kanyakumari district of Tamil Nadu state, India. While Francis Xavier was doing missionary work in Kottar and its neighbourhood, he averted an invasion of Vadugas with the help of the army of Paravars and Padayatchi nadars of Kottar, at Vadasery, thus protecting the people of the Venad kingdom from that attack which was appreciated by the king, Unni Kerala Varma, who became closer to the priest and befriended him from then on. In recognition of Xavier's services, the king allotted him a piece of land to construct a Catholic church, as a gesture of goodwill, as per the church records. There was already a small church, in the same place where St. Xavier's church stands at present, dedicated to Mary the Mother of God, since AD 1544. Church records indicate that St. Xavier Church was built in 1600. In 1865, the Shrine of Mary was renovated and enlarged. In 1930, the church was raised to the status of a cathedral. The annual festival is celebrated during November – December, lasting for 10 days.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Francis_Xavier%27s_Cathedral,_Kottar",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "புனித சவேரியார் பேராலயம் என்பது தமிழ்நாட்டின் கன்னியாகுமரி மாவட்டத்தில் உள்ள முதன்மை கத்தோலிக்க ஆலயமாகும். கோட்டாறு மறைமாவட்டத்தின் தலைமை ஆலயமாக இது விளங்குகின்றது. 1544 இல் கன்னியாகுமரி மாவட்டத்திற்கு கிறித்தவ மதத்தை பரப்ப வந்த புனித சவேரியாரால் இந்த ஆலயம் சிறிப அளவில் நிறுவப்பட்டது. இன்று இது விரிவடைந்து பேராலய நிலைக்கு உயர்த்தப்பட்டுள்ளது. இங்கு மறைசாட்சி தேவசகாயம் பிள்ளையின் பூதஉடல் அடக்கம் செய்யப்பட்டுள்ளது. ஏழை, எளிய மக்களின் வேண்டுதல்கள் நிறைவேறுவதாக நம்பப்படுவதால் இந்த ஆலயத்தை பொதுமக்கள் கேட்ட வரம் தரும் கோட்டாறு சவேரியார் கோயில் என்று அழைக்கின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%A9%E0%AE%BF%E0%AE%A4_%E0%AE%9A%E0%AE%B5%E0%AF%87%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AE%B1%E0%AF%81",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-sothavilai-beach": {
+   "scripts": {
+    "en": {
+     "text": "The Sotha Vilai beach is among the most important beaches in the district of Kanyakumari, Tamil Nadu. The beach here stretches over 4 km which makes it one of the longest beaches in Tamil Nadu. Waves in this beach are dangerous not suitable for kids and risky for adults. It was also one of the most seriously affected areas of the district during the 2004 Tsunami.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sothavilai_Beach",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சொத்தவிளை கடற்கரை (Sothavilai Beach) தமிழ்நாட்டில் கன்னியாகுமரி மாவட்டத்தில் உள்ள சுற்றுலாத் தலங்களுள் ஒன்றாகும். நாகர்கோவிலுக்கு மிக அருகில் இக்கடற்கரை அமைந்துள்ளது. இது சுற்றுலாப் பயணிகளை அதிகம் கவர்ந்து வருகின்றது. இந்தக் கடற்கரை 4 கி.மீ. நீளத்துக்குப் பரந்துள்ளது. அழகிய நீண்ட மணல் பரப்புடன் காட்சியளிக்கும் இக்கடற்கரையில் சிறு, சிறு குடில்கள் மூலம் தமிழக சுற்றுலாத் துறை அழகுப்படுத்தியுள்ளது. காட்சிக்கோபுரம், அழகிய புல்வெளிகள், சிறுவர் பூங்காக்கள் இக்கடற்கரையின் அருகில் அமைந்துள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%8A%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B5%E0%AE%BF%E0%AE%B3%E0%AF%88_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-muttom": {
+   "scripts": {
+    "en": {
+     "text": "Muttom is a village in Kanyakumari District of Tamil Nadu, India. It is a well-known beach with rocks and caves. The major occupation of people in Muttom is fishing. Due to the natural beauty of the beach, It attracts tourists from all over India. Many people come to the beach every day and spend their time on the seashore. This beach has one of the best sunsets in the district. Jeppiaar Fishing Harbour, the biggest private harbour in the state is located in Muttom.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Muttom,_Kanyakumari",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "முட்டம் (Muttom), தமிழ்நாடு மாநிலத்தின் கன்னியாகுமரி மாவட்டத்தில் அமைந்துள்ள ஓர் ஊராகும். அழகிய கடற்கரையைக் கொண்டிருப்பதால் இவ்வூர் சுற்றுலாத்தலமாகவும் விளங்குகிறது. மீன்பிடித்தல் முதன்மைத் தொழிலாகும். பழைமையான சகல புனிதர் கத்தோலிக்க ஆலயமும், பழமையான கலங்கரை விளக்கமும் இங்குள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D,_%E0%AE%95%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AE%B0%E0%AE%BF_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-padmanabhapuram-palace": {
+   "scripts": {
+    "en": {
+     "text": "Padmanabhapuram Palace, also known as Kalkulam Palace, is a Travancore-era palace located in Padmanabhapuram in the Kanyakumari district of the Indian state of Tamil Nadu. The palace is owned, controlled and maintained by the Kerala Government. ",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Padmanabhapuram_Palace",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பத்மநாபபுரம் அரண்மனை கன்னியாகுமரி மாவட்டம், தக்கலைக்கு அருகாமையில் உள்ள பத்மநாபபுரம் என்னும் ஊரில் அமைந்துள்ள ஓர் அரண்மனை ஆகும். இது கல்குளம் அரண்மனை எனவும் அழைக்கப்படுகிறது.  திருவிதாங்கூர் சமஸ்தானத்தினால் கட்டப்பட்ட அரண்மனையாதலால் இது கேரளா அரசின் கட்டுபாட்டின் கீழ் உள்ளது, கேரள அரசின் தொல்லியல் துறையினால் பராமரிக்கப்படுகிறது. இந்த அரண்மனையைச் சுற்றி கருங்கற்களால் ஆன கோட்டை அமைந்துள்ளது. இது மேற்குத் தொடர்ச்சி மலையின் பகுதியான வேளி மலையின் அடிவாரத்தில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%A4%E0%AF%8D%E0%AE%AE%E0%AE%A8%E0%AE%BE%E0%AE%AA%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-udayagiri-fort": {
+   "scripts": {
+    "en": {
+     "text": "Udayakiri Fort is a fort in Tamil Nadu located 14 kilometres (8.7 mi) from Nagercoil in Thuckalay Town, Kanyakumari District on the Thiruvananthapuram-Nagercoil National highway at Puliyoorkurichi. This was the most important military barracks of the rulers, when Padmanabhapuram was their capital.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Udayagiri_Fort",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "உதயகிரிக் கோட்டை இந்தியாவின் தற்காலத் தமிழ் நாடு மாநிலத்தில் உள்ள கன்னியாகுமரி மாவட்டத்தில் உள்ளது. இது நாகர்கோயில் நகரில் இருந்து 14 கி.மீ. தொலைவில் அமைந்துள்ளது. தொடக்கத்தில் கி.பி 1600 களில் கட்டப்பட்டதாகக் கருதப்படும் பத்மநாபபுரத்தைத் தலைநகரமாகக் கொண்டு திருவிதாங்கூர் அரசர்கள் ஆண்ட காலத்தில் இக் கோட்டை அவர்களுக்குப் பெரிய சொத்தாக அமைந்திருந்தது. இது பின்னர் 18 ஆம் நூற்றாண்டில் திருவிதாங்கூர் அரசர் மார்த்தாண்ட வர்மரால் மீளக் கட்டப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%89%E0%AE%A4%E0%AE%AF%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "भारत में 'उदयगिरि' नाम के दो दुर्ग हैं। तमिलनाडु के कन्याकुमारी जिले में स्थित उदयगिरि दुर्ग, तिरुअनंतपुरम-नगरकोइल राष्ट्रीय राजमार्ग पर नगरकोइल से १४ किमी दूरी पर पुलियूरकुरिचि नामक स्थान पर स्थित है। त्रावणकोर के शासकों का यह सबसे महत्त्व का दुर्ग था, जब पद्मनाभपुरम उनकी राजधानी थी।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%89%E0%A4%A6%E0%A4%AF%E0%A4%97%E0%A4%BF%E0%A4%B0%E0%A4%BF_%E0%A4%A6%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%97_(%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80_%E0%A4%9C%E0%A4%BF%E0%A4%B2%E0%A4%BE)",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-mathur-aqueduct": {
+   "scripts": {
+    "en": {
+     "text": "Mathur Aqueduct is an aqueduct in Thiruvattar taluk of Kanniyakumari district of Indian state of Tamil Nadu. It was built in 1966 over the Pahrali River and takes its name from Mathoor, a hamlet near the aqueduct, which is about 3 km from Thiruvattar town and about 60 km from Kanniyakumari.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mathur_Aqueduct",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மாத்தூர் தொட்டிப் பாலம் (Mathoor Aqueduct) என்பது தமிழ்நாட்டில் கன்னியாகுமரி மாவட்டத்தில் அமைந்துள்ள தெற்கு ஆசியாவிலேயே மிக உயரமான தொட்டிப் பாலமாகும். இது கன்னியாகுமரி மாவட்டத்தின் ஒரு பெயர்பெற்ற சுற்றுலாத் தலமுமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-thirparappu-falls": {
+   "scripts": {
+    "en": {
+     "text": "Thirparappu Waterfalls is located near Kulasekharam town in Kanyakumari district, Tamil Nadu state, India. ",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tirparappu_Waterfalls",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திற்பரப்பு நீர்வீழ்ச்சி என்பது (ஆங்கிலம்: Tirparappu Waterfalls) கன்னியாகுமரி மாவட்டத்தில் உள்ள குலசேகரம் பகுதியிலிருந்து 5 கி.மீ தொலைவில் திற்பரப்பு என்ற ஊரில் உள்ளது. இது குமரிக் குற்றாலம் என்றும் அழைக்கப்படுகிறது. கோதை ஆறு விழுகின்ற இவ்விடத்தில் ஒரு சிவன் கோவில் உள்ளது. இக்கோவிலில் பாண்டியர்கள் குறித்த ஒன்பதாம் நூற்றாண்டுக் கல்வெட்டு உள்ளது. தக்கனின் வேள்வியை கலைத்தபிறகு வீரபத்ர மூர்த்தியாக சிவன் இங்கு அமைந்திருப்பதாக இந்து சமய நம்பிக்கை உள்ளது. கீழ்பகுதி வட்டமாகவும் மேல்புறம் கூம்பு வடிவிலும் இக்கோவில் அமைந்துள்ளது. கன்னியாகுமரி மாவட்டத்தின் முதன்மையான சுற்றுலாத்தலங்களில் ஒன்றாகத் திகழ்கிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B1%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तिरपरप्पु जलप्रपात (Tirparappu Waterfalls) भारत के कन्याकुमारी ज़िले में तिरपरप्पु के समीप कोडयार नदी (जो कोतई नदी भी कहलाती है) पर जलप्रपातों की एक शृंखला है। यह 15 मीटर ऊँचे हैं और एक पर्यटक आकर्षण हैं। जलप्रपात के समिप एक शिव का मंदिर है, जिसमें तीन शिवालय हैं। नवरात्रि में यह एक श्रद्धालुओं को आकर्षित करने वाला प्रमुख तीर्थ होता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A4%AA%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A5%81_%E0%A4%9C%E0%A4%B2%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BE%E0%A4%A4",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-chitharal": {
+   "scripts": {
+    "en": {
+     "text": "The Chitharal Jain Temple and Bhagavati Temple are located near Chitharal village in Kanyakumari district, Tamil Nadu, India. They consist of stone beds with inscriptions, and two monuments – one rock cut Jain temple with outer wall reliefs and one Hindu goddess temple next to it that is a combination of rock-cut and stone that was added during the reign of Vikramaditya Varaguna Pandya. The monuments are from the 9th century CE.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chitharal_Jain_Monuments_and_Bhagavati_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சிதறால் சமணக் கோயில் (Chitharal Jain Monuments) என்பது இந்தியாவில் தமிழ்நாட்டின், கன்னியாகுமரி மாவட்டம் மார்த்தாண்டம் என்னும் ஊரின் அருகில் உள்ள சிதறால் கிராமத்தில் அமைந்துள்ள சமணக் குகைக் கோயில் ஆகும். இதனை உள்ளூர் மக்கள் சிதறால் குகைக் கோயில் என்றும், சிதறால் பகவதியம்மன் கோயில் என்றும் அழைப்பர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%A4%E0%AE%B1%E0%AE%BE%E0%AE%B2%E0%AF%8D_%E0%AE%AE%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "चितराल जैन स्थापत्य (Chitharal Jain Monuments), जिन्हें चितराल मलई कोविल (Chitharal Malai Kovil) अर्थात \"चितराल पहाड़ी मंदिर\", चितराल गुफा मंदिर (Chitharal Cave Temple) और चितराल भगवती मंदिर (Chitharal Bhagwathi Temple) भी कहा जाता है, भारत के तमिल नाडु राज्य में चितराल (Chitharal) गाँव में स्थित हैं। यहाँ स्थित पहाड़ियों को चोक्कनतूंगी पहाड़ियाँ कहा जाता है और यह स्थापत्य उनमें से एक, तिरुचनट्टू मलई (Thiruchanattu Malai), पहाड़ी पर स्थित हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%B2_%E0%A4%9C%E0%A5%88%E0%A4%A8_%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF",
+     "status": "unverified"
+    }
+   }
+  },
+  "kanyakumari-adikesava-temple": {
+   "scripts": {
+    "en": {
+     "text": "The Adikesava Perumal Temple is a Perumal temple located in Thiruvattar, Kanyakumari district, Tamil Nadu, India and is one of the 108 Divya desams, the holy sites of Hindu Vaishnavism in existing Tamil hymns from the seventh and eighth centuries CE. The temple is one of the historic thirteen Divya Desams of Malai Nadu. The temple is a picturesque setting surrounded on three sides by rivers namely, (River Kothai, River Pahrali and River Thamirabarani) It was the Rajya Temple and Bharadevatha shrine of Erstwhile Travancore. After state reorganisation, the temple was handed over to Tamil Nadu H&RCE Dept. Since Vishnu resides here in a reclining position, and is surrounded by rivers, the temple is called as \"The Srirangam of Chera Kingdom\".",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adikesava_Perumal_Temple,_Thiruvattar",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருவட்டாறு ஆதிகேசவப் பெருமாள் கோவில் என்பது இந்தியாவின் தமிழ்நாடு மாநிலத்தில் கன்னியாகுமரி மாவட்டத்தில் திருவட்டாறு எனும் ஊரில் அமைந்துள்ள ‌ஒரு பழைமையான வைணவக் கோயிலாகும். இது 108 வைணவத் திருத்தலங்களுள் 76 ஆவதாக வைத்து எண்ணப்படுகிறது. மேலும் இது 13 மலைநாட்டுத் திருத்தலங்களுள் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AE%B1%E0%AF%81_%E0%AE%86%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%87%E0%AE%9A%E0%AE%B5%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "आदिकेशव पेरुमल मंदिर भारत के तमिलनडु राज्य के कन्याकुमारी जिले के तिरुवत्तर में स्थित एक मंदिर है। यह 108 दिव्य देशमों में से एक देशम है। इन १०८ दिव्य देशमों का उल्लेख सातवीं और आठवीं शताब्दी ईस्वी से विद्यमान तमिल भजनों में मिलता है और ये वैष्णव सम्प्रदाय का पवित्र स्थल हैं। यह मन्दिर मलय नाडु के १३ दिव्य देशमों में से एक है। इस मन्दिर का परिवेश अत्यन्त सुरम्य है जो तीन तरफ से नदियों (कोटै नदी, पहराली नदी और तमिरबरणी नदी) से घिरा हुआ है। यह पूर्ववर्ती त्रावणकोर राज्य का राज्य मंदिर और भारदेवता मंदिर था। राज्य पुनर्गठन के बाद, यह मंदिर तमिलनाडु एच एंड आरसीई विभाग को सौंप दिया गया था। इस मंदिर को \"चेर साम्राज्य का श्रीरंगम\" कहा जाता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%B5_%E0%A4%AA%E0%A5%87%E0%A4%B0%E0%A5%81%E0%A4%AE%E0%A4%B2_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0,_%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%95%E0%A5%81%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%80",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

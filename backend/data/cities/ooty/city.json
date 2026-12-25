@@ -1,0 +1,33 @@
+{
+ "slug": "ooty",
+ "name": "Ooty",
+ "position": 4,
+ "tagline": "Tea hills, a lake and a mountain railway",
+ "cover": "ooty-lake",
+ "lat": 11.4102,
+ "lng": 76.695,
+ "timezone": "Asia/Kolkata",
+ "country": "India",
+ "interests": [
+  {"slug": "viewpoints", "label": "Hills and views"},
+  {"slug": "nature", "label": "Parks and gardens"},
+  {"slug": "lakes", "label": "Lakes and waterfalls"},
+  {"slug": "heritage", "label": "Heritage"},
+  {"slug": "wildlife", "label": "Wildlife"},
+  {"slug": "museums", "label": "Museums"},
+  {"slug": "faith", "label": "Churches and mosques"}
+ ],
+ "hubs": {
+  "train": {"name": "Coimbatore Junction", "code": "CBE", "lat": 10.9966, "lng": 76.967, "departure_buffer_min": 60, "stations": ["CBE"]},
+  "bus": {"name": "Ooty bus stand", "code": "", "lat": 11.4064, "lng": 76.695, "departure_buffer_min": 30},
+  "flight": {"name": "Coimbatore Airport", "code": "CJB", "lat": 11.03, "lng": 77.0434, "departure_buffer_min": 90}
+ },
+ "planning": {"day_start": "08:30", "day_end": "19:30", "lunch_start": "13:00", "lunch_end": "14:00", "checkin_buffer_min": 45},
+ "fixture_travel": {
+  "road_factor": 1.6,
+  "speed_kmh": {"bike": 26, "auto": 22, "cab": 28},
+  "pickup_min": 5
+ },
+ "status": "unverified",
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value."
+}

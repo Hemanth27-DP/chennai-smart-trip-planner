@@ -1,0 +1,556 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "madurai-meenakshi-temple",
+   "name": {"value": "Meenakshi Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.9197, "status": "unverified"},
+   "lng": {"value": 78.1194, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Meenakshi Temple, also known as Meenakshi Sundareswarar Temple, is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India. It is dedicated to Meenakshi, a form of Parvati, and her consort Sundareswarar (Shiva). The temple is theologically significant as it represents a confluence of various denominations of Hinduism such as Shaivism, Shaktism, and Vaishnavism.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Meenakshi_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-nayakkar-mahal",
+   "name": {"value": "Thirumalai Nayakkar Mahal", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.9148, "status": "unverified"},
+   "lng": {"value": 78.1243, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Thirumalai Nayakkar Mahal is a palace located 2 km (1.2 mi) to the southeast of the Meenakshi Amman Temple in central Madurai, Tamil Nadu, India. It was built by Tirumala Nayaka, a king of the Madurai Nayak dynasty who ruled Madurai from 1623 to 1659, and was completed in 1636. The remaining structure is the main palace which served as the living quarters of the king, but the original palace complex was four times larger. It is now a protected national monument.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thirumalai_Nayakkar_Mahal",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-gandhi-museum",
+   "name": {"value": "Gandhi Memorial Museum", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "North Madurai", "status": "unverified"},
+   "lat": {"value": 9.92992, "status": "unverified"},
+   "lng": {"value": 78.13859, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "17:30"]],
+     "tue": [["10:00", "17:30"]],
+     "wed": [["10:00", "17:30"]],
+     "thu": [["10:00", "17:30"]],
+     "fri": [],
+     "sat": [["10:00", "17:30"]],
+     "sun": [["10:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Gandhi Memorial Museum, established in 1959, is a memorial museum for Mahatma Gandhi located in the city of Madurai in Tamil Nadu, India. Known as Gandhi Museum, it is now one of the five Gandhi Sanghralayas (Gandhi Museums) in the country. It includes a part of the blood-stained garment worn by Gandhi when he was assassinated by Nathuram Godse.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gandhi_Memorial_Museum,_Madurai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-koodal-azhagar",
+   "name": {"value": "Koodal Azhagar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.9144, "status": "unverified"},
+   "lng": {"value": 78.11411, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Koodal Aḻagar Temple or Koodal Azhagar Temple in Madurai, a city in the South Indian state of Tamil Nadu, is a temple dedicated to the Hindu god Vishnu. Constructed in the Dravidian style of architecture, the temple is mentioned in the Divya Prabandha, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desams dedicated to Vishnu, who is worshipped as Viyooga Sundarrajan, and his consort Lakshmi as Mathuravalli.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Koodal_Azhagar_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-kallalagar-temple",
+   "name": {"value": "Kallalagar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 10.07414, "status": "unverified"},
+   "lng": {"value": 78.21436, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kallalagar Temple or Kallazhagar Temple, also known by its own toponym Thirumaliruncholai, is a Hindu temple dedicated to the Hindu protector god Vishnu in Alagar Koyil, a village in Madurai district in the South Indian state of Tamil Nadu. Constructed in the Tamil Style of Architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Azhvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desams dedicated to Vishnu, who is worshiped as Kallalagar, and his consort Lakshmi as Thirumagal. This temple is called as Thirumaliruncholai in Sangam literatures and Naalayira Divya Prabandham sung by Tamil Alvar saints.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kallalagar_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-thiruparankundram",
+   "name": {"value": "Thiruparankundram", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.8823, "status": "unverified"},
+   "lng": {"value": 78.072, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Thiruparankundram, also spelled Tiruparangundram, is a neighbourhood of Madurai in Tamil Nadu, India. It is located on the southwest part of the city, about 7 km (4.3 mi) from the city center. The town abuts a large monolith that rises to a height of 1,048 ft (319 m). The hill is declared as a protected monument by the Archaeological Survey of India. The Subramaniya Swamy Temple, dedicated to Hindu deity Murugan, is located at the foothills. There are several historic monuments, temples, an Islamic dargah, and Jain relics on the hill.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thiruparankundram",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-pazhamudircholai",
+   "name": {"value": "Murugan Temple, Pazhamudircholai", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 10.09407, "status": "unverified"},
+   "lng": {"value": 78.22344, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Solaimalai Murugan Temple is a Hindu temple, located atop a hill, in the outskirts of Madurai in Tamil Nadu. It is dedicated to Murugan, and is one of the six abodes of Murugan (Arupadaiveedu). The temple is maintained and administered by the Hindu Religious and Charitable Endowments Department of the Government of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Murugan_Temple,_Pazhamudircholai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-vandiyur-teppakulam",
+   "name": {"value": "Vandiyur Mariamman Temple and tank", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "East Madurai", "status": "unverified"},
+   "lat": {"value": 9.9104, "status": "unverified"},
+   "lng": {"value": 78.148, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Vandiyur Mariamman Temple is a Hindu Temple in Madurai, Tamil Nadu, India. It is dedicated to Mariamman. It is located on the banks of the Vaigai River, about 3 km (1.9 mi) from the Meenakshi Amman Temple. ",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vandiyur_Mariamman_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-st-marys-cathedral",
+   "name": {"value": "St. Mary's Cathedral", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.91342, "status": "unverified"},
+   "lng": {"value": 78.12575, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "St. Mary's Cathedral Shrine or Church of Our Lady of Dolours is a Roman Catholic church situated in Madurai, Tamil Nadu in India. This church attained the status of a Cathedral in the year 1969. It is built with two bell towers each 42 m high.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral,_Madurai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-kazimar-mosque",
+   "name": {"value": "Kazimar Big Mosque", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.91275, "status": "unverified"},
+   "lng": {"value": 78.1142, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Kazimar Big Mosque, also known as the Kazimar Periya Pallivasal, is a Sufi Hanafi mosque in Madurai city, in the state of Tamil Nadu, India. The mosque was constructed in 683 AH (1284/1285 CE) and is the oldest mosque in the city. The mosque was founded by Kazi Syed Tajuddin, a descendant of the Islamic prophet Muhammad, who came from Yemen during 13th century and received this land from the King Kulasekara Ku(n) Pandiyan.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kazimar_Big_Mosque",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-goripalayam-mosque",
+   "name": {"value": "Goripalayam Mosque", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "North Madurai", "status": "unverified"},
+   "lat": {"value": 9.92976, "status": "unverified"},
+   "lng": {"value": 78.12913, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Goripalayam Mosque (Tamil: கோரிப்பாளையம் தர்கா) is a large mosque and dargah complex, located in the Goripalayam area of Madurai City, in the state of Tamil Nadu, India. The mosque contains the tombs of the Sultan of Yemen, Khaja Syed Sultan Alauddin Badusha Razi, and a former Sultan of Madurai, Khaja Syed Sulthan Shamsuddin. There is also an invisible grave of Khaja Syed Sultan Habibuddin Razi, known as Ghaibi Sulthan who came to India to spread Islam. The mosque's dome is 21 metres (70 ft) in diameter, 6.1 metres (20 ft) high, and was made of a single block of stone from the Azhaga Hills. It is said that it was built by Thirumalai Nayak for his Muslim subjects.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Goripalayam_Mosque",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-samanar-hills",
+   "name": {"value": "Samanar Hills", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.917, "status": "unverified"},
+   "lng": {"value": 78.047, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Samanar Hills, also known as Samanar Malai or Amanarmalai or Melmalai, is a rocky stretch of hills located near Vadivelkari village, 10 kilometres (6.2 mi) west of Madurai city, Tamil Nadu, India. They stretch east–west over 3 kilometers towards Muthupatti village. These rocky hillocks are home to many Jain and Hindu monuments. The hill has been declared as a protected monument by the Archaeological Survey of India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Samanar_Hills",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-yanaimalai",
+   "name": {"value": "Yanaimalai", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.96748, "status": "unverified"},
+   "lng": {"value": 78.19252, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Yanaimalai (Elephant Hill) is a protected monument and tourist attraction in Tamil Nadu, India. It has Jain sculptures, a Shaivite temple, and a Vaishnavite temple, namely the Narasingam Yoga Narasimha Perumal Temple.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Yanaimalai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-athisayam",
+   "name": {"value": "Athisayam theme park", "status": "unverified"},
+   "category": {"value": "family", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.96936, "status": "unverified"},
+   "lng": {"value": 78.04054, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "18:30"]],
+     "tue": [["10:30", "18:30"]],
+     "wed": [["10:30", "18:30"]],
+     "thu": [["10:30", "18:30"]],
+     "fri": [["10:30", "18:30"]],
+     "sat": [["10:30", "18:30"]],
+     "sun": [["10:30", "18:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 180, "status": "unverified"},
+   "visit_max": {"value": 300, "status": "unverified"},
+   "entry_fee": {"value": 650, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Athisayam (Tamil: அதிசயம்) is an amusement theme park located in Paravai on Madurai - Dindigul National Highway 7, 12 km from Madurai. The park is located on a 70 acres (280,000 m2) site and features about 4 games and 2 water rides. The park is popular for its water rides, recreating the experience of Courtalam waterfalls.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Athisayam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-keeladi",
+   "name": {"value": "Keezhadi excavation site", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Outside the city", "status": "unverified"},
+   "lat": {"value": 9.86307, "status": "unverified"},
+   "lng": {"value": 78.18209, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:30"]],
+     "tue": [],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 15, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Keezhadi, or Keeladi (Tamil: [kiːɻaɖi], ISO: Kīḻaṭi), is a Sangam period settlement site, where excavation is being carried out by the Archaeological Survey of India (ASI) and the Tamil Nadu State Department of Archaeology. This site is located near the town of Keezhadi in Sivaganga district, Tamil Nadu, about 12 km southeast of Madurai. The settlement lies on the bank of the Vaigai River and reflects the ancient culture of Tamil Nadu. Epigraphist V. Vedachalam, who served as a domain expert for the excavation, dated the excavated remains between 6th century BCE and 3rd century BCE. However, the claimed dating of Tamil-Brahmi potsherd inscriptions to pre-3rd century BCE has been questioned due to lack of detailed information in published reports, and because of disturbances in the stratigraphy of the site — with many potsherds retrieved from mixed contexts of an ancient rubbish-dump cut as a large pit into deeper, older layers — making it doubtful whether any Tamil-Brahmi findings were from the same age as the dated charcoal samples, and the site remained occupied until the first century CE.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Keezhadi_excavation_site",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-tamukkam-palace",
+   "name": {"value": "Tamukkam Palace", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "North Madurai", "status": "unverified"},
+   "lat": {"value": 9.93101, "status": "unverified"},
+   "lng": {"value": 78.13252, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "17:30"]],
+     "tue": [["10:00", "17:30"]],
+     "wed": [["10:00", "17:30"]],
+     "thu": [["10:00", "17:30"]],
+     "fri": [],
+     "sat": [["10:00", "17:30"]],
+     "sun": [["10:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Tamukkam Palace is a palace located in Madurai, Tamil Nadu, India. Literally the Tamil word Tamukkam (Tamil:தமுக்கம்) means summer house. It was built in c. 1670, and was the summer palace of Rani Mangammal, the queen regent of the Madurai Nayak kingdom. Taken over by the British, Tamukkam became the official residence of the District Collectors. It now houses the Mahatma Gandhi Museum.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tamukkam_Palace",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-madurai-maqbara",
+   "name": {"value": "Madurai Maqbara", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.91293, "status": "unverified"},
+   "lng": {"value": 78.11395, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Madurai Maqbara (Tamil: மதுரை மக்பரா; Arabic: مدهر مقبرة) is a dargah complex that contains the mausoleums of three Sufi saints: Mir Ahmad Ibrahim, Mir Amjad Ibrahim, and Abdus Salaam Ibrahim; and is situated in Kazimar Big Mosque, Madurai, in the state of Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madurai_Maqbara",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-vishaal-mall",
+   "name": {"value": "Vishaal Mall", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "North Madurai", "status": "unverified"},
+   "lat": {"value": 9.93811, "status": "unverified"},
+   "lng": {"value": 78.13616, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Vishaal Mall is a shopping mall in the city of Madurai, Tamil Nadu. It is the 20th large format mall in southern Tamil Nadu and the city's first integrated multi-utility mall.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vishaal_Mall",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "madurai-puthu-mandapam",
+   "name": {"value": "Puthu Mandapam", "status": "unverified"},
+   "category": {"value": "shopping", "status": "unverified"},
+   "area": {"value": "Old city", "status": "unverified"},
+   "lat": {"value": 9.9195, "status": "unverified"},
+   "lng": {"value": 78.1212, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:30", "21:00"]],
+     "tue": [["10:30", "21:00"]],
+     "wed": [["10:30", "21:00"]],
+     "thu": [["10:30", "21:00"]],
+     "fri": [["10:30", "21:00"]],
+     "sat": [["10:30", "21:00"]],
+     "sun": [["10:30", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

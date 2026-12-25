@@ -1,0 +1,24 @@
+{
+ "_note": "English Wikipedia article for each place. null = no article about the place itself.",
+ "titles": {
+  "ooty-lake": "Ooty Lake",
+  "ooty-botanical-garden": "Ooty Botanical Gardens",
+  "ooty-rose-garden": "Government Rose Garden, Ooty",
+  "ooty-doddabetta": "Doddabetta",
+  "ooty-mountain-railway": "Nilgiri Mountain Railway",
+  "ooty-st-stephens-church": "St. Stephen's Church, Ooty",
+  "ooty-holy-trinity-church": "Holy Trinity Church, Ooty",
+  "ooty-stone-house": "Stone House, Ooty",
+  "ooty-tea-museum": null,
+  "ooty-fernhills-palace": "Fernhills Palace",
+  "ooty-kamaraj-sagar": "Kamaraj Sagar Dam",
+  "ooty-pykara": "Pykara",
+  "ooty-needle-rock": "Needle Rock View Point",
+  "ooty-mudumalai": "Mudumalai National Park",
+  "ooty-sims-park": "Sim's Park, Coonoor",
+  "ooty-lambs-rock": "Lamb's Rock",
+  "ooty-dolphins-nose": "Dolphin's Nose, Coonoor",
+  "ooty-catherine-falls": "Catherine Falls",
+  "ooty-kodanad": "Kodanad View Point"
+ }
+}

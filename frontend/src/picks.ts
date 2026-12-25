@@ -1,39 +1,45 @@
 import { useSyncExternalStore } from 'react'
 import type { Place } from './api/client'
 
-/** Places added while browsing, kept until a trip is made or the tab is closed. */
+/** Places added while browsing one city, kept until a trip is made or the tab is closed. Adding a place in another city
+ *  starts a new list, because a trip has one destination. */
 export const MAX_PICKS = 5
-const KEY = 'trip-planner-picks'
+type Picks = { city: string; places: Place[] }
+const KEY = 'trip-planner-picks-2'
+const NONE: Place[] = []
 const listeners = new Set<() => void>()
-let picks: Place[] = read()
+let picks: Picks = read()
 
-function read(): Place[] {
+function read(): Picks {
   try {
-    return JSON.parse(sessionStorage.getItem(KEY) ?? '[]')
+    return JSON.parse(sessionStorage.getItem(KEY) ?? 'null') ?? { city: '', places: NONE }
   } catch {
-    return []
+    return { city: '', places: NONE }
   }
 }
 
-function set(next: Place[]) {
+function set(next: Picks) {
   picks = next
   sessionStorage.setItem(KEY, JSON.stringify(next))
   listeners.forEach((f) => f())
 }
 
-export const clearPicks = () => set([])
-export const togglePick = (p: Place) => {
-  if (picks.some((x) => x.id === p.id)) set(picks.filter((x) => x.id !== p.id))
-  else if (picks.length < MAX_PICKS) set([...picks, p])
+export const clearPicks = () => set({ city: '', places: NONE })
+export const togglePick = (city: string, p: Place) => {
+  const now = picks.city === city ? picks.places : NONE
+  if (now.some((x) => x.id === p.id)) set({ city, places: now.filter((x) => x.id !== p.id) })
+  else if (now.length < MAX_PICKS) set({ city, places: [...now, p] })
 }
-export const usePicks = () =>
-  useSyncExternalStore(
+export const usePicks = (city: string) => {
+  const now = useSyncExternalStore(
     (f) => {
       listeners.add(f)
       return () => listeners.delete(f)
     },
     () => picks,
   )
+  return now.city === city ? now.places : NONE
+}
 
 /** Trip details travel to the form in the address, so they survive logging in. */
 export function planUrl(details: Record<string, string>, chosen: Place[]) {

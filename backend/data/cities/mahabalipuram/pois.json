@@ -1,0 +1,585 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "mahabalipuram-shore-temple",
+   "name": {"value": "Shore Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Beside the sea", "status": "unverified"},
+   "lat": {"value": 12.61639, "status": "unverified"},
+   "lng": {"value": 80.19861, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 40, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Shore Temple (c. 725 AD) is a complex of temples and shrines that overlooks the shore of the Bay of Bengal. It is located in Mahabalipuram, about 60 kilometres (37 mi) south of Chennai in Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Shore_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-pancha-rathas",
+   "name": {"value": "Pancha Rathas", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "South side", "status": "unverified"},
+   "lat": {"value": 12.60881, "status": "unverified"},
+   "lng": {"value": 80.18961, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Pancha Rathas (also known as Five Rathas or Pandava Rathas or Ainthinai kovil) is a monument complex at Mahabalipuram, on the Coromandel Coast of the Bay of Bengal, in the Chengalpattu district of the state of Tamil Nadu, India. Pancha Rathas is an example of monolithic Indian rock-cut architecture. The complex was initially thought to have carved during the reign of King Narasimhavarman I (630–668 CE). However, historians such as Nagaswamy attributed all of monuments in Mahabalipuram to Narasimhavarman II (c. 690–725 CE) with the discovery of new inscriptions. The complex is under the auspices of the Archaeological Survey of India (ASI) and is part of the UNESCO World Heritage Site inscribed by UNESCO in 1984 as Group of Monuments at Mahabalipuram.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pancha_Rathas",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-descent-of-the-ganges",
+   "name": {"value": "Descent of the Ganges", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6175, "status": "unverified"},
+   "lng": {"value": 80.19889, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Descent of the Ganges, known locally as Arjuna's Penance, is a monument at Mamallapuram, on the Coromandel Coast of the Bay of Bengal, in the Chengalpattu district of the state of Tamil Nadu, India. Measuring 96 by 43 feet (29 m × 13 m),  it is a giant open-air rock relief carved on two monolithic rock boulders. The legend depicted in the relief is the story of the descent of the sacred river Ganges to earth from the heavens led by Bhagiratha. The waters of the Ganges are believed to possess supernatural powers. The descent of the Ganges and Arjuna's Penance are portrayed in stone at the Pallava heritage site. The relief is more of a canvas of Indian rock cut sculpture at its best not seen anywhere else in India. It is one of the Group of Monuments at Mamallapuram that was designated as a UNESCO World Heritage Site since 1984.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Descent_of_the_Ganges_(Mahabalipuram)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-krishnas-butterball",
+   "name": {"value": "Krishna's Butterball", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6191, "status": "unverified"},
+   "lng": {"value": 80.1923, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 15, "status": "unverified"},
+   "visit_max": {"value": 30, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Krishna's Butterball (also known as Vaan Irai Kal and Krishna's Gigantic Butterball) is a gigantic balancing rock, a granite boulder resting on a short incline in the historical coastal resort town of Mamallapuram in Tamil Nadu state, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Krishna%27s_Butterball",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-varaha-cave",
+   "name": {"value": "Varaha Cave Temple", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6175, "status": "unverified"},
+   "lng": {"value": 80.19889, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Varaha Cave Temple (i.e., Varaha Mandapa or the Adivaraha Cave) is a rock-cut cave temple located at Mamallapuram, on the Coromandel Coast of the Bay of Bengal in Kancheepuram District in Tamil Nadu, India. It is part of the hill top village, which is 4 kilometres (2.5 mi) to the north of the main Mahabalipurm sites of rathas and the Shore Temple. It is an example of Indian rock-cut architecture dating from the late 7th century. The temple is one of the finest testimonial to the ancient Hindu rock-cut cave architecture, out of many such caves also called mandapas. Part of the Group of Monuments at Mahabalipuram, the temple is a UNESCO World Heritage Site as inscribed in 1984 under criteria i, ii, iii and iv. The most prominent sculpture in the cave is that of the Hindu god Vishnu in the incarnated form of a Varaha or boar lifting Bhudevi, the mother earth goddess from the sea. Also carved are many mythical figures.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Varaha_Cave_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-mahishasuramardini",
+   "name": {"value": "Mahishasuramardini Mandapa", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6167, "status": "unverified"},
+   "lng": {"value": 80.1917, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mahishasuramardhini Mandapa (Cave Temple; also known as Yampuri) is an example of Indian rock-cut architecture dating from the late 7th century, of the Pallava dynasty. It is a rock-cut cave temple located on a hill, near a lighthouse, along with other caves in Mamallapuram. Mamallapuram, also popularly known as Mahabalipuram, is a small village to the south of Chennai, in the state of Tamil Nadu, India. The temple is part of the Group of Monuments at Mahabalipuram, a UNESCO World Heritage Site inscribed in 1984. This Cave Temple has many interesting architectural features of which three exquisitely carved reliefs on the cave walls of three sanctums are prominent. One is of Vishnu reclining on the seven hooded serpent, Adishesha, another of Durga, the main deity of the cave temple  Durga slaying the buffalo headed demon Mahishasura, and the third sanctum has a sculpture of Shiva.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahishasuramardini_Mandapa",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-ganesha-ratha",
+   "name": {"value": "Ganesha Ratha", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6184, "status": "unverified"},
+   "lng": {"value": 80.1925, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 15, "status": "unverified"},
+   "visit_max": {"value": 30, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Ganesha Ratha is a temple in Kancheepuram district, Tamil Nadu, India. ",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ganesha_Ratha",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-panchapandava-cave",
+   "name": {"value": "Panchapandava Cave Temple", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.617, "status": "unverified"},
+   "lng": {"value": 80.1922, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 15, "status": "unverified"},
+   "visit_max": {"value": 30, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Panchapandava Cave Temple (also known as Pancha Pandava Temples and Mandapa of the Five Pandavas) is a monument at Mahabalipuram, on the Coromandel Coast of the Bay of Bengal, in the Kancheepuram district of the state of Tamil Nadu, India. The mandapa (rock sanctuary) is part of the Group of Monuments at Mahabalipuram. It is the largest cave temple in Mahabalipuram. It is an example of Indian rock-cut architecture dating from the late 7th century. The temple is one of the finest testimonial to the ancient Vishwakarma Sthapathis, of rock-cut cave architecture, out of many such caves also called mandapas. Part of the Group of Monuments at Mahabalipuram, the temple is a UNESCO World Heritage Site as inscribed in 1984 under criteria i, ii, iii and iv.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Panchapandava_Cave_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-olakkannesvara",
+   "name": {"value": "Olakkannesvara Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6167, "status": "unverified"},
+   "lng": {"value": 80.1917, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Olakkannesvara Temple (\"flame eye\"; commonly Olakkanatha; also known as \"the Old Lighthouse\")  is in Mahabalipuram town, overlooking the Coromandel Coast of the Bay of Bengal in Kancheepuram District in Tamil Nadu, India. Like the Shore Temple, the Olakkannesvara Temple is a structural temple.  Built in the 8th century,  it is situated directly above the Mahishasuramardini mandapa on a hillock which provides scenic views of the town. As the area is within a high security zone because of a nuclear power station a few kilometres to its south, photography is prohibited. The Olakkannesvara Temple is sometimes mistakenly referred to as a Mahishasura temple. It is dedicated to an incarnation of Shiva. It is one of the Group of Monuments at Mahabalipuram that were designated as a UNESCO World Heritage Site since 1984.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Olakkannesvara_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-lighthouse",
+   "name": {"value": "Mahabalipuram Lighthouse", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Monument hill", "status": "unverified"},
+   "lat": {"value": 12.6163, "status": "unverified"},
+   "lng": {"value": 80.1918, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mahabalipuram Lighthouse is located in Tamil Nadu, India. It has been open to tourists since 2011. It was closed in 2001 following a perceived threat from the Liberation Tigers of Tamil Eelam. The first light was commissioned here in 1887 on the roof of the Olakkannesvara Temple. The lighthouse, with a circular masonry tower made of natural stone, became fully functional in 1904. India's oldest lighthouse, built around 640 CE by Pallava king Mahendravarman I stands next to this modern structure. The Pallava era lighthouse is a protected monument, maintained by the Archaeological Survey of India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahabalipuram_Lighthouse",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-sthalasayana-temple",
+   "name": {"value": "Thirukadalmallai (Sthalasayana Perumal Temple)", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Town centre", "status": "unverified"},
+   "lat": {"value": 12.61667, "status": "unverified"},
+   "lng": {"value": 80.19861, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Sthalasayana Perumal Temple, (also called Thirukadalmallai) is located in Mahabalipuram, India. Constructed in the Pallavan style of architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desam dedicated to Vishnu, who is worshipped as Sthalasayana Perumal and his consort Lakshmi as Nilamangai Thayar. The temple is believed to have been built by the Pallavas, with later contributions from the Medieval Cholas, Vijayanagara kings, and Madurai Nayaks.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thirukadalmallai",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-beach",
+   "name": {"value": "Mahabalipuram Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Beside the sea", "status": "unverified"},
+   "lat": {"value": 12.6195, "status": "unverified"},
+   "lng": {"value": 80.1985, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-tiger-cave",
+   "name": {"value": "Tiger Cave", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "North side", "status": "unverified"},
+   "lat": {"value": 12.65, "status": "unverified"},
+   "lng": {"value": 80.2, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Yali Mandabam (Tiger Cave) is a rock-cut Hindu temple complex located in the hamlet of Saluvankuppam near Mahabalipuram in Tamil Nadu, India. It gets its name from the carvings of tiger heads on the mouth of a cave which forms a part of the complex. The Yali Mandabam (Tiger Cave) is considered to be one of the Mahabalipuram rock-cut temples constructed by the Pallavas in the 8th century AD. The site is located on the Bay of Bengal coast and is a popular picnic spot and tourist destination. The temple is maintained by the Archaeological Survey of India (ASI). The discovery of an inscription on a rocky outcrop in the Yali Mandabam (Tiger Cave) complex in 2005 led to the excavation of a Sangam period Muruga Temple close by.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tiger_Cave_(India)",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-crocodile-bank",
+   "name": {"value": "Madras Crocodile Bank", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "North side", "status": "unverified"},
+   "lat": {"value": 12.74387, "status": "unverified"},
+   "lng": {"value": 80.24011, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:30"]],
+     "tue": [],
+     "wed": [["09:00", "17:30"]],
+     "thu": [["09:00", "17:30"]],
+     "fri": [["09:00", "17:30"]],
+     "sat": [["09:00", "17:30"]],
+     "sun": [["09:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 105, "status": "unverified"},
+   "entry_fee": {"value": 60, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Madras Crocodile Bank Trust is a nonprofit organization that runs a herpetology research station near Chennai, Tamil Nadu, India. The center is located on a 8.5 acres (3.4 ha) site covered by coastal sand forests, along the coast of Bay of Bengal, approximately 40 km (25 mi) south of Chennai and is one of the largest reptile zoos in the world. It is a recognized zoo as per the provisions of the Wild Life (Protection) Act, 1972, coming under the purview of the Central Zoo Authority, Ministry of Environment, Forest and Climate Change, Government of India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madras_Crocodile_Bank_Trust",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-covelong-beach",
+   "name": {"value": "Covelong Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "North side", "status": "unverified"},
+   "lat": {"value": 12.7925, "status": "unverified"},
+   "lng": {"value": 80.253, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kovalam (Covelong) is a fishing village in Chennai, India, 40 kilometres south of Chennai, on the East Coast Road en route to Mahabalipuram. Kovalam (Cabelon in French = Kovalam) was a port town developed in the 1720s by the Ostend Company on a place provided by the Nawab of Carnatic Saadat Ali (the port was then also known as Sa‘adat Pattan, or Sadatpatnam, according to the name of the nawab). The factory was inaugurated in 1719 by Sir Godefroid Gollet de La Merveille (a Frenchman), and the building of a fort started at that time. After the closing down of the Imperial Company in 1731, the port was taken over by the French in 1746, and destroyed by the British in 1752.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Covelong",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-dakshinachitra",
+   "name": {"value": "DakshinaChitra", "status": "unverified"},
+   "category": {"value": "arts", "status": "unverified"},
+   "area": {"value": "North side", "status": "unverified"},
+   "lat": {"value": 12.823, "status": "unverified"},
+   "lng": {"value": 80.243, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "18:00"]],
+     "tue": [],
+     "wed": [["10:00", "18:00"]],
+     "thu": [["10:00", "18:00"]],
+     "fri": [["10:00", "18:00"]],
+     "sat": [["10:00", "18:00"]],
+     "sun": [["10:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 150, "status": "unverified"},
+   "entry_fee": {"value": 150, "status": "unverified"},
+   "place_id": null,
+   "description_text": "DakshinaChitra (\"a picture of the south\") is a living-history museum in the Indian state of Tamil Nadu, dedicated to South Indian heritage and culture. It is located 25 kilometres (16 mi) to the south of Chennai. Opened to the public on 14 December 1996, the museum was founded and is being managed by the Madras Craft Foundation (MCF). The MCF was established in 1984. Deborah Thiagarajan, an Indian art historian of American origin, governs the museum. The museum is built on 10 acres (4.0 ha) of land taken on a 33-year lease from the Government of Tamil Nadu. Located at Muttukadu, on the East Coast Road connecting Chennai and Pondicherry, the site overlooks Bay of Bengal.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/DakshinaChitra",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-muttukadu",
+   "name": {"value": "Muttukadu Boat House", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "North side", "status": "unverified"},
+   "lat": {"value": 12.8058, "status": "unverified"},
+   "lng": {"value": 80.242, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 150, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Muttukadu Boat House (Tamil: முட்டுக்காடு படகுக் குழாம்) is a water sport facility on the East Coast Road at Muttukadu village in Kanchipuram district of Tamil Nadu and comes under Chennai Metropolitan Area. It is a coastal suburb located in Chennai City. It offers rowing, wind surfing, water skiing, and speedboat riding. It is a backwater area of the Bay of Bengal located 36 km (22 mi) from the city centre and 23 km (14 mi) from Adyar and is on the way to Mamallapuram from Chennai. The boat house was inaugurated in 1984 and has 15 row boats, 27 speedboats and 9 pedal boats, besides two high-speed aqua scooters. The water depth varies between 3 ft and 6 ft. It is owned and operated by the Tamil Nadu Tourism Development Corporation (TTDC). The boating spot receives more than 4,000 visitors every weekend.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Muttukadu_boat_house",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-vedagiriswarar",
+   "name": {"value": "Vedagiriswarar Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Inland", "status": "unverified"},
+   "lat": {"value": 12.60667, "status": "unverified"},
+   "lng": {"value": 80.0625, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Vedagiriswarar Temple is a Hindu temple dedicated to the god Shiva, located in Tirukalukundram (also known as Thirukazhukundram), Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vedagiriswarar_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-sadras",
+   "name": {"value": "Sadras Dutch fort", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "South side", "status": "unverified"},
+   "lat": {"value": 12.525, "status": "unverified"},
+   "lng": {"value": 80.16222, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Sadras is a fortress town located on India's Coromandel Coast in Chengalpattu district, 70 km south of Chennai in Tamil Nadu state. Sadras is the anglicised form of the ancient town of Sadurangapattinam.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sadras",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "mahabalipuram-vedanthangal",
+   "name": {"value": "Vedanthangal Bird Sanctuary", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "Inland", "status": "unverified"},
+   "lat": {"value": 12.54556, "status": "unverified"},
+   "lng": {"value": 79.85583, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 75, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 25, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Vedanthangal Bird Sanctuary is a bird sanctuary in the Madurantakam taluk of the Chengalpattu district in the Indian state of Tamil Nadu. Established in 1936, it is the oldest wildlife sanctuary in India. It has been designated as a protected Ramsar site since 2022. More than 40,000 birds have been recorded in the sanctuary during the migratory season every year.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vedanthangal_Bird_Sanctuary",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

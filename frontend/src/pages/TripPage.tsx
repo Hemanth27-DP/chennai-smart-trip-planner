@@ -5,7 +5,7 @@ import { BudgetBar, BudgetTag, Costs } from '../components/Costs'
 import { Icon } from '../components/Icon'
 import { PageHead } from '../components/PageHead'
 import { PhotoStrip } from '../components/Photo'
-import { ErrorState, FormError, Loading, Notice, Sample, Tag } from '../components/ui'
+import { ErrorState, Est, FormError, Loading, Notice, Sample, Tag } from '../components/ui'
 import { copy } from '../copy'
 import { formatDay, formatTime, money } from '../format'
 
@@ -67,6 +67,7 @@ function Budget({ f, trip, build, error }: { f: Feasibility; trip: TripDetail; b
       <dl className="mt-5 tabular-nums">
         <div className="flex justify-between gap-3 border-b border-line py-2"><dt>{c.minimumRow(copy.mode(f.mode ?? ''))} <Sample /></dt><dd>{money(f.intercity)}</dd></div>
         <div className="flex justify-between gap-3 border-b border-line py-2"><dt>{c.hotelRow(f.nights)} {f.nights > 0 && <Sample />}</dt><dd>{money(f.hotel)}</dd></div>
+        <div className="flex justify-between gap-3 border-b border-line py-2"><dt>{c.localRow} <Est /></dt><dd>{money(f.local)}</dd></div>
         <div className="flex justify-between gap-3 py-2 font-bold"><dt>{c.minimum}</dt><dd>{min}</dd></div>
       </dl>
       <p className="text-base text-muted">{c.minimumNote}</p>
@@ -112,7 +113,10 @@ function PlanCard({ plan, people, cheapest }: { plan: PlanSummary; people: numbe
           <h3 className="flex items-center gap-2 font-display text-2xl font-normal text-bay-900">
             <Icon name={plan.transport_mode} className="size-6 text-clay" /> {c.planTitle(mode)}
           </h3>
-          {cheapest && <Tag tone="saffron">{c.cheapest}</Tag>}
+          <span className="flex gap-2">
+            {plan.edited && <Tag tone="bay">{copy.tags.yours}</Tag>}
+            {cheapest && <Tag tone="saffron">{c.cheapest}</Tag>}
+          </span>
         </div>
         <p className="mt-3 flex flex-wrap items-baseline gap-x-3">
           <span className="text-4xl font-bold tabular-nums">{money(plan.total_cost)}</span>

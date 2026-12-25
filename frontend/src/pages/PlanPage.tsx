@@ -3,32 +3,35 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { api, type Direction, type Item, type Place, type Plan } from '../api/client'
 import { BudgetBar, Costs } from '../components/Costs'
+import { ClipDialog } from '../components/Clip'
 import { GuideDialog } from '../components/GuideDialog'
 import { Icon, type IconName } from '../components/Icon'
 import { PageHead } from '../components/PageHead'
 import { PhotoStrip, PlacePhoto } from '../components/Photo'
-import { SwapDialog, TransportDialog } from '../components/EditDialogs'
+import { AddDialog, HotelDialog, ModeSwitch, SwapDialog, TransportDialog } from '../components/EditDialogs'
 import { ErrorState, Est, FormError, Loading, Sample } from '../components/ui'
 import { copy } from '../copy'
 import { addDays, formatDay, formatLongDay, formatTime, money } from '../format'
 
-type Open = { kind: 'guide'; place: Place } | { kind: 'swap'; item: Item } | { kind: 'transport'; direction: Direction } | null
+type Open = { kind: 'guide'; place: Place } | { kind: 'clip'; place: Place } | { kind: 'hotel' } | { kind: 'add' } | { kind: 'swap'; item: Item } | { kind: 'transport'; direction: Direction } | null
 
 export function PlanPage() {
   const id = Number(useParams().id)
   const qc = useQueryClient()
   const [open, setOpen] = useState<Open>(null)
-  const [said, setSaid] = useState('')
+  const [said, setSaid] = useState<{ total: string; dropped: string } | null>(null)
   const plan = useQuery({ queryKey: ['plan', id], queryFn: () => api.plan(id) })
-  const update = (p: Plan) => {
+  const update = (p: Plan, asked: string[] = []) => {
+    const old = plan.data!
+    const gone = old.places.filter((x) => !p.places.some((y) => y.id === x.id) && !asked.includes(x.name)).map((x) => x.name)
+    setSaid({ total: copy.plan.totalNow(money(old.total_cost), money(p.total_cost)), dropped: gone.length ? copy.plan.dropped(gone.join(', ')) : '' })
     qc.setQueryData(['plan', id], p)
     void qc.invalidateQueries({ queryKey: ['trip', p.trip_id] })
-    void qc.invalidateQueries({ queryKey: ['alternatives', id], refetchType: 'none' })
-    void qc.invalidateQueries({ queryKey: ['transport', id], refetchType: 'none' })
-    setSaid(copy.plan.totalNow(money(p.total_cost)))
+    void qc.invalidateQueries({ queryKey: ['modes', id] })
+    for (const key of ['alternatives', 'transport', 'hotels', 'add']) qc.removeQueries({ queryKey: [key, id] })
     setOpen(null)
   }
-  const rest = useMutation({ mutationFn: (item: number) => api.rest(id, item), onSuccess: update })
+  const rest = useMutation({ mutationFn: (item: Item) => api.rest(id, item.id), onSuccess: (p, item) => update(p, [item.label]) })
 
   if (plan.error) return <div className="page"><ErrorState error={plan.error} retry={() => void plan.refetch()} /></div>
   if (!plan.data) return <div className="page"><Loading rows={5} /></div>
@@ -58,15 +61,33 @@ export function PlanPage() {
         </ul>
       </nav>
       <div className="page pt-8! pb-28! lg:pb-12!">
-        <p role="status" className="sr-only">{said}</p>
+        <div role="status" className="sticky top-16 z-10">
+          {said && (
+            <div className="mb-6 flex items-start justify-between gap-4 rounded-xl bg-bay-900 px-4 py-3 text-white shadow-lg">
+              <p><strong>{copy.plan.updated}.</strong> {said.total} {said.dropped}</p>
+              <button type="button" className="shrink-0 font-semibold underline underline-offset-4" onClick={() => setSaid(null)}>{copy.close}</button>
+            </div>
+          )}
+        </div>
+        {draft && (
+          <section className="panel mb-10 p-5 sm:p-6" aria-labelledby="edit-plan">
+            <h2 id="edit-plan">{copy.plan.editTitle}</h2>
+            <p className="mt-1 mb-4 text-muted">{copy.plan.editLead}</p>
+            <ModeSwitch plan={p} onDone={update} />
+            <div className="mt-4 flex flex-wrap gap-3">
+              <button type="button" className="btn-quiet" onClick={() => setOpen({ kind: 'add' })}><Icon name="plus" /> {copy.plan.addPlace}</button>
+              {p.hotel && <button type="button" className="btn-quiet" onClick={() => setOpen({ kind: 'hotel' })}><Icon name="hotel" /> {copy.plan.changeHotel}</button>}
+            </div>
+          </section>
+        )}
         <div className="grid items-start gap-10 lg:grid-cols-[1fr_21rem]">
           <div>
             <FormError error={rest.error} />
             {days.map((d) => (
-              <Day key={d} day={d} date={dateOf(d)} mode={p.transport_mode} items={p.items.filter((i) => i.day === d)}
-                draft={draft} busy={rest.isPending} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i.id)} />
+              <Day key={d} day={d} date={dateOf(d)} serviceOf={(i) => (i.start === p.outbound.departs ? p.outbound : p.inbound).name} mode={p.transport_mode} items={p.items.filter((i) => i.day === d)}
+                draft={draft} busy={rest.isPending} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
             ))}
-            <p className="mt-6 text-muted">{copy.plan.unverified}</p>
+            <p className="mt-6 text-muted">{copy.plan.unverified}{(p.outbound.source === 'timetable' || p.inbound.source === 'timetable') && ` ${copy.plan.timetable}`}</p>
           </div>
           <aside className="panel p-5 lg:sticky lg:top-20" aria-labelledby="costs">
             <h2 id="costs" className="text-2xl!">{copy.plan.costs}</h2>
@@ -85,15 +106,18 @@ export function PlanPage() {
           </div>
         </div>
         {open?.kind === 'guide' && <GuideDialog place={open.place} onClose={() => setOpen(null)} />}
-        {open?.kind === 'swap' && <SwapDialog plan={p} item={open.item} onDone={update} onClose={() => setOpen(null)} />}
+        {open?.kind === 'swap' && <SwapDialog plan={p} item={open.item} onDone={(n) => update(n, [open.item.label])} onClose={() => setOpen(null)} />}
+        {open?.kind === 'clip' && <ClipDialog place={open.place} onClose={() => setOpen(null)} />}
+        {open?.kind === 'hotel' && <HotelDialog plan={p} onDone={update} onClose={() => setOpen(null)} />}
+        {open?.kind === 'add' && <AddDialog plan={p} onDone={update} onClose={() => setOpen(null)} />}
         {open?.kind === 'transport' && <TransportDialog plan={p} direction={open.direction} onDone={update} onClose={() => setOpen(null)} />}
       </div>
     </>
   )
 }
 
-function Day({ day, date, mode, items, draft, busy, outboundStart, open, rest }: {
-  day: number; date: string; mode: string; items: Item[]; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
+function Day({ day, date, serviceOf, mode, items, draft, busy, outboundStart, open, rest }: {
+  day: number; date: string; serviceOf: (i: Item) => string; mode: string; items: Item[]; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
 }) {
   return (
     <section className="mb-10" aria-labelledby={`day-${day}`}>
@@ -103,7 +127,7 @@ function Day({ day, date, mode, items, draft, busy, outboundStart, open, rest }:
       </h2>
       <ol className="mt-5">
         {items.map((i) => (
-          <Stop key={i.id} item={i} mode={mode} draft={draft} busy={busy} outboundStart={outboundStart} open={open} rest={rest} />
+          <Stop key={i.id} item={i} service={i.type === 'intercity' ? serviceOf(i) : undefined} mode={mode} draft={draft} busy={busy} outboundStart={outboundStart} open={open} rest={rest} />
         ))}
       </ol>
       {day > 0 && !items.some((i) => i.type === 'poi') && <p className="mt-2 text-muted">{copy.plan.empty}</p>}
@@ -120,8 +144,8 @@ const TONE: Record<Item['type'], string> = {
   transfer: 'bg-sand text-muted',
 }
 
-function Stop({ item: i, mode, draft, busy, outboundStart, open, rest }: {
-  item: Item; mode: string; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
+function Stop({ item: i, service, mode, draft, busy, outboundStart, open, rest }: {
+  item: Item; service?: string; mode: string; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
 }) {
   const c = copy.plan
   const small = i.type === 'transfer'
@@ -144,6 +168,7 @@ function Stop({ item: i, mode, draft, busy, outboundStart, open, rest }: {
               {i.cost > 0 && <span className="text-ink">{money(i.cost)}</span>}
             </p>
             <h3>{i.label}</h3>
+            {service && <p className="font-semibold">{service}</p>}
             <p className="text-muted">
               {i.detail}
               {(i.type === 'hotel' || i.type === 'intercity') && <> <Sample /></>}
@@ -151,6 +176,9 @@ function Stop({ item: i, mode, draft, busy, outboundStart, open, rest }: {
             <div className="flex flex-wrap gap-x-5">
               {poi && (
                 <button type="button" className="btn-text" aria-label={c.actionFor(c.guide, i.label)} onClick={() => open({ kind: 'guide', place: poi })}>{c.guide}</button>
+              )}
+              {poi?.clip && (
+                <button type="button" className="btn-text" aria-label={c.actionFor(copy.clip.watch, i.label)} onClick={() => open({ kind: 'clip', place: poi })}>{copy.clip.watch}</button>
               )}
               {draft && poi && (
                 <>
@@ -160,6 +188,9 @@ function Stop({ item: i, mode, draft, busy, outboundStart, open, rest }: {
               )}
               {draft && i.type === 'rest' && !i.is_lunch && (
                 <button type="button" className="btn-text" onClick={() => open({ kind: 'swap', item: i })}>{c.fill}</button>
+              )}
+              {draft && i.type === 'hotel' && (
+                <button type="button" className="btn-text" aria-label={c.actionFor(c.changeHotel, i.label)} onClick={() => open({ kind: 'hotel' })}>{c.changeHotel}</button>
               )}
               {draft && i.type === 'intercity' && (
                 <button type="button" className="btn-text" aria-label={c.actionFor(c.changeTransport, i.label)}

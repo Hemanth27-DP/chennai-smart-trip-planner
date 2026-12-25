@@ -3,7 +3,7 @@ import { type ReactNode, useEffect, useRef } from 'react'
 import { Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router'
 import { api } from './api/client'
 import { signOut, useSession } from './auth'
-import { Kolam } from './components/Kolam'
+import { Logo } from './components/Logo'
 import { copy } from './copy'
 import { About } from './pages/About'
 import { AuthPage } from './pages/AuthPage'
@@ -58,7 +58,7 @@ function Header() {
     <header className="border-b border-line bg-white text-bay-900">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 px-4 py-2 sm:px-6">
         <Link to="/" className="mr-auto inline-flex min-h-11 items-center gap-2 font-display text-xl">
-          <span className="rounded-lg bg-bay-900 p-1 text-saffron"><Kolam size={3} className="size-7" /></span>
+          <Logo />
           {copy.app.name}
         </Link>
         <nav aria-label={copy.app.menu} className="flex flex-wrap items-center gap-x-5">

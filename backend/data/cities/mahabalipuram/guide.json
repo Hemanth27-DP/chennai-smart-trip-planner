@@ -1,0 +1,308 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "mahabalipuram-shore-temple": {
+   "youtube_embed_id": {
+    "value": "3dIgOgv9bMo",
+    "status": "unverified",
+    "title": "Mahabalipuram - Shore Temple || MAMALLAPURAM Famous Visiting Places, Tamilnadu, India || மகாபலிபுரம்",
+    "channel": "CBM Family"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Shore Temple (c. 725 AD) is a complex of temples and shrines that overlooks the shore of the Bay of Bengal. It is located in Mahabalipuram, about 60 kilometres (37 mi) south of Chennai in Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Shore_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மாமல்லபுரம் கடற்கரைக் கோயில் (Shore Temple) என்பது தமிழ்நாட்டில் முதன் முதலில் அமைக்கப்பட்ட கட்டுமானக் கோயில் ஆகும். இது இரண்டாம் நரசிம்மவர்ம பல்லவனால் கட்டப்பட்டது. தமிழ்நாட்டில் தொல்பொருள் துறையினரால் பாதுகாக்கப்பட்டு வரும் 440 புராதன சின்னங்களுள் ஒன்றான இக்கோயில் 45 அடி உயரம் கொண்டது. இக்கோயிலில் லிங்க வடிவத்தில் காட்சி தரும் சோமாசுகந்தர் மற்றும் பள்ளிக்கொண்ட நிலையில் ஜலசயன பெருமாள் சேதமடைந்த நிலையில் காட்சியளிக்கின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तट मंदिर (ल॰ 725 ई.) विभिन्न मंदिरों और का परिसर है, जो बंगाल की खाड़ी के तट पर स्थित हैं। इस मंदिर को दक्षिण भारत के सबसे प्राचीन मंदिरों में माना जाता है जिसका संबंध आठवीं शताब्दी से है। यह मंदिर द्रविड वास्तुकला का बेहतरीन नमूना है। यहां तीन मंदिर हैं। बीच में भगवान विष्णु का मंदिर है जिसके दोनों तरफ से शिव मंदिर हैं। मंदिर से टकराती सागर की लहरें एक अनोखा दृश्य उपस्थित करती हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AC%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%AE_%E0%A4%95%E0%A5%87_%E0%A4%A4%E0%A4%9F_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-descent-of-the-ganges": {
+   "youtube_embed_id": {"value": "6xUt2NRsGh8", "status": "unverified", "title": "Arjuna's Penance, Mahabalipuram", "channel": "indiavideodotorg"},
+   "scripts": {
+    "en": {
+     "text": "Descent of the Ganges, known locally as Arjuna's Penance, is a monument at Mamallapuram, on the Coromandel Coast of the Bay of Bengal, in the Chengalpattu district of the state of Tamil Nadu, India. Measuring 96 by 43 feet (29 m × 13 m),  it is a giant open-air rock relief carved on two monolithic rock boulders. The legend depicted in the relief is the story of the descent of the sacred river Ganges to earth from the heavens led by Bhagiratha. The waters of the Ganges are believed to possess supernatural powers. The descent of the Ganges and Arjuna's Penance are portrayed in stone at the Pallava heritage site. The relief is more of a canvas of Indian rock cut sculpture at its best not seen anywhere else in India. It is one of the Group of Monuments at Mamallapuram that was designated as a UNESCO World Heritage Site since 1984.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Descent_of_the_Ganges_(Mahabalipuram)",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பகீரத தபசு எனப் பொதுவாக அழைக்கப்படும் பெரிய புடைப்புச் சிற்பத் தொகுதி மாமல்லபுரத்தில் தலசயனப் பெருமாள் கோயிலுக்கு பின்புறத்தில் அமைந்துள்ள பெரிய பாறையில் செதுக்கப்பட்டுள்ளது. விண்ணவர், மனிதர், விலங்குகள், பறவைகள் மற்றும் இயற்கை அம்சங்கள் எனப் பல வகையானவற்றையும் சித்தரிக்கின்ற இச் சிற்பம் ஏதோ ஒரு புராணக் கதை நிகழ்வை அடிப்படையாகக் கொண்டு உருவாக்கப் பட்டது என்பதில் கருத்து வேறுபாடு கிடையாது. எனினும் இது குறிக்கின்ற நிகழ்வு எது என அடையாளம் காண்பதில் ஆய்வாளரிடையே கருத்து வேறுபாடுகள் உள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%95%E0%AF%80%E0%AE%B0%E0%AE%A4_%E0%AE%A4%E0%AE%AA%E0%AE%9A%E0%AF%81_%E0%AE%AA%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%9A%E0%AF%8D_%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AF%8D%E0%AE%AA%E0%AE%AE%E0%AF%8D,_%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "गंगावतरण शैल एक शैलकर्तित स्मारक है जो तमिलनाडु के महाबलिपुरम में स्थित है। यह 29 मी × 13 मी के आकार का है दो विशाल शैलों पर निर्मित है। यह खुली हवा में स्थित है जहाँ कओई भी सरलता से पहुँच सकता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%A3_%E0%A4%B6%E0%A5%88%E0%A4%B2",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-pancha-rathas": {
+   "scripts": {
+    "en": {
+     "text": "Pancha Rathas (also known as Five Rathas or Pandava Rathas or Ainthinai kovil) is a monument complex at Mahabalipuram, on the Coromandel Coast of the Bay of Bengal, in the Chengalpattu district of the state of Tamil Nadu, India. Pancha Rathas is an example of monolithic Indian rock-cut architecture. The complex was initially thought to have carved during the reign of King Narasimhavarman I (630–668 CE). However, historians such as Nagaswamy attributed all of monuments in Mahabalipuram to Narasimhavarman II (c. 690–725 CE) with the discovery of new inscriptions. The complex is under the auspices of the Archaeological Survey of India (ASI) and is part of the UNESCO World Heritage Site inscribed by UNESCO in 1984 as Group of Monuments at Mahabalipuram.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pancha_Rathas",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பல்லவர் காலத்தில் துறைமுக நகரமாக இருந்த மாமல்லபுரம், திராவிடக் கட்டிடக்கலையைப் பொறுத்தவரை ஒரு முக்கிய இடமாகும். பல்லவர் கட்டிடக்கலைக்கும், ஆரம்ப காலத் திராவிடக் கட்டிடக்கலைக்கும் எடுத்துக்காட்டுகளாக இங்கே அமைந்துள்ள ஏராளமான பல்லவர் கட்டிடங்களுள் இரதக் கோயில்கள் எனப்படும் ஒற்றைக் கற்றளிகளும் இடம் பெறுகின்றன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%87%E0%AE%B0%E0%AE%A4%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "पंच रथ (पांच रथ या पांडव रथ या ऐंथिनाई कोविल) भारत के तमिलनाडु राज्य के चेंगलपट्टू जिले में बंगाल की खाड़ी के कोरोमंडल तट पर महाबलीपुरम में एक स्मारक परिसर है। पंच रथ अखंड भारतीय रॉक-कट वास्तुकला(शैल-चित्र का एक प्रकार) का एक उदाहरण है। ऐसा अनुमान है कि इस परिसर को आरंभ में राजा नरसिम्हावर्मन प्रथम (630-668 ई.पू.) के शासनकाल के दौरान बनाया था। यह परिसर भारतीय पुरातत्व सर्वेक्षण (एएसआई) के अंतर्गत माना जाता है। इसे यूनेस्को द्वारा 1984 में महाबलीपुरम में स्मारकों के समूह के रूप में अंकित यूनेस्को विश्व विरासत स्थल का भाग भी माना गया। पंचरथ परिसर में पाँच में से प्रत्येक स्मारक एक रथ जैसी दिखाई देती है। इनमें से प्रत्येक को ग्रेनाइट के एक ही लंबे पत्थर पर उकेरा गया है, जो उत्तर-दक्षिण दिशा में थोड़ा-सा झुका हुआ है। इन बनी हुई संरचनाओं का नाम महाभारत के प्रसिद्ध चरित्र पाँच पांडवों तथा उनकी पत्नी द्रौपदी के नाम पर रखा गया है। संरचनाओं के आकार के क्रम में धर्मराज रथ, भीम रथ, अर्जुन रथ, नकुल सहदेव रथ तथा द्रौपदी रथ शामिल किए गए हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%82%E0%A4%9A_%E0%A4%B0%E0%A4%A5",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-krishnas-butterball": {
+   "scripts": {
+    "en": {
+     "text": "Krishna's Butterball (also known as Vaan Irai Kal and Krishna's Gigantic Butterball) is a gigantic balancing rock, a granite boulder resting on a short incline in the historical coastal resort town of Mamallapuram in Tamil Nadu state, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Krishna%27s_Butterball",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கிருஷ்ணரின் வெண்ணெய்ப் பந்து (Krishna's Butterball) (வான் இறைக்கல் என்றும் அழைக்கப்படுகிறது) கருங்கலால் ஆன பெரிய உருண்டை வடிவத்தில் தோற்றமளிக்கும் இக்கருங்கல் உருண்டை தமிழ்நாட்டின் காஞ்சிபுரம் மாவட்டத்தில் உள்ள மாமல்லபுரம் கடற்கரை அருகே சிறு குன்றின் மீது கீழே விழும் நிலையில் உள்ளது. இக்கருங்கல் உருண்டை 6 மீட்டர் உயரமும், 5 மீட்டர் அகலமும் 250 டன் எடையும் கொண்டது. கிருஷ்ணரின் வெண்ணெய்ப் பந்து, குன்றின் சரிவில் நான்கடி பரப்பளவில் 1,200 ஆண்டுகளாக நிலைத்து நிற்கிறது. மாமல்லபுரத்திற்கு வரும் சுற்றுலாப் பயணிகள் இக்கிருஷ்ணரின் வெண்ணெய்ப் பந்தைக் கண்டுச் செல்கின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%B7%E0%AF%8D%E0%AE%A3%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AF%86%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AF%86%E0%AE%AF%E0%AF%8D%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-varaha-cave": {
+   "scripts": {
+    "en": {
+     "text": "Varaha Cave Temple (i.e., Varaha Mandapa or the Adivaraha Cave) is a rock-cut cave temple located at Mamallapuram, on the Coromandel Coast of the Bay of Bengal in Kancheepuram District in Tamil Nadu, India. It is part of the hill top village, which is 4 kilometres (2.5 mi) to the north of the main Mahabalipurm sites of rathas and the Shore Temple. It is an example of Indian rock-cut architecture dating from the late 7th century. The temple is one of the finest testimonial to the ancient Hindu rock-cut cave architecture, out of many such caves also called mandapas. Part of the Group of Monuments at Mahabalipuram, the temple is a UNESCO World Heritage Site as inscribed in 1984 under criteria i, ii, iii and iv. The most prominent sculpture in the cave is that of the Hindu god Vishnu in the incarnated form of a Varaha or boar lifting Bhudevi, the mother earth goddess from the sea. Also carved are many mythical figures.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Varaha_Cave_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மாமல்லபுரம் வராக மண்டபம் என்பது, சென்னைக்குத் தெற்கே கிழக்குக் கடற்கரையோரமாக உள்ள பழங்காலத் துறைமுக நகரமான மாமல்லபுரத்தில் அமைந்துள்ள பல குடைவரைகளுள் ஒன்று. பாறை ஒன்றின் மேற்குப் புறத்தில் குடையப்பட்டு உள்ள இக்குடைவரை சிறியது எனினும் நேர்த்தியான வேலைப்பாடுகளுடன் கூடியது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%BE%E0%AE%95_%E0%AE%AE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%AA%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "वराह गुफा मंदिर (वराग मंडप या आदिवराह गुफा) चट्टान को काटकर बनाया गया एक गुफा मंदिर है। यह भारत के तमिल नाडु के कांचीपुरम ज़िले में बंगाल की खाड़ी के कोरोमंडल तट पर स्थित महाबलीपुरम में है। यह पहाड़ी की चोटी पर स्थित गाँव का हिस्सा है जो महाबलीपुरम के मुख्य रथ स्थलों और तट मन्दिर से 4 किलोमीटर (2.5 मील) उत्तर में है। यह 7वीं सदी के अंत का भारतीय शैलकर्तित वास्तुकला का एक उदाहरण है। महाबलीपुरम के स्मारकों के समूह के रूप में यह मंदिर एक यूनेस्को विश्व धरोहर स्थल है जिसे 1984 में शामिल किया गया।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%B0%E0%A4%BE%E0%A4%B9_%E0%A4%97%E0%A5%81%E0%A4%AB%E0%A4%BE_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-mahishasuramardini": {
+   "scripts": {
+    "en": {
+     "text": "Mahishasuramardhini Mandapa (Cave Temple; also known as Yampuri) is an example of Indian rock-cut architecture dating from the late 7th century, of the Pallava dynasty. It is a rock-cut cave temple located on a hill, near a lighthouse, along with other caves in Mamallapuram. Mamallapuram, also popularly known as Mahabalipuram, is a small village to the south of Chennai, in the state of Tamil Nadu, India. The temple is part of the Group of Monuments at Mahabalipuram, a UNESCO World Heritage Site inscribed in 1984. This Cave Temple has many interesting architectural features of which three exquisitely carved reliefs on the cave walls of three sanctums are prominent. One is of Vishnu reclining on the seven hooded serpent, Adishesha, another of Durga, the main deity of the cave temple  Durga slaying the buffalo headed demon Mahishasura, and the third sanctum has a sculpture of Shiva.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahishasuramardini_Mandapa",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மாமல்லபுரத்தில் உள்ள மகிடாசுரமர்த்தினி மண்டபம் கலங்கரை விளக்கத்துக்குச் செல்லும் வழியில் குன்றின்மீது அமைந்துள்ள ஒரு குடைவரையாகும். இம்மண்டபம் குடையப்பட்டுள்ள பாறைக்கு மேல், ஒலக்கனேஸ்வரர் கோயில் எனும் பெயர் கொண்ட கட்டுமானக் கோயில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%95%E0%AE%BF%E0%AE%9F%E0%AE%BE%E0%AE%9A%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AE%B0%E0%AF%8D%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AE%BF_%E0%AE%AE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%AA%E0%AE%AE%E0%AF%8D,_%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-ganesha-ratha": {
+   "scripts": {
+    "en": {
+     "text": "Ganesha Ratha is a temple in Kancheepuram district, Tamil Nadu, India. ",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ganesha_Ratha",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கணேச இரதம்  தமிழ்நாட்டின் காஞ்சிபுரம் மாவட்டத்தில் மகாபலிபுரத்திலுள்ள  கோயில். இது  பல்லவர் காலத்தில் உருவாக்கப்பட்ட மரபுச்சின்னங்களில் இளஞ்சிவப்பு கருங்கல்லில் வடிக்கப்பட்டுள்ள பத்து இரதங்களில் ஒன்றாகும். இந்த மரபுச்சின்னங்களை ஐக்கிய நாடுகள் கல்வி, அறிவியல், பண்பாட்டு நிறுவனம்  உலகப் பாரம்பரியக் களம் என  1984இல் அறிவித்தது. இந்த இரதம் ஒற்றைக் கற்றளி இந்திய கல்வெட்டுக் கட்டிடக்கலைக்கு காட்டாக விளங்குகின்றது. ஏழாம் நூற்றாண்டில்  முதலாம் மகேந்திரவர்ம பல்லவன் மற்றும் அவரது மகன் முதலாம் நரசிம்ம பல்லவன் ஆட்சிக்காலத்தில் உருவாக்கப்பட்டவையாகும்.  இந்த இரதக்கோயில் துவக்கத்தில்  இலிங்கம் இருந்தது; இலிங்கம் நீக்கப்பட்ட பிறகு இங்கு பிள்ளையார் வைக்கப்பட்டுள்ளார்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%A3%E0%AF%87%E0%AE%9A_%E0%AE%87%E0%AE%B0%E0%AE%A4%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-panchapandava-cave": {
+   "scripts": {
+    "en": {
+     "text": "Panchapandava Cave Temple (also known as Pancha Pandava Temples and Mandapa of the Five Pandavas) is a monument at Mahabalipuram, on the Coromandel Coast of the Bay of Bengal, in the Kancheepuram district of the state of Tamil Nadu, India. The mandapa (rock sanctuary) is part of the Group of Monuments at Mahabalipuram. It is the largest cave temple in Mahabalipuram. It is an example of Indian rock-cut architecture dating from the late 7th century. The temple is one of the finest testimonial to the ancient Vishwakarma Sthapathis, of rock-cut cave architecture, out of many such caves also called mandapas. Part of the Group of Monuments at Mahabalipuram, the temple is a UNESCO World Heritage Site as inscribed in 1984 under criteria i, ii, iii and iv.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Panchapandava_Cave_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பஞ்ச பாண்டவர் குகைக்கோயில் (Panchapandava Cave Temple) (பஞ்ச பாண்டவர் கோயில்கள் மற்றும் ஐந்து பாண்டவர்களின் மண்டபங்கள் எனவும் அழைக்கப்படுகிறது) என்பது இந்தியாவில், தமிழ்நாட்டில், காஞ்சிபுரம் மாவட்டத்தில், வங்காள விரிகுடாவின் சோழ மண்டலக் கடற்கரையில், மாமல்லபுரத்தில் அமைந்துள்ள நினைவுச் சின்னமாகும்.  இதுவே மாமல்லபுரத்தில் அமைந்துள்ள மிகப்பெரிய குகைக்கோயில் ஆகும். கி.பி. 7 ஆம் நுாற்றாண்டில் இந்தியாவின் குடைவரைக் கட்டிடக் கலைக்கான உதாரணமாகத் திகழ்கிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%9E%E0%AF%8D%E0%AE%9A_%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-olakkannesvara": {
+   "scripts": {
+    "en": {
+     "text": "The Olakkannesvara Temple (\"flame eye\"; commonly Olakkanatha; also known as \"the Old Lighthouse\")  is in Mahabalipuram town, overlooking the Coromandel Coast of the Bay of Bengal in Kancheepuram District in Tamil Nadu, India. Like the Shore Temple, the Olakkannesvara Temple is a structural temple.  Built in the 8th century,  it is situated directly above the Mahishasuramardini mandapa on a hillock which provides scenic views of the town. As the area is within a high security zone because of a nuclear power station a few kilometres to its south, photography is prohibited. The Olakkannesvara Temple is sometimes mistakenly referred to as a Mahishasura temple. It is dedicated to an incarnation of Shiva. It is one of the Group of Monuments at Mahabalipuram that were designated as a UNESCO World Heritage Site since 1984.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Olakkannesvara_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஒலக்கண்ணேசுவரக் கோயில் (\"உலைக்  கண்\"; அல்லது ஒலக்கண்ணேஸ்வர ஆலயம், பரவலாக ஒலக்கண்ணாதர்; பிற பெயர்: \"பழைய கலங்கரைவிளக்கம்\") தமிழ்நாட்டின் காஞ்சிபுரம் மாவட்டத்தில் வங்காள விரிகுடாவின் சோழ மண்டலக் கடற்கரையில் அமைந்துள்ள மாமல்லபுரம் நகரில் உள்ளது.  கடற்கரைக் கோயில் போலன்றி இந்தக் கோயில்  கட்டமைக்கப்பட்டக் கோயிலாகும்.  எட்டாம் நூற்றாண்டின் துவக்கத்தில் கட்டப்பட்டுள்ள இக்கோயில், நவீன கலங்கரை விளக்கத்திற்கு அருகிலுள்ள  மகிடாசுரமர்த்தினி மண்டபத்தின் நேர்மேலாக, குன்றின் உச்சியில் உள்ளது; இதனால் இங்கிருந்து மாமல்லபுர நகரத்தின் இயற்கைக் காட்சிகளை  காணவியலும். தெற்கில் ஒரு சில கிலோமீட்டர் தொலைவில் சென்னை அணுமின் நிலையம் இருப்பதால் இந்த பகுதி கூடுதல் பாதுகாப்புடன் உள்ளது; ஒளிப்படங்கள் எடுப்பது தடை செய்யப்பட்டுள்ளது. இது சென்னை நகரத்திலிருந்து 58 கி.மீ.  (36 மைல்) தொலைவிலும் செங்கல்பட்டிலிருந்து  20 மைல் (32 கி.மீ) தொலைவிலும் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%92%E0%AE%B2%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%86%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-lighthouse": {
+   "scripts": {
+    "en": {
+     "text": "Mahabalipuram Lighthouse is located in Tamil Nadu, India. It has been open to tourists since 2011. It was closed in 2001 following a perceived threat from the Liberation Tigers of Tamil Eelam. The first light was commissioned here in 1887 on the roof of the Olakkannesvara Temple. The lighthouse, with a circular masonry tower made of natural stone, became fully functional in 1904. India's oldest lighthouse, built around 640 CE by Pallava king Mahendravarman I stands next to this modern structure. The Pallava era lighthouse is a protected monument, maintained by the Archaeological Survey of India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mahabalipuram_Lighthouse",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மகாபலிபுரம் கலங்கரைவிளக்கம் (Mahabalipuram Lighthouse)  தமிழ்நாட்டில், இந்தியா அமைந்துள்ள  கலங்கரை விளக்கமாகும். 1887 இல் முதன் முதலில் இவ்விளக்கம் செயல் நிலைப்படுத்தப்பட்டது.  இயற்கையான கருங்கற்கல்லால் இக்கட்டிடம் உருவாக்கப்பட்டது.  இவ்விடம் சுற்றுலாத்தலமாக  2011 யில் அறிவிக்கப்பட்டது. முன்னதாக  விடுதலைப் புலிகளிடமிருந்து எதிர்பார்த்த அபாயத்தால் 2001இல் இதனைச் சுற்றிப் பார்க்க தடை விதிக்கப்பட்டிருந்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AE%B2%E0%AE%BF%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88_%E0%AE%B5%E0%AE%BF%E0%AE%B3%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-sthalasayana-temple": {
+   "scripts": {
+    "en": {
+     "text": "Sthalasayana Perumal Temple, (also called Thirukadalmallai) is located in Mahabalipuram, India. Constructed in the Pallavan style of architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desam dedicated to Vishnu, who is worshipped as Sthalasayana Perumal and his consort Lakshmi as Nilamangai Thayar. The temple is believed to have been built by the Pallavas, with later contributions from the Medieval Cholas, Vijayanagara kings, and Madurai Nayaks.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thirukadalmallai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருத்தலங்களில் 63–ஆவது தலமாக புகழ்பெற்று விளங்குகிறது மாமல்லபுரம். 14–ஆம் நூற்றாண்டில் விஜயநகரப் பேரரசு காலத்தில் விஜயநகர மாமன்னர் பராங்குசன் இந்தக் கோவிலைக் கட்டி முடித்துள்ளான். இக்கோவில் கட்டப்பட்டு சுமார் 700 ஆண்டுகள் கடந்து போய்விட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%BE%E0%AE%AE%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%B2%E0%AE%9A%E0%AE%AF%E0%AE%A9%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-tiger-cave": {
+   "scripts": {
+    "en": {
+     "text": "The Yali Mandabam (Tiger Cave) is a rock-cut Hindu temple complex located in the hamlet of Saluvankuppam near Mahabalipuram in Tamil Nadu, India. It gets its name from the carvings of tiger heads on the mouth of a cave which forms a part of the complex. The Yali Mandabam (Tiger Cave) is considered to be one of the Mahabalipuram rock-cut temples constructed by the Pallavas in the 8th century AD. The site is located on the Bay of Bengal coast and is a popular picnic spot and tourist destination. The temple is maintained by the Archaeological Survey of India (ASI). The discovery of an inscription on a rocky outcrop in the Yali Mandabam (Tiger Cave) complex in 2005 led to the excavation of a Sangam period Muruga Temple close by.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tiger_Cave_(India)",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சாளுவன்குப்பம் புலிக்குடைவரை என அழைக்கப்படும் குடைவரை ஒன்று தமிழ் நாட்டிலுள்ள மாமல்லபுரத்துக்கு வடக்கே சென்னை நோக்கிச் செல்லும் பாதைக்கு அருகே சாளுவன்குப்பம் என்னும் ஊரில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BE%E0%AE%B3%E0%AF%81%E0%AE%B5%E0%AE%A9%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AF%81%E0%AE%B2%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%9F%E0%AF%88%E0%AE%B5%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-crocodile-bank": {
+   "scripts": {
+    "en": {
+     "text": "The Madras Crocodile Bank Trust is a nonprofit organization that runs a herpetology research station near Chennai, Tamil Nadu, India. The center is located on a 8.5 acres (3.4 ha) site covered by coastal sand forests, along the coast of Bay of Bengal, approximately 40 km (25 mi) south of Chennai and is one of the largest reptile zoos in the world. It is a recognized zoo as per the provisions of the Wild Life (Protection) Act, 1972, coming under the purview of the Central Zoo Authority, Ministry of Environment, Forest and Climate Change, Government of India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madras_Crocodile_Bank_Trust",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சென்னை முதலைக் காப்பகம் அறக்கட்டளை தமிழ் நாட்டின் சென்னையிலிருந்து 40 கி மீ தொலைவில் அமைந்திருக்கும் ஒரு ஊர்வன காப்பு மையமாகும். இங்கு  ஊர்வனவியல் தொடர்புடைய பல்வேறு ஆராய்ச்சிகளும் நடைபெறுகின்றது. இந்த அறக்கட்டளை இந்தியாவில் காணப்படும் மிகவும் அச்சுறுத்தலுக்குள்ளாகியிருக்கும் மூன்று முதலை இனங்களை காப்பதற்காக 1976லில்  ரோமுலேசு விட்டேக்கர் என்பவரால் தொடங்கப்பட்டதாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%B1%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B3%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-covelong-beach": {
+   "scripts": {
+    "en": {
+     "text": "Kovalam (Covelong) is a fishing village in Chennai, India, 40 kilometres south of Chennai, on the East Coast Road en route to Mahabalipuram. Kovalam (Cabelon in French = Kovalam) was a port town developed in the 1720s by the Ostend Company on a place provided by the Nawab of Carnatic Saadat Ali (the port was then also known as Sa‘adat Pattan, or Sadatpatnam, according to the name of the nawab). The factory was inaugurated in 1719 by Sir Godefroid Gollet de La Merveille (a Frenchman), and the building of a fort started at that time. After the closing down of the Imperial Company in 1731, the port was taken over by the French in 1746, and destroyed by the British in 1752.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Covelong",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கோவளம் (Covelong அல்லது Kovalam) என்பது சென்னைக்கு அருகில் உள்ள ஒரு மீனவ கிராமமாகும். இது சென்னையில் இருந்து 40 கிலோமீட்டர் தெற்கில், கிழக்கு கடற்கரைச் சாலையில் மாமல்லபுரம் செல்லும் வழியில் உள்ளது.  கோவலத்தை ஒரு துறைமுக நகராக ஆர்காடு நவாப்  சாதித் அலி வளர்த்தார். இது 1746 இல் பிரஞ்ச்சுக்கார்களால் கைப்பற்றப்பட்டு, பின் 1752 இல் ஆங்கிலேயர்களால் அழிக்கப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%B3%E0%AE%AE%E0%AF%8D,_%E0%AE%9A%E0%AF%86%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-dakshinachitra": {
+   "scripts": {
+    "en": {
+     "text": "DakshinaChitra (\"a picture of the south\") is a living-history museum in the Indian state of Tamil Nadu, dedicated to South Indian heritage and culture. It is located 25 kilometres (16 mi) to the south of Chennai. Opened to the public on 14 December 1996, the museum was founded and is being managed by the Madras Craft Foundation (MCF). The MCF was established in 1984. Deborah Thiagarajan, an Indian art historian of American origin, governs the museum. The museum is built on 10 acres (4.0 ha) of land taken on a 33-year lease from the Government of Tamil Nadu. Located at Muttukadu, on the East Coast Road connecting Chennai and Pondicherry, the site overlooks Bay of Bengal.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/DakshinaChitra",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தட்சிண சித்ரா தென்னிந்திய கலாச்சாரம், நுண்கலை, கட்டடக்கலை மற்றும் மக்களின் வாழ்க்கைமுறை ஆகியவற்றை விளக்கும் மையம் ஆகும். இது தமிழ்நாட்டில் சென்னையிலிருந்து புதுச்சேரி செல்லும் கிழக்கு கடற்கரை சாலையில் முட்டுக்காட்டில் அமைந்திருக்கிறது. சென்னையிலிருந்து சுமார் 25 கிலோமீட்டர் தொலைவில் அமைந்திருக்கும் இந்த பண்பாட்டு கலாச்சார மையம் சுமாராக 10 ஏக்கர் பரப்பளவில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%A3_%E0%AE%9A%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%B0%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "दक्षिणचित्र  भारत के तमिलनाडु राज्य में स्थित एक जीवंत-इतिहास संग्रहालय है, जो दक्षिण भारतीय विरासत और संस्कृति को समर्पित है। यह चेन्नै के दक्षिण में २५ किमी की दूरी पर स्थित है और 14 दिसंबर 1996 को जनता के लिए खोला गया था। इस संग्रहालय की स्थापना और प्रबंधन मद्रास क्राफ्ट फाउंडेशन (MCF) द्वारा किया जा रहा है। MCF की स्थापना 1984 में हुई थी। अमेरिकी मूल की भारतीय कला इतिहासकार, डेबोरा त्यागराजन, इस संग्रहालय का संचालन करती हैं। यह संग्रहालय १० एकड़ भूमि में बना है जो तमिलनाडु सरकार से 33 साल के पट्टे पर ली गई है। चेन्नई और पांडिचेरी को जोड़ने वाले ईस्ट कोस्ट रोड पर मुत्तुकाडु में स्थित इस जगह से बंगाल की खाड़ी का नज़ारा दिखता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A3%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-muttukadu": {
+   "scripts": {
+    "en": {
+     "text": "Muttukadu Boat House (Tamil: முட்டுக்காடு படகுக் குழாம்) is a water sport facility on the East Coast Road at Muttukadu village in Kanchipuram district of Tamil Nadu and comes under Chennai Metropolitan Area. It is a coastal suburb located in Chennai City. It offers rowing, wind surfing, water skiing, and speedboat riding. It is a backwater area of the Bay of Bengal located 36 km (22 mi) from the city centre and 23 km (14 mi) from Adyar and is on the way to Mamallapuram from Chennai. The boat house was inaugurated in 1984 and has 15 row boats, 27 speedboats and 9 pedal boats, besides two high-speed aqua scooters. The water depth varies between 3 ft and 6 ft. It is owned and operated by the Tamil Nadu Tourism Development Corporation (TTDC). The boating spot receives more than 4,000 visitors every weekend.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Muttukadu_boat_house",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "முட்டுக்காடு படகுக் குழாம் (Muttukadu boat house) இந்தியாவின் சென்னையில் உள்ள கிழக்குக் கடற்கரைச் சாலையில் அமைந்துள்ள முட்டுக்காடு பகுதியில் உள்ள ஒரு நீர் விளையாட்டு மையமாகும். படகோட்டுதல், காற்றில் உலாவுதல், நீர் சறுக்கு விளையாட்டு, விரைவுப் படகுப் பயணம் உள்ளிட்ட பொழுது போக்கு அம்சங்கள் இங்கு அனுமதிக்கப்படுகின்றன.இது வங்காள விரிகுடாவின் உப்பங்கல் பகுதியும் ஆகும். நகர மையத்தில் இருந்து 36 கி.மீ தூரத்திலும், அடையாரிலிருந்து 23 கி.மீ. தொலைவிலும் மாமல்லபுரம் செல்லும் வழியில் இம்மையம் உள்ளது. 1984 ஆம் ஆண்டில் இந்தப் படகு வீடு திறந்து வைக்கப்பட்டது, 15 அதிவேக படகுகளும், 27 வேக படகுகளும், 9 கால்மிதி படகுகளும், இரண்டு உயர் வேக நீருக்கடி படகுகளும் இங்குள்ளன. இங்குள்ள நீரின் ஆழம் 3 அடி முதல் 6 அடி வரைக்கும் வேறுபடுகிறது இங்கு நீரின் ஆழம் 3 அடியிலிருந்து 6 அடி வரை இருக்கும். தமிழ்நாடு சுற்றுலா மேம்பாட்டுக் கழகத்திர்கு சொந்தமான இம்மையத்திற்கு ஒவ்வொரு வாரமும் 4,000 க்கும் மேற்பட்ட பார்வையாளர்கள் வந்து செல்கிறார்கள்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AF%81%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%81_%E0%AE%AA%E0%AE%9F%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%B4%E0%AE%BE%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-vedagiriswarar": {
+   "scripts": {
+    "en": {
+     "text": "The Vedagiriswarar Temple is a Hindu temple dedicated to the god Shiva, located in Tirukalukundram (also known as Thirukazhukundram), Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vedagiriswarar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருக்கழுக்குன்றம் வேதகிரீஸ்வரர் கோயில், தமிழ்நாட்டின் செங்கல்பட்டு மாவட்டத்தில் உள்ள திருக்கழுக்குன்றம் வட்டத்தின் தலைமையிடமான திருக்கழுக்குன்றத்தில் அமைந்துள்ளது. இக்கோயில் சம்பந்தர், அப்பர், சுந்தரர் ஆகியோரால் பாடல் பெற்ற சிவாலயமாகும். பாடல் பெற்ற தலங்களில் தொண்டை நாட்டுத் தலங்களில் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B4%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D_%E0%AE%B5%E0%AF%87%E0%AE%A4%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AF%80%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-sadras": {
+   "scripts": {
+    "en": {
+     "text": "Sadras is a fortress town located on India's Coromandel Coast in Chengalpattu district, 70 km south of Chennai in Tamil Nadu state. Sadras is the anglicised form of the ancient town of Sadurangapattinam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sadras",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சதுரங்கப்பட்டினம் என்பது தமிழ் நாட்டின் செங்கல்பட்டு மாவட்டத்தில் சோழ மண்டலக் கடற்கரையில் அமைந்துள்ள ஒரு கோட்டை நகரம் ஆகும். இது சென்னைக்குத் தெற்கே 70 கி.மீ தொலைவில் அமைந்துள்ளது. ஆங்கிலேயர் இப்பெயரை ஆங்கிலப்படுத்தி சத்ராஸ் என அழைத்தனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%A9%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "सदरास (Sadras), जिसका मूल नाम सदुरंगपट्टिनम (Sadurangapattinam) है, भारत के तमिल नाडु राज्य के कांचीपुरम ज़िले में स्थित एक किला और गाँव है। यह कोरोमंडल तट पर स्थित है, यानि बंगाल की खाड़ी से तटस्थ है। यहाँ का दुर्ग 17वीं शताब्दी में डच (नीदरलैण्ड) ने बनाया था।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%A6%E0%A4%B0%E0%A4%BE%E0%A4%B8",
+     "status": "unverified"
+    }
+   }
+  },
+  "mahabalipuram-vedanthangal": {
+   "scripts": {
+    "en": {
+     "text": "Vedanthangal Bird Sanctuary is a bird sanctuary in the Madurantakam taluk of the Chengalpattu district in the Indian state of Tamil Nadu. Established in 1936, it is the oldest wildlife sanctuary in India. It has been designated as a protected Ramsar site since 2022. More than 40,000 birds have been recorded in the sanctuary during the migratory season every year.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vedanthangal_Bird_Sanctuary",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வேடந்தாங்கல் தமிழ்நாட்டின் செங்கல்பட்டு மாவட்டம், அச்சரபாக்கம் ஊராட்சி ஒன்றியம், வேடந்தாங்கல் ஊராட்சியில் அமைந்துள்ள ஒரு ஊர். இவ்வூரில் உள்ள பறவைகள் சரணாலயம் மிகவும் புகழ்பெற்றது. இங்கு ஆண்டுதோறும் உலகின் பல பகுதிகளில் இருந்தும் பறவைகள் வருகின்றன. இவ்விடத்திற்கு கனடா, சைபீரியா, பங்களாதேசம், பர்மா, ஆசுத்திரேலியா முதலிய நாடுகளில் இருந்து பறவைகள் வருகின்றன. அக்டோபர் முதல் மார்ச் வரையிலான பருவத்தில் ஆயிரக்கணக்கான பறவைகள் இங்கு தங்கி முட்டையிட்டுக் குஞ்சு பொறிக்கும்..",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AF%87%E0%AE%9F%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AE%B1%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D_%E0%AE%9A%E0%AE%B0%E0%AE%A3%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}
