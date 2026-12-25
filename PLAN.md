@@ -6,5 +6,6 @@
 - [x] 4 Swaps, rest slot, Place Guide with Photos and 360°
 - [x] 5 Confirm screen, booking checklist, My Trips, reminders
 - [x] 5b Place Guide Video and Listen tabs behind a feature flag, TTS script, blob storage
+- [x] 8 All India to Tamil Nadu: 57 starting cities, 10 destinations, live prices, changes to transport, hotel and places, email codes, clips, logo
 - [ ] 6 Deploy to a free cloud (the owner put Azure on hold on 25 December 2026)
 - [x] 7 Simulated Annealing, benchmark script, feedback form

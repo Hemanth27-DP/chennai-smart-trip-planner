@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Gandhipuram Lodge (sample)",
+   "area": "Gandhipuram",
+   "lat": 11.017,
+   "lng": 76.968,
+   "tier": "budget",
+   "price_per_night": 1100,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Railway station area Stay (sample)",
+   "area": "Railway station area",
+   "lat": 10.998,
+   "lng": 76.966,
+   "tier": "budget",
+   "price_per_night": 1350,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Ukkadam Residency (sample)",
+   "area": "Ukkadam",
+   "lat": 10.99,
+   "lng": 76.961,
+   "tier": "budget",
+   "price_per_night": 1650,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "RS Puram Comfort Rooms (sample)",
+   "area": "RS Puram",
+   "lat": 11.009,
+   "lng": 76.949,
+   "tier": "mid",
+   "price_per_night": 2600,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Peelamedu Hotel (sample)",
+   "area": "Peelamedu",
+   "lat": 11.026,
+   "lng": 77.005,
+   "tier": "mid",
+   "price_per_night": 3250,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Race Course Grand (sample)",
+   "area": "Race Course",
+   "lat": 11.0,
+   "lng": 76.978,
+   "tier": "premium",
+   "price_per_night": 5450,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Avinashi Road Resort (sample)",
+   "area": "Avinashi Road",
+   "lat": 11.022,
+   "lng": 76.995,
+   "tier": "premium",
+   "price_per_night": 7150,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

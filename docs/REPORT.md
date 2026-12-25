@@ -99,6 +99,27 @@ Photos are from Wikimedia Commons under free licences, credited on `/credits` an
 places: none for Pondy Bazaar and Theosophical Society Gardens. The Fort Museum photo shows the fort, not the museum building.
 Add or change photos in `backend/data/cities/chennai/photos.json` and its `photos` folder, then run `python -m scripts.seed`.
 
+## All India to Tamil Nadu
+**Hotel classes** come only from the price of one room for one night: Budget under ₹2,000, Mid-range ₹2,000 to ₹4,499, Premium
+₹4,500 or more (`backend/app/services/tiers.py`). They are not star ratings.
+
+**Lowest price** = cheapest return fares for the group + cheapest rooms for the nights stayed + estimated rides between the station
+or airport and the hotel. A budget below it is "too low". It is worked out for each way of travelling and each hotel class.
+
+**Changing a plan**: each option is tried on a copy of the plan first, so the price shown is the price you get. When new travel times
+cut a day short, the genetic algorithm arranges that day again and the page names any place that had to go.
+
+| Information | Source | Real? |
+|---|---|---|
+| Train numbers, names, times | [datameet/railways](https://github.com/datameet/railways), CC0, around 2016 | Real, may be out of date |
+| Train fares | Distance formula | Sample |
+| Buses, flights, hotels and their prices | Written for this project | Sample |
+| Local rides | Distance and a rate per km | Estimate |
+| Place names and descriptions | Wikipedia | Real, not checked by us |
+| Hours, fees, visit times, ratings | General knowledge | Unverified |
+| Photos | Wikimedia Commons, credited on `/credits` | Real |
+| Videos | YouTube, linked and credited | Real, not watched by us |
+
 ## Set up keys when you are ready
 Put values in `.env` in the repo root, never in chat.
 

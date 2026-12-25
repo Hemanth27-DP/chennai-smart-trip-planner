@@ -1,71 +1,43 @@
 {
  "slug": "chennai",
  "name": "Chennai",
+ "position": 0,
+ "tagline": "Beaches, temples and a long colonial past",
+ "cover": "marina-beach",
+ "lat": 13.0827,
+ "lng": 80.2707,
  "timezone": "Asia/Kolkata",
  "country": "India",
  "interests": [
-  {
-   "slug": "heritage",
-   "label": "Heritage"
-  },
-  {
-   "slug": "temples",
-   "label": "Temples"
-  },
-  {
-   "slug": "beach",
-   "label": "Beaches"
-  },
-  {
-   "slug": "museums",
-   "label": "Museums"
-  },
-  {
-   "slug": "nature",
-   "label": "Nature"
-  },
-  {
-   "slug": "shopping",
-   "label": "Shopping"
-  }
+  {"slug": "heritage", "label": "Heritage"},
+  {"slug": "temples", "label": "Temples"},
+  {"slug": "beach", "label": "Beaches"},
+  {"slug": "viewpoints", "label": "Hills and views"},
+  {"slug": "lakes", "label": "Lakes and waterfalls"},
+  {"slug": "nature", "label": "Parks and gardens"},
+  {"slug": "wildlife", "label": "Wildlife"},
+  {"slug": "museums", "label": "Museums"},
+  {"slug": "arts", "label": "Arts and culture"},
+  {"slug": "faith", "label": "Churches and mosques"},
+  {"slug": "family", "label": "Family fun"},
+  {"slug": "shopping", "label": "Shopping"}
  ],
  "hubs": {
   "train": {
-   "name": "Chennai Central",
+   "name": "Chennai Central / Egmore",
    "code": "MAS",
    "lat": 13.0827,
    "lng": 80.2757,
-   "departure_buffer_min": 45
+   "departure_buffer_min": 45,
+   "stations": ["MAS", "MS"]
   },
-  "bus": {
-   "name": "Koyambedu bus terminus",
-   "code": "",
-   "lat": 13.0694,
-   "lng": 80.1948,
-   "departure_buffer_min": 30
-  },
-  "flight": {
-   "name": "Chennai Airport",
-   "code": "MAA",
-   "lat": 12.9941,
-   "lng": 80.1709,
-   "departure_buffer_min": 120
-  }
+  "bus": {"name": "Koyambedu bus terminus", "code": "", "lat": 13.0694, "lng": 80.1948, "departure_buffer_min": 30},
+  "flight": {"name": "Chennai Airport", "code": "MAA", "lat": 12.9941, "lng": 80.1709, "departure_buffer_min": 120}
  },
- "planning": {
-  "day_start": "08:30",
-  "day_end": "20:30",
-  "lunch_start": "13:00",
-  "lunch_end": "14:00",
-  "checkin_buffer_min": 60
- },
+ "planning": {"day_start": "08:30", "day_end": "20:30", "lunch_start": "13:00", "lunch_end": "14:00", "checkin_buffer_min": 60},
  "fixture_travel": {
   "road_factor": 1.35,
-  "speed_kmh": {
-   "bike": 24,
-   "auto": 20,
-   "cab": 22
-  },
+  "speed_kmh": {"bike": 24, "auto": 20, "cab": 22},
   "pickup_min": 5
  },
  "status": "unverified",

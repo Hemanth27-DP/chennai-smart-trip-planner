@@ -1,0 +1,126 @@
+{
+ "_note": "Freely licensed photos from Wikimedia Commons, resized and cropped. The first photo of a place is its cover. Not checked on site.",
+ "photos": {
+  "kodaikanal-lake": [
+   {
+    "file": "kodaikanal-lake-1",
+    "caption": "Kodaikanal Lake",
+    "author": "Unknown author",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kodaikanal_lake.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-solar-observatory": [
+   {
+    "file": "kodaikanal-solar-observatory-1",
+    "caption": "Kodaikanal Solar Observatory",
+    "author": "Marcus334 at English Wikipedia (Original text: Indian Institute of Astrophysics)",
+    "licence": "CC BY 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kodaikanal_Solar_Observatory-a.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-guna-caves": [
+   {
+    "file": "kodaikanal-guna-caves-1",
+    "caption": "Guna Caves",
+    "author": "Shots by Karthik S.P",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Guna_cave.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-berijam-lake": [
+   {
+    "file": "kodaikanal-berijam-lake-1",
+    "caption": "Berijam Lake",
+    "author": "Ezhilan stark",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berijam_lake.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-thalaiyar-falls": [
+   {
+    "file": "kodaikanal-thalaiyar-falls-1",
+    "caption": "Thalaiyar Falls viewpoint",
+    "author": "Barbaragailblock",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rattail_falls.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-poombarai": [
+   {
+    "file": "kodaikanal-poombarai-1",
+    "caption": "Poombarai village",
+    "author": "Aditya36subu",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Poombarai_village_(1).jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-mannavanur": [
+   {
+    "file": "kodaikanal-mannavanur-1",
+    "caption": "A street in Mannavanur village",
+    "author": "Marcus334",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mannavanor_street_scene.JPG",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-kodai-wildlife": [
+   {
+    "file": "kodaikanal-kodai-wildlife-1",
+    "caption": "Nilgiri pipit in Kodaikanal Wildlife Sanctuary",
+    "author": "P S Aravind",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nilgiri_pipit_from_Perumalmalai_peak,_Kodaikanal_Wildlife_Sactuary.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-palani-temple": [
+   {
+    "file": "kodaikanal-palani-temple-1",
+    "caption": "Dhandayuthapani Swamy Temple, Palani",
+    "author": "Yaathuraa",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E0%AE%AA%E0%AE%B4%E0%AE%A8%E0%AE%BF_%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D.png",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-coakers-walk": [
+   {
+    "file": "kodaikanal-coakers-walk-1",
+    "caption": "Coaker's Walk",
+    "author": "Muralikrishna m",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coakers_Walk_-_Kodaikanal.jpg",
+    "status": "unverified"
+   }
+  ],
+  "kodaikanal-perumal-peak": [
+   {
+    "file": "kodaikanal-perumal-peak-1",
+    "caption": "Perumal Peak",
+    "author": "Challiyan",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Perumal_Peak.jpg",
+    "status": "unverified"
+   }
+  ]
+ }
+}

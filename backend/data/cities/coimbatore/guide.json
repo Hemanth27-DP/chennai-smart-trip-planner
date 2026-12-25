@@ -1,0 +1,231 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "coimbatore-adiyogi": {
+   "youtube_embed_id": {
+    "value": "s2vpNDxPKdM",
+    "status": "unverified",
+    "title": "Adiyogi Shiva Statue | Isha Foundation | Complete Guide | Coimbatore | Tamil Nadu | 4K",
+    "channel": "Chiku The Explorer"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Adiyogi Shiva bust is a 34-metre-tall (112 ft), 45-metre-long (147 ft) and 25-metre-wide (82 ft) steel bust of Shiva with Thirunamam at Coimbatore, Tamil Nadu. It is recognized by the Guinness World Records as the \"Largest Bust Sculpture” in the world. Designed by Sadhguru, the founder and head of the Isha Foundation, the statue weighs around 500 tonnes (490 long tons; 550 short tons).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adiyogi_Shiva_bust",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஆதியோகி  சிலை  தமிழ்நாடு மாநிலத்தில்  கோயம்புத்தூருக்கு அருகில் அமைந்துள்ளது. இச்சிலை 112 அடி (34 மீ) உயரம் கொண்டது. ஈஷா அறக்கட்டளை நிறுவனர் சத்குரு ஜக்கி வாசுதேவால் வடிவமைக்கப்பட்டது. இது 500 டன்கள் (490 நீண்ட டன்; 550 குறுகிய டன்) கொண்ட அடித்தளத்துடன் கட்டப்பட்டது. இச்சிலை யோகா மேம்பாட்டுக்காகவும்,  எழுச்சிக்காகவும் கட்டமைக்கப்பட்டது. ஆதியோகி என்று பெயரிடப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%86%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AF%8B%E0%AE%95%E0%AE%BF_%E0%AE%9A%E0%AE%BF%E0%AE%B5%E0%AE%A9%E0%AF%8D_%E0%AE%9A%E0%AE%BF%E0%AE%B2%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "आदियोगी शिव प्रतिमा, शंकर की ११२ फ़ीट की ऊँची प्रतिमा है जो कोयम्बटूर में वर्ष २०१७ में स्थापित की गयी थी। इसकी अभिकल्पना (डिजाइन) सद्गुरु जग्गी वासुदेव ने की है। सद्गुरु का विचार है कि यह प्रतिमा योग के प्रति लोगों में प्रेरणा जगाने के लिये हैं, इसीलिये इसका नाम 'आदियोगी' (=प्रथम योगी) है। शिव को योग का प्रवर्तक माना जाता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80_%E0%A4%B6%E0%A4%BF%E0%A4%B5_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AE%E0%A4%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-perur-temple": {
+   "scripts": {
+    "en": {
+     "text": "Perur Pateeswarar Temple is a Hindu temple dedicated to Lord Shiva located at Perur, in western part of Coimbatore in state of Tamil Nadu in India. The temple was built by Karikala Chola in 2nd century CE. The temple is located on the bank of the Noyyal River and has been patronized by poets like Arunagirinathar and Kachiappa Munivar. Patteeswarar (Shiva) is the presiding deity of this temple together with his consort Pachainayaki (Parvati). The main deity is a Swayambu Lingam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Perur_Pateeswarar_Temple,_Coimbatore",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பேரூர் பட்டீசுவரர் கோயில் (ஆங்கிலம்: Perur Pateeswarar Temple) இந்தியாவின் தமிழ்நாடு மாநிலம் கோயம்புத்தூர் மாவட்டத்தில் பேரூரில் அமைந்து இருக்கும் ஒரு  சைவ சமய கோயில் ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%80%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "पेरूर पाटेश्वरर मंदिर तमिल नाडु, भारत के पेरूर शहर में स्थित एक हिन्दू मंदिर है। इस मंदिर का निर्माण दूसरी शताब्दी ई. में करिकाल द्वारा हुआ था।पेरूर पाटेश्वरर मंदिर नोय्यल नदी के तट पर स्थित है और उसके मुख्य देवताओं हैं शिव और पार्वती।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%87%E0%A4%B0%E0%A5%82%E0%A4%B0_%E0%A4%AA%E0%A4%BE%E0%A4%9F%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%B0_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-marudamalai": {
+   "scripts": {
+    "en": {
+     "text": "The Marudhamalai Murugan Temple, or the Maruthamalai Marudhachalamurthy Temple, is a 12th-century hill temple situated in Coimbatore, Tamil Nadu, India. Built by Tamil kings during the Sangam period as indicated in the Purananuru, the temple is dedicated to Murugan, a form of Kartikeya. It is traditionally regarded to be the seventh in the list of the Six Abodes of Murugan.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Maruthamalai_Marudhachalamurthy_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மருதமலை முருகன் கோயில், அல்லது மருதாசலமூர்த்தி கோவில் (Maruthamalai Marudhachalamurthy Temple), கோயம்புத்தூரிலிருந்து 15 கி.மீ. தொலைவிலுள்ள மருதமலை மேல் அமைந்துள்ளது. மருத மலைமேல் அமைந்துள்ளதால் \"மருதன்\" என்றும் அருணகிரிநாதரால் திருப்புகழில் பாடப்பெற்ற தலமிது. இக்கோவிலின் முதன்மைக் கடவுளான முருகன், இங்கு சுப்பிரமணிய சுவாமி என்றும் தண்டாயுதபாணி என்றும் மருதாசலமூர்த்தி (மருதன்) என்றும் அழைக்கப்படுகிறார். மருதமலையின் அடிவாரத்தில் தான்தோன்றி விநாயகர் என்ற ஒரு சிறிய விநாயகர் கோயிலும் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%B0%E0%AF%81%E0%AE%A4%E0%AE%AE%E0%AE%B2%E0%AF%88_%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "मरुधमलाई मुरुगन मंदिर भारत के तमिल नाडु राज्य का एक लोकप्रिय पहाड़ी हिन्दू मंदिर है। पुरनाणूरु के अनुसार, इसका निर्माण 12वीं शताब्दी में संगम काल के समय हुआ था और मुख्य देवता मुरुगन है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B0%E0%A5%81%E0%A4%A7%E0%A4%AE%E0%A4%B2%E0%A4%BE%E0%A4%88_%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%97%E0%A4%A8_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-eachanari-temple": {
+   "scripts": {
+    "en": {
+     "text": "Eachanari Vinayagar Temple is a temple dedicated to Hindu god Vinayagar, situated in the village Eachanari near Coimbatore, Tamil Nadu, India. The temple is situated about 12 km from the city of Coimbatore on NH 209.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Eachanari_Vinayagar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஈச்சனாரி விநாயகர் கோயில் (Eachanari Vinayagar Temple) தமிழ்நாட்டில் கோயம்புத்தூரருகே ஈச்சனாரியில் அமைந்துள்ள ஒரு இந்துக் கோயிலாகும். இக்கோயிலின் முதன்மைக் கடவுள் பிள்ளையார் ஆவார். கோயம்புத்தூரிலிருந்து பொள்ளாச்சி செல்லும் தேசிய நெடுஞ்சாலையோரம்  (சாலை எண் 209 - பழைய எண்ணிடல்)  கிட்டத்தட்ட 10 கி.மீ. தொலைவில் இக்கோயில் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%88%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%A9%E0%AE%BE%E0%AE%B0%E0%AE%BF_%E0%AE%B5%E0%AE%BF%E0%AE%A8%E0%AE%BE%E0%AE%AF%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-gedee-car-museum": {
+   "scripts": {
+    "en": {
+     "text": "Gedee Car Museum is a private vintage car museum in Coimbatore, India. It is part of the GD Museums complex, which also includes the GD Science Museum (established in 1950) and the Experimenta Science Centre (established in 2023).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gedee_Car_Museum",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஜி. டி. கார் அருங்காட்சியகம் (Gedee Car Museum) என்பது தமிழ்நாட்டின் கோயமுத்தூர் நகரில்  அவினாசி சாலையில் ஜி.டி. நாயுடு அறக்கட்டளையால் துவக்கி நடத்தப்பட்டுவரும் விலை மதிப்புள்ள பழம்பெரும் கார்களுக்கான அருங்காட்சியகம் ஆகும். இங்கு சுமார் 60 பழங்காலக் கார்கள் காட்சிப்படுத்தப்பட்டுள்ளன. மேலும் இங்கு பெரியார் ஈ.வெ.ரா. தனது சுற்றுப் பயணத்துக்கு பயன்படுத்திய படுக்கை வசதியுடன் கூடுய  வாகனம், ஜி.டி. நாயுடுவின் யுனைடெட் மோட்டார் சர்வீஸ் நிறுவனம் சார்பில் கோவையில் இருந்து பழனிக்கு இயக்கி வந்த ஒரு பேருந்து போன்றவை இடம் பெற்றுள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9C%E0%AE%BF._%E0%AE%9F%E0%AE%BF._%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-gass-museum": {
+   "scripts": {
+    "en": {
+     "text": "Gass Forest Museum is a government run natural history museum situated at Coimbatore, Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gass_Forest_Museum",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "காசு வன அருங்காட்சியகம் அல்லது காஸ் வன அருங்காட்சியகம் தமிழ்நாடு, கோயமுத்தூர் நகரில் நடுவண் அரசினால் நிருவகிக்கப்படும் ஒரு இயற்கை வரலாறு அருங்காட்சியகம்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%9A%E0%AF%81_%E0%AE%B5%E0%AE%A9_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-tnau": {
+   "scripts": {
+    "en": {
+     "text": "Tamil Nadu Agricultural University (TNAU) is the state owned Public agricultural university of Tamil Nadu headquartered in Coimbatore, Tamil Nadu, India. It is the first State Agriculture University (SAU) of India to be recognised by the Indian Council of Agricultural Research (ICAR).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tamil_Nadu_Agricultural_University",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தமிழ்நாடு வேளாண்மைப் பல்கலைக்கழகம் (English: Tamil Nadu Agricultural University) என்பது தமிழ்நாடு மாநிலத்தின்   பொது வேளாண்மை பல்கலைக்கழகமாகும். இதன் தலைமையகம் கோயமுத்தூரில் அமைந்துள்ளது. இப்பல்கலைக்கழகமே இந்திய வேளாண் ஆராய்ச்சிக் குழுமத்தால் (ICAR) அங்கீகரிக்கப்பட்ட முதல் பல்கலைக்கழகம் என்பதும் குறிப்பிடத்தக்கது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81_%E0%AE%B5%E0%AF%87%E0%AE%B3%E0%AE%BE%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AF%88%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AE%B2%E0%AF%8D%E0%AE%95%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B4%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तमिलनाडु कृषि विश्‍वविद्यालय कोयंबटूर, तमिल नाडु में स्थित है। यह वहां के रोचक पर्यटक स्थलों में से एक है। रेलवे स्टेशन से पांच किलोमीटर दूर स्थित यह विश्‍वविद्यालय एशिया के सर्वश्रेष्ठ कृषि विश्‍वविद्यालयों में से एक है। यहां का मुख्य आकर्षण यहां का जैविक उद्यान है। करीब 300 हैक्टेयर में फैले इस उद्यान में विविध प्रजाति के पेड़-पौधों का अच्छा संग्रह है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%AE%E0%A4%BF%E0%A4%B2_%E0%A4%A8%E0%A4%BE%E0%A4%A1%E0%A5%81_%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-siruvani": {
+   "scripts": {
+    "en": {
+     "text": "Siruvani Waterfalls (and the dam named after it) is located 36 km (22 mi) west of Coimbatore in the Western Ghats in India. The reservoir at Siruvani was built by the Indian government for Tamil Nadu, and funded by the Tamil Nadu government, to meet the drinking water requirements of Coimbatore. The gateways on either side of the road across the dam showcase typical Kerala and Tamil architectural styles. Siruvani is also home to indigenous tribes like the Mudugar and Irulas. The area has become a popular spot for ecotourism.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Siruvani_Waterfalls",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சிறுவாணி அருவி என்பது தற்போது கோவை குற்றாலம் என அழைக்கப்படுகிறது. சுமார் 20 மீட்டர் உயரம் கொண்ட இரண்டடுக்கு அருவியாகும் இது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%B1%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%A3%E0%AE%BF_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-ukkadam-lake": {
+   "scripts": {
+    "en": {
+     "text": "Ukkadam Lake (Tamil: Ukkadam Periyakulam) is a lake in Ukkadam, Coimbatore, South India. It is spread over an area of 1.295 km2 (0.500 sq mi) and has an average depth of 5.82 m (19.1 ft). In 2010, the lake was taken over by Coimbatore Corporation on a 90-year lease from the Public Works Department of the Government of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ukkadam_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "உக்கடம் பெரியகுளம் (Ukkadam Lake) என்பது தமிழ்நாட்டின், கோயம்புத்தூரின் உக்கடத்தில் உள்ள ஒரு ஏரி ஆகும். இந்த ஏரி 1.295 km2 (0.500 sq mi) பரப்பளவில் உள்ளது. இதன் சராசரி ஆழம் 5.82 m (19.1 அடி). 2010-ஆம்  ஆண்டு இந்த ஏரியைப் பொதுப்பணித்துறையிடமிருந்து கோயம்புத்தூர் மாநகராட்சி 90 ஆண்டு கால குத்தகைக்கு எடுத்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%89%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%9F%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-valankulam-lake": {
+   "scripts": {
+    "en": {
+     "text": "Valankulam Lake is one of the lakes in Coimbatore, South India. It is situated between Trichy Road and Sungam bypass road connecting with Ukkadam A railway track connecting Coimbatore Junction and Podanur passes over the lake. Various birds including little grebes and purple moorhen can be seen in this lake.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Valankulam_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வாலாங்குளம் தமிழகத்தின் கோவை நகரில் உள்ள பெரிய ஏரிகளுள் ஒன்று. இது உக்கடத்தில் இருந்து ராமநாதபுரம் பகுதி வரை பரந்துள்ளது. இதன் நீராதாரம் நொய்யல் ஆறு ஆகும். ஏறக்குறைய 160 ஏக்கர் பரப்பளவு கொண்டது. கோவை பாலக்காடு இருப்புப்பாதை இக்குளத்தின் ஊடாகச் செல்கிறது. இதன் ஒரு புறம் பாலக்காடு புறவழிச்சாலையும் மறுபுறம் திருச்சி சாலையும் செல்கின்றன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BE%E0%AE%B2%E0%AE%BE%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-singanallur-lake": {
+   "scripts": {
+    "en": {
+     "text": "Singanallur Lake is a lake in Singanallur, Coimbatore, South India. It is spread over an area of 1.153 km2 (0.445 sq mi) and has an average depth of 4.25 m (13.9 ft). It is one of the 9 large lakes in the city.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Singanallur_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சிங்காநல்லூர் குளம் என்றழைக்கப்படும் சிங்காநல்லூர் ஏரி தமிழகத்தின் கோவை நகரில் உள்ள பெரிய ஏரிகளுள் ஒன்று. சுமார் 288 ஏக்கர் பரப்பளவில் சோழர் ஆட்சிக்காலத்தில் அமைக்கப்பட்ட இந்தக் குளம் கோவையின் சிங்காநல்லூர் பகுதியில் அமைந்துள்ளது. இங்கு நீர்க்காக்கை, நாமக்கோழி போன்ற பறவைகள் காணப்படுகின்றன. அக்டோபர் மாதத்தில் கூழைக்கடாப் பறவைகளும் வருகின்றன. 110-இற்கும் அதிகமான பறவையினங்கள் இங்கு காணப்பட்டதாகப் பதிவு செய்யப்பட்டுள்ளது. இங்கு 2017 ஆண்டுவரை 10 ஆண்டுகளுக்கும் மேலாக நடைபெற்ற ஆய்வில் இந்தக் குளம் அமைந்துள்ள பகுதியில் தாவரங்கள், பறவைகள் உள்ளிட்ட 720 வகையான பல்லுயிர்கள் நிறைந்திருப்பது தெரிய வந்துள்ளது. குறிப்பாக 396 வகை தாவரங்கள், 160 வகையான பறவைகள், 62 வகையான பட்டாம்பூச்சிகள், 22 வகையான பாலூட்டிகள் எனப் பல்வேறு உயிரினங்கள் இந்தக் குளத்தை நம்பி உயிர் வாழ்வதாக ஆவணப்படுத்தப்பட்டுள்ளது. மிக முக்கியமாக 200 வகையான மூலிகைச் செடிகள், வெளிநாட்டுப் பறவையினங்கள் ஆகியவற்றுக்குச் சிங்காநல்லூர் குளம் அடைக்கலம் கொடுக்கும் இடமாக உள்ளது. பல்லுயிர் பெருக்கத்தின் முன்மாதிரியாகத் திகழும் சிங்காநல்லூர் குளம் தமிழகத்தின் முதல் நகர்ப்புறப் பல்லுயிர் பாதுகாப்பு மண்டலமாக அறிவிக்கப்பட்டுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-kovai-kondattam": {
+   "scripts": {
+    "en": {
+     "text": "Kovai Kondattam is a water theme park 2 km away from Perur Pateeswarar Temple on Siruvani Main Road and around 9.5 km from Coimbatore city. It is operated by Kovai Kondattam Amusement Park Pvt Ltd and features various attractions and facilities aimed at providing entertainment and leisure.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kovai_Kondattam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கோவைக் கொண்டாட்டம் (Kovai Kondattam) என்பது தமிழ்நாட்டின் கோயமுத்தூரின் பேரூரில் உள்ள ஒரு பொழுது போக்குப் பூங்கா ஆகும். இந்தப் பூங்காவில் தண்ணீர் நடனம், அலை குளம், மோது கார்கள், மலை ஏற்றம், காணொளிக் கூடம் போன்ற பொழுதுபோக்கு வசதிகள் உள்ளன. பூங்கா நிர்வாகத்தால் பிறந்த நாள், திருமணம், ஆண்டு நிறைவு கொண்டாட்டம் போன்ற விழாக் கொண்டாட்டங்களுக்கு வசதிகள் செய்யப்படுகிறது. இங்கு நேரடி நிகழ்ச்சிகள் நடத்த ஒரு அரங்கு உள்ளது. இந்த பொழுதுபோக்குப் பூங்காவை நடிகர் விஜய் திறந்து வைத்தார்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8A%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-black-thunder": {
+   "scripts": {
+    "en": {
+     "text": "Black Thunder Theme Park (P) Ltd is a theme park in Tamil Nadu, India. It is located on the National Highway (Mettupalayam-Ooty) on the foothills of Nilgiris. It is situated in Coimbatore city, 40 km north of the city and occupies an area of about 60 acres (24 ha). The nearest airport is in Coimbatore and the nearest railway station is at Mettupalayam.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Black_Thunder_(theme_park)",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பிளாக் தண்டர் (Black Thunder) என்பது தமிழ்நாட்டில்,  நீலகிரிக்கு அருகிலுள்ள மேட்டுப்பாளையத்தில் அவினாசி சாலையில் அமைந்துள்ள நீர் விளையாட்டுப் பூங்கா ஆகும். இது கோயமுத்தூரில் இருந்து வடக்கில் 40.கி.மீ தொலைவில் சுமார் 75 ஏக்கர் பரப்பளவில் 49 விளையாட்டுக்களுடன் அமைந்துள்ளது. இவ்விளையாட்டுகளில் மலைச் சறுக்கு, வன ஆற்றுச் சவாரி போன்றவை குறிப்பிடத்தக்க அம்சங்களாகும். இந்த பூங்காவில் ஒரு உணவகமும் செயல்பட்டு வருகிறது. இதில் நுழைவுக்கட்டணம் ஒரு நபருக்கு வயது வந்தவர்களுக்கு 690/-, குழந்தைகளுக்கு (3 முதல் 10 வயது) 590/-, பள்ளி மாணவர்களுக்கு 390/-, கல்லூரி மாணவர்களுக்கு 490/- ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%BF%E0%AE%B3%E0%AE%BE%E0%AE%95%E0%AF%8D_%E0%AE%A4%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D_(%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE)",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-brookefields": {
+   "scripts": {
+    "en": {
+     "text": "Brookefields is a shopping mall located on Brookebond Road (Krishnasamy Road) in Coimbatore, India. It was opened in May 2009. The mall has outlets from major clothing and apparel brands, a six-screen multiplex cinema, and a food court serving multi-cuisine dishes.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Brookefields_Mall",
+     "status": "unverified"
+    }
+   }
+  },
+  "coimbatore-fun-republic": {
+   "scripts": {
+    "en": {
+     "text": "Fun Republic Mall is a shopping mall in Peelamedu, Coimbatore, India. This shopping mall was inaugurated on 19 August 2012 and Managed by E-city Ventures which is part of the Essel Group. It is located on the arterial Avinashi Road on a 3.5-acre site, with 6 levels and a total area of 3.25 lakh sq.ft. Shoppers Stop is its anchor store and occupies over 79,000 sq. ft. The mall also features a five screen multiplex operated by Cinépolis theatre with a capacity of 1,119 seats, and a McDonald's restaurant spread over 3,470 sq. ft on two floors in addition to its food court.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Fun_Republic_Mall_(Coimbatore)",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

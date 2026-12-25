@@ -1,0 +1,295 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "ooty-lake": {
+   "youtube_embed_id": {
+    "value": "a1C9bjYH7o0",
+    "status": "unverified",
+    "title": "Driver's Eye View (India) - Ooty Lake Mini Train - Botanical Gardens, Street Market & a Tea Factory",
+    "channel": "Timsvideochannel1"
+   },
+   "scripts": {
+    "en": {
+     "text": "Ooty lake is an artificial lake near Ooty in the Nilgiris district of Tamil Nadu, India. It covers an area of 26 hectares (64 acres). The boathouse on the lake is a major tourist attraction.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ooty_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஊட்டி ஏரி (Ooty lake) என்பது தமிழ்நாட்டின் நீலகிரி மாவட்டம்,  உதகமண்டலத்தில் உள்ள ஒரு ஏரி ஆகும். இது 65 ஏக்கர் பரப்பளவில் அமைந்துள்ளது. இந்த ஏரியில் படகு இல்லம் உள்ளது. இந்த ஏரியில் சுற்றுலா பயணிகள் படகு பயணம் செய்ய ஏற்பாடு செய்யப்பட்டுள்ளது. இந்த ஏரி உதகமண்டலத்தின் முதன்மை சுற்றுலாத் தலமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%8F%E0%AE%B0%E0%AE%BF",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "ऊटी झील तमिल नाडु के नीलगिरि जिले की एक झील हैं। यह झील 2.5 किमी लंबी है। यहां आने वाले पर्यटक बोटिंग और मछली पकड़ने का आनंद ले सकते हैं। मछलियों के लिए चारा खरीदने से पहले आपके पास मछली पकड़ने की अनुमति होनी चाहिए। यहां एक बगीचा और जेट्टी भी है। इन्हीं विशेषताओं के कारण प्रतिवर्ष 12 लाख दर्शक यहां आते हैं। बोटिंग का समय: सुबह 8 बजे-शाम 6 बजे तक",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%8A%E0%A4%9F%E0%A5%80_%E0%A4%9D%E0%A5%80%E0%A4%B2",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-botanical-garden": {
+   "youtube_embed_id": {
+    "value": "bC9AYPJvVAc",
+    "status": "unverified",
+    "title": "Ooty - POV Tour of  Nilgiri Mountain Railway toy train and Botanical Garden |  #travel #india",
+    "channel": "The Parekh Show"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Government Botanical Garden is a botanical garden in Udhagamandalam, near Coimbatore (Ooty), Tamil Nadu state, India laid out in 1848. The gardens, divided into several sections, cover an area of around 22 hectares (54 acres), and lie on the lower slopes of Doddabetta peak. The garden has a terraced layout. It is maintained by the Tamil Nadu Horticulture Department.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Botanical_Garden",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஊட்டி தாவரவியல் பூங்கா (Ooty Botanical Gardens) தமிழ்நாடு மாநிலத்தில் நீலகிரி மாவட்டத்தில் உதகமண்டலம் என்னும் ஊட்டியில் அமைந்துள்ளது. இப்பூங்கா 1847 ஆம் ஆண்டு உருவாக்கப்பட்டது. இது 22 எக்டேர் பரப்பில் பல பிரிவுகளாக அமைந்துள்ளது. இதன் அருகில் தொட்டபெட்டா சிகரம்  2,623 மீட்டர்கள் உயரத்தில் அமைந்துள்ளது. ஆனால் ஊட்டி தாவரவியல் பூங்காவின் உயரம் கடல் மட்டத்திலிருந்து 2,250 முதல் 2,500 மீட்டர்கள் வரை இருக்கும். இப்பூங்கா தமிழ்நாடு தோட்டக்கலை வளர்ச்சி முகமையால் பராமரிக்கப்படுகிறது. இங்கு வருடத்திற்கு 140 செ,மீ மழை பெய்யும். இங்கு கூடிய வெப்பநிலை 28 °C ஆகவும் குறைந்த வெப்பநிலை 0 °C ஆகவும் காணப்படுகின்றது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%A4%E0%AE%BE%E0%AE%B5%E0%AE%B0%E0%AE%B5%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "सरकारी वनस्पति उद्यान, भारत के तमिलनाडु राज्य, कोयंबटूर (ऊटी) के पास, उधगमंडलम में एक वनस्पति उद्यान है, जिसे 1848 में बनाया गया था।यह समुद्र तल से 2250-2500 मीटर की ऊँचाई पर पहाड़ी की ढलान पर चढ़ता है। उद्यान की जलवायु समशीतोष्ण है, जिसमें औसतन 140 सेमी वर्षा होती है, जिसमें से अधिकांश दक्षिण-पश्चिम मानसून के दौरान होती है, जिसमें नवंबर से फरवरी तक ठंडी रातें होती हैं। अधिकतम और न्यूनतम तापमान क्रमशः 28°C और 0°C हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80_%E0%A4%B5%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%A4%E0%A4%BF_%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8,_%E0%A4%8A%E0%A4%9F%E0%A5%80",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-mountain-railway": {
+   "youtube_embed_id": {
+    "value": "xImNjttQWhU",
+    "status": "unverified",
+    "title": "Taking the Nilgiri Mountain Railway Toy Train to Ooty | Ooty Lake, Botanical Gardens, Moddys",
+    "channel": "Antarik Anwesan"
+   },
+   "scripts": {
+    "en": {
+     "text": "The Nilgiri Mountain Railway (NMR), colloquially called the \"Toy Train\" by locals, is a 1,000 mm (3 ft 3+3⁄8 in) metre gauge railway in Nilgiris district, Tamil Nadu, India, built by the British in 1908. The railway is operated by the Southern Railway and is the only rack railway in India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "நீலகிரி மலை தொடர்வண்டிப் போக்குவரத்து (Nilgiri Mountain Railway)  1,000 மில்லிமீட்டர் (3 அடி 3 3⁄8 அங்குலம்) அளவு கொண்ட குறுகியப் பாதை வகை இரயில் போக்குவரத்து ஆகும். 1908 ஆம் ஆண்டு ஆங்கிலேயர்கள் இப்பாதையை உருவாக்கினார்கள் . தெற்கு இரயில்வே இப்பாதையில் தொடருந்துகளை இயக்குகிறது . இந்தியாவிலுள்ள ஒரே பற்சக்கர இருப்புப்பாதை தொடர்வண்டி நீலகிரி மலை தொடர்வண்டி மட்டுமேயாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%B2%E0%AE%95%E0%AE%BF%E0%AE%B0%E0%AE%BF_%E0%AE%AE%E0%AE%B2%E0%AF%88_%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "नीलगिरि पर्वतीय रेल (अंग्रेजी:Nilgiri Mountain Railway; तमिल: நீலகிரி மலை ரயில்), भारत के राज्य तमिलनाडु में स्थित एक रेल प्रणाली है, जिसे 1908 में ब्रिटिश राज के दौरान बनाया गया था। शुरूआत में इसका संचालन मद्रास रेलवे द्वारा किया जाता था। इस रेलवे का परिचालन आज भी भाप इंजनों द्वारा किया जाता है। नीलगिरि पर्वतीय रेल, नवगठित सलेम मण्डल के अधिकार क्षेत्र में आता है। जुलाई 2005 में यूनेस्को ने नीलगिरि पर्वतीय रेल को दार्जिलिंग हिमालयी रेल के विश्व धरोहर स्थल के एक विस्तार के रूप में मान्यता दी थी और तब से इन्हें संयुक्त रूप से \"भारत की पर्वतीय रेल\" के नाम से जाना जाता है। इसे यह मान्यता मिलने के बाद इसकी आधुनिकीकरण की योजना का परित्याग कर दिया गया। पिछले कई वर्षों से कुन्नूर और उदगमंडलम के बीच के खंड पर भाप के इंजनों के स्थान पर लिए डीजल इंजनों का प्रयोग किया जा रहा है। स्थानीय लोगों और पर्यटकों ने इस खंड पर एक बार फिर से भाप इंजनों द्वारा रेलगाड़ी चलाने की मांग की है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%80%E0%A4%B2%E0%A4%97%E0%A4%BF%E0%A4%B0%E0%A4%BF_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%B0%E0%A5%87%E0%A4%B2",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-rose-garden": {
+   "scripts": {
+    "en": {
+     "text": "The Government Rose Garden (formerly known as the Jayalalithaa Rose Garden, Centenary Rose Park and Nootrandu Roja Poonga) is situated on the slopes of Elk Hill in Vijayanagaram of Ooty town in Tamil Nadu, India at an altitude of 2200 meters.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Rose_Garden",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அரசு ரோசாத் தோட்டம் (Government Rose Garden) இந்தியாவின் தமிழ்நாட்டிலுள்ள நீலகிரி மாவட்டம் உதகமண்டலத்தில் அமைந்துள்ள ஒரு ரோசாப்பூ பூங்காவாகும். முன்னதாக இப்பூங்கா செயலலிதா ரோசாத் தோட்டம், சென்டினரி ரோசாப் பூங்கா, நூற்றாண்டு ரோசாப் பூங்கா என்று பல பெயர்களாலும் அறியப்பட்டது . ஊட்டி நகரின் விசயநகரம் என்ற பகுதியிலுள்ள எல்கு மலைச்சரிவில் கடல் மட்டத்திலிருந்து 2200 மீட்டர் உயரத்தில் இந்த ரோசாப் பூங்கா அமைந்துள்ளது .",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%B0%E0%AE%9A%E0%AF%81_%E0%AE%B0%E0%AF%8B%E0%AE%9A%E0%AE%BE%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AF%8B%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D,_%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-doddabetta": {
+   "scripts": {
+    "en": {
+     "text": "Doddabetta (IPA: [d̪oɖːɐbeʈːɐ]) is the highest mountain in the Nilgiri Mountains at 2,637 metres (8,652 ft). There is a reserved forest area around the peak. It is 9 km (5.6 mi) from Ooty, on the Ooty-Kotagiri Road in the Nilgiris District of Tamil Nadu, India. It is a popular tourist attraction with road access to the summit. It is the third highest peak in South India next to Anamudi and Meesapulimala. The peaks Hecuba (2,375 m (7,792 ft)), Kattadadu (2,418 m (7,933 ft)) and Kulkudi (2,439 m (8,002 ft)) are the three closely linked summits in the west of the Doddabetta range near to Udagamandalam. The word Doddabetta is derived from either Kannada or Badaga, meaning 'big hill' in both the languages.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Doddabetta",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "दोड्डबेट्ट भारत के पश्चिमी घाट की पर्वतमाला का एक पर्वत है। यह तमिलनाडु राज्य के नीलगिरि जिले में नीलगिरि पर्वत की सबसे ऊँची तथा हिमालय के दक्षिण में स्थित सभी पर्वतों से ऊँची चोटी है। यह चोटी समुद्र तल से 2637 मीटर ऊपर है। घाटियों में इसी ढालों पर सिनकोना के सरकारी बागान हैं। इसकी चोटी पर मौसम विज्ञान वेधशाला भी है। यह चोटी ऊटी से केवल 10 किलोमीटर दूर है इसलिए यहां आसानी से पहुंचा जा सकता है। यहां से घाटी का नजारा अदभुत दिखाई पड़ता है। लोगों का कहना है कि जब मौसम साफ होता है तब यहां से दूर के इलाके भी दिखाई देते हैं जिनमें कोयंबटूर के मैदानी इलाके भी शामिल हैं।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%8B%E0%A4%A1%E0%A5%8D%E0%A4%A1%E0%A4%AC%E0%A5%87%E0%A4%9F%E0%A5%8D%E0%A4%9F",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-st-stephens-church": {
+   "scripts": {
+    "en": {
+     "text": "St. Stephen's Church is located on the road to Mysore in Ooty, in the state of Tamil Nadu, India. It is one of the oldest churches in the Nilgiris district.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Udhagamandalam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தூய ஸ்தேவானின் ஆலயம் இந்தியாவில் உள்ள தமிழ்நாட்டில் மைசூர் – ஊட்டி செல்லும் பாதையில் அமைந்துள்ளது. நீலகிரி மாவட்டத்தில் உள்ள பழைய தேவாலயங்களில் இதுவும் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AF%82%E0%AE%AF_%E0%AE%B8%E0%AF%8D%E0%AE%A4%E0%AF%87%E0%AE%B5%E0%AE%BE%E0%AE%A9%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%86%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-holy-trinity-church": {
+   "scripts": {
+    "en": {
+     "text": "Holy Trinity Church is located in Ooty (Ootacamund), in the state of Tamil Nadu. It is one of the oldest landmarks in Ooty. The building was initially used by Indian Christians as a place of worship on Sundays and used as a school during weekdays. It became a dedicated church from 1858.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பரிசுத்த திரித்துவ தேவாலயம் (Holy Trinity Church) இந்தியாவில் தமிழ்நாட்டில் உள்ள உதகமண்டலத்தில் அமைந்து உள்ளது. இது ஊட்டியின் மிகப் பழைய நிலக்குறி அல்லது அடையாளம் ஆகும். இந்த கட்டிடம் ஆரம்ப காலங்களில் ஞாயிற்றுக் கிழமைகளில் தேவாலயம் ஆகவும் மற்ற நாட்களில் பள்ளி ஆகவும் செயல்பட்டு வந்தது. 1858 இல் இருந்து இது தேவாலயம் ஆக மட்டும் செயல்பட்டு வருகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%B0%E0%AE%BF%E0%AE%9A%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B5_%E0%AE%86%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-stone-house": {
+   "scripts": {
+    "en": {
+     "text": "Stone House was the first bungalow constructed in Ooty, India.  It was built by John Sullivan and was called Kal Bangala by the tribals (Kal means stone in Tamil).  Today, it is the official residence of the Principal of the Government Arts College, Ooty. The tree in front of the bungalow is known as the Sullivan's oak.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Stone_House,_Ooty",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கல் வீடு (Stone House) இந்தியாவின் தமிழ்நாட்டிலுள்ள ஊட்டியில் கட்டப்பட்ட முதலாவது பங்களாவாகும். சான் சல்லிவன் என்ற பிரித்தானிய அரசின் கோயம்பத்தூர் மாவட்ட ஆட்சியாளர் இவ்வீட்டைக் கட்டினார். ஊட்டி பழங்குடியினர் இவ்வீட்டைக் கல் பங்களா என்று அழைத்த காரணத்தால் இப்பெயர் வந்த்து. இன்று ஊட்டி அரசினர் கலைக்கல்லூரியின் முதல்வர் தங்குவதற்கான அதிகாரப்பூர்வமான குடியிருப்பாக இவ்வீடு உள்ளது . வீட்டின் முன்புறத்தில் வளர்ந்திருக்கும் மரம் சல்லிவன் ஓக் மரம் என்று அறியப்படுகிறது .",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8A%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%BF_%E0%AE%95%E0%AE%B2%E0%AF%8D_%E0%AE%B5%E0%AF%80%E0%AE%9F%E0%AF%81",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-fernhills-palace": {
+   "scripts": {
+    "en": {
+     "text": "Fernhill Palace was the erstwhile summer residence of the Maharaja of Mysore. The first Fernhills bungalow was built in 1851 as a private residence in the hill station Ooty in the Indian state of Tamil Nadu. In the 1990s, Fernhill Palace became a heritage hotel and today it is considered a luxury resort, attracting visitors from around the world. The palace resembles a Swiss Chalet with its carved wooden bargeboards and ornamental cast iron. The palace grounds with its manicured gardens, firs and cedars accentuate the alpine look of the place. There is a church-like indoor badminton court on the grounds.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Fernhills_Palace",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பர்ன்கில்சு அரண்மனை (Fernhill Palace) மைசூர் மகாராசாவின் கோடைகால இல்லமாக  இருந்தது. 1844 ஆம் ஆண்டில் இந்திய மாநிலமான தமிழ்நாட்டின் மலைப்பகுதி ஊட்டியில் தனியார் இல்லத்தில் முதல் பர்ன்ஹில் அரண்மனை கட்டப்பட்டது. இந்த அரண்மனை சுவிட்சர்லாந்து வயல் வீடு குடிலின் தோற்றத்தை ஒத்திருக்கிறது. அதன் செதுக்கப்பட்ட மரப் பர்போபோர்டுகள் மற்றும் அலங்கார நடிகர்கள் அதை அந்த தோற்றத்தை வெளிப்படுத்துகிறார்கள். அரண்மனை மைதானம், அதன் அழகுபடுத்தப்பட்ட தோட்டங்கள், ஃபிர்ம்ஸ் மற்றும் தேவதாரு வகை மரங்கள் ஆகியவை  இந்த இடத்திற்கு ஆல்ப்சு மலை சார்ந்த தோற்றத்தை கொடுக்கிறது. மைதானத்தில் பூப்பந்தாட்ட அரங்கம்   போன்ற தோற்றத்தில் ஒரு  தேவாலயம் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%B0%E0%AF%8D%E0%AE%A9%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AF%8D%E0%AE%9A%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-kamaraj-sagar": {
+   "scripts": {
+    "en": {
+     "text": "The Kamaraj Sagar Dam (also known as Sandynalla reservoir) is in the Nilgiris district of Tamil Nadu state in India. It is located at a distance of 10 km from the Ooty bus stand. It is a picnic spot and a film shooting spot on the slopes of the Wenlock Downs. The dam's storage capacity is 26.6 million cubic meters(MCM) or 0.94 tmc ft.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kamaraj_Sagar_Dam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "காமராஜ் சாகர் அணை (Kamaraj Sagar Dam) (சாந்தி நல்லா நீர்த்தேக்கம் எனவும் அழைக்கப்படுகிறது) என்பது தமிழ்நாட்டின் நீலகிரி மாவட்டத்தில் உள்ள ஓர் அணையாகும். இது ஊட்டிப் பேருந்து நிலையத்தில் இருந்து 10 கி.மீ. தொலைவில் கூடலூர் சாலையில் அமைந்துள்ளது. இது சுற்றுலாத்தலங்களில் ஒன்றாகவும், திரைப்படப் படப்பிடிப்புகள் நடக்கும் இடமாகவும் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%AE%E0%AE%B0%E0%AE%BE%E0%AE%9C%E0%AF%8D_%E0%AE%9A%E0%AE%BE%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%A3%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-pykara": {
+   "scripts": {
+    "en": {
+     "text": "The Pykara is a river 19 kilometres (12 mi) from Ooty in the Indian State of Tamil Nadu with a village by the same name nearby. The Pykara River is considered very sacred by the Todas. It rises at Mukurthi peak, flows northwards, and then turns to the west after reaching the edge of the plateau. The river flows through Mukurthi, Pykara and Glenmorgan dams, and forms part of an important hydro-electric power project. It is a tributary of the Moyar River, which in turn is a tributary of the Bhavani River, which itself is a tributary of the Kaveri River.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pykara",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பைக்காரா ஆறு உதகமண்டலம் அருகேயுள்ள பைக்காரா என்ற ஊரில் உற்பத்தியாகும் ஒரு ஆறாகும் இந்த ஆற்றின் பைக்காரா அருவி 55மீ மற்றும் 61மீ உயரத்திலிருந்து கொட்டும் தொடரருவியாக சுற்றுலாப் பயணிகளை கவர்கிறது. பைக்காரா ஆற்றின் குறுக்கே ஊட்டி-கூடலூர் சாலையின் அருகே பைக்காரா அணை கட்டப்பட்டுள்ளது. பைக்காரா நீர்பிடிப்பு பகுதிகளும், சுற்றுலா படகு நிலையங்களும், தோடர் இன பழங்குடியினரின் குடியிருப்புகளும் பைக்காரா அணையைச் சுற்றியுள்ளன. உதகமண்டலத்திலிருந்து 21 கி.மீ தொலைவில் பைக்காரா அணை அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AE%BE_%E0%AE%86%E0%AE%B1%E0%AF%81",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-needle-rock": {
+   "scripts": {
+    "en": {
+     "text": "Needle Rock View Point is a tourist spot in Gudalur, The Nilgiris, Tamil Nadu. Where Gudalur is located 51 km (32 mi) on the west of Ooty and the Needle Rock viewpoint is about 8 km (5.0 mi) from Gudalur on the way from Ooty on  National Highway 181. One Kilo metre trek is required to reach this view point from the main road. The view point gives you a 360 degree view. Wilson Pine plantations,  Frog Hill, Kokkal Hill, Rockwood hills, Silver Cloud Tea Estates, Gudalur Town and the Mudumalai Forest can be seen from this view point. The peak to the west beyond Gudalur is known as Needle Rock.  In Tamil, it is called Oosi Malai; in Tamil, Oosi means needle and Malai means mountain.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "ஊசி பாறை காட்சி முனை (Needle Rock View Point) என்பது தமிழ்நாட்டின் நீலகிரி மாவட்டத்தில் கூடலூர் என்னும் ஊரிலூள்ள ஒரு சுற்றுலாத்தலம் ஆகும். கூடலூர் மேற்கு ஊட்டியின் 51 கிலோமீட்டர் தொலைவில் அமைந்துள்ளது. ஊசி பாறை காட்சி முனை கூடலூரில் இருந்து 8 கிலோமீட்டர் தொலைவில் கூடலூர் - ஊட்டி தேசிய நெடுஞ்சாலை -67 இல் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%8A%E0%AE%9A%E0%AE%BF_%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88_%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-mudumalai": {
+   "scripts": {
+    "en": {
+     "text": "Mudumalai National Park is a national park in the Nilgiri Mountains in Tamil Nadu in southern India. It covers 321 km2 (124 sq mi) at an elevation range of 850–1,250 m (2,790–4,100 ft) in the Nilgiri District and shares boundaries with the states of Karnataka and Kerala. A part of this area has been protected since 1940. The national park has been part of Nilgiri Biosphere Reserve since 1986 and was declared a tiger reserve together with a buffer zone of 367.59 km2 (141.93 sq mi) in 2007.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mudumalai_National_Park",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "முதுமலை தேசிய பூங்கா அல்லது முதுமலை வனவிலங்கு காப்பகம் (Mudumalai National Park) ஆனது தமிழ்நாட்டின் நீலகிரி மாவட்டத்தின் வடமேற்கில் கர்நாடகம் மற்றும் கேரள மாநில எல்லையில் அமைந்துள்ளது. 1940-இல் தொடங்கப்பட்ட இதுவே தென்னிந்தியாவின் முதல் வனக்காப்பகம் ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AF%81%E0%AE%AE%E0%AE%B2%E0%AF%88_%E0%AE%A4%E0%AF%87%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "दक्षिण भारत में अपनी तरह का पहला मुदुमलाई वन्यजीव अभयारण्य केरल-कर्नाटक सीमा पर स्थित है। 321 वर्ग किलोमीटर में फैले इस अभयारण्य के पास ही बांदीपुर राष्ट्रीय उद्यान है। इन दोनों उद्यानों को मोयार नदी अलग करती है। मैसूर और ऊटी को जोड़ने वाला राष्ट्रीय राजमार्ग इस उद्यान से होकर गुजरता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%81%E0%A4%AE%E0%A4%B2%E0%A5%88_%E0%A4%B5%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%9C%E0%A5%80%E0%A4%B5_%E0%A4%85%E0%A4%AD%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%A3%E0%A5%8D%E0%A4%AF",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-sims-park": {
+   "scripts": {
+    "en": {
+     "text": "Sim's Park is in Coonoor, The Nilgiris, Tamil Nadu. It is an important tourist place to visit in Coonoor, at a height of 1780 meters above mean sea level. Here the maximum temperature goes up to 28 degree Celsius and the minimum falls to 5 °C. The average rain fall of this garden is 150 cm. It extends over an area of 12 hectares of undulating land and possesses a number of natural advantages.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sim%27s_Park,_Coonoor",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சிம்ஸ் பூங்கா (Sim's Park) என்பது தமிழ்நாட்டின், நீலகிரி மலைப்பகுதியில், குன்னூரில் உள்ள ஒரு முதன்மையான சுற்றுலாத் தலமாகும். இது சராசரி கடல் மட்டத்திலிருந்து 1780 மீட்டர் உயரத்தில் உள்ளது. இங்கே அதிகபட்ச வெப்பநிலை 30 டிகிரி செல்சியஸ் வரை செல்கிறது. குறைந்தபட்சம் 5 டிகிரி செல்சியஸ் வெப்ப நிலை இருக்கும். இந்தத் தோட்டத்தில் சராசரியாக 150 செ.மீ. மழை பொழிகிறது. இந்தப் பூங்கா 12 ஹெக்டேர் பரப்பளவில் விரிந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%BF%E0%AE%AE%E0%AF%8D%E0%AE%B8%E0%AF%8D_%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-lambs-rock": {
+   "scripts": {
+    "en": {
+     "text": "Lamb's Rock is a tourist spot in Coonoor, Tamil Nadu, India, on the slopes of the Nilgiri Hills. It is located at a distance of 8 kilometers from Coonoor. It has a view of the Coimbatore plains, tea estates and coffee estates.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Lamb%27s_Rock",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "லாம்ப் பாறை (Lamb's Rock) என்பது தமிழ்நாட்டின் குன்னூரில் உள்ள ஒரு சுற்றுலா தலமாகும். இது குன்னூரில் இருந்து 8 கிலோமீட்டர் தொலைவில் உள்ளது. இங்கிருந்து கோயம்புத்தூர் சமவெளிகள்,  தேயிலைத் தோட்டங்கள், காபி தோட்டங்கள் போன்றவற்றை நன்கு காண இயலும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B2%E0%AE%BE%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-dolphins-nose": {
+   "scripts": {
+    "en": {
+     "text": "Dolphin's Nose  viewpoint is a tourist spot in Coonoor, Nilgiris District, in the Indian state of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dolphin%27s_Nose,_Coonoor",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "டால்பின் மூக்கு (Dolphin's Nose)  என்பது தமிழ்நாட்டின், நீலகிரி மாவட்டத்தின், குன்னூரில் உள்ள ஒரு காட்சி முனை ஆகும். டால்பின் மூக்கு கடல் மட்டத்தில் இருந்து 1,000 அடிக்கு மேலான உயரம் கொண்டது. குன்னூரில் இருந்து 10 கி.மீ. தொலைவில் கண்கவரும் இடத்தில் உள்ளது. இந்த உச்ச நுனி  டால்பின் மூக்கு போல இருப்பதால் இப்பெயரால் அழைக்கப்படுகிறது.  இது முற்றிலும் ஒரு தனிப்பட்ட பெரிய  பாறையால் உருவாகியுள்ளது. இந்த டால்பின் மூக்கின் இடது மற்றும் வலது இரு பக்கத்திலும் இருந்து காணும்போது கிடைக்கின்ற காட்சிகள் மிகவிரிந்ததாக உள்ளது. இங்கிருந்து பார்க்கும்போது கேத்தரின் அருவி பல மீட்டர் உயரத்தில் இருந்து விழுவதை முழுமையான காணலாம். தேயிலைத் தோட்டங்களையும், வளைந்த சாலைகளையும் பார்க்க ஒரு சிறந்த இடமாக இது உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9F%E0%AE%BE%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%AE%E0%AF%82%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81,_%E0%AE%95%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%82%E0%AE%B0%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-catherine-falls": {
+   "scripts": {
+    "en": {
+     "text": "Catherine Falls is a double-cascaded waterfall located in Kotagiri, The Nilgiris District, in the Indian state of Tamil Nadu. It is a major tourist spot, located on the Mettupalayam road branching off at Aravenu. The upper fall drops to the floor, and is the second-highest in the Nilgiri Mountains. The waters from the upper stream of the Kallar River are crossed by the Mettupalayam-Ooty road beyond the mountains in the southwest. The combined height of both falls is about 76 metres (250 ft).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Catherine_Falls",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கேத்தரின் அருவி (Catherine Falls) என்பது தமிழ்நாட்டின் நீலகிரி மாவட்டத்தில் உள்ள கோத்தகிரியில் உள்ள ஓர் இரட்டை அருவியாகும். இது மேட்டுப்பாளையம் சாலையிலிருந்து அரவேணு பிரிவு சாலையில் உள்ளது. கோத்தகிரியின் முதன்மையான சுற்றுலா தலமான இது, மிக உயரமான இடத்திலிருந்து தரையில் வந்து விழுகிறது. அருவி விழக்கூடிய மலை நீலகிரி மலைகளில் இரண்டாவது மிக உயர்ந்த இடமாக உள்ளது. இந்த அருவியின் உயரம் ஏறக்குறைய 250 அடி ஆகும். இந்த அருவிக்கு எம்.டி. கோக்பர்ன் என்பவரின் மனைவியின் பெயர் சூட்டப்பட்டதாக அறியப்படுகிறது. இவரால்தான் கோத்தகிரியில் காபி தோட்டம் அறிமுகப்படுத்தப்பட்டது என்று நம்பப்படுகிறது. கேத்தரின் அருவியின் பூர்வீக பெயர் கெட்டிஹாட ஹல்லா என்பதாகும். இதன் பொருள் டோல் ஆற்று அடிவாரம் என்பதாகும். இந்த அருவியை முழுமையாக பார்க்கவேண்டுமானால் டால்பின் மூக்கு என்ற இடத்தில் இருந்து பார்த்தால்தான் தெரியும், என்றாலும் ஒரு சாலையில் அருவியின் உச்சியை பார்ப்பது  சாத்தியம்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%87%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "ooty-kodanad": {
+   "scripts": {
+    "en": {
+     "text": "Kodanad view point is a tourist spot in Kotagiri, Nilgiris district, in the Indian state of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodanad_View_Point",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கோடநாடு காட்சி முனை (Kodanad View point) இந்தியாவின் தமிழ்நாடு மாநிலத்திலுள்ள நீலகிரி மாவட்டம் கோத்தகிரி நகரில் அமைந்துள்ள ஒரு சுற்றுலா தளமாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AE%A8%E0%AE%BE%E0%AE%9F%E0%AF%81_%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

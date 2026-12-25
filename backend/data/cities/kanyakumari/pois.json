@@ -1,0 +1,527 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "kanyakumari-vivekananda-rock",
+   "name": {"value": "Vivekananda Rock Memorial", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.07808, "status": "unverified"},
+   "lng": {"value": 77.55547, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:00", "16:00"]],
+     "tue": [["08:00", "16:00"]],
+     "wed": [["08:00", "16:00"]],
+     "thu": [["08:00", "16:00"]],
+     "fri": [["08:00", "16:00"]],
+     "sat": [["08:00", "16:00"]],
+     "sun": [["08:00", "16:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 90, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 120, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Vivekananda Rock Memorial is a monument and popular tourist attraction in Kanyakumari, India's southernmost tip. The memorial stands on one of the two rocks located about 500 meters off mainland of Vavathurai, Tamil Nadu. It was built in 1970 in honour of Swami Vivekananda, who is said to have attained enlightenment on the rock.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vivekananda_Rock_Memorial",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-thiruvalluvar-statue",
+   "name": {"value": "Thiruvalluvar Statue", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.0777, "status": "unverified"},
+   "lng": {"value": 77.5539, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:00", "16:00"]],
+     "tue": [["08:00", "16:00"]],
+     "wed": [["08:00", "16:00"]],
+     "thu": [["08:00", "16:00"]],
+     "fri": [["08:00", "16:00"]],
+     "sat": [["08:00", "16:00"]],
+     "sun": [["08:00", "16:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Thiruvalluvar Statue, or Valluvar Statue, is a 40.6-metre-tall (133 ft) stone sculpture of Tamil poet and philosopher Valluvar, known as Thiruvalluvar, the author of the Thirukkural, an ancient Tamil work on morality. It is atop a small island near the town of Kanniyakumari on the southernmost point of the Indian peninsula in the state of Tamil Nadu, India, where the Bay of Bengal, the Arabian Sea and the Indian Ocean meet. The statue was sculpted by Indian sculptor V. Ganapati Sthapati, who also created the Iraivan Temple, and was unveiled on the millennium day of 1 January 2000 by then Chief Minister M. Karunanidhi. It is currently the 25th tallest statue in India. During its silver jubilee celebrations on 1 January 2025, the Government of Tamil Nadu declared the statue as the \"Statue of Wisdom\".",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thiruvalluvar_Statue",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-bhagavathi-amman-temple",
+   "name": {"value": "Bhagavathi Amman Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.0781, "status": "unverified"},
+   "lng": {"value": 77.5512, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "tue": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "wed": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "thu": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "fri": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "sat": [["05:00", "13:00"], ["15:00", "21:00"]],
+     "sun": [["05:00", "13:00"], ["15:00", "21:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-gandhi-mandapam",
+   "name": {"value": "Gandhi Memorial Mandapam", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.0785, "status": "unverified"},
+   "lng": {"value": 77.5505, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-kanyakumari-beach",
+   "name": {"value": "Kanyakumari Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.079, "status": "unverified"},
+   "lng": {"value": 77.5495, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["00:00", "24:00"]],
+     "tue": [["00:00", "24:00"]],
+     "wed": [["00:00", "24:00"]],
+     "thu": [["00:00", "24:00"]],
+     "fri": [["00:00", "24:00"]],
+     "sat": [["00:00", "24:00"]],
+     "sun": [["00:00", "24:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-our-lady-of-ransom",
+   "name": {"value": "Our Lady of Ransom Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.08556, "status": "unverified"},
+   "lng": {"value": 77.55236, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Our Lady of Ransom Church is a Catholic church located at Kanyakumari, Tamil Nadu, India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Our_Lady_of_Ransom_Church,_Kanyakumari",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-vattakottai-fort",
+   "name": {"value": "Vattakottai Fort", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Kanyakumari town", "status": "unverified"},
+   "lat": {"value": 8.125, "status": "unverified"},
+   "lng": {"value": 77.5652, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 25, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Vattakottai Fort (or 'Circular Fort') is a seaside fort near Kanyakumari, Tamil Nadu, at the southern tip of India. It was built in the 18th century as a coastal defence fortification and barracks in the former Travancore kingdom.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vattakottai_Fort",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-thanumalayan-temple",
+   "name": {"value": "Thanumalayan Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Around Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.15472, "status": "unverified"},
+   "lng": {"value": 77.46528, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Thanumalayan Temple, also called Sthanumalayan Temple, is an important Hindu temple located in Suchindram in the Kanyakumari district of Tamil Nadu, India. The Thanumalayan Temple is of importance to both Shaivaite and Vaishnavite sects of Hinduism, as the name Stanumalaya denotes the Trimurti; \"Stanu\" means Shiva; \"Mal\" means Vishnu; and the \"Ayan\" means Brahma. It counts among the Abhimana Kshetrams in Vaishnavite traditions. It is one of the 108 Shiva Temples revered by the Kerala Hindu culture, though this temple is now in Tamil Nadu, after Kanyakumari District was merged into Tamil Nadu from Travancore.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thanumalayan_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-nagaraja-temple",
+   "name": {"value": "Nagaraja Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Around Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.18762, "status": "unverified"},
+   "lng": {"value": 77.43313, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Nagaraja Temple is an ancient large temple found in the city of Nagercoil (Nagarkōyil) near the southern tip of Tamil Nadu, India. Its dating is uncertain but likely pre-12th-century. This was originally a Jain temple, prior to its conversion into Hindu temple. The present day main sanctum is dedicated to the Nagaraja – the king of serpents. Since the 17th-century, new Hindu shrines have been added to the temple complex attracting devotees of Krishna (Vishnu), as well as Shaiva and Shakti Hindus.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Nagaraja_Temple,_Nagercoil",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-xavier-cathedral",
+   "name": {"value": "St. Francis Xavier's Cathedral", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Around Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.164, "status": "unverified"},
+   "lng": {"value": 77.433, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "St. Francis Xavier's Cathedral, Kottar, also known as St. Xavier Church, is a Roman Catholic Latin Rite shrine in Kottar, Nagercoil, in the Kanyakumari district of Tamil Nadu state, India. While Francis Xavier was doing missionary work in Kottar and its neighbourhood, he averted an invasion of Vadugas with the help of the army of Paravars and Padayatchi nadars of Kottar, at Vadasery, thus protecting the people of the Venad kingdom from that attack which was appreciated by the king, Unni Kerala Varma, who became closer to the priest and befriended him from then on. In recognition of Xavier's services, the king allotted him a piece of land to construct a Catholic church, as a gesture of goodwill, as per the church records. There was already a small church, in the same place where St. Xavier's church stands at present, dedicated to Mary the Mother of God, since AD 1544. Church records indicate that St. Xavier Church was built in 1600. In 1865, the Shrine of Mary was renovated and enlarged. In 1930, the church was raised to the status of a cathedral. The annual festival is celebrated during November – December, lasting for 10 days.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Francis_Xavier%27s_Cathedral,_Kottar",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-sothavilai-beach",
+   "name": {"value": "Sothavilai Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "Around Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.096, "status": "unverified"},
+   "lng": {"value": 77.456, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Sotha Vilai beach is among the most important beaches in the district of Kanyakumari, Tamil Nadu. The beach here stretches over 4 km which makes it one of the longest beaches in Tamil Nadu. Waves in this beach are dangerous not suitable for kids and risky for adults. It was also one of the most seriously affected areas of the district during the 2004 Tsunami.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sothavilai_Beach",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-muttom",
+   "name": {"value": "Muttom Beach", "status": "unverified"},
+   "category": {"value": "beach", "status": "unverified"},
+   "area": {"value": "West of Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.13, "status": "unverified"},
+   "lng": {"value": 77.32, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Muttom is a village in Kanyakumari District of Tamil Nadu, India. It is a well-known beach with rocks and caves. The major occupation of people in Muttom is fishing. Due to the natural beauty of the beach, It attracts tourists from all over India. Many people come to the beach every day and spend their time on the seashore. This beach has one of the best sunsets in the district. Jeppiaar Fishing Harbour, the biggest private harbour in the state is located in Muttom.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Muttom,_Kanyakumari",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-padmanabhapuram-palace",
+   "name": {"value": "Padmanabhapuram Palace", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "West of Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.25092, "status": "unverified"},
+   "lng": {"value": 77.3267, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [],
+     "tue": [["09:00", "16:30"]],
+     "wed": [["09:00", "16:30"]],
+     "thu": [["09:00", "16:30"]],
+     "fri": [["09:00", "16:30"]],
+     "sat": [["09:00", "16:30"]],
+     "sun": [["09:00", "16:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 75, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Padmanabhapuram Palace, also known as Kalkulam Palace, is a Travancore-era palace located in Padmanabhapuram in the Kanyakumari district of the Indian state of Tamil Nadu. The palace is owned, controlled and maintained by the Kerala Government. ",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Padmanabhapuram_Palace",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-udayagiri-fort",
+   "name": {"value": "Udayagiri Fort", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "West of Nagercoil", "status": "unverified"},
+   "lat": {"value": 8.243, "status": "unverified"},
+   "lng": {"value": 77.335, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Udayakiri Fort is a fort in Tamil Nadu located 14 kilometres (8.7 mi) from Nagercoil in Thuckalay Town, Kanyakumari District on the Thiruvananthapuram-Nagercoil National highway at Puliyoorkurichi. This was the most important military barracks of the rulers, when Padmanabhapuram was their capital.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Udayagiri_Fort",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-mathur-aqueduct",
+   "name": {"value": "Mathur Aqueduct", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Western hills", "status": "unverified"},
+   "lat": {"value": 8.337, "status": "unverified"},
+   "lng": {"value": 77.293, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 5, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mathur Aqueduct is an aqueduct in Thiruvattar taluk of Kanniyakumari district of Indian state of Tamil Nadu. It was built in 1966 over the Pahrali River and takes its name from Mathoor, a hamlet near the aqueduct, which is about 3 km from Thiruvattar town and about 60 km from Kanniyakumari.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mathur_Aqueduct",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-thirparappu-falls",
+   "name": {"value": "Thirparappu Waterfalls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Western hills", "status": "unverified"},
+   "lat": {"value": 8.3913, "status": "unverified"},
+   "lng": {"value": 77.2594, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Thirparappu Waterfalls is located near Kulasekharam town in Kanyakumari district, Tamil Nadu state, India. ",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tirparappu_Waterfalls",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-chitharal",
+   "name": {"value": "Chitharal Jain Monuments", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Western hills", "status": "unverified"},
+   "lat": {"value": 8.33253, "status": "unverified"},
+   "lng": {"value": 77.23839, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Chitharal Jain Temple and Bhagavati Temple are located near Chitharal village in Kanyakumari district, Tamil Nadu, India. They consist of stone beds with inscriptions, and two monuments – one rock cut Jain temple with outer wall reliefs and one Hindu goddess temple next to it that is a combination of rock-cut and stone that was added during the reign of Vikramaditya Varaguna Pandya. The monuments are from the 9th century CE.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Chitharal_Jain_Monuments_and_Bhagavati_Temple",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "kanyakumari-adikesava-temple",
+   "name": {"value": "Adikesava Perumal Temple", "status": "unverified"},
+   "category": {"value": "temples", "status": "unverified"},
+   "area": {"value": "Western hills", "status": "unverified"},
+   "lat": {"value": 8.32972, "status": "unverified"},
+   "lng": {"value": 77.26583, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "tue": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "wed": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "thu": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "fri": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sat": [["06:00", "12:30"], ["16:00", "20:30"]],
+     "sun": [["06:00", "12:30"], ["16:00", "20:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Adikesava Perumal Temple is a Perumal temple located in Thiruvattar, Kanyakumari district, Tamil Nadu, India and is one of the 108 Divya desams, the holy sites of Hindu Vaishnavism in existing Tamil hymns from the seventh and eighth centuries CE. The temple is one of the historic thirteen Divya Desams of Malai Nadu. The temple is a picturesque setting surrounded on three sides by rivers namely, (River Kothai, River Pahrali and River Thamirabarani) It was the Rajya Temple and Bharadevatha shrine of Erstwhile Travancore. After state reorganisation, the temple was handed over to Tamil Nadu H&RCE Dept. Since Vishnu resides here in a reclining position, and is surrounded by rivers, the temple is called as \"The Srirangam of Chera Kingdom\".",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Adikesava_Perumal_Temple,_Thiruvattar",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

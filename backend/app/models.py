@@ -12,6 +12,8 @@ from sqlalchemy import (
     String,
     Text,
     UniqueConstraint,
+    false,
+    true,
 )
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
@@ -28,7 +30,26 @@ class User(Base):
     email: Mapped[str] = mapped_column(String(254), unique=True, index=True)
     name: Mapped[str] = mapped_column(String(80))
     password_hash: Mapped[str] = mapped_column(String(255))
+    # New accounts start as False. The default covers accounts made before email codes existed.
+    email_verified: Mapped[bool] = mapped_column(Boolean, server_default=true())
     created_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow)
+
+
+class EmailCode(Base):
+    """The latest sign-up code sent to a user. Only a keyed hash of the code is kept."""
+    __tablename__ = "email_codes"
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), primary_key=True)
+    code_hash: Mapped[str] = mapped_column(String(64))
+    sent_at: Mapped[datetime] = mapped_column(DateTime)
+    expires_at: Mapped[datetime] = mapped_column(DateTime)
+    tries: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class SeedState(Base):
+    """Fingerprint of the data files already loaded, so changed files are loaded again at the next start."""
+    __tablename__ = "seed_state"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    digest: Mapped[str] = mapped_column(String(64))
 
 
 class City(Base):
@@ -44,6 +65,11 @@ class City(Base):
     planning: Mapped[dict] = mapped_column(JSON)
     fixture_travel: Mapped[dict] = mapped_column(JSON)
     origins: Mapped[list] = mapped_column(JSON)
+    tagline: Mapped[str] = mapped_column(String(200), server_default="")
+    lat: Mapped[float] = mapped_column(Float, server_default="0")
+    lng: Mapped[float] = mapped_column(Float, server_default="0")
+    position: Mapped[int] = mapped_column(Integer, server_default="0")  # order in lists
+    cover: Mapped[str] = mapped_column(String(80), server_default="")  # the place whose photo stands for the city
 
 
 class POI(Base):
@@ -67,7 +93,17 @@ class POI(Base):
     description_source: Mapped[str | None] = mapped_column(String(255))
     street_view_ok: Mapped[bool | None] = mapped_column(Boolean)  # None = nobody has checked yet
     youtube_embed_id: Mapped[str | None] = mapped_column(String(20))
+    clip_ref: Mapped[dict | None] = mapped_column(JSON(none_as_null=True))  # our own licensed video, if any
     verified: Mapped[bool] = mapped_column(Boolean, default=False)
+
+    @property
+    def clip(self) -> dict | None:
+        """A short video: a free file kept with the data if there is one, otherwise the YouTube video."""
+        if self.clip_ref or not self.youtube_embed_id:
+            return self.clip_ref
+        return {"kind": "youtube", "src": self.youtube_embed_id, "title": self.name, "author": None,
+                "source": "YouTube", "source_url": f"https://www.youtube.com/watch?v={self.youtube_embed_id}",
+                "licence": None, "licence_url": None}
 
     @property
     def photo(self) -> dict | None:
@@ -115,6 +151,8 @@ class TransportOption(Base):
     arr_day_offset: Mapped[int] = mapped_column(Integer)
     price_pp: Mapped[float] = mapped_column(Float)
     seats: Mapped[int] = mapped_column(Integer)
+    name: Mapped[str] = mapped_column(String(120), server_default="")  # train number and name, when known
+    source: Mapped[str] = mapped_column(String(20), server_default="sample")  # where the times come from: sample | timetable
 
 
 class LocalRate(Base):
@@ -126,6 +164,7 @@ class LocalRate(Base):
     rate_per_km: Mapped[float] = mapped_column(Float)
     min_fare: Mapped[float] = mapped_column(Float)
     max_pax: Mapped[int] = mapped_column(Integer)
+    max_km: Mapped[float | None] = mapped_column(Float)  # longest ride people take in it; null = any distance
 
 
 class Trip(Base):
@@ -164,6 +203,7 @@ class Plan(Base):
     hotel_id: Mapped[int | None] = mapped_column(ForeignKey("hotels.id"))
     rooms: Mapped[int] = mapped_column(Integer, default=0)
     nights: Mapped[int] = mapped_column(Integer, default=0)
+    edited: Mapped[bool] = mapped_column(Boolean, server_default=false(), default=False)  # changed by the traveller
     outbound_option_id: Mapped[int] = mapped_column(ForeignKey("transport_options.id"))
     return_option_id: Mapped[int] = mapped_column(ForeignKey("transport_options.id"))
 

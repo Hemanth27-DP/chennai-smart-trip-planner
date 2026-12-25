@@ -1,0 +1,556 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value.",
+ "pois": [
+  {
+   "slug": "ooty-lake",
+   "name": {"value": "Ooty Lake", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.4061, "status": "unverified"},
+   "lng": {"value": 76.6882, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 20, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Ooty lake is an artificial lake near Ooty in the Nilgiris district of Tamil Nadu, India. It covers an area of 26 hectares (64 acres). The boathouse on the lake is a major tourist attraction.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Ooty_Lake",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-botanical-garden",
+   "name": {"value": "Government Botanical Garden", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.41875, "status": "unverified"},
+   "lng": {"value": 76.71104, "status": "unverified"},
+   "rating": {"value": 4.6, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 75, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Government Botanical Garden is a botanical garden in Udhagamandalam, near Coimbatore (Ooty), Tamil Nadu state, India laid out in 1848. The gardens, divided into several sections, cover an area of around 22 hectares (54 acres), and lie on the lower slopes of Doddabetta peak. The garden has a terraced layout. It is maintained by the Tamil Nadu Horticulture Department.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Botanical_Garden",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-rose-garden",
+   "name": {"value": "Government Rose Garden", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.40611, "status": "unverified"},
+   "lng": {"value": 76.70861, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 40, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Government Rose Garden (formerly known as the Jayalalithaa Rose Garden, Centenary Rose Park and Nootrandu Roja Poonga) is situated on the slopes of Elk Hill in Vijayanagaram of Ooty town in Tamil Nadu, India at an altitude of 2200 meters.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Government_Rose_Garden",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-doddabetta",
+   "name": {"value": "Doddabetta Peak", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.40242, "status": "unverified"},
+   "lng": {"value": 76.73672, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Doddabetta (IPA: [d̪oɖːɐbeʈːɐ]) is the highest mountain in the Nilgiri Mountains at 2,637 metres (8,652 ft). There is a reserved forest area around the peak. It is 9 km (5.6 mi) from Ooty, on the Ooty-Kotagiri Road in the Nilgiris District of Tamil Nadu, India. It is a popular tourist attraction with road access to the summit. It is the third highest peak in South India next to Anamudi and Meesapulimala. The peaks Hecuba (2,375 m (7,792 ft)), Kattadadu (2,418 m (7,933 ft)) and Kulkudi (2,439 m (8,002 ft)) are the three closely linked summits in the west of the Doddabetta range near to Udagamandalam. The word Doddabetta is derived from either Kannada or Badaga, meaning 'big hill' in both the languages.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Doddabetta",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-mountain-railway",
+   "name": {"value": "Nilgiri Mountain Railway, Ooty station", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.4053, "status": "unverified"},
+   "lng": {"value": 76.6963, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 120, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Nilgiri Mountain Railway (NMR), colloquially called the \"Toy Train\" by locals, is a 1,000 mm (3 ft 3+3⁄8 in) metre gauge railway in Nilgiris district, Tamil Nadu, India, built by the British in 1908. The railway is operated by the Southern Railway and is the only rack railway in India.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-st-stephens-church",
+   "name": {"value": "St. Stephen's Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.41469, "status": "unverified"},
+   "lng": {"value": 76.70206, "status": "unverified"},
+   "rating": {"value": 4.5, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "St. Stephen's Church is located on the road to Mysore in Ooty, in the state of Tamil Nadu, India. It is one of the oldest churches in the Nilgiris district.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Udhagamandalam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-holy-trinity-church",
+   "name": {"value": "Holy Trinity Church", "status": "unverified"},
+   "category": {"value": "faith", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.41344, "status": "unverified"},
+   "lng": {"value": 76.70206, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 20, "status": "unverified"},
+   "visit_max": {"value": 40, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Holy Trinity Church is located in Ooty (Ootacamund), in the state of Tamil Nadu. It is one of the oldest landmarks in Ooty. The building was initially used by Indian Christians as a place of worship on Sundays and used as a school during weekdays. It became a dedicated church from 1858.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Ooty",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-stone-house",
+   "name": {"value": "Stone House", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.41214, "status": "unverified"},
+   "lng": {"value": 76.71273, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["10:00", "17:30"]],
+     "tue": [["10:00", "17:30"]],
+     "wed": [["10:00", "17:30"]],
+     "thu": [["10:00", "17:30"]],
+     "fri": [],
+     "sat": [["10:00", "17:30"]],
+     "sun": [["10:00", "17:30"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Stone House was the first bungalow constructed in Ooty, India.  It was built by John Sullivan and was called Kal Bangala by the tribals (Kal means stone in Tamil).  Today, it is the official residence of the Principal of the Government Arts College, Ooty. The tree in front of the bungalow is known as the Sullivan's oak.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Stone_House,_Ooty",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-tea-museum",
+   "name": {"value": "Tea Factory and Tea Museum", "status": "unverified"},
+   "category": {"value": "museums", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.429, "status": "unverified"},
+   "lng": {"value": 76.7265, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": null,
+   "description_source": null,
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-fernhills-palace",
+   "name": {"value": "Fernhills Palace", "status": "unverified"},
+   "category": {"value": "heritage", "status": "unverified"},
+   "area": {"value": "Ooty town", "status": "unverified"},
+   "lat": {"value": 11.39705, "status": "unverified"},
+   "lng": {"value": 76.68358, "status": "unverified"},
+   "rating": {"value": 4.4, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 45, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Fernhill Palace was the erstwhile summer residence of the Maharaja of Mysore. The first Fernhills bungalow was built in 1851 as a private residence in the hill station Ooty in the Indian state of Tamil Nadu. In the 1990s, Fernhill Palace became a heritage hotel and today it is considered a luxury resort, attracting visitors from around the world. The palace resembles a Swiss Chalet with its carved wooden bargeboards and ornamental cast iron. The palace grounds with its manicured gardens, firs and cedars accentuate the alpine look of the place. There is a church-like indoor badminton court on the grounds.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Fernhills_Palace",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-kamaraj-sagar",
+   "name": {"value": "Kamaraj Sagar Dam", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Around Ooty", "status": "unverified"},
+   "lat": {"value": 11.44417, "status": "unverified"},
+   "lng": {"value": 76.65194, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 75, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Kamaraj Sagar Dam (also known as Sandynalla reservoir) is in the Nilgiris district of Tamil Nadu state in India. It is located at a distance of 10 km from the Ooty bus stand. It is a picnic spot and a film shooting spot on the slopes of the Wenlock Downs. The dam's storage capacity is 26.6 million cubic meters(MCM) or 0.94 tmc ft.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kamaraj_Sagar_Dam",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-pykara",
+   "name": {"value": "Pykara", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Around Ooty", "status": "unverified"},
+   "lat": {"value": 11.4547, "status": "unverified"},
+   "lng": {"value": 76.5972, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 60, "status": "unverified"},
+   "visit_max": {"value": 105, "status": "unverified"},
+   "entry_fee": {"value": 30, "status": "unverified"},
+   "place_id": null,
+   "description_text": "The Pykara is a river 19 kilometres (12 mi) from Ooty in the Indian State of Tamil Nadu with a village by the same name nearby. The Pykara River is considered very sacred by the Todas. It rises at Mukurthi peak, flows northwards, and then turns to the west after reaching the edge of the plateau. The river flows through Mukurthi, Pykara and Glenmorgan dams, and forms part of an important hydro-electric power project. It is a tributary of the Moyar River, which in turn is a tributary of the Bhavani River, which itself is a tributary of the Kaveri River.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Pykara",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-needle-rock",
+   "name": {"value": "Needle Rock View Point", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Around Ooty", "status": "unverified"},
+   "lat": {"value": 11.49917, "status": "unverified"},
+   "lng": {"value": 76.52139, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Needle Rock View Point is a tourist spot in Gudalur, The Nilgiris, Tamil Nadu. Where Gudalur is located 51 km (32 mi) on the west of Ooty and the Needle Rock viewpoint is about 8 km (5.0 mi) from Gudalur on the way from Ooty on  National Highway 181. One Kilo metre trek is required to reach this view point from the main road. The view point gives you a 360 degree view. Wilson Pine plantations,  Frog Hill, Kokkal Hill, Rockwood hills, Silver Cloud Tea Estates, Gudalur Town and the Mudumalai Forest can be seen from this view point. The peak to the west beyond Gudalur is known as Needle Rock.  In Tamil, it is called Oosi Malai; in Tamil, Oosi means needle and Malai means mountain.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Needle_Rock_View_Point",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-mudumalai",
+   "name": {"value": "Mudumalai National Park", "status": "unverified"},
+   "category": {"value": "wildlife", "status": "unverified"},
+   "area": {"value": "Around Ooty", "status": "unverified"},
+   "lat": {"value": 11.6, "status": "unverified"},
+   "lng": {"value": 76.5, "status": "unverified"},
+   "rating": {"value": 4.3, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["06:00", "18:00"]],
+     "tue": [["06:00", "18:00"]],
+     "wed": [["06:00", "18:00"]],
+     "thu": [["06:00", "18:00"]],
+     "fri": [["06:00", "18:00"]],
+     "sat": [["06:00", "18:00"]],
+     "sun": [["06:00", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 120, "status": "unverified"},
+   "visit_max": {"value": 180, "status": "unverified"},
+   "entry_fee": {"value": 350, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Mudumalai National Park is a national park in the Nilgiri Mountains in Tamil Nadu in southern India. It covers 321 km2 (124 sq mi) at an elevation range of 850–1,250 m (2,790–4,100 ft) in the Nilgiri District and shares boundaries with the states of Karnataka and Kerala. A part of this area has been protected since 1940. The national park has been part of Nilgiri Biosphere Reserve since 1986 and was declared a tiger reserve together with a buffer zone of 367.59 km2 (141.93 sq mi) in 2007.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mudumalai_National_Park",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-sims-park",
+   "name": {"value": "Sim's Park", "status": "unverified"},
+   "category": {"value": "nature", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.35536, "status": "unverified"},
+   "lng": {"value": 76.80056, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["08:30", "18:00"]],
+     "tue": [["08:30", "18:00"]],
+     "wed": [["08:30", "18:00"]],
+     "thu": [["08:30", "18:00"]],
+     "fri": [["08:30", "18:00"]],
+     "sat": [["08:30", "18:00"]],
+     "sun": [["08:30", "18:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 45, "status": "unverified"},
+   "visit_max": {"value": 90, "status": "unverified"},
+   "entry_fee": {"value": 50, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Sim's Park is in Coonoor, The Nilgiris, Tamil Nadu. It is an important tourist place to visit in Coonoor, at a height of 1780 meters above mean sea level. Here the maximum temperature goes up to 28 degree Celsius and the minimum falls to 5 °C. The average rain fall of this garden is 150 cm. It extends over an area of 12 hectares of undulating land and possesses a number of natural advantages.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Sim%27s_Park,_Coonoor",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-lambs-rock",
+   "name": {"value": "Lamb's Rock", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.35205, "status": "unverified"},
+   "lng": {"value": 76.83851, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Lamb's Rock is a tourist spot in Coonoor, Tamil Nadu, India, on the slopes of the Nilgiri Hills. It is located at a distance of 8 kilometers from Coonoor. It has a view of the Coimbatore plains, tea estates and coffee estates.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Lamb%27s_Rock",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-dolphins-nose",
+   "name": {"value": "Dolphin's Nose", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.369, "status": "unverified"},
+   "lng": {"value": 76.859, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Dolphin's Nose  viewpoint is a tourist spot in Coonoor, Nilgiris District, in the Indian state of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dolphin%27s_Nose,_Coonoor",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-catherine-falls",
+   "name": {"value": "Catherine Falls", "status": "unverified"},
+   "category": {"value": "lakes", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.384, "status": "unverified"},
+   "lng": {"value": 76.855, "status": "unverified"},
+   "rating": {"value": 4.2, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 0, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Catherine Falls is a double-cascaded waterfall located in Kotagiri, The Nilgiris District, in the Indian state of Tamil Nadu. It is a major tourist spot, located on the Mettupalayam road branching off at Aravenu. The upper fall drops to the floor, and is the second-highest in the Nilgiri Mountains. The waters from the upper stream of the Kallar River are crossed by the Mettupalayam-Ooty road beyond the mountains in the southwest. The combined height of both falls is about 76 metres (250 ft).",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Catherine_Falls",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  },
+  {
+   "slug": "ooty-kodanad",
+   "name": {"value": "Kodanad View Point", "status": "unverified"},
+   "category": {"value": "viewpoints", "status": "unverified"},
+   "area": {"value": "Coonoor and Kotagiri", "status": "unverified"},
+   "lat": {"value": 11.5253, "status": "unverified"},
+   "lng": {"value": 76.916, "status": "unverified"},
+   "rating": {"value": 4.1, "status": "unverified"},
+   "opening_hours": {
+    "value": {
+     "mon": [["09:00", "17:00"]],
+     "tue": [["09:00", "17:00"]],
+     "wed": [["09:00", "17:00"]],
+     "thu": [["09:00", "17:00"]],
+     "fri": [["09:00", "17:00"]],
+     "sat": [["09:00", "17:00"]],
+     "sun": [["09:00", "17:00"]]
+    },
+    "status": "unverified"
+   },
+   "visit_min": {"value": 30, "status": "unverified"},
+   "visit_max": {"value": 60, "status": "unverified"},
+   "entry_fee": {"value": 10, "status": "unverified"},
+   "place_id": null,
+   "description_text": "Kodanad view point is a tourist spot in Kotagiri, Nilgiris district, in the Indian state of Tamil Nadu.",
+   "description_source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodanad_View_Point",
+   "street_view_ok": null,
+   "youtube_embed_id": null
+  }
+ ]
+}

@@ -1,11 +1,14 @@
-# Chennai trip planner
+# Tamil Nadu trip planner
 
 AI-Based Personalized Itinerary Generation with Budget-Aware Planning and Guided Booking. A final-year prototype.
 
-Enter where you start, your dates, group size, budget and interests. You get one budget-checked Chennai plan per
-way of travelling (train, bus, flight), can swap stops, and then follow a booking checklist.
+Choose where you start (any state in India), one of 10 Tamil Nadu cities, your dates, group size, budget and interests. The
+lowest price shows as you type. You get one budget-checked plan per way of travelling (train, bus, flight), can change the
+transport, hotel and places with the total updating each time, and then follow a booking checklist.
 
-**All fares, hotels, opening hours and entry fees are unverified sample data.** Nothing is booked or paid for here.
+**All fares, hotels, opening hours and entry fees are unverified sample data.** Train names and times come from a [public
+copy of the Indian Railways timetable](https://github.com/datameet/railways) from around 2016 and may be out of date.
+Nothing is booked or paid for here.
 
 ## Run it
 Needs [Python 3.12+](https://www.python.org/downloads/), [Node 22+](https://nodejs.org/) and [Git](https://git-scm.com/downloads).
@@ -33,7 +36,15 @@ npm run dev
 ```
 
 After editing files in `backend/data/cities`, reload them with `python -m scripts.seed`.
-To start clean, stop the app and delete `backend/var/app.db`. Do this too if it says the database is from an older version.
+The app also does this by itself on start when the files have changed. To start clean, stop the app and delete
+`backend/var/app.db`. This also deletes saved accounts and trips.
+
+## Email codes
+Signing up asks for a 6-digit code. Until email is set up, the page shows the code itself. To send it with a Gmail account:
+1. Turn on 2-Step Verification for the account, then create an app password at https://myaccount.google.com/apppasswords.
+2. Copy `.env.example` to `.env` and set `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=587`, `SMTP_USER` and `SMTP_FROM` to the
+   address, and `SMTP_PASSWORD` to the app password without spaces.
+3. Start the app again.
 
 ## Scripts
 Run from `backend` with the virtual environment active.
@@ -42,6 +53,8 @@ Run from `backend` with the virtual environment active.
 | `python -m scripts.benchmark` | Compare the schedulers, see `docs/benchmark` |
 | `python -m scripts.export_feedback` | Save the user study answers as CSV, without names |
 | `python -m scripts.seed` | Load `data/cities` into the database |
+| `python -m scripts.import_timetable` | Rebuild `data/india/trains.json` from the public railway files |
+| `python -m scripts.make_transport` | Rebuild every city's `transport.json`: real train times, sample fares, buses and flights |
 | `python -m scripts.fetch_wikipedia` | Copy descriptions and narration text from Wikipedia, word for word |
 | `python -m scripts.check_street_view` | Record which places have 360° imagery |
 | `python -m scripts.generate_audio` | Record narration once per place and language |
@@ -50,7 +63,7 @@ Run from `backend` with the virtual environment active.
 
 ## Test it
 ```bash
-cd backend && ruff check app scripts tests && pytest -q
+cd backend && ruff check app scripts tests && pytest -q -n auto
 cd frontend && npm run lint && npm run build && npm run e2e   # first time: npx playwright install chromium
 ```
 The browser tests start their own API and web server. Activate the backend virtual environment first.
@@ -63,6 +76,7 @@ The browser tests start their own API and web server. Activate the backend virtu
 | `backend/app/clients` | Places, Routes and TTS interfaces, each with fixture and live versions, and the cache |
 | `backend/app/services` | Feasibility, filtering, budget, planning, edits, booking, reminders, Place Guide |
 | `backend/data/cities/<slug>` | All city data. Copy the folder to add a city |
+| `backend/data/india` | Starting cities for every state, and the trains between them |
 | `backend/config/vendors.json` | Booking link templates |
 | `docs/openapi.json` | Frozen API contract |
 | `frontend/src/copy.ts` | Every piece of UI text |

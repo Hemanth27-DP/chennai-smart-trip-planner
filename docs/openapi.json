@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Chennai trip planner API",
+    "title": "Tamil Nadu trip planner API",
     "version": "1.0.0"
   },
   "paths": {
@@ -11,6 +11,7 @@
           "auth"
         ],
         "summary": "Signup",
+        "description": "Creates the account and sends a 6-digit code to the email. /verify finishes signing up.",
         "operationId": "signup",
         "requestBody": {
           "content": {
@@ -28,13 +29,145 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/TokenOut"
+                  "$ref": "#/components/schemas/CodeSentOut"
                 }
               }
             }
           },
           "409": {
             "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/verify": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Verify",
+        "operationId": "verify",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TokenOut"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/resend": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Resend Code",
+        "operationId": "resend_code",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CodeSentOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
             "content": {
               "application/json": {
                 "schema": {
@@ -62,6 +195,7 @@
           "auth"
         ],
         "summary": "Login",
+        "description": "403 = the password is right, but the email still has to be confirmed.",
         "operationId": "login",
         "requestBody": {
           "content": {
@@ -86,6 +220,16 @@
           },
           "401": {
             "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden",
             "content": {
               "application/json": {
                 "schema": {
@@ -222,6 +366,48 @@
                     "$ref": "#/components/schemas/PlaceOut"
                   },
                   "title": "Response Places"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/quote": {
+      "post": {
+        "tags": [
+          "reference"
+        ],
+        "summary": "Get Quote",
+        "description": "Lowest possible price for a journey. Saves nothing.",
+        "operationId": "get_quote",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QuoteIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QuoteOut"
                 }
               }
             }
@@ -869,6 +1055,152 @@
         }
       }
     },
+    "/api/plans/{plan_id}/places": {
+      "get": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Add Choices",
+        "operationId": "add_choices",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AddChoice"
+                  },
+                  "title": "Response Add Choices"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Add Place",
+        "operationId": "add_place",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SwapIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlanOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/plans/{plan_id}/transport": {
       "get": {
         "tags": [
@@ -980,6 +1312,302 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/TransportSwapIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlanOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plans/{plan_id}/modes": {
+      "get": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Mode Choices",
+        "operationId": "mode_choices",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ModeChoice"
+                  },
+                  "title": "Response Mode Choices"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plans/{plan_id}/mode": {
+      "post": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Change Mode",
+        "operationId": "change_mode",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModeSwapIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlanOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plans/{plan_id}/hotels": {
+      "get": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Hotel Choices",
+        "operationId": "hotel_choices",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/HotelChoice"
+                  },
+                  "title": "Response Hotel Choices"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plans/{plan_id}/hotel": {
+      "post": {
+        "tags": [
+          "edits"
+        ],
+        "summary": "Change Hotel",
+        "operationId": "change_hotel",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HotelSwapIn"
               }
             }
           }
@@ -1487,6 +2115,53 @@
   },
   "components": {
     "schemas": {
+      "AddChoice": {
+        "properties": {
+          "poi": {
+            "$ref": "#/components/schemas/PlaceOut"
+          },
+          "matches": {
+            "type": "boolean",
+            "title": "Matches"
+          },
+          "day": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Day",
+            "description": "Day it fits without moving anything. null = a day has to be rearranged"
+          },
+          "cost_change": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cost Change"
+          },
+          "over_budget": {
+            "type": "boolean",
+            "title": "Over Budget"
+          }
+        },
+        "type": "object",
+        "required": [
+          "poi",
+          "matches",
+          "day",
+          "cost_change",
+          "over_budget"
+        ],
+        "title": "AddChoice"
+      },
       "Alternative": {
         "properties": {
           "poi": {
@@ -1509,6 +2184,21 @@
           "cost_change": {
             "type": "number",
             "title": "Cost Change"
+          },
+          "matches": {
+            "type": "boolean",
+            "title": "Matches",
+            "description": "It is one of the traveller's interests"
+          },
+          "over_budget": {
+            "type": "boolean",
+            "title": "Over Budget",
+            "description": "Choosing it takes the trip over the budget"
+          },
+          "rearranges": {
+            "type": "boolean",
+            "title": "Rearranges",
+            "description": "Other stops that day move to make room"
           }
         },
         "type": "object",
@@ -1517,7 +2207,10 @@
           "start",
           "end",
           "travel_minutes",
-          "cost_change"
+          "cost_change",
+          "matches",
+          "over_budget",
+          "rearranges"
         ],
         "title": "Alternative"
       },
@@ -1688,6 +2381,33 @@
             "format": "date",
             "title": "Today"
           },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "photo_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Photo Url"
+          },
+          "lat": {
+            "type": "number",
+            "title": "Lat"
+          },
+          "lng": {
+            "type": "number",
+            "title": "Lng"
+          },
+          "place_count": {
+            "type": "integer",
+            "title": "Place Count"
+          },
           "interests": {
             "items": {
               "$ref": "#/components/schemas/InterestOut"
@@ -1697,7 +2417,7 @@
           },
           "origins": {
             "items": {
-              "type": "string"
+              "$ref": "#/components/schemas/OriginOut"
             },
             "type": "array",
             "title": "Origins"
@@ -1709,10 +2429,121 @@
           "name",
           "timezone",
           "today",
+          "tagline",
+          "photo_url",
+          "lat",
+          "lng",
+          "place_count",
           "interests",
           "origins"
         ],
         "title": "CityOut"
+      },
+      "ClipOut": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "file",
+              "youtube"
+            ],
+            "title": "Kind"
+          },
+          "src": {
+            "type": "string",
+            "title": "Src",
+            "description": "file: address of the video. youtube: the video's id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "author": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Author"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "licence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Licence"
+          },
+          "licence_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Licence Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "src",
+          "title",
+          "author",
+          "source",
+          "source_url",
+          "licence",
+          "licence_url"
+        ],
+        "title": "ClipOut",
+        "description": "Plays without sound first, with a button to turn the sound on."
+      },
+      "CodeSentOut": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "sent": {
+            "type": "boolean",
+            "title": "Sent",
+            "description": "False = email isn't set up on this server, so the code is in this answer"
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Code"
+          }
+        },
+        "type": "object",
+        "required": [
+          "email",
+          "sent",
+          "code"
+        ],
+        "title": "CodeSentOut"
       },
       "CostGroup": {
         "properties": {
@@ -1855,6 +2686,11 @@
             "type": "number",
             "title": "Hotel"
           },
+          "local": {
+            "type": "number",
+            "title": "Local",
+            "description": "Estimated rides between the station or airport and the hotel, both ways"
+          },
           "nights": {
             "type": "integer",
             "title": "Nights"
@@ -1876,6 +2712,7 @@
           "mode",
           "intercity",
           "hotel",
+          "local",
           "nights",
           "warnings"
         ],
@@ -2103,6 +2940,46 @@
         "type": "object",
         "title": "HTTPValidationError"
       },
+      "HotelChoice": {
+        "properties": {
+          "hotel": {
+            "$ref": "#/components/schemas/HotelOut"
+          },
+          "rooms": {
+            "type": "integer",
+            "title": "Rooms"
+          },
+          "selected": {
+            "type": "boolean",
+            "title": "Selected"
+          },
+          "cost_change": {
+            "type": "number",
+            "title": "Cost Change"
+          },
+          "over_budget": {
+            "type": "boolean",
+            "title": "Over Budget"
+          },
+          "drops": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Drops"
+          }
+        },
+        "type": "object",
+        "required": [
+          "hotel",
+          "rooms",
+          "selected",
+          "cost_change",
+          "over_budget",
+          "drops"
+        ],
+        "title": "HotelChoice"
+      },
       "HotelOut": {
         "properties": {
           "id": {
@@ -2145,6 +3022,60 @@
           "breakfast_included"
         ],
         "title": "HotelOut"
+      },
+      "HotelSwapIn": {
+        "properties": {
+          "hotel_id": {
+            "type": "integer",
+            "title": "Hotel Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "hotel_id"
+        ],
+        "title": "HotelSwapIn"
+      },
+      "HotelTierOut": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "price_from": {
+            "type": "number",
+            "title": "Price From"
+          },
+          "price_below": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price Below",
+            "description": "null = no upper limit"
+          },
+          "about": {
+            "type": "string",
+            "title": "About"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "label",
+          "price_from",
+          "price_below",
+          "about"
+        ],
+        "title": "HotelTierOut"
       },
       "InterestOut": {
         "properties": {
@@ -2281,6 +3212,13 @@
             "type": "integer",
             "title": "Max Group Size"
           },
+          "hotel_tiers": {
+            "items": {
+              "$ref": "#/components/schemas/HotelTierOut"
+            },
+            "type": "array",
+            "title": "Hotel Tiers"
+          },
           "feature_video_listen": {
             "type": "boolean",
             "title": "Feature Video Listen"
@@ -2299,11 +3237,116 @@
           "cities",
           "max_trip_days",
           "max_group_size",
+          "hotel_tiers",
           "feature_video_listen",
           "live_places",
           "live_routes"
         ],
         "title": "MetaOut"
+      },
+      "ModeChoice": {
+        "properties": {
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "selected": {
+            "type": "boolean",
+            "title": "Selected"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Why it can't be chosen"
+          },
+          "total": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total"
+          },
+          "cost_change": {
+            "type": "number",
+            "title": "Cost Change",
+            "default": 0
+          },
+          "over_budget": {
+            "type": "boolean",
+            "title": "Over Budget",
+            "default": false
+          },
+          "outbound": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TransportOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "inbound": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TransportOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "nights": {
+            "type": "integer",
+            "title": "Nights",
+            "default": 0
+          },
+          "places": {
+            "type": "integer",
+            "title": "Places",
+            "default": 0
+          },
+          "drops": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Drops",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "mode",
+          "selected",
+          "reason"
+        ],
+        "title": "ModeChoice",
+        "description": "Travelling both ways by this kind of transport."
+      },
+      "ModeSwapIn": {
+        "properties": {
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          }
+        },
+        "type": "object",
+        "required": [
+          "mode"
+        ],
+        "title": "ModeSwapIn"
       },
       "ModeUnavailable": {
         "properties": {
@@ -2322,6 +3365,24 @@
           "reason"
         ],
         "title": "ModeUnavailable"
+      },
+      "OriginOut": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "state": {
+            "type": "string",
+            "title": "State"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "state"
+        ],
+        "title": "OriginOut"
       },
       "PhotoOut": {
         "properties": {
@@ -2458,6 +3519,17 @@
               }
             ],
             "description": "Cover photo, freely licensed; the credit must be shown"
+          },
+          "clip": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ClipOut"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Short video, when we have one"
           }
         },
         "type": "object",
@@ -2472,7 +3544,8 @@
           "visit_min",
           "visit_max",
           "verified",
-          "photo"
+          "photo",
+          "clip"
         ],
         "title": "PlaceOut"
       },
@@ -2497,6 +3570,10 @@
           "within_budget": {
             "type": "boolean",
             "title": "Within Budget"
+          },
+          "edited": {
+            "type": "boolean",
+            "title": "Edited"
           },
           "remaining": {
             "type": "number",
@@ -2568,6 +3645,7 @@
           "transport_mode",
           "total_cost",
           "within_budget",
+          "edited",
           "remaining",
           "nights",
           "rooms",
@@ -2603,6 +3681,10 @@
           "within_budget": {
             "type": "boolean",
             "title": "Within Budget"
+          },
+          "edited": {
+            "type": "boolean",
+            "title": "Edited"
           },
           "remaining": {
             "type": "number",
@@ -2654,6 +3736,7 @@
           "transport_mode",
           "total_cost",
           "within_budget",
+          "edited",
           "remaining",
           "nights",
           "rooms",
@@ -2698,6 +3781,195 @@
         },
         "type": "object",
         "title": "Preferences"
+      },
+      "QuoteIn": {
+        "properties": {
+          "city": {
+            "type": "string",
+            "title": "City",
+            "default": "chennai"
+          },
+          "origin": {
+            "type": "string",
+            "title": "Origin"
+          },
+          "depart_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Depart Date"
+          },
+          "depart_time": {
+            "type": "string",
+            "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+            "title": "Depart Time",
+            "default": "08:00"
+          },
+          "return_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Return Date"
+          },
+          "return_time": {
+            "type": "string",
+            "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+            "title": "Return Time",
+            "default": "21:00"
+          },
+          "group_size": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Group Size"
+          }
+        },
+        "type": "object",
+        "required": [
+          "origin",
+          "depart_date",
+          "return_date",
+          "group_size"
+        ],
+        "title": "QuoteIn",
+        "description": "What the form knows so far. No account is needed and nothing is saved."
+      },
+      "QuoteMode": {
+        "properties": {
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          },
+          "minimum": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum",
+            "description": "null = no service fits"
+          },
+          "travel": {
+            "type": "number",
+            "title": "Travel"
+          },
+          "hotel": {
+            "type": "number",
+            "title": "Hotel"
+          },
+          "local": {
+            "type": "number",
+            "title": "Local"
+          },
+          "nights": {
+            "type": "integer",
+            "title": "Nights"
+          }
+        },
+        "type": "object",
+        "required": [
+          "mode",
+          "minimum",
+          "travel",
+          "hotel",
+          "local",
+          "nights"
+        ],
+        "title": "QuoteMode"
+      },
+      "QuoteOut": {
+        "properties": {
+          "minimum": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum"
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode"
+          },
+          "nights": {
+            "type": "integer",
+            "title": "Nights"
+          },
+          "modes": {
+            "items": {
+              "$ref": "#/components/schemas/QuoteMode"
+            },
+            "type": "array",
+            "title": "Modes"
+          },
+          "tiers": {
+            "items": {
+              "$ref": "#/components/schemas/QuoteTier"
+            },
+            "type": "array",
+            "title": "Tiers",
+            "description": "The minimum when the hotel has to be in this class"
+          },
+          "problem": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Problem"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "minimum",
+          "mode",
+          "nights",
+          "modes",
+          "tiers",
+          "problem",
+          "warnings"
+        ],
+        "title": "QuoteOut",
+        "description": "The least this trip can cost: round trip, rooms and rides to and from the hotel. Sightseeing comes on top."
+      },
+      "QuoteTier": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "title": "Tier"
+          },
+          "minimum": {
+            "type": "number",
+            "title": "Minimum"
+          }
+        },
+        "type": "object",
+        "required": [
+          "tier",
+          "minimum"
+        ],
+        "title": "QuoteTier"
       },
       "ReminderOut": {
         "properties": {
@@ -2841,6 +4113,27 @@
           "cost_change": {
             "type": "number",
             "title": "Cost Change"
+          },
+          "over_budget": {
+            "type": "boolean",
+            "title": "Over Budget"
+          },
+          "rearranges": {
+            "type": "boolean",
+            "title": "Rearranges",
+            "description": "The days are arranged again around the new times"
+          },
+          "drops": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Drops",
+            "description": "Places that no longer fit"
+          },
+          "nights": {
+            "type": "integer",
+            "title": "Nights"
           }
         },
         "type": "object",
@@ -2849,7 +4142,11 @@
           "selected",
           "fits",
           "reason",
-          "cost_change"
+          "cost_change",
+          "over_budget",
+          "rearranges",
+          "drops",
+          "nights"
         ],
         "title": "TransportChoice"
       },
@@ -2884,6 +4181,20 @@
           "price_pp": {
             "type": "number",
             "title": "Price Pp"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name",
+            "description": "Train number and name, when known"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "sample",
+              "timetable"
+            ],
+            "title": "Source",
+            "description": "Where the times come from. Prices are always samples"
           }
         },
         "type": "object",
@@ -2893,7 +4204,9 @@
           "direction",
           "departs",
           "arrives",
-          "price_pp"
+          "price_pp",
+          "name",
+          "source"
         ],
         "title": "TransportOut"
       },
@@ -3333,6 +4646,32 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "VerifyIn": {
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "title": "Email"
+          },
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "title": "Password"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^\\d{6}$",
+            "title": "Code"
+          }
+        },
+        "type": "object",
+        "required": [
+          "email",
+          "password",
+          "code"
+        ],
+        "title": "VerifyIn"
       }
     },
     "securitySchemes": {

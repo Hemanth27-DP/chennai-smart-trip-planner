@@ -1,0 +1,268 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "madurai-meenakshi-temple": {
+   "youtube_embed_id": {
+    "value": "BSFYGLehd5g",
+    "status": "unverified",
+    "title": "Meenakshi Amman Temple Madurai | Meenakshi Mandir | History, Darshan & Tamil Nadu Travel Vlog",
+    "channel": "Ravi Kharbanda"
+   },
+   "scripts": {
+    "en": {
+     "text": "Meenakshi Temple, also known as Meenakshi Sundareswarar Temple, is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India. It is dedicated to Meenakshi, a form of Parvati, and her consort Sundareswarar (Shiva). The temple is theologically significant as it represents a confluence of various denominations of Hinduism such as Shaivism, Shaktism, and Vaishnavism.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Meenakshi_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மதுரை மீனாட்சி சுந்தரேசுவரர் கோயில் (Madurai Meenakshi Sundareswarar Temple) மதுரையின் நடுவே அமைந்துள்ள சிவன் கோயிலாகும். இச்சிவன் கோயிலின் மூலவர் சுந்தரேசுவரர் மற்றும் அம்பிகை மீனாட்சியம்மன் ஆவர். இக்கோயிலை மதுரை மீனாட்சியம்மன் கோயில் என்றும் அழைக்கின்றனர். இக்கோயில் தமிழ்நாட்டில் உள்ள 366 மீனாட்சி சுந்தரேசுவரர் கோயில்களின் மூலக்கோயிலாக உள்ளது. இத்தலத்தில் முதல் பூசை, அம்பிகை மீனாட்சிக்கே செய்யப்படுகிறது. இத்தலம் தேவாரப் பாடல் பெற்ற தலங்களில் பாண்டிய நாட்டுத் தலங்களுள் ஒன்றாகும். அதோடு திருவாசகத் தலங்களுள் ஒன்று எனும் பெருமையையும் உடையது. இத்தலத்தின் பெயரைச் சொன்னாலே முக்தி என்பது சைவர்களின் நம்பிக்கையாகும். பாண்டியர்கள் முடிசூட்டிக் கொள்ளும் தலங்களுள் இது முதன்மைத் தலமாகும். சைவர்கள் பூசும் திருநீற்றின் சிறப்பைக் கூறும் திருநீற்றுப் பதிகத்தை இத்தலத்தில் தான் திருஞானசம்பந்தர் பாடினார்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88_%E0%AE%AE%E0%AF%80%E0%AE%A9%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF_%E0%AE%9A%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%87%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "मीनाक्षी सुन्दरेश्वरर मन्दिर या मीनाक्षी अम्मां मन्दिर या केवल मीनाक्षी मन्दिर (तमिल: மீனாக்ஷி அம்மன் கோவில்) भारत के तमिल नाडु राज्य के मदुरई नगर, में स्थित एक ऐतिहासिक मन्दिर है। यह हिन्दू देवता शिव (“‘सुन्दरेश्वरर”’ या सुन्दर ईश्वर के रूप में) एवं उनकी भार्या देवी पार्वती (मीनाक्षी या मछली के आकार की आंख वाली देवी के रूप में) दोनो को समर्पित है। यह ध्यान योग्य बात है कि मछली पांड्य राजाओं का राजचिह्न था। यह मन्दिर तमिल भाषा के गृहस्थान 2500 वर्ष पुराने मदुरई नगर, की जीवनरेखा है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%80%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%80_%E0%A4%B8%E0%A5%81%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0_%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-nayakkar-mahal": {
+   "scripts": {
+    "en": {
+     "text": "Thirumalai Nayakkar Mahal is a palace located 2 km (1.2 mi) to the southeast of the Meenakshi Amman Temple in central Madurai, Tamil Nadu, India. It was built by Tirumala Nayaka, a king of the Madurai Nayak dynasty who ruled Madurai from 1623 to 1659, and was completed in 1636. The remaining structure is the main palace which served as the living quarters of the king, but the original palace complex was four times larger. It is now a protected national monument.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thirumalai_Nayakkar_Mahal",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருமலை நாயக்கர் அரண்மனை (Thirumalai Nayak Palace) அல்லது திருமலை நாயக்கர் மகால் என அழைக்கப்படும் அரண்மனை, மதுரையை ஆண்ட நாயக்க மன்னர்களில் ஒருவரான திருமலை நாயக்கரால் பொ.ஊ. 1636 ஆம் ஆண்டில் கட்டுவிக்கப்பட்டது. மதுரையில் அமைந்துள்ள இக் கட்டிடம், புகழ் பெற்ற மதுரை மீனாட்சி அம்மன் கோயிலிலிருந்து, சுமார் 2 கிலோமீட்டர் தொலைவில், தென்கிழக்குத் திசையில் அமைந்துள்ளது. இத்தாலியக் கட்டிடக் கலைஞர் ஒருவரால் இந்தோ சரசனிக் பாணி கட்டிட கலைநயத்தில் வடிவமைக்கப்பட்டதாகக் கருதப்படும் இக்கட்டிடத்தின் நான்கில் ஒரு பகுதியே, தற்போது எஞ்சியுள்ளதாகக் கருதப்படுகின்றது. பிரித்தானிய இந்தியாவின்  சென்னை ஆளுநர், பிரான்சிஸ் நேப்பியர் பொ.ஊ. 1872-இல் இவ்வரண்மனையைப் புதுப்பித்தார். தமிழ்நாடு அரசு தொல்லியல் துறை பராமரிக்கும் மூன்று அரண்மனைகளில், இந்த அரண்மனையும் ஒன்றாகும். இவ்வரண்மனையின் நீட்சியாக, பத்துத் தூண் பகுதி இருந்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%B2%E0%AF%88_%E0%AE%A8%E0%AE%BE%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "तिरुमलई नायक पैलेस मदुरै का एक प्रमुख पर्यटक स्थल है। इसका निर्माण 1636 में किया गया था। इटली के एक वास्तुकार ने राजा के लिए इसे बनाया था। राजा और उनका परिवार यहां रहते थे। स्वर्गविलास और रंगविलास महल के दो हिस्से हैं। इसके अलावा भी महल में अनेक स्थान हैं जहां पर्यटकों को जाने की अनुमति है। इस महल में घूमने के लिए प्रवेश शुल्क देना पड़ता है। कहा जाता है कि ब्रिटिश राज में इस जगह का इस्तेमाल प्रशासनिक कार्यो के लिए किया जाता था। अब इसकी देखरेख भारतीय पुरातत्व विभाग करता है और इसे राष्ट्रीय स्मारक घोषित किया जा चुका है। शाम को यहां लाइट एंड साउंट शो का आयोजन किया जाता है जिसमें रोशनी और ध्वनि के माध्यम से राजा के जीवन और उनके मदुरै में शासन के बार में बताया जाता है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%81%E0%A4%AE%E0%A4%B2%E0%A4%88_%E0%A4%A8%E0%A4%BE%E0%A4%AF%E0%A4%95_%E0%A4%AA%E0%A5%88%E0%A4%B2%E0%A5%87%E0%A4%B8",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-gandhi-museum": {
+   "scripts": {
+    "en": {
+     "text": "Gandhi Memorial Museum, established in 1959, is a memorial museum for Mahatma Gandhi located in the city of Madurai in Tamil Nadu, India. Known as Gandhi Museum, it is now one of the five Gandhi Sanghralayas (Gandhi Museums) in the country. It includes a part of the blood-stained garment worn by Gandhi when he was assassinated by Nathuram Godse.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Gandhi_Memorial_Museum,_Madurai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மதுரையில் காந்தி நினைவு அருங்காட்சியகம் 1959 ஆம் ஆண்டு கட்டமைக்கப்பட்டது. நாத்தூராம் கோட்சேவினால் மகாத்மா காந்தி படுகொலை செய்யப்பட்ட பொழுது அணிந்திருந்த மேல்துண்டு இந்த அருங்காட்சியகத்தில் இரத்தக்கறையுடன் காட்சிக்கு வைக்கப்பட்டுள்ளது. இந்தியா முழுவதும் சுற்றுப்பயணம் செய்த மகாத்மா காந்தி இதுவரை 20 முறை தமிழகம் வந்துள்ளார். அதில், 5 முறை மதுரைக்கு வந்திருக்கிறார் என்பது குறிப்பிடத்தகுந்த விசயம்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D,_%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-koodal-azhagar": {
+   "scripts": {
+    "en": {
+     "text": "Koodal Aḻagar Temple or Koodal Azhagar Temple in Madurai, a city in the South Indian state of Tamil Nadu, is a temple dedicated to the Hindu god Vishnu. Constructed in the Dravidian style of architecture, the temple is mentioned in the Divya Prabandha, the early medieval Tamil canon of the Alvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desams dedicated to Vishnu, who is worshipped as Viyooga Sundarrajan, and his consort Lakshmi as Mathuravalli.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Koodal_Azhagar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கூடலழகர் பெருமாள்  கோயில்,  இந்தியாவில், தமிழ்நாட்டிலுள்ள மதுரையில்  அமைந்துள்ளது. இது 108 வைணவத் திருத்தலங்களில் ஒன்று. இதற்கு ஆழ்வார் பாடல்கள் உள்ளன. இக் கோயிலின் கருவறையில் உள்ள பெருமாள் பெயர் ‘கூடலழகர்’. மாடத்தில் பள்ளிகொண்டிருக்கும் கோலம் அந்தர வானத்து எம்பெருமான் என்னும் பெயருடையது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%82%E0%AE%9F%E0%AE%B2%E0%AF%8D_%E0%AE%85%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-kallalagar-temple": {
+   "scripts": {
+    "en": {
+     "text": "Kallalagar Temple or Kallazhagar Temple, also known by its own toponym Thirumaliruncholai, is a Hindu temple dedicated to the Hindu protector god Vishnu in Alagar Koyil, a village in Madurai district in the South Indian state of Tamil Nadu. Constructed in the Tamil Style of Architecture, the temple is glorified in the Naalayira Divya Prabandham, the early medieval Tamil canon of the Azhvar saints from the 6th–9th centuries CE. It is one of the 108 Divya Desams dedicated to Vishnu, who is worshiped as Kallalagar, and his consort Lakshmi as Thirumagal. This temple is called as Thirumaliruncholai in Sangam literatures and Naalayira Divya Prabandham sung by Tamil Alvar saints.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kallalagar_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கள்ளழகர் கோயில் என்பது தென்னிந்திய மாநிலமான தமிழ்நாட்டில் மதுரை மாவட்டத்தின் அழகர் கோவில் என்னும் கிராமத்தில் உள்ள பெருமாள் (விஷ்ணு) கோயிலாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%B4%E0%AE%95%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D,_%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-thiruparankundram": {
+   "scripts": {
+    "en": {
+     "text": "Thiruparankundram, also spelled Tiruparangundram, is a neighbourhood of Madurai in Tamil Nadu, India. It is located on the southwest part of the city, about 7 km (4.3 mi) from the city center. The town abuts a large monolith that rises to a height of 1,048 ft (319 m). The hill is declared as a protected monument by the Archaeological Survey of India. The Subramaniya Swamy Temple, dedicated to Hindu deity Murugan, is located at the foothills. There are several historic monuments, temples, an Islamic dargah, and Jain relics on the hill.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thiruparankundram",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "திருப்பரங்குன்றம் (ஆங்கிலம்:Thiruparankundram), இந்தியாவின் தமிழ்நாடு மாநிலத்தில் அமைந்துள்ள மதுரை மாநகராட்சியின் ஒரு பகுதியாகும். இந்தப் பகுதி தமிழ்நாடு உள்ளாட்சி அமைப்புகளில் முன்பு பேரூராட்சியாக இருந்தது. பின்னர் மூன்றாம் நிலை நகராட்சியாகத் தரம் உயர்த்தப்பட்டது. கடந்த 2011 ஆம் ஆண்டு நடைபெற்ற தமிழ்நாடு உள்ளாட்சி அமைப்புத் தேர்தலின் போது மதுரை மாநகராட்சியின் 4-வது மண்டலத்தின் 96-வது வார்டில் இணைக்கப்பட்டது. மதுரை நகரத்திலிருந்து 8 கிலோ மீட்டர் தொலைவில் திருப்பரங்குன்றம் முருகன் கோவில் அமைந்துள்ளது. இது முருகனின் அறுபடைவீடுகளில் ஒன்றாகும். திருப்பரங்குன்றம் சட்டமன்றத் தொகுதி விருதுநகர் மக்களவைத் தொகுதிக்கு உட்பட்டதாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%B1%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-pazhamudircholai": {
+   "scripts": {
+    "en": {
+     "text": "Solaimalai Murugan Temple is a Hindu temple, located atop a hill, in the outskirts of Madurai in Tamil Nadu. It is dedicated to Murugan, and is one of the six abodes of Murugan (Arupadaiveedu). The temple is maintained and administered by the Hindu Religious and Charitable Endowments Department of the Government of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Murugan_Temple,_Pazhamudircholai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பழமுதிர்சோலை முருகசுப்ரமணியர் சுவாமி கோயில் (Pazhamudirchozhai Murugasubramaniyar Swamy Temple)  முருகனின் ஆறுபடை வீடுகளில், ஆறாவது படை வீடாகத் திகழ்கின்றது. இது இந்தியாவில், தமிழ்நாடு மாநிலத்தில், மதுரையிலிருந்து பதினைந்து மைல் தொலைவில் அமைந்துள்ளது. முருகன் சிறுவனாய் வந்து ஔவையாரை சோதித்தது இங்குதான் என்று நம்பப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%B4%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%9A%E0%AF%8B%E0%AE%B2%E0%AF%88_%E0%AE%AE%E0%AF%81%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AE%A9%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-vandiyur-teppakulam": {
+   "scripts": {
+    "en": {
+     "text": "Vandiyur Mariamman Temple is a Hindu Temple in Madurai, Tamil Nadu, India. It is dedicated to Mariamman. It is located on the banks of the Vaigai River, about 3 km (1.9 mi) from the Meenakshi Amman Temple. ",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vandiyur_Mariamman_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "வண்டியூர் மாரியம்மன் திருக்கோயில், கோயில் நகரமான மதுரையின் கிழக்கே 5 கி.மீ தொலைவில் அமைந்துள்ள மாரியம்மன் கோயில் ஆகும். இக்கோயிலுக்கு வடக்கே வைகை ஆறும், தெற்கே மாரியம்மன் தெப்பக்குளமும், மேற்கே தியாகராசர் கலைக்கல்லூரியும் அமைந்துள்ளன. பிற அம்மன் கோயில்களில் இல்லாத விதமாக இங்கு அம்மன் வலக்காலை இடக்காலின் மீது மடக்கிய நிலையில் எருமை தலையுடன் உட்கார்ந்த நிலையிலும், உற்சவ அம்மனாக நின்ற நிலையிலும் உள்ளார். மூலவராக மாரியம்மன் இருப்பதால் வேறு பரிவார தெய்வங்கள் கிடையாது. அரசமரத்தின் அடியில் விநாயகர் மற்றும் பேச்சியம்மன் மட்டும் இருக்கின்றனர். இரண்டு துவாரகபாலகர்கள் வாயில் நிற்க அம்மன் சன்னதியும், அதற்கு முன்புறம் அகலமான முற்றமும் கொண்டுள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%AF%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%8D_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-st-marys-cathedral": {
+   "scripts": {
+    "en": {
+     "text": "St. Mary's Cathedral Shrine or Church of Our Lady of Dolours is a Roman Catholic church situated in Madurai, Tamil Nadu in India. This church attained the status of a Cathedral in the year 1969. It is built with two bell towers each 42 m high.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/St._Mary%27s_Cathedral,_Madurai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "புனித மரியன்னை பேராலயம் என்பது இந்தியா தீபகற்பத்தில் தமிழ்நாடு மாநிலத்தின் மதுரை மாவட்டத்திலுள்ள ஓர் உரோம கத்தோலிக்க தேவாலயம் ஆகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%81%E0%AE%A9%E0%AE%BF%E0%AE%A4_%E0%AE%AE%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%88_%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%BE%E0%AE%B2%E0%AE%AF%E0%AE%AE%E0%AF%8D,_%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-kazimar-mosque": {
+   "scripts": {
+    "en": {
+     "text": "The Kazimar Big Mosque, also known as the Kazimar Periya Pallivasal, is a Sufi Hanafi mosque in Madurai city, in the state of Tamil Nadu, India. The mosque was constructed in 683 AH (1284/1285 CE) and is the oldest mosque in the city. The mosque was founded by Kazi Syed Tajuddin, a descendant of the Islamic prophet Muhammad, who came from Yemen during 13th century and received this land from the King Kulasekara Ku(n) Pandiyan.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kazimar_Big_Mosque",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "காசிமார் பெரிய பள்ளிவாசல் அல்லது காசிமார் மசூதி என்பது மதுரை நகரின் மையப்பகுதியில் அமைந்துள்ள ஒரு பழமையான மசூதி ஆகும். இது பெரியார் பேருந்து நிலையத்திலிருந்து 500 மீட்டர் தொலைவிலும், மதுரை தொடருந்து நிலையத்திலிருந்து தென்கிழக்கு திசையில் ஒரு கிலோ மீட்டர் தொலைவிலும் மீனாட்சியம்மன் கோவிலிலிருந்து தென்மேற்கு திசையில் 800 மீட்டர் தொலைவிலும் அமைந்துள்ளது. ஓமானிலிருந்து வந்த அசரத்து காசி சையது தாசுத்தீனால் கூன் பாண்டியனிடமிருந்து பெறப்பட்ட நிலத்தில் இம்மசூதி கட்டப்பட்டுள்ளது. இது மதுரை நகரின் முதல் மற்றும் தமிழகத்தின் பழமையான முசுலிம் வழிபாட்டிடங்களில் ஒன்றாக உள்ளது. இது ஒரே நேரத்தில் 1200 நபர்கள் வரை தொழும் வசதிபடைத்தது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%9A%E0%AE%BF%E0%AE%AE%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF_%E0%AE%AA%E0%AE%B3%E0%AF%8D%E0%AE%B3%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-goripalayam-mosque": {
+   "scripts": {
+    "en": {
+     "text": "The Goripalayam Mosque (Tamil: கோரிப்பாளையம் தர்கா) is a large mosque and dargah complex, located in the Goripalayam area of Madurai City, in the state of Tamil Nadu, India. The mosque contains the tombs of the Sultan of Yemen, Khaja Syed Sultan Alauddin Badusha Razi, and a former Sultan of Madurai, Khaja Syed Sulthan Shamsuddin. There is also an invisible grave of Khaja Syed Sultan Habibuddin Razi, known as Ghaibi Sulthan who came to India to spread Islam. The mosque's dome is 21 metres (70 ft) in diameter, 6.1 metres (20 ft) high, and was made of a single block of stone from the Azhaga Hills. It is said that it was built by Thirumalai Nayak for his Muslim subjects.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Goripalayam_Mosque",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கோரிப்பாளையம் தர்கா, கோரிப்பாளையத்தில் அமைந்துள்ள (மதுரை நகரின் ஒரு பகுதி) ஒரு இசுலாமிய அடக்கத்தலமாகும். இங்கு யேமனைச் சேர்ந்த அசரத் காஜா சையது அலாவுத்தீன் பாதுசா ராசி மற்றும் மதுரை சுல்தானகத்தின் அசரத் காஜா சையது சுல்தான் சமசுத்தீன் ஆகிய இருவரின் கல்லறைகளும் அமைந்துள்ளன. இது மட்டுமன்றி இந்தியாவிற்கு இசுலாத்தை பரப்ப வந்த அசரத் காஜா சையது சுல்தான் அபிபுத்தீன் ராசியின் (கைபி சுல்தான் என அறியப்படுபவர்) மறை கல்லறையும் இங்கு உள்ளது. இக்கல்லறை 70 அடிகள் (21 m) விட்டமும், 20 அடிகள் (6.1 m) உயரத்துடன் அழகர் மலையில் இருந்து எடுக்கப்பட்ட ஒற்றைக் கல்லில் அமைக்கப்பட்டுள்ளது. இது திருமலை நாயக்கரால் கட்டப்பட்டதாக ஒரு சாரார் கூறுகின்றனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8B%E0%AE%B0%E0%AE%BF%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-samanar-hills": {
+   "scripts": {
+    "en": {
+     "text": "Samanar Hills, also known as Samanar Malai or Amanarmalai or Melmalai, is a rocky stretch of hills located near Vadivelkari village, 10 kilometres (6.2 mi) west of Madurai city, Tamil Nadu, India. They stretch east–west over 3 kilometers towards Muthupatti village. These rocky hillocks are home to many Jain and Hindu monuments. The hill has been declared as a protected monument by the Archaeological Survey of India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Samanar_Hills",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "சமணர் மலை மதுரையில் இருந்து 12 கி.மீ தொலைவில் மதுரை - தேனி தேசிய நெடுஞ்சாலையில் உள்ள நாகமலை புதுக்கோட்டைக்குத் தெற்கே அமைந்துள்ள ஒரு குன்று ஆகும். இது கீழக்குயில்குடி ஊராட்சியில் உள்ள கீழக்குயில்குடி என்ற கிராமத்தில் அமைந்துள்ளது. இங்கு தமிழிக் கல்வெட்டுக்களும்,சமணப் படுகைகளும், சமணச் சிற்பங்களும் காணப்படுகின்றன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%AE%E0%AE%A3%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%B2%E0%AF%88,_%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-yanaimalai": {
+   "scripts": {
+    "en": {
+     "text": "Yanaimalai (Elephant Hill) is a protected monument and tourist attraction in Tamil Nadu, India. It has Jain sculptures, a Shaivite temple, and a Vaishnavite temple, namely the Narasingam Yoga Narasimha Perumal Temple.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Yanaimalai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "யானைமலை இந்தியாவின் தமிழ்நாடு மாநிலத்தில் மதுரை மாவட்டம்  கிழக்கு ஒன்றியத்தைச் சேர்ந்த ஒத்தக்கடை என்னும் ஊரில் அமைந்துள்ள ஒரு மலை ஆகும். மதுரைக்கு வடக்கே 7 கிலோ மீட்டர் தொலைவில், திருச்சி தேசிய நெடுஞ்சாலையில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AF%E0%AE%BE%E0%AE%A9%E0%AF%88%E0%AE%AE%E0%AE%B2%E0%AF%88,_%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-athisayam": {
+   "scripts": {
+    "en": {
+     "text": "Athisayam (Tamil: அதிசயம்) is an amusement theme park located in Paravai on Madurai - Dindigul National Highway 7, 12 km from Madurai. The park is located on a 70 acres (280,000 m2) site and features about 4 games and 2 water rides. The park is popular for its water rides, recreating the experience of Courtalam waterfalls.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Athisayam",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "அதிசயம் (ஆங்கிலம்: Athisayam) என்பது  மதுரை - திண்டுக்கல் தேசிய நெடுஞ்சாலை 7 இல், மதுரையிலிருந்து 12 km தொலைவில் பரவை என்னுமிடத்தில் அமைந்துள்ள பொழுதுபோக்கு பூங்கா ஆகும். இப்பூங்கா 70 ஏக்கர்கள் (280,000 m2) இடத்தில் அமைந்துள்ளது. இங்கு பல்வேறு இராட்டினங்களும் நீர் விளையாட்டுகளும் அமைந்துள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%A4%E0%AE%BF%E0%AE%9A%E0%AE%AF%E0%AE%AE%E0%AF%8D_(%E0%AE%AA%E0%AF%82%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE)",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-keeladi": {
+   "scripts": {
+    "en": {
+     "text": "Keezhadi, or Keeladi (Tamil: [kiːɻaɖi], ISO: Kīḻaṭi), is a Sangam period settlement site, where excavation is being carried out by the Archaeological Survey of India (ASI) and the Tamil Nadu State Department of Archaeology. This site is located near the town of Keezhadi in Sivaganga district, Tamil Nadu, about 12 km southeast of Madurai. The settlement lies on the bank of the Vaigai River and reflects the ancient culture of Tamil Nadu. Epigraphist V. Vedachalam, who served as a domain expert for the excavation, dated the excavated remains between 6th century BCE and 3rd century BCE. However, the claimed dating of Tamil-Brahmi potsherd inscriptions to pre-3rd century BCE has been questioned due to lack of detailed information in published reports, and because of disturbances in the stratigraphy of the site — with many potsherds retrieved from mixed contexts of an ancient rubbish-dump cut as a large pit into deeper, older layers — making it doubtful whether any Tamil-Brahmi findings were from the same age as the dated charcoal samples, and the site remained occupied until the first century CE.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Keezhadi_excavation_site",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கீழடி தொல்லியல் களம் (Keezhadi excavation site) என்பது  இந்தியத் தொல்லியல் ஆய்வு நிறுவனத்தால் அகழாய்வு தொடங்கப்பட்டு, பின்னர் தமிழ் நாடு தொல்லியல் துறையால் செயற்பட்டு வரும் ஒரு சங்க கால வசிப்பிடம் ஆகும். இந்த அகழாய்வு மையம் தமிழ்நாட்டில் மதுரைக்குத் தென்கிழக்கில் 12 கி.மீ தொலைவில், சிவகங்கை மாவட்டம், திருப்புவனம் வட்டம், திருப்புவனம் ஊராட்சி ஒன்றியம், கீழடி ஊராட்சியில் உள்ள  கீழடி கிராமத்தின் பள்ளிச்சந்தைத் திடல் மேட்டுப்பகுதியில் உள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%80%E0%AE%B4%E0%AE%9F%E0%AE%BF_%E0%AE%85%E0%AE%95%E0%AE%B4%E0%AE%BE%E0%AE%AF%E0%AF%8D%E0%AE%B5%E0%AF%81_%E0%AE%AE%E0%AF%88%E0%AE%AF%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-tamukkam-palace": {
+   "scripts": {
+    "en": {
+     "text": "Tamukkam Palace is a palace located in Madurai, Tamil Nadu, India. Literally the Tamil word Tamukkam (Tamil:தமுக்கம்) means summer house. It was built in c. 1670, and was the summer palace of Rani Mangammal, the queen regent of the Madurai Nayak kingdom. Taken over by the British, Tamukkam became the official residence of the District Collectors. It now houses the Mahatma Gandhi Museum.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Tamukkam_Palace",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தமுக்கம் அரண்மனை (Tamukkam Palace) அல்லது இராணி மங்கம்மாள் அரண்மனை, தமிழ்நாடு மாநிலத்தில், மதுரையின் வடகிழக்குப் பகுதியில் அமைந்துள்ள பழமையான அரண்மனையாகும். தமுக்கம் என்றால் கோடைக் காலத்தில் இளைப்பாறும் இடம் அல்லது வசந்த மாளிகை என்று பொருள். 1670ல் கட்டப்பட்ட இந்த அரண்மனை, நாயக்க வம்சத்தை சேர்ந்த இராணி மங்கம்மாளின் கோடைக்கால மாளிகையாக பயன்படுத்தப்பட்டது. பின்னர் கர்நாடக் நவாபிடம் இருந்தது. ஆங்கிலேயோர் ஆட்சிக் காலத்தில் இந்த அரண்மனை மாவட்ட ஆட்சித் தலைவர் அலுவலகமாக பயன்படுத்தப்பட்டது. 1959இல் காந்தி அருங்காட்சியகமாக மற்றப்பட்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D_%E0%AE%85%E0%AE%B0%E0%AE%A3%E0%AF%8D%E0%AE%AE%E0%AE%A9%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-madurai-maqbara": {
+   "scripts": {
+    "en": {
+     "text": "The Madurai Maqbara (Tamil: மதுரை மக்பரா; Arabic: مدهر مقبرة) is a dargah complex that contains the mausoleums of three Sufi saints: Mir Ahmad Ibrahim, Mir Amjad Ibrahim, and Abdus Salaam Ibrahim; and is situated in Kazimar Big Mosque, Madurai, in the state of Tamil Nadu, India.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Madurai_Maqbara",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மதுரை மக்பரா (அரபி: مدهر مقبرة) என்பது சூபி ஞானிகளான மீர் அகமது இபுறாகீம், மீர் அம்சத்து இபுறாகீம், மீர் அப்து சலாம் இபுறாகீம் ஆகியோரின் தர்காக்கள் ஆகும். அரபு வார்த்தையான \"மக்பரா\" என்பதற்கு மோசாலியம் என்பது பொருள். இவ்வார்த்தை கல்லறை எனப் பொருள் கொண்ட மூல வார்த்தையான \"கப்ரு\" . மக்பரா என்பது அனைத்து முசுலிம்களின் கல்லறைகளைக் குறிப்பிடுவதாக இருந்தாலும், வலியுல்லாகளின் ரவ்ளாக்களைக் குறிக்கவே பயன்படுத்தப்பட்டு வருகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88_%E0%AE%AE%E0%AE%95%E0%AF%8D%E0%AE%AA%E0%AE%B0%E0%AE%BE",
+     "status": "unverified"
+    }
+   }
+  },
+  "madurai-vishaal-mall": {
+   "scripts": {
+    "en": {
+     "text": "Vishaal Mall is a shopping mall in the city of Madurai, Tamil Nadu. It is the 20th large format mall in southern Tamil Nadu and the city's first integrated multi-utility mall.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Vishaal_Mall",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

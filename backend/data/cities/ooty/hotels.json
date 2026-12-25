@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Charing Cross Lodge (sample)",
+   "area": "Charing Cross",
+   "lat": 11.413,
+   "lng": 76.705,
+   "tier": "budget",
+   "price_per_night": 1250,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Bus stand area Stay (sample)",
+   "area": "Bus stand area",
+   "lat": 11.408,
+   "lng": 76.696,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Coonoor Residency (sample)",
+   "area": "Coonoor",
+   "lat": 11.353,
+   "lng": 76.7959,
+   "tier": "budget",
+   "price_per_night": 1850,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Fern Hill Comfort Rooms (sample)",
+   "area": "Fern Hill",
+   "lat": 11.395,
+   "lng": 76.688,
+   "tier": "mid",
+   "price_per_night": 3000,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Elk Hill Hotel (sample)",
+   "area": "Elk Hill",
+   "lat": 11.401,
+   "lng": 76.71,
+   "tier": "mid",
+   "price_per_night": 3700,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Lake Road Grand (sample)",
+   "area": "Lake Road",
+   "lat": 11.406,
+   "lng": 76.688,
+   "tier": "premium",
+   "price_per_night": 6250,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Havelock Road Resort (sample)",
+   "area": "Havelock Road",
+   "lat": 11.416,
+   "lng": 76.699,
+   "tier": "premium",
+   "price_per_night": 8150,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

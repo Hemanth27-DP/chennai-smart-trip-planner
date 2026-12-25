@@ -1,0 +1,40 @@
+{
+ "slug": "mahabalipuram",
+ "name": "Mahabalipuram",
+ "position": 9,
+ "tagline": "Stone temples and carvings beside the sea",
+ "cover": "mahabalipuram-shore-temple",
+ "lat": 12.6208,
+ "lng": 80.1945,
+ "timezone": "Asia/Kolkata",
+ "country": "India",
+ "interests": [
+  {"slug": "heritage", "label": "Heritage"},
+  {"slug": "temples", "label": "Temples"},
+  {"slug": "beach", "label": "Beaches"},
+  {"slug": "viewpoints", "label": "Hills and views"},
+  {"slug": "lakes", "label": "Lakes and waterfalls"},
+  {"slug": "wildlife", "label": "Wildlife"},
+  {"slug": "arts", "label": "Arts and culture"}
+ ],
+ "hubs": {
+  "train": {
+   "name": "Chengalpattu Junction",
+   "code": "CGL",
+   "lat": 12.6932,
+   "lng": 79.9806,
+   "departure_buffer_min": 45,
+   "stations": ["CGL"]
+  },
+  "bus": {"name": "Mahabalipuram bus stand", "code": "", "lat": 12.6172, "lng": 80.1926, "departure_buffer_min": 30},
+  "flight": {"name": "Chennai Airport", "code": "MAA", "lat": 12.9941, "lng": 80.1709, "departure_buffer_min": 120}
+ },
+ "planning": {"day_start": "08:30", "day_end": "20:30", "lunch_start": "13:00", "lunch_end": "14:00", "checkin_buffer_min": 45},
+ "fixture_travel": {
+  "road_factor": 1.3,
+  "speed_kmh": {"bike": 30, "auto": 26, "cab": 38},
+  "pickup_min": 5
+ },
+ "status": "unverified",
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value."
+}

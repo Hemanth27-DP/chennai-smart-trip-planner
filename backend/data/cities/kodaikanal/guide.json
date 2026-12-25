@@ -1,0 +1,178 @@
+{
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked by title: check that each is accurate, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "kodaikanal-lake": {
+   "youtube_embed_id": {
+    "value": "1fjWur4jaG0",
+    "status": "unverified",
+    "title": "Kodaikanal | Coakers walk | Kodaikanal Lake | Cycling in Kodaikanal | Kodaikanal Tamilnadu Tourism |",
+    "channel": "Travel Viking"
+   },
+   "scripts": {
+    "en": {
+     "text": "Kodaikanal Lake, also known as Kodai Lake, is a manmade lake located in the Kodaikanal city in Dindigul district in Tamil Nadu, India. Sir Vere Henry Levinge, the then Collector of Madurai,  was instrumental in creating the lake in 1863, amidst the Kodaikanal town which was developed by the British and early missionaries from USA. The lake is said to be Kodaikanal's most popular geographic landmark and tourist attraction.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கொடைக்கானல் ஏரி (Kodaikanal Lake),  தமிழ்நாட்டின் திண்டுக்கல் மாவட்டத்தில், மேற்கு தொடர்ச்சி மலையில், கொடைக்கானல் நகரத்தின் மையத்தில் 24 ஹெக்டரில் அமைந்த செயற்கை ஏரியாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%B2%E0%AF%8D_%E0%AE%8F%E0%AE%B0%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-coakers-walk": {
+   "youtube_embed_id": {
+    "value": "PEVXT93ju-8",
+    "status": "unverified",
+    "title": "Coaker's Walk & Upper Lake View Kodaikanal, Tamil Nadu, India | Kodaikanal Tourist Places",
+    "channel": "AlrightAbhishek"
+   }
+  },
+  "kodaikanal-solar-observatory": {
+   "scripts": {
+    "en": {
+     "text": "The Kodaikanal Solar Observatory is a solar observatory owned and operated by the Indian Institute of Astrophysics. It is on the southern tip of the Palani Hills 4 kilometres (2.5 mi) from Kodaikanal.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Solar_Observatory",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கொடைக்கானல் சூரிய வான் ஆய்வகம் ( Kodaikanal Solar Observatory) என்பது இந்திய வானியற்பியல் மையத்திற்குச் சொந்தமானதும், அதே நிறுவனத்தால் இயக்கப்படவும் கூடிய ஒரு சூரிய வான் ஆய்வகம் ஆகும். தென்னிந்தியாவிலுள்ள திண்டுக்கல் மாவட்டத்தில் இருக்கும் கொடைக்கானலில் இருந்து நான்கு கிலோமீட்டர் தொலைவில் பழனி மலையின் தெற்கு உச்சியில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%B2%E0%AF%8D_%E0%AE%9A%E0%AF%82%E0%AE%B0%E0%AE%BF%E0%AE%AF_%E0%AE%B5%E0%AE%BE%E0%AE%A9%E0%AF%8D_%E0%AE%86%E0%AE%AF%E0%AF%8D%E0%AE%B5%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-shembaganur-museum": {
+   "scripts": {
+    "en": {
+     "text": "Shembaganur Museum of Natural History is a natural history museum located in the Kodaikanal region of Dindigul district, Tamil Nadu, South India. Established in 1895, the museum houses an extensive collection of exhibits across the fields of anthropology, botany, zoology, and handicrafts.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Shembaganur_Museum_of_Natural_History",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "செம்பகனூர் இயற்கை வரலாற்று அருங்காட்சியகம் (Shembaganur Museum of Natural History) தென்னிந்தியாவில் தமிழ்நாட்டில் திண்டுக்கல் கொடைக்கானல் பகுதியில் அமைந்துள்ள ஓர் இயற்கை வரலாற்று அருங்காட்சியகம் ஆகும். இந்த அருங்காட்சியகம் 1895ஆம் ஆண்டில் நிறுவப்பட்டது. இந்த அருங்காட்சியகத்தில் மானுடவியல், தாவரவியல், விலங்கியல், கைவினைப்பொருட்கள் ஆகிய துறைகளைச் சேர்ந்த ஏராளமான பொருட்கள் காட்சிக்கு வைக்கப்பட்டுள்ளன.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AF%86%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%95%E0%AE%A9%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%87%E0%AE%AF%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AF%88_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%8D%E0%AE%B1%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%95%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-guna-caves": {
+   "scripts": {
+    "en": {
+     "text": "Guna Caves, also known as Devil's Kitchen, is a set of cavernous passages and narrow crevices leading to deep and alleged bottomless pits located in Kodaikanal, Dindigul District, Tamil Nadu. It is one of the most prominent attractions for tourists who visit the place. The 1991 Tamil film Gunaa starring Kamal Haasan was filmed here, with this location being pivotal to the background of the film. Hence, the area was subsequently named after the film. The location gained popularity after the film's release which has attracted huge amounts of tourists since. Subsequently, other movies were also shot here, including the climax of the Malayalam film Shikkar (2010),  and some shots of the Malayalam film Manjummel Boys (2024).",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Guna_Caves",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "குணா குகைகள் (Guna Caves) (டெவில்ஸ் கிச்சன் என்றும் அழைக்கப்படுகிறது) என்பது இந்தியாவின் தமிழ்நாட்டிலுள்ள, கொடைக்கானலில் அமைந்துள்ள ஒரு குகையாகும். இந்த இடம் ஒவ்வொரு ஆண்டும் பல பார்வையாளர்களை ஈர்க்கிறது. 1991ஆம் ஆண்டு கமல்ஹாசன் நடித்த குணா திரைப்படம் இங்கு படமாக்கப்பட்டதால் இதன் தற்போதைய பெயரைப் பெற்றுள்ளது. இதைத் தொடர்ந்து, மோகன்லால் நடித்த மலையாளத் திரைப்படமான ஷிக்கர் (2010), மற்றும் மஞ்சும்மல் பாய்ஸ் (2024) ஆகியவற்றின் இறுதிக்கட்டக் காட்சிகள் உட்பட மற்ற படங்களும் இங்கு படமாக்கப்பட்டன. இது குகையில் நடந்த உண்மையான விபத்தை அடிப்படையாகக் கொண்டது. குகைக்குள் பலர் காணாமல் போயுள்ளனர். சில சந்தர்ப்பங்களில் அதிகாரிகளால் உடல்களை மீட்க முடியவில்லை. 2016ஆம் ஆண்டு வரை, உடல்கள் மீட்கப்படாமல் குகை தொடர்பாக 16 பேர் காணாமல் போனதை காவல் துறையினர் வழக்கு பதிவு செய்துள்ளனர்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%81%E0%AE%A3%E0%AE%BE_%E0%AE%95%E0%AF%81%E0%AE%95%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-berijam-lake": {
+   "scripts": {
+    "en": {
+     "text": "Berijam Lake is a reservoir near Kodaikanal town in Dindigul district of Tamil Nadu, South India. It is at the old site of \"Fort Hamilton\", in the upper Palani hills.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Berijam_Lake",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பேரிஜம் ஏரி  (Berijam Lake), தமிழ்நாட்டின், கொடைக்கானல்,  மோயர்முனைப் பகுதியிலிருந்து 18 கி.மீட்டர் தூரத்தில் அமைந்துள்ளது. 24 கிலோ மீட்டர் சுற்றளவு கொண்ட பேரிஜம் ஏரியின் தண்ணீர்,  தேனி மாவட்டம்,  பெரியகுளம்  மக்களின் குடிநீராகப் பயன்படுகிறது. பேரிஜம் ஏரி ஆசியாவிலேயே மிகப்பெரிய நன்னீர் ஏரியில் 2ஆவது இடத்தை பெற்றுள்ளது. பேரிஜம் செல்லும் வழியில் உள்ள மதிக்கெட்டான் சோலையில், வனத்துறையின் அனுமதியுடன் மலையேறும் பயிற்சி அளிக்கப்படுகிறது. இப்பகுதி அதிகமான மூலிகைச் செடிகளும், சிறுத்தை, செந்நாய், காட்டு மாடு, மலைப் பன்றி, மான், காட்டுக் கோழி போன்ற காட்டு உயிரினங்களும் கொண்டது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%87%E0%AE%B0%E0%AE%BF%E0%AE%9C%E0%AE%AE%E0%AF%8D_%E0%AE%8F%E0%AE%B0%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-thalaiyar-falls": {
+   "scripts": {
+    "en": {
+     "text": "Thalaiyar Falls, also known as Rat Tail Falls or Eli Vaal Aruvi, is a waterfall in Dindigul District, located on the Manjalar River, one of the tributaries of Vaigai river which flows in the south of Tamil Nadu State, South India. It is 297 m (974 ft) tall and is the highest waterfall in Tamil Nadu, the eighth highest waterfall in India and the 267th highest in the world.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Thalaiyar_Falls",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "தலையாறு அருவி (Thalaiyar Falls, அல்லது Rat Tail Falls) என்பது தமிழ்நாட்டின் திண்டுக்கல் மாவட்டம், கொடைக்கானல் மலையில் அமைந்துள்ள ஒரு அருவியாகும்.  975 அடி உயரம் கொண்ட இந்த அருவி  தமிழ்நாட்டின் மிக உயரமான அருவியாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%B2%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%B1%E0%AF%81_%E0%AE%85%E0%AE%B0%E0%AF%81%E0%AE%B5%E0%AE%BF",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-perumal-peak": {
+   "scripts": {
+    "en": {
+     "text": "Perumal Peak or Perumal Malai Peak is a high peak at Kodaikanal in the Palani hills, that are a part of the greater Western Ghat mountain range in Tamil Nadu, India, having an elevation of 2,234 metres (7,329 ft). It is a favourite spot for trekkers. This peak divides the upper Palani hills to the west and the lower Palani hills to the east. The Kodaikanal forest department have their communications repeater atop the peak.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Perumal_Peak",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மூலத் தொடர்மேற்குத் தொடர்ச்சி மலைஏறுதல்எளிய வழிமலையேற்றம்பெருமாள் சிகரம் அல்லது பெருமாள் மலையின் சிகரம்  கொடைக்கானலில் உள்ள பெருமாள்மலையில் உள்ள சிகரமாகும். இது  இந்தியாவின் தமிழ்நாட்டில் உள்ள மேற்குத் தொடர்ச்சி மலையின் ஒரு பகுதியாகும், இது 2,440 மீட்டர் (8,005 அடி) உயரத்தில் உள்ளது. மலையேற்றம் செய்பவர்களுக்கு இது மிகவும் பிடித்தமான இடமாகும். கொடைக்கானல் வனத்துறை  தங்கள் தகவல்தொடர்பு ரீபீடரைக் இச்சிகரத்தில் அமைத்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%9A%E0%AE%BF%E0%AE%95%E0%AE%B0%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-poombarai": {
+   "scripts": {
+    "en": {
+     "text": "Poombarai is a hill station and village in Kodaikanal taluk, Dindigul district, in the Indian state of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Poombarai",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பூம்பாறை என்பது இந்தியாவில், தமிழ் நாட்டின், திண்டுக்கல் மாவட்டத்தில் உள்ள கொடைக்கானலில்  இருந்து 18 கி.மீ. (11 மைல்) தொலைவில் உள்ள ஒரு மலை கிராமமாகும். இது  பழனி மலைகளின்  இதயம் போன்று இக்கிராமம் அமைந்துள்ளது. இது 1,920 மீட்டர் (6,300 அடி) உயரத்தில் அமைந்துள்ளது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%82%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%B1%E0%AF%88",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-mannavanur": {
+   "scripts": {
+    "en": {
+     "text": "Mannavanur (Mannavanor, Mannavannur), is a farming village of 1437 households in Mannavanor Panchayat, Dindigul district, Tamil Nadu, India, 35 kilometres (22 mi) west from Kodaikanal",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Mannavanur",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "மன்னவனூர், தமிழ் நாட்டில் திண்டுக்கல் மாவட்டத்திலுள்ள கொடைக்கானல் வட்டத்துக்குட்பட்ட வருவாய் கிராமமும், கொடைக்கானல் ஊராட்சி ஒன்றியத்தைச் சேர்ந்த ஓர் ஊராட்சியுமாகும். கொடைக்கானலில் இருந்து கிட்டத்தட்ட 35 கி.மீ. தொலைவில் உள்ள மலைக் கிராமம். இவ்வூர் சிறந்த சுற்றுலாத் தலமாகவும் உள்ளது. மேல் மலைக் கிராமங்களின் மையப் பகுதியாகவும் இவ்வூர் காணப்படுகிறது.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AE%B5%E0%AE%A9%E0%AF%82%E0%AE%B0%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-kodai-wildlife": {
+   "scripts": {
+    "en": {
+     "text": "Kodaikanal Wildlife Sanctuary is a wildlife sanctuary located near Kodaikanal in Dindigul district of the Indian state of Tamil Nadu. The sanctuary was created in 2013 to preserve the biodiversity and various species endemic to the Western Ghats region, which is recognised as one of the world's biodiversity hotspots.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Kodaikanal_Wildlife_Sanctuary",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "கொடைக்கானல் காட்டுயிர் உய்விடம் (Kodaikanal Wildlife Sanctuary)",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AF%8A%E0%AE%9F%E0%AF%88%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AF%8D_%E0%AE%89%E0%AE%AF%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%9F%E0%AE%AE%E0%AF%8D",
+     "status": "unverified"
+    }
+   }
+  },
+  "kodaikanal-palani-temple": {
+   "scripts": {
+    "en": {
+     "text": "Dhandayuthapani Swamy Temple is a Hindu temple dedicated to Murugan situated atop a hillock amidst the Palani Hills in Palani, Dindigul district of Tamil Nadu. It is one of the Six Abodes of Murugan. The temple is managed by the Hindu Religious and Charitable Endowments Department of the Government of Tamil Nadu.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
+     "status": "unverified"
+    },
+    "ta": {
+     "text": "பழனி தண்டாயுதபாணி சுவாமி கோயில் அல்லது பழநி முருகன் கோவில் (Dhandayuthapani Swamy Temple) என்பது முருகனது சிறப்புடைய கோவில்களில் ஒன்றாகும். தமிழ்நாடு அரசின் இந்து சமய அறநிலையத் துறை கட்டுப்பாட்டின் பராமரிப்பில் இக்கோயில் இயங்குகிறது. இது தமிழ்நாட்டில், மதுரையில் இருந்து 115 கி. மீ. மேற்கே உள்ள பழனியில் அமைந்துள்ளது. இங்குள்ள முருகன் சிலை போகர் எனும் சித்தரால் உருவாக்கப்பட்டது. முருகனது கோவில் குன்றின் உச்சியில் அமைந்துள்ளது. இது முருகனின் அறுபடைவீடுகளில் ஒன்றாகும்.",
+     "source": "Wikipedia, CC BY-SA 4.0: https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AE%B4%E0%AE%A9%E0%AE%BF_%E0%AE%A4%E0%AE%A3%E0%AF%8D%E0%AE%9F%E0%AE%BE%E0%AE%AF%E0%AF%81%E0%AE%A4%E0%AE%AA%E0%AE%BE%E0%AE%A3%E0%AE%BF_%E0%AE%9A%E0%AF%81%E0%AE%B5%E0%AE%BE%E0%AE%AE%E0%AE%BF_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D",
+     "status": "unverified"
+    },
+    "hi": {
+     "text": "पलनि मुरुगन मन्दिर या 'पलनि दण्डायुधपाणि मन्दिर' मुरुगन स्वामी के ६ धामों में से एक है। यह पलनी में शिवगिरि के शिखर पर स्थित है।",
+     "source": "Wikipedia, CC BY-SA 4.0: https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A4%B2%E0%A4%A8%E0%A5%80_%E0%A4%AE%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%97%E0%A4%A8_%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0",
+     "status": "unverified"
+    }
+   }
+  }
+ }
+}

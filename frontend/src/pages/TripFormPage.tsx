@@ -2,12 +2,17 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { type FormEvent, type ReactNode, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router'
 import { api, type City, mediaUrl, type Meta, type TripDetail, type TripIn } from '../api/client'
+import { DateRange } from '../components/DateRange'
 import { Icon, type IconName } from '../components/Icon'
+import { CitySelect, OriginSelect } from '../components/Journey'
 import { PageHead } from '../components/PageHead'
 import { PlacePhoto } from '../components/Photo'
+import { PriceCheck } from '../components/PriceCheck'
 import { ErrorState, Field, FormError, Loading, Notice } from '../components/ui'
 import { copy } from '../copy'
+import { originFor, tierRange } from '../details'
 import { clearPicks } from '../picks'
+import { useQuote } from '../quote'
 import { addDays, daysBetween, formatDay, money } from '../format'
 
 const PACES = {
@@ -25,7 +30,7 @@ export function TripFormPage() {
   return (
     <>
       <PageHead title={id ? copy.form.editTitle : copy.form.title}>
-        {meta.data && <p>{copy.form.lead(meta.data.cities[0].name)}</p>}
+        <p>{copy.form.lead}</p>
       </PageHead>
       <div className="page">
         {failed ? (
@@ -54,7 +59,7 @@ function initial(meta: Meta, city: City, q: URLSearchParams, t?: TripDetail): Tr
   const nights = date('return') ? daysBetween(depart, date('return')) : -1
   const group = Number(q.get('group'))
   return {
-    city: city.slug, origin: city.origins.find((o) => o === q.get('origin')) ?? city.origins[0], depart_date: depart, depart_time: '08:00',
+    city: city.slug, origin: originFor(city, q.get('origin')), depart_date: depart, depart_time: '08:00',
     return_date: nights >= 0 && nights < meta.max_trip_days ? date('return') : addDays(depart, 2), return_time: '21:00',
     group_size: Number.isInteger(group) && group >= 1 && group <= meta.max_group_size ? group : 2,
     budget: Number((q.get('budget') ?? '').replace(/\D/g, '').slice(0, 8)),
@@ -68,11 +73,22 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
   const navigate = useNavigate()
   const qc = useQueryClient()
   const [params] = useSearchParams()
-  const [v, setV] = useState(() => initial(meta, meta.cities[0], params, existing))
+  const [v, setV] = useState(() => initial(meta, meta.cities.find((x) => x.slug === params.get('city')) ?? meta.cities[0], params, existing))
   const [tried, setTried] = useState(false)
   const city = meta.cities.find((x) => x.slug === v.city) ?? meta.cities[0]
   const places = useQuery({ queryKey: ['places', v.city], queryFn: () => api.places(v.city!) })
   const set = (patch: Partial<TripIn>) => setV((old) => ({ ...old, ...patch }))
+  const quote = useQuote({
+    city: v.city!, origin: v.origin, depart_date: v.depart_date, depart_time: v.depart_time!, return_date: v.return_date,
+    return_time: v.return_time!, group_size: v.group_size,
+  })
+  const chooseCity = (slug: string) => {
+    const next = meta.cities.find((x) => x.slug === slug)!
+    set({
+      city: slug, origin: originFor(next, v.origin), must_see_poi_ids: [],
+      interests: v.interests.filter((i) => next.interests.some((x) => x.slug === i)),
+    })
+  }
   const save = useMutation({
     mutationFn: (t: TripIn) => (existing ? api.updateTrip(existing.id, t) : api.createTrip(t)),
     onSuccess: (t) => {
@@ -86,7 +102,6 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
   const errors = {
     interests: v.interests.length ? undefined : c.needInterest,
     budget: v.budget > 0 ? undefined : c.needBudget,
-    returns: daysBetween(v.depart_date, v.return_date) >= 0 ? undefined : c.needReturn,
   }
   const shown: Partial<typeof errors> = tried ? errors : {}
   const pace = (Object.keys(PACES) as Pace[]).find((p) => PACES[p].density === v.preferences?.density) ?? 'balanced'
@@ -112,14 +127,23 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
     return url ? mediaUrl(url) : undefined
   }
   const time = (label: string, key: 'depart_time' | 'return_time') => (
-    <Field label={label}>
-      {(p) => (
-        <select {...p} className="input" value={v[key]} onChange={(e) => set({ [key]: e.target.value })}>
-          {c.partsOfDay.map(([value, text]) => <option key={value} value={value}>{text}</option>)}
-        </select>
-      )}
-    </Field>
+    <fieldset>
+      <legend className="mb-1 font-semibold">{label}</legend>
+      <div className="grid grid-cols-2 gap-2">
+        {c.partsOfDay.map(([value, text]) => (
+          <label key={value} className="chip justify-center has-checked:border-bay-900 has-checked:bg-bay-900 has-checked:text-white has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-saffron">
+            <input type="radio" name={key} className="sr-only" checked={v[key] === value} onChange={() => set({ [key]: value })} />
+            {text}
+          </label>
+        ))}
+      </div>
+    </fieldset>
   )
+  const tierPrice = (slug: string) => quote.data?.tiers.find((t) => t.tier === slug)?.minimum
+  const tiers = [
+    { slug: 'any', label: c.anyTier[0], range: c.anyTier[1], price: quote.data?.minimum },
+    ...meta.hotel_tiers.map((t) => ({ slug: t.slug, label: t.label, range: tierRange(t), price: tierPrice(t.slug) })),
+  ]
 
   return (
     <form onSubmit={submit} noValidate className="grid items-start gap-6 lg:grid-cols-[1fr_20rem] lg:gap-8">
@@ -128,32 +152,12 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
         <fieldset className="panel p-5 sm:p-7">
           <legend className="float-left w-full mb-4 font-display text-2xl text-bay-900">{c.whereWhen}</legend>
           <div className="clear-both grid gap-5 sm:grid-cols-2">
-            <div className="sm:col-span-2">
-              <Field label={c.origin}>
-                {(p) => (
-                  <select {...p} className="input" value={v.origin} onChange={(e) => set({ origin: e.target.value })}>
-                    {city.origins.map((o) => <option key={o}>{o}</option>)}
-                  </select>
-                )}
-              </Field>
-            </div>
-            <Field label={c.departDate}>
-              {(p) => (
-                <input {...p} type="date" className="input" required value={v.depart_date} min={city.today}
-                  onChange={(e) => {
-                    const d = e.target.value
-                    if (d) set({ depart_date: d, return_date: d > v.return_date ? addDays(d, 2) : v.return_date })
-                  }} />
-              )}
-            </Field>
-            {time(c.departTime, 'depart_time')}
-            <Field label={c.returnDate(city.name)} error={shown.returns}>
-              {(p) => (
-                <input {...p} type="date" className="input" required value={v.return_date} min={v.depart_date}
-                  max={addDays(v.depart_date, meta.max_trip_days - 1)} onChange={(e) => e.target.value && set({ return_date: e.target.value })} />
-              )}
-            </Field>
-            {time(c.returnTime(city.name), 'return_time')}
+            <OriginSelect city={city} value={v.origin} onChange={(origin) => set({ origin })} />
+            <CitySelect cities={meta.cities} value={v.city!} onChange={chooseCity} />
+            <DateRange roomy className="sm:col-span-2" value={{ start: v.depart_date, end: v.return_date }} today={city.today} maxDays={meta.max_trip_days}
+              onChange={(r) => set({ depart_date: r.start, return_date: r.end })} />
+            {time(c.goTime, 'depart_time')}
+            {time(c.backTime(city.name), 'return_time')}
           </div>
         </fieldset>
 
@@ -167,14 +171,7 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
                 </select>
               )}
             </Field>
-            <Field label={c.tier}>
-              {(p) => (
-                <select {...p} className="input" value={v.hotel_tier} onChange={(e) => set({ hotel_tier: e.target.value as TripIn['hotel_tier'] })}>
-                  {c.tiers.map(([value, text]) => <option key={value} value={value}>{text}</option>)}
-                </select>
-              )}
-            </Field>
-            <div className="sm:col-span-2">
+            <div>
               <Field label={c.budget} hint={c.budgetHint} error={shown.budget}>
                 {(p) => (
                   <input {...p} inputMode="numeric" className="input text-xl font-semibold" value={v.budget || ''} autoComplete="off"
@@ -182,6 +179,24 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
                 )}
               </Field>
             </div>
+            <div className="sm:col-span-2 lg:hidden"><PriceCheck compact quote={quote} budget={v.budget} group={v.group_size} onUse={(budget) => set({ budget })} /></div>
+            <fieldset className="sm:col-span-2" aria-describedby="tier-hint">
+              <legend className="font-semibold">{c.tier}</legend>
+              <p id="tier-hint" className="text-base text-muted">{c.tierHint}</p>
+              <div className="mt-2 grid gap-3 sm:grid-cols-2">
+                {tiers.map((t) => (
+                  <label key={t.slug} className="flex cursor-pointer gap-3 rounded-xl border border-line px-4 py-3 hover:border-bay-700 has-checked:border-bay-700 has-checked:bg-bay-100">
+                    <input type="radio" name="tier" className="mt-1 size-5 shrink-0 accent-bay-700" checked={v.hotel_tier === t.slug}
+                      onChange={() => set({ hotel_tier: t.slug as TripIn['hotel_tier'] })} />
+                    <span>
+                      <span className="block font-semibold">{t.label}</span>
+                      <span className="block text-base leading-snug text-muted">{t.range}</span>
+                      {!!t.price && <span className="block font-semibold text-bay-700 tabular-nums">{c.tierTrip(money(t.price))}</span>}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
           </div>
         </fieldset>
 
@@ -255,6 +270,7 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
               {v.budget ? <><strong>{money(v.budget)}</strong><span className="block text-base text-muted">{c.each(money(v.budget / v.group_size))}</span></> : c.noBudget}
             </Fact>
           </ul>
+          <div className="border-t border-line pt-4 max-lg:hidden"><PriceCheck quote={quote} budget={v.budget} group={v.group_size} onUse={(budget) => set({ budget })} /></div>
           <FormError error={save.error} />
           <button className="btn-primary w-full text-lg" disabled={save.isPending}>
             {save.isPending ? c.submitting : c.submit}

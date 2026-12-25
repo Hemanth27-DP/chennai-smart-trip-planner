@@ -1,5 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
+import { useState } from 'react'
 import { api } from '../api/client'
+import { CitySelect } from '../components/Journey'
 import { PageHead } from '../components/PageHead'
 import { PlacePhoto } from '../components/Photo'
 import { Credit, ErrorState, Loading } from '../components/ui'
@@ -13,13 +15,15 @@ const HERO = {
 export function Credits() {
   const c = copy.credits
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta })
-  const city = meta.data?.cities[0].slug
+  const [chosen, setChosen] = useState('')
+  const city = chosen || meta.data?.cities[0].slug
   const places = useQuery({ queryKey: ['places', city], queryFn: () => api.places(city!), enabled: !!city })
   const error = meta.error ?? places.error
   return (
     <>
       <PageHead title={c.title}><p className="max-w-2xl">{c.lead}</p></PageHead>
       <div className="page">
+        {meta.data && <div className="mb-8 max-w-xs"><CitySelect cities={meta.data.cities} value={city!} label={copy.places.city} onChange={setChosen} /></div>}
         {error ? (
           <ErrorState error={error} retry={() => void (meta.error ? meta.refetch() : places.refetch())} />
         ) : !places.data ? (

@@ -1,0 +1,82 @@
+{
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value. Hotels are made-up examples, not real properties.",
+ "hotels": [
+  {
+   "name": "Cantonment Lodge (sample)",
+   "area": "Cantonment",
+   "lat": 10.802,
+   "lng": 78.686,
+   "tier": "budget",
+   "price_per_night": 1050,
+   "room_capacity": 2,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Chathiram Stay (sample)",
+   "area": "Chathiram",
+   "lat": 10.831,
+   "lng": 78.693,
+   "tier": "budget",
+   "price_per_night": 1300,
+   "room_capacity": 3,
+   "breakfast_included": false,
+   "status": "unverified"
+  },
+  {
+   "name": "Srirangam Residency (sample)",
+   "area": "Srirangam",
+   "lat": 10.859,
+   "lng": 78.69,
+   "tier": "budget",
+   "price_per_night": 1550,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Thillai Nagar Comfort Rooms (sample)",
+   "area": "Thillai Nagar",
+   "lat": 10.825,
+   "lng": 78.683,
+   "tier": "mid",
+   "price_per_night": 2500,
+   "room_capacity": 3,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Williams Road Hotel (sample)",
+   "area": "Williams Road",
+   "lat": 10.8,
+   "lng": 78.682,
+   "tier": "mid",
+   "price_per_night": 3100,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Bharathidasan Salai Grand (sample)",
+   "area": "Bharathidasan Salai",
+   "lat": 10.806,
+   "lng": 78.685,
+   "tier": "premium",
+   "price_per_night": 5200,
+   "room_capacity": 2,
+   "breakfast_included": true,
+   "status": "unverified"
+  },
+  {
+   "name": "Airport Road Resort (sample)",
+   "area": "Airport Road",
+   "lat": 10.779,
+   "lng": 78.704,
+   "tier": "premium",
+   "price_per_night": 6800,
+   "room_capacity": 4,
+   "breakfast_included": true,
+   "status": "unverified"
+  }
+ ]
+}

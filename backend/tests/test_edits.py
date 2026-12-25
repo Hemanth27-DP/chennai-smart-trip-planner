@@ -47,20 +47,19 @@ def test_every_offer_can_be_taken_and_stays_valid(client, auth, db, changes):
             item = pois(plan)[n]
             url = f"/api/plans/{plan['id']}/items/{item['id']}"
             r = client.get(f"{url}/alternatives", headers=auth).json()
-            assert len(r["options"]) <= 3 and bool(r["options"]) != bool(r["reason"])
-            assert r["options"] == sorted(r["options"], key=lambda o: o["travel_minutes"])
+            assert bool(r["options"]) != bool(r["reason"])
             if not r["options"]:
                 continue
             offered += 1
-            pick, before = r["options"][-1], plan
-            assert pick["poi"]["category"] in trip["interests"]
+            pick, before = r["options"][(n * 5) % len(r["options"])], plan
+            assert pick["matches"] == (pick["poi"]["category"] in trip["interests"])
             plan = client.post(f"{url}/swap", json={"poi_id": pick["poi"]["id"]}, headers=auth).json()
             healthy(db, plan)
-            new = pois(plan)[n]
-            assert (new["poi"]["id"], new["start"], new["end"]) == (pick["poi"]["id"], pick["start"], pick["end"])
+            new = next(i for i in pois(plan) if i["poi"]["id"] == pick["poi"]["id"])
+            assert (new["start"], new["end"]) == (pick["start"], pick["end"])
             assert plan["total_cost"] - before["total_cost"] == pytest.approx(pick["cost_change"])
-            assert plan["total_cost"] <= max(plan["budget"], before["total_cost"])
-    assert offered
+            assert pick["over_budget"] == (not plan["within_budget"])
+    assert offered == n + 1 or offered >= 5
 
 
 def test_rest_then_swap_back(client, auth, db, plan):
@@ -125,16 +124,79 @@ def test_transport_swaps_match_what_was_offered(client, auth, db, origin, budget
                     taken += 1
                     assert after["total_cost"] - before["total_cost"] == pytest.approx(now["cost_change"])
                     assert after["within_budget"] == (after["total_cost"] <= budget)
-                    assert after["nights"] == before["nights"]
+                    assert after["nights"] == now["nights"] and after["edited"]
+                    names = {i["label"] for i in pois(after)}
+                    assert {i["label"] for i in pois(before)} - names == set(now["drops"])
                     if after["outbound"]["mode"] == after["inbound"]["mode"]:
                         assert after["transport_mode"] == after["inbound"]["mode"]
                 else:
                     refused += 1
                     assert after["total_cost"] == before["total_cost"]
-    assert taken and refused
+    assert taken > refused
 
 
 def test_transport_from_another_city_is_refused(client, auth, db, plan):
     other = db.scalar(select(TransportOption.id).where(TransportOption.origin == "Delhi"))
     r = client.post(f"/api/plans/{plan['id']}/transport", json={"direction": "outbound", "option_id": other}, headers=auth)
     assert r.status_code == 404
+
+
+@pytest.mark.parametrize("city,origin,budget", [("chennai", "Bengaluru", 30000), ("madurai", "Chennai", 25000),
+                                                ("ooty", "Delhi", 70000)])
+def test_changing_the_kind_of_transport_changes_the_plan_and_the_price(client, auth, db, city, origin, budget):
+    interests = ["heritage", "lakes"] if city == "ooty" else ["heritage", "temples", "museums"]
+    trip = planned(client, auth, city=city, origin=origin, budget=budget, interests=interests)
+    plan = get(client, auth, trip["plans"][0]["id"])
+    url = f"/api/plans/{plan['id']}"
+    for mode in [c["mode"] for c in client.get(f"{url}/modes", headers=auth).json()] + [plan["transport_mode"]]:
+        offer = next(c for c in client.get(f"{url}/modes", headers=auth).json() if c["mode"] == mode)
+        if offer["selected"]:
+            continue
+        r = client.post(f"{url}/mode", json={"mode": mode}, headers=auth)
+        assert r.status_code == (409 if offer["reason"] else 200), r.text
+        if offer["reason"]:
+            continue
+        after = r.json()
+        healthy(db, after)
+        assert after["transport_mode"] == after["outbound"]["mode"] == after["inbound"]["mode"] == mode
+        assert after["total_cost"] - plan["total_cost"] == pytest.approx(offer["cost_change"]) and offer["cost_change"]
+        assert after["total_cost"] == offer["total"] and len(pois(after)) == offer["places"]
+        plan = after
+    assert client.post(f"{url}/mode", json={"mode": "boat"}, headers=auth).status_code == 409
+
+
+def test_every_hotel_can_be_chosen_at_the_price_shown(client, auth, db, plan):
+    url, tiers = f"/api/plans/{plan['id']}", set()
+    for hotel in [h["hotel"]["id"] for h in client.get(f"{url}/hotels", headers=auth).json()]:
+        offer = next(h for h in client.get(f"{url}/hotels", headers=auth).json() if h["hotel"]["id"] == hotel)
+        after = client.post(f"{url}/hotel", json={"hotel_id": hotel}, headers=auth).json()
+        healthy(db, after)
+        assert after["hotel"]["id"] == hotel and after["rooms"] == offer["rooms"]
+        assert after["total_cost"] - plan["total_cost"] == pytest.approx(offer["cost_change"])
+        tiers.add(after["hotel"]["tier"])
+        plan = after
+    assert tiers == {"budget", "mid", "premium"}
+    assert client.post(f"{url}/hotel", json={"hotel_id": 9999}, headers=auth).status_code == 404
+
+
+def test_places_can_be_added_at_the_price_shown(client, auth, db, plan):
+    url, added = f"/api/plans/{plan['id']}/places", 0
+    offers = client.get(url, headers=auth).json()
+    used = {i["poi"]["id"] for i in pois(plan)}
+    assert offers and not used & {o["poi"]["id"] for o in offers}
+    for poi in [o["poi"]["id"] for o in offers][::6]:
+        offer = next(o for o in client.get(url, headers=auth).json() if o["poi"]["id"] == poi)
+        r = client.post(url, json={"poi_id": poi}, headers=auth)
+        assert r.status_code == 200 or offer["day"] is None
+        if r.status_code != 200:
+            continue
+        after = r.json()
+        healthy(db, after)
+        assert {i["poi"]["id"] for i in pois(after)} == {i["poi"]["id"] for i in pois(plan)} | {poi}
+        if offer["day"]:
+            assert after["total_cost"] - plan["total_cost"] == pytest.approx(offer["cost_change"])
+            assert next(i["day"] for i in pois(after) if i["poi"]["id"] == poi) == offer["day"]
+        added, plan = added + 1, after
+    assert added
+    assert client.post(url, json={"poi_id": pois(plan)[0]["poi"]["id"]}, headers=auth).status_code == 409
+    assert client.post(url, json={"poi_id": 99999}, headers=auth).status_code == 404

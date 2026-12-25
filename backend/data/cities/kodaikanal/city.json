@@ -1,0 +1,39 @@
+{
+ "slug": "kodaikanal",
+ "name": "Kodaikanal",
+ "position": 5,
+ "tagline": "Cool air, pine forest and a star-shaped lake",
+ "cover": "kodaikanal-lake",
+ "lat": 10.2381,
+ "lng": 77.4892,
+ "timezone": "Asia/Kolkata",
+ "country": "India",
+ "interests": [
+  {"slug": "viewpoints", "label": "Hills and views"},
+  {"slug": "lakes", "label": "Lakes and waterfalls"},
+  {"slug": "nature", "label": "Parks and gardens"},
+  {"slug": "temples", "label": "Temples"},
+  {"slug": "wildlife", "label": "Wildlife"},
+  {"slug": "museums", "label": "Museums"}
+ ],
+ "hubs": {
+  "train": {
+   "name": "Kodaikanal Road station",
+   "code": "KQN",
+   "lat": 10.1839,
+   "lng": 77.9167,
+   "departure_buffer_min": 45,
+   "stations": ["KQN"]
+  },
+  "bus": {"name": "Kodaikanal bus stand", "code": "", "lat": 10.237, "lng": 77.491, "departure_buffer_min": 30},
+  "flight": {"name": "Madurai Airport", "code": "IXM", "lat": 9.8345, "lng": 78.0934, "departure_buffer_min": 90}
+ },
+ "planning": {"day_start": "08:30", "day_end": "19:30", "lunch_start": "13:00", "lunch_end": "14:00", "checkin_buffer_min": 45},
+ "fixture_travel": {
+  "road_factor": 1.6,
+  "speed_kmh": {"bike": 26, "auto": 22, "cab": 28},
+  "pickup_min": 5
+ },
+ "status": "unverified",
+ "_note": "Sample data drafted from general knowledge. Nothing here has been verified. Change status to 'verified' value by value."
+}

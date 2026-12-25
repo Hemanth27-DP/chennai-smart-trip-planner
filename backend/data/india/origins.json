@@ -1,0 +1,286 @@
+{
+ "_note": "Where trips can start: at least one city for each of the 28 states and 8 union territories. Station codes are the ones used in the timetable file; the first is shown to travellers. A blank bus stand means it is too far for a bus. Drafted from general knowledge, unverified.",
+ "origins": [
+  {
+   "name": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "lat": 17.69,
+   "lng": 83.22,
+   "flight": "VTZ",
+   "stations": ["VSKP"],
+   "bus": "RTC Complex"
+  },
+  {
+   "name": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "lat": 16.51,
+   "lng": 80.65,
+   "flight": "VGA",
+   "stations": ["BZA"],
+   "bus": "PNBS"
+  },
+  {
+   "name": "Tirupati",
+   "state": "Andhra Pradesh",
+   "lat": 13.63,
+   "lng": 79.42,
+   "flight": "TIR",
+   "stations": ["TPTY", "RU"],
+   "bus": "Central bus station"
+  },
+  {"name": "Itanagar", "state": "Arunachal Pradesh", "lat": 27.08, "lng": 93.61, "flight": "HGI", "stations": [], "bus": null},
+  {"name": "Guwahati", "state": "Assam", "lat": 26.14, "lng": 91.74, "flight": "GAU", "stations": ["GHY"], "bus": null},
+  {
+   "name": "Patna",
+   "state": "Bihar",
+   "lat": 25.59,
+   "lng": 85.14,
+   "flight": "PAT",
+   "stations": ["PNBE", "RJPB", "DNR"],
+   "bus": null
+  },
+  {"name": "Raipur", "state": "Chhattisgarh", "lat": 21.25, "lng": 81.63, "flight": "RPR", "stations": ["R"], "bus": null},
+  {"name": "Goa", "state": "Goa", "lat": 15.27, "lng": 73.96, "flight": "GOI", "stations": ["MAO", "VSG"], "bus": "Margao"},
+  {"name": "Ahmedabad", "state": "Gujarat", "lat": 23.02, "lng": 72.57, "flight": "AMD", "stations": ["ADI"], "bus": null},
+  {"name": "Surat", "state": "Gujarat", "lat": 21.17, "lng": 72.83, "flight": "STV", "stations": ["ST"], "bus": null},
+  {
+   "name": "Gurugram",
+   "state": "Haryana",
+   "lat": 28.46,
+   "lng": 77.03,
+   "flight": "DEL",
+   "stations": ["GGN", "DLI", "NDLS", "NZM"],
+   "bus": null
+  },
+  {"name": "Dharamshala", "state": "Himachal Pradesh", "lat": 32.22, "lng": 76.32, "flight": "DHM", "stations": [], "bus": null},
+  {"name": "Ranchi", "state": "Jharkhand", "lat": 23.34, "lng": 85.31, "flight": "IXR", "stations": ["RNC", "HTE"], "bus": null},
+  {
+   "name": "Bengaluru",
+   "state": "Karnataka",
+   "lat": 12.97,
+   "lng": 77.59,
+   "flight": "BLR",
+   "stations": ["SBC", "YPR", "BNC", "BNCE", "KJM", "SMVB"],
+   "bus": "Majestic"
+  },
+  {
+   "name": "Mysuru",
+   "state": "Karnataka",
+   "lat": 12.3,
+   "lng": 76.64,
+   "flight": "MYQ",
+   "stations": ["MYS"],
+   "bus": "Suburban bus stand"
+  },
+  {
+   "name": "Mangaluru",
+   "state": "Karnataka",
+   "lat": 12.87,
+   "lng": 74.84,
+   "flight": "IXE",
+   "stations": ["MAQ", "MAJN"],
+   "bus": "KSRTC bus stand"
+  },
+  {
+   "name": "Kochi",
+   "state": "Kerala",
+   "lat": 9.97,
+   "lng": 76.28,
+   "flight": "COK",
+   "stations": ["ERS", "ERN"],
+   "bus": "Vyttila hub"
+  },
+  {
+   "name": "Thiruvananthapuram",
+   "state": "Kerala",
+   "lat": 8.49,
+   "lng": 76.95,
+   "flight": "TRV",
+   "stations": ["TVC", "KCVL"],
+   "bus": "Thampanoor"
+  },
+  {
+   "name": "Kozhikode",
+   "state": "Kerala",
+   "lat": 11.25,
+   "lng": 75.78,
+   "flight": "CCJ",
+   "stations": ["CLT"],
+   "bus": "KSRTC bus stand"
+  },
+  {
+   "name": "Bhopal",
+   "state": "Madhya Pradesh",
+   "lat": 23.26,
+   "lng": 77.41,
+   "flight": "BHO",
+   "stations": ["BPL", "HBJ"],
+   "bus": null
+  },
+  {"name": "Indore", "state": "Madhya Pradesh", "lat": 22.72, "lng": 75.86, "flight": "IDR", "stations": ["INDB"], "bus": null},
+  {
+   "name": "Mumbai",
+   "state": "Maharashtra",
+   "lat": 19.08,
+   "lng": 72.88,
+   "flight": "BOM",
+   "stations": ["CSTM", "LTT", "DR", "BCT", "BDTS", "KYN"],
+   "bus": null
+  },
+  {"name": "Pune", "state": "Maharashtra", "lat": 18.52, "lng": 73.86, "flight": "PNQ", "stations": ["PUNE"], "bus": "Swargate"},
+  {"name": "Nagpur", "state": "Maharashtra", "lat": 21.15, "lng": 79.09, "flight": "NAG", "stations": ["NGP"], "bus": null},
+  {"name": "Imphal", "state": "Manipur", "lat": 24.82, "lng": 93.94, "flight": "IMF", "stations": [], "bus": null},
+  {"name": "Shillong", "state": "Meghalaya", "lat": 25.58, "lng": 91.89, "flight": "SHL", "stations": [], "bus": null},
+  {"name": "Aizawl", "state": "Mizoram", "lat": 23.73, "lng": 92.72, "flight": "AJL", "stations": [], "bus": null},
+  {"name": "Dimapur", "state": "Nagaland", "lat": 25.91, "lng": 93.73, "flight": "DMU", "stations": ["DMV"], "bus": null},
+  {"name": "Bhubaneswar", "state": "Odisha", "lat": 20.3, "lng": 85.82, "flight": "BBI", "stations": ["BBS"], "bus": null},
+  {"name": "Amritsar", "state": "Punjab", "lat": 31.63, "lng": 74.87, "flight": "ATQ", "stations": ["ASR"], "bus": null},
+  {"name": "Jaipur", "state": "Rajasthan", "lat": 26.91, "lng": 75.79, "flight": "JAI", "stations": ["JP"], "bus": null},
+  {"name": "Udaipur", "state": "Rajasthan", "lat": 24.58, "lng": 73.71, "flight": "UDR", "stations": ["UDZ"], "bus": null},
+  {"name": "Gangtok", "state": "Sikkim", "lat": 27.33, "lng": 88.61, "flight": "PYG", "stations": [], "bus": null},
+  {
+   "name": "Chennai",
+   "state": "Tamil Nadu",
+   "lat": 13.08,
+   "lng": 80.27,
+   "flight": "MAA",
+   "stations": ["MAS", "MS", "TBM"],
+   "bus": "Koyambedu"
+  },
+  {
+   "name": "Coimbatore",
+   "state": "Tamil Nadu",
+   "lat": 11.01,
+   "lng": 76.96,
+   "flight": "CJB",
+   "stations": ["CBE", "CBF"],
+   "bus": "Gandhipuram"
+  },
+  {
+   "name": "Madurai",
+   "state": "Tamil Nadu",
+   "lat": 9.92,
+   "lng": 78.12,
+   "flight": "IXM",
+   "stations": ["MDU"],
+   "bus": "Mattuthavani"
+  },
+  {
+   "name": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "lat": 10.8,
+   "lng": 78.69,
+   "flight": "TRZ",
+   "stations": ["TPJ"],
+   "bus": "Central bus stand"
+  },
+  {"name": "Salem", "state": "Tamil Nadu", "lat": 11.66, "lng": 78.15, "flight": null, "stations": ["SA"], "bus": "New bus stand"},
+  {
+   "name": "Tirunelveli",
+   "state": "Tamil Nadu",
+   "lat": 8.73,
+   "lng": 77.7,
+   "flight": null,
+   "stations": ["TEN"],
+   "bus": "New bus stand"
+  },
+  {
+   "name": "Vellore",
+   "state": "Tamil Nadu",
+   "lat": 12.92,
+   "lng": 79.13,
+   "flight": null,
+   "stations": ["KPD"],
+   "bus": "New bus stand"
+  },
+  {
+   "name": "Hyderabad",
+   "state": "Telangana",
+   "lat": 17.39,
+   "lng": 78.49,
+   "flight": "HYD",
+   "stations": ["HYB", "SC", "KCG"],
+   "bus": "MGBS"
+  },
+  {
+   "name": "Warangal",
+   "state": "Telangana",
+   "lat": 17.97,
+   "lng": 79.59,
+   "flight": null,
+   "stations": ["WL", "KZJ"],
+   "bus": "Hanamkonda"
+  },
+  {"name": "Agartala", "state": "Tripura", "lat": 23.83, "lng": 91.28, "flight": "IXA", "stations": ["AGTL"], "bus": null},
+  {
+   "name": "Lucknow",
+   "state": "Uttar Pradesh",
+   "lat": 26.85,
+   "lng": 80.95,
+   "flight": "LKO",
+   "stations": ["LKO", "LJN"],
+   "bus": null
+  },
+  {
+   "name": "Varanasi",
+   "state": "Uttar Pradesh",
+   "lat": 25.32,
+   "lng": 82.97,
+   "flight": "VNS",
+   "stations": ["BSB", "MUV", "MGS"],
+   "bus": null
+  },
+  {"name": "Dehradun", "state": "Uttarakhand", "lat": 30.32, "lng": 78.03, "flight": "DED", "stations": ["DDN"], "bus": null},
+  {
+   "name": "Kolkata",
+   "state": "West Bengal",
+   "lat": 22.57,
+   "lng": 88.36,
+   "flight": "CCU",
+   "stations": ["HWH", "SRC", "KOAA", "SDAH"],
+   "bus": null
+  },
+  {"name": "Siliguri", "state": "West Bengal", "lat": 26.73, "lng": 88.4, "flight": "IXB", "stations": ["NJP"], "bus": null},
+  {
+   "name": "Sri Vijaya Puram (Port Blair)",
+   "state": "Andaman and Nicobar Islands",
+   "lat": 11.62,
+   "lng": 92.73,
+   "flight": "IXZ",
+   "stations": [],
+   "bus": null
+  },
+  {"name": "Chandigarh", "state": "Chandigarh", "lat": 30.73, "lng": 76.78, "flight": "IXC", "stations": ["CDG"], "bus": null},
+  {
+   "name": "Daman",
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "lat": 20.4,
+   "lng": 72.83,
+   "flight": null,
+   "stations": ["VAPI"],
+   "bus": null
+  },
+  {
+   "name": "Delhi",
+   "state": "Delhi",
+   "lat": 28.61,
+   "lng": 77.21,
+   "flight": "DEL",
+   "stations": ["NDLS", "NZM", "DLI", "DEE", "ANVT"],
+   "bus": null
+  },
+  {"name": "Srinagar", "state": "Jammu and Kashmir", "lat": 34.08, "lng": 74.8, "flight": "SXR", "stations": [], "bus": null},
+  {"name": "Jammu", "state": "Jammu and Kashmir", "lat": 32.73, "lng": 74.86, "flight": "IXJ", "stations": ["JAT"], "bus": null},
+  {"name": "Leh", "state": "Ladakh", "lat": 34.15, "lng": 77.58, "flight": "IXL", "stations": [], "bus": null},
+  {"name": "Agatti", "state": "Lakshadweep", "lat": 10.85, "lng": 72.19, "flight": "AGX", "stations": [], "bus": null},
+  {
+   "name": "Puducherry",
+   "state": "Puducherry",
+   "lat": 11.94,
+   "lng": 79.81,
+   "flight": null,
+   "stations": ["PDY"],
+   "bus": "Main bus stand"
+  }
+ ]
+}

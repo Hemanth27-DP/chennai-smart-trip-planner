@@ -43,11 +43,28 @@ no overlaps, no repeated place, lunch hour free, visits inside opening hours, an
 In a real browser, at desktop and phone size, with an accessibility scan on each screen (`frontend/e2e/flow.spec.ts`): the full demo from
 start page to booking checklist, three plans from Bengaluru, start-page picks kept through sign-up, and error messages with retry. All 8 pass.
 
+## All India to Tamil Nadu (25 December 2026)
+
+| Check | Result | Seen |
+|---|---|---|
+| Backend tests | Pass | 198 |
+| Browser tests, desktop and phone, with accessibility scans | Pass | 9 flows on each |
+| Change transport: services that can be chosen | Fixed | 22 of 104 before, 103 of 104 after; the other gives its reason |
+| Swap a place: stops with another place to choose | Fixed | 101 of 113 before, 113 of 113 after |
+| Switch between train, bus and flight | Pass | the total matched the amount shown before the change |
+| Change hotel, add a place, one way by another mode | Pass | the total matched the amount shown before the change |
+| Every city can be reached from every state and union territory | Pass | 57 starting cities, 10 destinations |
+| Budget too low is said while typing | Pass | with the lowest price and an amount that works |
+| Sign-up code: right, wrong, expired, too many tries | Pass | an account can't be used before its email is confirmed |
+| Video that can't play | Pass | the photo and a link are shown instead |
+
+Photos: 170 of 201 places. Descriptions: 184 of 201. Videos: 27.
+
 ## Not tested
 
 - Live Google calls (places, travel times, photos, 360°): no keys yet.
 - Voice recording: no Azure Speech key yet.
-- Sending reminder emails: switched off.
+- Sending real emails (codes and reminders): no mail account is set up. Tested with a stand-in.
 - What the booking sites show after a link opens.
-- Watching the 10 videos.
+- Watching the 27 videos. The player loads, but this test machine can't reach YouTube's video servers.
 - Whether the sample hours, fees, fares and hotels are right.

@@ -1,0 +1,6237 @@
+{
+ "_note": "Made by scripts/make_transport.py. Services marked timetable are real trains, but check their times. All others, and every price, are samples and not real fares.",
+ "origins": [
+  {
+   "name": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "codes": {"train": "VSKP", "bus": "RTC Complex", "flight": "VTZ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "10:25",
+     "arr": "12:05",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 120,
+     "name": "18189 Tatanagar - Alappuzha (Alleppey) Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:40",
+     "arr": "11:25",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 70,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:50",
+     "arr": "11:40",
+     "arr_day_offset": 0,
+     "price_pp": 4960,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:45",
+     "arr": "17:35",
+     "arr_day_offset": 0,
+     "price_pp": 4610,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "22:45",
+     "arr_day_offset": 0,
+     "price_pp": 4670,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:30",
+     "arr": "23:05",
+     "arr_day_offset": 0,
+     "price_pp": 600,
+     "seats": 90,
+     "name": "12507 Trivandrum - Guwahati SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "12:00",
+     "arr": "15:15",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 80,
+     "name": "13352-Slip Alappuzha Dhanbad Tatanagar Express Slip",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "19:25",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 110,
+     "name": "16309 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:25",
+     "arr": "11:15",
+     "arr_day_offset": 0,
+     "price_pp": 4750,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:35",
+     "arr": "17:25",
+     "arr_day_offset": 0,
+     "price_pp": 5250,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:35",
+     "arr": "22:25",
+     "arr_day_offset": 0,
+     "price_pp": 5210,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "codes": {"train": "BZA", "bus": "PNBS", "flight": "VGA"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "02:45",
+     "arr": "17:15",
+     "arr_day_offset": 0,
+     "price_pp": 500,
+     "seats": 80,
+     "name": "22815 Bilaspur - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:15",
+     "arr": "01:15",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 40,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:00",
+     "arr": "05:10",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 90,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:55",
+     "arr": "11:25",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 110,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "10:40",
+     "arr_day_offset": 0,
+     "price_pp": 4550,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "16:25",
+     "arr_day_offset": 0,
+     "price_pp": 4580,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "22:25",
+     "arr_day_offset": 0,
+     "price_pp": 4670,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:45",
+     "arr": "16:00",
+     "arr_day_offset": 0,
+     "price_pp": 500,
+     "seats": 40,
+     "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "03:55",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 60,
+     "name": "22816 Ernakulam - Bilaspur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "10:00",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 60,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "14:15",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 80,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:25",
+     "arr": "10:55",
+     "arr_day_offset": 0,
+     "price_pp": 4090,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:45",
+     "arr": "17:15",
+     "arr_day_offset": 0,
+     "price_pp": 4480,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:50",
+     "arr": "22:20",
+     "arr_day_offset": 0,
+     "price_pp": 4540,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Tirupati",
+   "state": "Andhra Pradesh",
+   "codes": {"train": "TPTY", "bus": "Central bus station", "flight": "TIR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "00:35",
+     "arr": "08:30",
+     "arr_day_offset": 0,
+     "price_pp": 310,
+     "seats": 50,
+     "name": "17230 Sabari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "03:47",
+     "arr": "11:25",
+     "arr_day_offset": 0,
+     "price_pp": 310,
+     "seats": 50,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "09:35",
+     "arr": "17:15",
+     "arr_day_offset": 0,
+     "price_pp": 310,
+     "seats": 110,
+     "name": "22815 Bilaspur - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:50",
+     "arr": "22:40",
+     "arr_day_offset": 0,
+     "price_pp": 310,
+     "seats": 40,
+     "name": "12757 Tirupati - Coimbatore Intercity Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "18:45",
+     "arr_day_offset": 0,
+     "price_pp": 900,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:25",
+     "arr": "09:50",
+     "arr_day_offset": 1,
+     "price_pp": 1010,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:00",
+     "arr": "08:20",
+     "arr_day_offset": 0,
+     "price_pp": 3340,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:45",
+     "arr": "14:05",
+     "arr_day_offset": 0,
+     "price_pp": 3550,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:50",
+     "arr": "20:10",
+     "arr_day_offset": 0,
+     "price_pp": 3810,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "21:35",
+     "arr_day_offset": 0,
+     "price_pp": 310,
+     "seats": 110,
+     "name": "22816 Ernakulam - Bilaspur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "16:35",
+     "arr": "00:30",
+     "arr_day_offset": 1,
+     "price_pp": 310,
+     "seats": 60,
+     "name": "17229 Sabari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "03:55",
+     "arr_day_offset": 1,
+     "price_pp": 310,
+     "seats": 50,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "07:30",
+     "arr_day_offset": 1,
+     "price_pp": 310,
+     "seats": 120,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:35",
+     "arr": "19:00",
+     "arr_day_offset": 0,
+     "price_pp": 900,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "22:25",
+     "arr": "09:50",
+     "arr_day_offset": 1,
+     "price_pp": 1010,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:20",
+     "arr": "08:40",
+     "arr_day_offset": 0,
+     "price_pp": 3360,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:00",
+     "arr": "14:20",
+     "arr_day_offset": 0,
+     "price_pp": 3620,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:20",
+     "arr": "19:40",
+     "arr_day_offset": 0,
+     "price_pp": 3810,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Itanagar",
+   "state": "Arunachal Pradesh",
+   "codes": {"flight": "HGI"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:45",
+     "arr": "13:45",
+     "arr_day_offset": 0,
+     "price_pp": 8590,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "14:00",
+     "arr": "20:00",
+     "arr_day_offset": 0,
+     "price_pp": 7840,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:30",
+     "arr": "00:30",
+     "arr_day_offset": 1,
+     "price_pp": 7590,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:15",
+     "arr": "13:15",
+     "arr_day_offset": 0,
+     "price_pp": 8560,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:00",
+     "arr": "19:00",
+     "arr_day_offset": 0,
+     "price_pp": 8190,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:30",
+     "arr": "00:30",
+     "arr_day_offset": 1,
+     "price_pp": 8400,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Guwahati",
+   "state": "Assam",
+   "codes": {"train": "GHY", "flight": "GAU"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:30",
+     "arr": "13:20",
+     "arr_day_offset": 2,
+     "price_pp": 950,
+     "seats": 70,
+     "name": "12516 Guwahati - Trivandrum Central Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "12:15",
+     "arr": "22:30",
+     "arr_day_offset": 2,
+     "price_pp": 950,
+     "seats": 100,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:00",
+     "arr": "12:45",
+     "arr_day_offset": 0,
+     "price_pp": 7630,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:45",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 7270,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:20",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 6970,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:30",
+     "arr": "07:55",
+     "arr_day_offset": 2,
+     "price_pp": 950,
+     "seats": 70,
+     "name": "12507 Trivandrum - Guwahati SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "05:50",
+     "arr_day_offset": 3,
+     "price_pp": 950,
+     "seats": 80,
+     "name": "12515 Rivandrum - Guwahati Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:15",
+     "arr": "13:00",
+     "arr_day_offset": 0,
+     "price_pp": 7940,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:10",
+     "arr": "18:55",
+     "arr_day_offset": 0,
+     "price_pp": 7420,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:30",
+     "arr": "00:15",
+     "arr_day_offset": 1,
+     "price_pp": 7640,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Patna",
+   "state": "Bihar",
+   "codes": {"train": "PNBE", "flight": "PAT"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:00",
+     "arr": "12:35",
+     "arr_day_offset": 2,
+     "price_pp": 830,
+     "seats": 60,
+     "name": "16310 Patna - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "16:30",
+     "arr": "18:25",
+     "arr_day_offset": 2,
+     "price_pp": 830,
+     "seats": 100,
+     "name": "16360 Patna - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "12:10",
+     "arr_day_offset": 0,
+     "price_pp": 6770,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:05",
+     "arr": "18:10",
+     "arr_day_offset": 0,
+     "price_pp": 6360,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:00",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 7160,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "03:15",
+     "arr": "09:50",
+     "arr_day_offset": 2,
+     "price_pp": 830,
+     "seats": 90,
+     "name": "16359 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "20:15",
+     "arr_day_offset": 2,
+     "price_pp": 830,
+     "seats": 70,
+     "name": "16309 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "12:00",
+     "arr_day_offset": 0,
+     "price_pp": 6090,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:15",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 6500,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:20",
+     "arr": "23:25",
+     "arr_day_offset": 0,
+     "price_pp": 6250,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Raipur",
+   "state": "Chhattisgarh",
+   "codes": {"train": "R", "flight": "RPR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "10:10",
+     "arr": "17:15",
+     "arr_day_offset": 1,
+     "price_pp": 660,
+     "seats": 90,
+     "name": "22815 Bilaspur - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "23:30",
+     "arr": "07:55",
+     "arr_day_offset": 2,
+     "price_pp": 660,
+     "seats": 90,
+     "name": "16327 Korba Tiruvananthapuram Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:55",
+     "arr": "12:10",
+     "arr_day_offset": 0,
+     "price_pp": 5270,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:45",
+     "arr": "17:00",
+     "arr_day_offset": 0,
+     "price_pp": 5240,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:10",
+     "arr": "23:25",
+     "arr_day_offset": 0,
+     "price_pp": 5840,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "19:35",
+     "arr_day_offset": 1,
+     "price_pp": 660,
+     "seats": 70,
+     "name": "22816 Ernakulam - Bilaspur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:30",
+     "arr": "10:45",
+     "arr_day_offset": 0,
+     "price_pp": 5220,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:30",
+     "arr": "16:45",
+     "arr_day_offset": 0,
+     "price_pp": 5760,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:20",
+     "arr": "22:35",
+     "arr_day_offset": 0,
+     "price_pp": 5390,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Goa",
+   "state": "Goa",
+   "codes": {"train": "MAO", "bus": "Margao", "flight": "GOI"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "22:35",
+     "arr_day_offset": 0,
+     "price_pp": 410,
+     "seats": 120,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:35",
+     "arr": "13:05",
+     "arr_day_offset": 1,
+     "price_pp": 410,
+     "seats": 70,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:00",
+     "arr": "23:30",
+     "arr_day_offset": 0,
+     "price_pp": 1290,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "21:30",
+     "arr": "14:00",
+     "arr_day_offset": 1,
+     "price_pp": 1450,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "08:20",
+     "arr_day_offset": 0,
+     "price_pp": 3960,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:50",
+     "arr": "15:25",
+     "arr_day_offset": 0,
+     "price_pp": 3850,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:35",
+     "arr": "20:10",
+     "arr_day_offset": 0,
+     "price_pp": 3990,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:45",
+     "arr": "22:15",
+     "arr_day_offset": 0,
+     "price_pp": 410,
+     "seats": 60,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:40",
+     "arr": "12:10",
+     "arr_day_offset": 1,
+     "price_pp": 410,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:35",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 1290,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "22:00",
+     "arr": "14:30",
+     "arr_day_offset": 1,
+     "price_pp": 1450,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:30",
+     "arr": "09:05",
+     "arr_day_offset": 0,
+     "price_pp": 4140,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:45",
+     "arr": "14:20",
+     "arr_day_offset": 0,
+     "price_pp": 3980,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:15",
+     "arr": "20:50",
+     "arr_day_offset": 0,
+     "price_pp": 4250,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Ahmedabad",
+   "state": "Gujarat",
+   "codes": {"train": "ADI", "flight": "AMD"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "10:00",
+     "arr": "02:00",
+     "arr_day_offset": 2,
+     "price_pp": 710,
+     "seats": 90,
+     "name": "16613 Rajkot - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:50",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 5530,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "17:25",
+     "arr_day_offset": 0,
+     "price_pp": 6190,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:10",
+     "arr": "22:40",
+     "arr_day_offset": 0,
+     "price_pp": 5630,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "14:45",
+     "arr_day_offset": 2,
+     "price_pp": 710,
+     "seats": 90,
+     "name": "16614 Coimbatore - Rajkot Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "11:30",
+     "arr_day_offset": 0,
+     "price_pp": 5350,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "18:00",
+     "arr_day_offset": 0,
+     "price_pp": 5730,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:20",
+     "arr": "22:50",
+     "arr_day_offset": 0,
+     "price_pp": 5410,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Surat",
+   "state": "Gujarat",
+   "codes": {"train": "ST", "flight": "STV"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:30",
+     "arr": "02:00",
+     "arr_day_offset": 2,
+     "price_pp": 650,
+     "seats": 90,
+     "name": "16613 Rajkot - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "11:20",
+     "arr_day_offset": 0,
+     "price_pp": 5710,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:15",
+     "arr": "17:25",
+     "arr_day_offset": 0,
+     "price_pp": 5780,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:00",
+     "arr": "22:10",
+     "arr_day_offset": 0,
+     "price_pp": 5090,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "10:05",
+     "arr_day_offset": 2,
+     "price_pp": 650,
+     "seats": 40,
+     "name": "16614 Coimbatore - Rajkot Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "11:05",
+     "arr_day_offset": 0,
+     "price_pp": 5650,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:45",
+     "arr": "17:55",
+     "arr_day_offset": 0,
+     "price_pp": 5120,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:00",
+     "arr": "23:10",
+     "arr_day_offset": 0,
+     "price_pp": 5100,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Gurugram",
+   "state": "Haryana",
+   "codes": {"train": "GGN", "flight": "DEL"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:00",
+     "arr": "01:15",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 60,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "08:40",
+     "arr": "09:30",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 100,
+     "name": "12648 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:30",
+     "arr": "05:10",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 100,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:10",
+     "arr": "10:00",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 40,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:40",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 6430,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:45",
+     "arr": "19:00",
+     "arr_day_offset": 0,
+     "price_pp": 7430,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:05",
+     "arr": "00:20",
+     "arr_day_offset": 1,
+     "price_pp": 7280,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:15",
+     "arr": "14:15",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 90,
+     "name": "12647 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "13:40",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 80,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "17:05",
+     "arr_day_offset": 2,
+     "price_pp": 850,
+     "seats": 90,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "12:25",
+     "arr_day_offset": 0,
+     "price_pp": 7110,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:55",
+     "arr": "18:10",
+     "arr_day_offset": 0,
+     "price_pp": 6350,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:10",
+     "arr": "00:25",
+     "arr_day_offset": 1,
+     "price_pp": 7030,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Dharamshala",
+   "state": "Himachal Pradesh",
+   "codes": {"flight": "DHM"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "13:00",
+     "arr_day_offset": 0,
+     "price_pp": 7430,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:30",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 7800,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "00:45",
+     "arr_day_offset": 1,
+     "price_pp": 7750,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:35",
+     "arr": "12:25",
+     "arr_day_offset": 0,
+     "price_pp": 7150,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:40",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 7280,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:20",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 8080,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Ranchi",
+   "state": "Jharkhand",
+   "codes": {"train": "RNC", "flight": "IXR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:05",
+     "arr": "12:05",
+     "arr_day_offset": 2,
+     "price_pp": 770,
+     "seats": 70,
+     "name": "13351 Dhanbad - Alappuzha Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 6240,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:00",
+     "arr": "17:45",
+     "arr_day_offset": 0,
+     "price_pp": 6160,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:45",
+     "arr": "23:30",
+     "arr_day_offset": 0,
+     "price_pp": 6710,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "12:00",
+     "arr": "08:40",
+     "arr_day_offset": 2,
+     "price_pp": 770,
+     "seats": 50,
+     "name": "13352 Alappuzha - Dhanbad (Bokaro) Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:30",
+     "arr": "12:15",
+     "arr_day_offset": 0,
+     "price_pp": 6120,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:35",
+     "arr": "17:20",
+     "arr_day_offset": 0,
+     "price_pp": 6460,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:50",
+     "arr": "23:35",
+     "arr_day_offset": 0,
+     "price_pp": 6400,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Bengaluru",
+   "state": "Karnataka",
+   "codes": {"train": "SBC", "bus": "Majestic", "flight": "BLR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "01:30",
+     "arr": "09:30",
+     "arr_day_offset": 0,
+     "price_pp": 220,
+     "seats": 70,
+     "name": "12648 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:15",
+     "arr": "13:05",
+     "arr_day_offset": 0,
+     "price_pp": 220,
+     "seats": 60,
+     "name": "12677 Bangalore City - Ernakulam Intercity SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:15",
+     "arr": "00:15",
+     "arr_day_offset": 1,
+     "price_pp": 220,
+     "seats": 120,
+     "name": "16315 Bangalore - Kochuveli Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:00",
+     "arr": "03:50",
+     "arr_day_offset": 1,
+     "price_pp": 220,
+     "seats": 90,
+     "name": "12257 Yesvantapur Kochuveli Garib Rath Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "14:00",
+     "arr_day_offset": 0,
+     "price_pp": 550,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:30",
+     "arr": "05:10",
+     "arr_day_offset": 1,
+     "price_pp": 610,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:45",
+     "arr": "09:05",
+     "arr_day_offset": 0,
+     "price_pp": 220,
+     "seats": 100,
+     "name": "12258 Kochuveli - Yesvantpur Garib Rath",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "08:00",
+     "arr": "15:05",
+     "arr_day_offset": 0,
+     "price_pp": 220,
+     "seats": 50,
+     "name": "11014 Coimbatore Mumbai LTT Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "12:50",
+     "arr": "19:50",
+     "arr_day_offset": 0,
+     "price_pp": 220,
+     "seats": 110,
+     "name": "12678 Ernakulam - BangaloreCity Intercity Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "07:15",
+     "arr_day_offset": 1,
+     "price_pp": 220,
+     "seats": 90,
+     "name": "16614 Coimbatore - Rajkot Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:45",
+     "arr": "14:25",
+     "arr_day_offset": 0,
+     "price_pp": 550,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "04:15",
+     "arr_day_offset": 1,
+     "price_pp": 610,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Mysuru",
+   "state": "Karnataka",
+   "codes": {"train": "MYS", "bus": "Suburban bus stand", "flight": "MYQ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:30",
+     "arr": "10:55",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:25",
+     "arr": "01:50",
+     "arr_day_offset": 1,
+     "price_pp": 170,
+     "seats": 70,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "11:45",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "14:15",
+     "arr": "18:40",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "17:25",
+     "arr": "21:50",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "11:35",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 80,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:40",
+     "arr": "01:05",
+     "arr_day_offset": 1,
+     "price_pp": 170,
+     "seats": 100,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:25",
+     "arr": "11:50",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "14:10",
+     "arr": "18:35",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "17:55",
+     "arr": "22:20",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 26,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Mangaluru",
+   "state": "Karnataka",
+   "codes": {"train": "MAQ", "bus": "KSRTC bus stand", "flight": "IXE"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:50",
+     "arr": "15:45",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 80,
+     "name": "16108 Mangalore Chennai Egmore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:05",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 50,
+     "name": "16687 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:45",
+     "arr": "06:20",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 40,
+     "name": "16628 West Coast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:25",
+     "arr": "16:25",
+     "arr_day_offset": 0,
+     "price_pp": 730,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:05",
+     "arr": "07:05",
+     "arr_day_offset": 1,
+     "price_pp": 810,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:00",
+     "arr": "08:10",
+     "arr_day_offset": 0,
+     "price_pp": 3230,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:50",
+     "arr": "14:00",
+     "arr_day_offset": 0,
+     "price_pp": 3420,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:00",
+     "arr": "19:10",
+     "arr_day_offset": 0,
+     "price_pp": 3270,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "10:05",
+     "arr": "18:15",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 100,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "04:35",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 100,
+     "name": "16627 West Coast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:30",
+     "arr": "16:30",
+     "arr_day_offset": 0,
+     "price_pp": 730,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "06:35",
+     "arr_day_offset": 1,
+     "price_pp": 810,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "08:20",
+     "arr_day_offset": 0,
+     "price_pp": 3550,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:45",
+     "arr": "14:55",
+     "arr_day_offset": 0,
+     "price_pp": 3500,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:15",
+     "arr": "20:25",
+     "arr_day_offset": 0,
+     "price_pp": 3790,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Kochi",
+   "state": "Kerala",
+   "codes": {"train": "ERS", "bus": "Vyttila hub", "flight": "COK"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "09:10",
+     "arr": "12:45",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 90,
+     "name": "12678 Ernakulam - BangaloreCity Intercity Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:45",
+     "arr": "19:55",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 90,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:40",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 170,
+     "seats": 120,
+     "name": "12659 Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "22:45",
+     "arr": "03:10",
+     "arr_day_offset": 1,
+     "price_pp": 170,
+     "seats": 70,
+     "name": "16359 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "11:15",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "15:00",
+     "arr": "19:10",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "17:20",
+     "arr": "21:30",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "03:55",
+     "arr": "07:50",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 110,
+     "name": "12257 Yesvantapur Kochuveli Garib Rath Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "10:05",
+     "arr": "14:10",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 100,
+     "name": "16318 Himsagar Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:10",
+     "arr": "16:55",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 100,
+     "name": "12677 Bangalore City - Ernakulam Intercity SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:10",
+     "arr": "02:45",
+     "arr_day_offset": 1,
+     "price_pp": 170,
+     "seats": 90,
+     "name": "12695 Chennai - Trivandrum SuperFast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:05",
+     "arr": "11:15",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "14:15",
+     "arr": "18:25",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "17:15",
+     "arr": "21:25",
+     "arr_day_offset": 0,
+     "price_pp": 360,
+     "seats": 32,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Thiruvananthapuram",
+   "state": "Kerala",
+   "codes": {"train": "TVC", "bus": "Thampanoor", "flight": "TRV"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "07:15",
+     "arr": "16:30",
+     "arr_day_offset": 0,
+     "price_pp": 250,
+     "seats": 70,
+     "name": "17229 Sabari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:15",
+     "arr": "19:55",
+     "arr_day_offset": 0,
+     "price_pp": 250,
+     "seats": 90,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "16:05",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 250,
+     "seats": 100,
+     "name": "12659 Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "15:15",
+     "arr_day_offset": 0,
+     "price_pp": 660,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:30",
+     "arr": "06:40",
+     "arr_day_offset": 1,
+     "price_pp": 740,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:50",
+     "arr": "09:00",
+     "arr_day_offset": 0,
+     "price_pp": 3180,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:05",
+     "arr": "14:15",
+     "arr_day_offset": 0,
+     "price_pp": 3420,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "20:05",
+     "arr_day_offset": 0,
+     "price_pp": 3520,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "03:55",
+     "arr": "12:40",
+     "arr_day_offset": 0,
+     "price_pp": 250,
+     "seats": 90,
+     "name": "12257 Yesvantapur Kochuveli Garib Rath Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "08:00",
+     "arr": "17:50",
+     "arr_day_offset": 0,
+     "price_pp": 250,
+     "seats": 40,
+     "name": "12511 Rapti Sagar Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "11:30",
+     "arr": "20:00",
+     "arr_day_offset": 0,
+     "price_pp": 250,
+     "seats": 50,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "22:35",
+     "arr": "07:00",
+     "arr_day_offset": 1,
+     "price_pp": 250,
+     "seats": 50,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:55",
+     "arr": "16:05",
+     "arr_day_offset": 0,
+     "price_pp": 660,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "05:45",
+     "arr_day_offset": 1,
+     "price_pp": 740,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "08:20",
+     "arr_day_offset": 0,
+     "price_pp": 3650,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:35",
+     "arr": "13:45",
+     "arr_day_offset": 0,
+     "price_pp": 3420,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:15",
+     "arr": "19:25",
+     "arr_day_offset": 0,
+     "price_pp": 3410,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Kozhikode",
+   "state": "Kerala",
+   "codes": {"train": "CLT", "bus": "KSRTC bus stand", "flight": "CCJ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "02:00",
+     "arr": "06:20",
+     "arr_day_offset": 0,
+     "price_pp": 160,
+     "seats": 60,
+     "name": "16628 West Coast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:20",
+     "arr": "15:45",
+     "arr_day_offset": 0,
+     "price_pp": 160,
+     "seats": 80,
+     "name": "16108 Mangalore Chennai Egmore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:55",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 160,
+     "seats": 110,
+     "name": "16687 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:30",
+     "arr": "11:30",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "14:20",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "17:50",
+     "arr": "21:50",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "10:05",
+     "arr": "13:45",
+     "arr_day_offset": 0,
+     "price_pp": 160,
+     "seats": 70,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 160,
+     "seats": 110,
+     "name": "16627 West Coast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "11:00",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "14:00",
+     "arr": "18:00",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "17:55",
+     "arr": "21:55",
+     "arr_day_offset": 0,
+     "price_pp": 340,
+     "seats": 24,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Bhopal",
+   "state": "Madhya Pradesh",
+   "codes": {"train": "BPL", "flight": "BHO"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "01:50",
+     "arr": "10:00",
+     "arr_day_offset": 1,
+     "price_pp": 700,
+     "seats": 70,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "18:00",
+     "arr_day_offset": 1,
+     "price_pp": 700,
+     "seats": 60,
+     "name": "12970 Jaipur - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:15",
+     "arr": "01:15",
+     "arr_day_offset": 2,
+     "price_pp": 700,
+     "seats": 110,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:40",
+     "arr": "05:10",
+     "arr_day_offset": 2,
+     "price_pp": 700,
+     "seats": 40,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:30",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 5950,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:00",
+     "arr": "17:25",
+     "arr_day_offset": 0,
+     "price_pp": 6010,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:15",
+     "arr": "23:40",
+     "arr_day_offset": 0,
+     "price_pp": 5500,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "18:00",
+     "arr_day_offset": 1,
+     "price_pp": 700,
+     "seats": 70,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:20",
+     "arr": "00:10",
+     "arr_day_offset": 2,
+     "price_pp": 700,
+     "seats": 70,
+     "name": "12522 Raptisagar Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "02:55",
+     "arr_day_offset": 2,
+     "price_pp": 700,
+     "seats": 40,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "06:35",
+     "arr_day_offset": 2,
+     "price_pp": 700,
+     "seats": 70,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "11:15",
+     "arr_day_offset": 0,
+     "price_pp": 5640,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:50",
+     "arr": "18:15",
+     "arr_day_offset": 0,
+     "price_pp": 5860,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:30",
+     "arr": "22:55",
+     "arr_day_offset": 0,
+     "price_pp": 5330,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Indore",
+   "state": "Madhya Pradesh",
+   "codes": {"train": "INDB", "flight": "IDR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "16:05",
+     "arr": "07:55",
+     "arr_day_offset": 2,
+     "price_pp": 680,
+     "seats": 70,
+     "name": "16325 Ahilyanagari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:30",
+     "arr": "10:50",
+     "arr_day_offset": 0,
+     "price_pp": 5810,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:40",
+     "arr": "18:00",
+     "arr_day_offset": 0,
+     "price_pp": 5540,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:40",
+     "arr": "23:00",
+     "arr_day_offset": 0,
+     "price_pp": 5970,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:20",
+     "arr": "05:00",
+     "arr_day_offset": 2,
+     "price_pp": 680,
+     "seats": 40,
+     "name": "16326 Ahilyanagari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:05",
+     "arr": "11:25",
+     "arr_day_offset": 0,
+     "price_pp": 5850,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:40",
+     "arr": "17:00",
+     "arr_day_offset": 0,
+     "price_pp": 5750,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:05",
+     "arr": "23:25",
+     "arr_day_offset": 0,
+     "price_pp": 5850,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Mumbai",
+   "state": "Maharashtra",
+   "codes": {"train": "CSMT", "flight": "BOM"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:45",
+     "arr": "23:59",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 40,
+     "name": "16381 Mumbai CST - Kanyakumari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "19:45",
+     "arr": "02:00",
+     "arr_day_offset": 2,
+     "price_pp": 600,
+     "seats": 120,
+     "name": "16613 Rajkot - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "22:35",
+     "arr": "06:30",
+     "arr_day_offset": 2,
+     "price_pp": 600,
+     "seats": 90,
+     "name": "11013 Mumbai LTT - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:35",
+     "arr": "10:25",
+     "arr_day_offset": 0,
+     "price_pp": 4540,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:30",
+     "arr": "16:20",
+     "arr_day_offset": 0,
+     "price_pp": 4570,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:10",
+     "arr": "22:00",
+     "arr_day_offset": 0,
+     "price_pp": 4750,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "08:00",
+     "arr": "14:30",
+     "arr_day_offset": 1,
+     "price_pp": 600,
+     "seats": 90,
+     "name": "11014 Coimbatore Mumbai LTT Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "18:05",
+     "arr": "04:50",
+     "arr_day_offset": 2,
+     "price_pp": 600,
+     "seats": 60,
+     "name": "16382 Kanniyakumari - Mumbai CST Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "04:45",
+     "arr_day_offset": 2,
+     "price_pp": 600,
+     "seats": 110,
+     "name": "16614 Coimbatore - Rajkot Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "11:00",
+     "arr_day_offset": 0,
+     "price_pp": 4620,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:45",
+     "arr": "17:35",
+     "arr_day_offset": 0,
+     "price_pp": 4530,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:55",
+     "arr": "22:45",
+     "arr_day_offset": 0,
+     "price_pp": 4900,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Pune",
+   "state": "Maharashtra",
+   "codes": {"train": "PUNE", "bus": "Swargate", "flight": "PNQ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "01:55",
+     "arr": "06:30",
+     "arr_day_offset": 1,
+     "price_pp": 570,
+     "seats": 60,
+     "name": "11013 Mumbai LTT - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "19:25",
+     "arr": "23:59",
+     "arr_day_offset": 1,
+     "price_pp": 570,
+     "seats": 120,
+     "name": "16381 Mumbai CST - Kanyakumari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "22:30",
+     "arr": "02:00",
+     "arr_day_offset": 2,
+     "price_pp": 570,
+     "seats": 70,
+     "name": "16613 Rajkot - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "10:50",
+     "arr_day_offset": 0,
+     "price_pp": 4870,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:05",
+     "arr": "16:50",
+     "arr_day_offset": 0,
+     "price_pp": 4920,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:25",
+     "arr": "23:10",
+     "arr_day_offset": 0,
+     "price_pp": 5070,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "08:00",
+     "arr": "10:35",
+     "arr_day_offset": 1,
+     "price_pp": 570,
+     "seats": 50,
+     "name": "11014 Coimbatore Mumbai LTT Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "18:05",
+     "arr": "00:40",
+     "arr_day_offset": 2,
+     "price_pp": 570,
+     "seats": 70,
+     "name": "16382 Kanniyakumari - Mumbai CST Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "02:00",
+     "arr_day_offset": 2,
+     "price_pp": 570,
+     "seats": 80,
+     "name": "16614 Coimbatore - Rajkot Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "10:40",
+     "arr_day_offset": 0,
+     "price_pp": 4720,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:40",
+     "arr": "16:25",
+     "arr_day_offset": 0,
+     "price_pp": 4960,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:10",
+     "arr": "22:55",
+     "arr_day_offset": 0,
+     "price_pp": 4930,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Nagpur",
+   "state": "Maharashtra",
+   "codes": {"train": "NGP", "flight": "NAG"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "04:00",
+     "arr": "05:10",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 90,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "08:40",
+     "arr": "10:00",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 110,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:15",
+     "arr": "17:15",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 50,
+     "name": "22815 Bilaspur - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "23:25",
+     "arr": "01:15",
+     "arr_day_offset": 2,
+     "price_pp": 640,
+     "seats": 60,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:55",
+     "arr": "12:00",
+     "arr_day_offset": 0,
+     "price_pp": 4840,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "17:00",
+     "arr_day_offset": 0,
+     "price_pp": 5550,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:15",
+     "arr": "23:20",
+     "arr_day_offset": 0,
+     "price_pp": 4910,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "11:05",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 80,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "14:45",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 80,
+     "name": "22816 Ernakulam - Bilaspur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "20:15",
+     "arr_day_offset": 1,
+     "price_pp": 640,
+     "seats": 60,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "00:20",
+     "arr_day_offset": 2,
+     "price_pp": 640,
+     "seats": 120,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:50",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 5100,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:10",
+     "arr": "17:15",
+     "arr_day_offset": 0,
+     "price_pp": 5030,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:25",
+     "arr": "23:30",
+     "arr_day_offset": 0,
+     "price_pp": 4890,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Imphal",
+   "state": "Manipur",
+   "codes": {"flight": "IMF"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "13:10",
+     "arr_day_offset": 0,
+     "price_pp": 8230,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:00",
+     "arr": "18:50",
+     "arr_day_offset": 0,
+     "price_pp": 7340,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:15",
+     "arr": "01:05",
+     "arr_day_offset": 1,
+     "price_pp": 7420,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:20",
+     "arr": "13:10",
+     "arr_day_offset": 0,
+     "price_pp": 7300,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "14:00",
+     "arr": "19:50",
+     "arr_day_offset": 0,
+     "price_pp": 7200,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:05",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 8270,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Shillong",
+   "state": "Meghalaya",
+   "codes": {"flight": "SHL"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:40",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 7280,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "18:35",
+     "arr_day_offset": 0,
+     "price_pp": 7480,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:25",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 7330,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "12:30",
+     "arr_day_offset": 0,
+     "price_pp": 8080,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:10",
+     "arr": "18:50",
+     "arr_day_offset": 0,
+     "price_pp": 7450,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:10",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 8070,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Aizawl",
+   "state": "Mizoram",
+   "codes": {"flight": "AJL"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "12:55",
+     "arr_day_offset": 0,
+     "price_pp": 7500,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:25",
+     "arr": "19:00",
+     "arr_day_offset": 0,
+     "price_pp": 7750,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:35",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 7250,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "12:30",
+     "arr_day_offset": 0,
+     "price_pp": 7060,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:30",
+     "arr": "18:05",
+     "arr_day_offset": 0,
+     "price_pp": 7890,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:25",
+     "arr": "01:00",
+     "arr_day_offset": 1,
+     "price_pp": 7510,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Dimapur",
+   "state": "Nagaland",
+   "codes": {"train": "DMV", "flight": "DMU"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:00",
+     "arr": "22:30",
+     "arr_day_offset": 2,
+     "price_pp": 990,
+     "seats": 80,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:35",
+     "arr": "12:30",
+     "arr_day_offset": 0,
+     "price_pp": 8240,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:35",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 8050,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:05",
+     "arr": "00:00",
+     "arr_day_offset": 1,
+     "price_pp": 7730,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:45",
+     "arr": "18:45",
+     "arr_day_offset": 2,
+     "price_pp": 990,
+     "seats": 100,
+     "name": "15905 Kanniyakumari - Dibrugarh Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "12:45",
+     "arr_day_offset": 0,
+     "price_pp": 8050,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:05",
+     "arr": "19:00",
+     "arr_day_offset": 0,
+     "price_pp": 7300,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:55",
+     "arr": "00:50",
+     "arr_day_offset": 1,
+     "price_pp": 8060,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Bhubaneswar",
+   "state": "Odisha",
+   "codes": {"train": "BBS", "flight": "BBI"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "11:25",
+     "arr_day_offset": 1,
+     "price_pp": 710,
+     "seats": 40,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:40",
+     "arr": "22:30",
+     "arr_day_offset": 1,
+     "price_pp": 710,
+     "seats": 100,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:55",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 6150,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:25",
+     "arr": "17:50",
+     "arr_day_offset": 0,
+     "price_pp": 6130,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:30",
+     "arr": "22:55",
+     "arr_day_offset": 0,
+     "price_pp": 5360,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:30",
+     "arr": "06:32",
+     "arr_day_offset": 1,
+     "price_pp": 710,
+     "seats": 50,
+     "name": "12507 Trivandrum - Guwahati SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "02:15",
+     "arr_day_offset": 2,
+     "price_pp": 710,
+     "seats": 50,
+     "name": "16309 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:35",
+     "arr": "11:00",
+     "arr_day_offset": 0,
+     "price_pp": 6140,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:50",
+     "arr": "17:15",
+     "arr_day_offset": 0,
+     "price_pp": 5710,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:35",
+     "arr": "23:00",
+     "arr_day_offset": 0,
+     "price_pp": 6110,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Amritsar",
+   "state": "Punjab",
+   "codes": {"train": "ASR", "flight": "ATQ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:55",
+     "arr": "00:55",
+     "arr_day_offset": 3,
+     "price_pp": 950,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:20",
+     "arr": "14:20",
+     "arr_day_offset": 3,
+     "price_pp": 950,
+     "seats": 100,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "12:30",
+     "arr_day_offset": 0,
+     "price_pp": 7060,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:35",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 7540,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:15",
+     "arr": "00:00",
+     "arr_day_offset": 1,
+     "price_pp": 7040,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "07:15",
+     "arr": "01:15",
+     "arr_day_offset": 3,
+     "price_pp": 950,
+     "seats": 90,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:25",
+     "arr": "14:25",
+     "arr_day_offset": 3,
+     "price_pp": 950,
+     "seats": 120,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:55",
+     "arr": "13:40",
+     "arr_day_offset": 0,
+     "price_pp": 7310,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:45",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 7910,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:05",
+     "arr": "00:50",
+     "arr_day_offset": 1,
+     "price_pp": 7150,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Jaipur",
+   "state": "Rajasthan",
+   "codes": {"train": "JP", "flight": "JAI"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "19:40",
+     "arr": "18:00",
+     "arr_day_offset": 2,
+     "price_pp": 810,
+     "seats": 100,
+     "name": "12970 Jaipur - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:30",
+     "arr": "11:30",
+     "arr_day_offset": 0,
+     "price_pp": 6680,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:50",
+     "arr": "18:50",
+     "arr_day_offset": 0,
+     "price_pp": 6410,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:10",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 6680,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "05:55",
+     "arr_day_offset": 2,
+     "price_pp": 810,
+     "seats": 100,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 6680,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 6510,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:00",
+     "arr": "23:00",
+     "arr_day_offset": 0,
+     "price_pp": 6550,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Udaipur",
+   "state": "Rajasthan",
+   "codes": {"train": "UDZ", "flight": "UDR"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:20",
+     "arr": "02:50",
+     "arr_day_offset": 2,
+     "price_pp": 750,
+     "seats": 80,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:50",
+     "arr": "18:20",
+     "arr_day_offset": 2,
+     "price_pp": 750,
+     "seats": 100,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "11:25",
+     "arr_day_offset": 0,
+     "price_pp": 5630,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "17:35",
+     "arr_day_offset": 0,
+     "price_pp": 6540,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:20",
+     "arr": "23:00",
+     "arr_day_offset": 0,
+     "price_pp": 5830,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "03:40",
+     "arr_day_offset": 2,
+     "price_pp": 750,
+     "seats": 50,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:05",
+     "arr": "16:35",
+     "arr_day_offset": 2,
+     "price_pp": 750,
+     "seats": 120,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:20",
+     "arr": "12:00",
+     "arr_day_offset": 0,
+     "price_pp": 6030,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:40",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 5790,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:40",
+     "arr": "23:20",
+     "arr_day_offset": 0,
+     "price_pp": 6460,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Gangtok",
+   "state": "Sikkim",
+   "codes": {"flight": "PYG"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 7600,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:00",
+     "arr": "18:35",
+     "arr_day_offset": 0,
+     "price_pp": 7530,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:15",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 7110,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:50",
+     "arr": "13:25",
+     "arr_day_offset": 0,
+     "price_pp": 7670,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:40",
+     "arr": "18:15",
+     "arr_day_offset": 0,
+     "price_pp": 7900,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:25",
+     "arr": "00:00",
+     "arr_day_offset": 1,
+     "price_pp": 6950,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Chennai",
+   "state": "Tamil Nadu",
+   "codes": {"train": "MAS", "bus": "Koyambedu", "flight": "MAA"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:50",
+     "arr": "13:30",
+     "arr_day_offset": 0,
+     "price_pp": 860,
+     "seats": 70,
+     "name": "12243 Chennai Central - Coimbatore AC Duronto Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "10:10",
+     "arr": "18:00",
+     "arr_day_offset": 0,
+     "price_pp": 330,
+     "seats": 100,
+     "name": "12970 Jaipur - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:25",
+     "arr": "23:05",
+     "arr_day_offset": 0,
+     "price_pp": 330,
+     "seats": 100,
+     "name": "12695 Chennai - Trivandrum SuperFast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:00",
+     "arr": "04:50",
+     "arr_day_offset": 1,
+     "price_pp": 330,
+     "seats": 110,
+     "name": "12671 Nilgiri (Blue Mountain) Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "19:20",
+     "arr_day_offset": 0,
+     "price_pp": 970,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "21:50",
+     "arr": "10:05",
+     "arr_day_offset": 1,
+     "price_pp": 1090,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:30",
+     "arr": "08:50",
+     "arr_day_offset": 0,
+     "price_pp": 3770,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:35",
+     "arr": "14:55",
+     "arr_day_offset": 0,
+     "price_pp": 3500,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:10",
+     "arr": "20:30",
+     "arr_day_offset": 0,
+     "price_pp": 3710,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "02:10",
+     "arr": "09:50",
+     "arr_day_offset": 0,
+     "price_pp": 330,
+     "seats": 110,
+     "name": "12696 Trivandrum - Chennai Superfast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:15",
+     "arr": "13:50",
+     "arr_day_offset": 0,
+     "price_pp": 330,
+     "seats": 90,
+     "name": "12680 Coimbatore - Chennai Central InterCity SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "17:10",
+     "arr_day_offset": 0,
+     "price_pp": 330,
+     "seats": 80,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:05",
+     "arr": "21:50",
+     "arr_day_offset": 0,
+     "price_pp": 860,
+     "seats": 90,
+     "name": "12244 Coimbatore - Chennai Central AC Duronto Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "08:00",
+     "arr": "20:15",
+     "arr_day_offset": 0,
+     "price_pp": 970,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:30",
+     "arr": "09:45",
+     "arr_day_offset": 1,
+     "price_pp": 1090,
+     "seats": 36,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:30",
+     "arr": "08:50",
+     "arr_day_offset": 0,
+     "price_pp": 3670,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:05",
+     "arr": "14:25",
+     "arr_day_offset": 0,
+     "price_pp": 3670,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:10",
+     "arr": "20:30",
+     "arr_day_offset": 0,
+     "price_pp": 3640,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Madurai",
+   "state": "Tamil Nadu",
+   "codes": {"train": "MDU", "bus": "Mattuthavani", "flight": "IXM"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "01:05",
+     "arr": "07:30",
+     "arr_day_offset": 0,
+     "price_pp": 190,
+     "seats": 90,
+     "name": "16609 Nagercoil - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:45",
+     "arr": "12:55",
+     "arr_day_offset": 0,
+     "price_pp": 440,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "21:50",
+     "arr": "03:00",
+     "arr_day_offset": 1,
+     "price_pp": 490,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:30",
+     "arr": "02:05",
+     "arr_day_offset": 1,
+     "price_pp": 190,
+     "seats": 100,
+     "name": "16610 Coimbatore - Nagercoil Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:25",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 440,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:50",
+     "arr": "03:00",
+     "arr_day_offset": 1,
+     "price_pp": 490,
+     "seats": 34,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "codes": {"train": "TPJ", "bus": "Central bus stand", "flight": "TRZ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "04:55",
+     "arr": "10:40",
+     "arr_day_offset": 0,
+     "price_pp": 200,
+     "seats": 110,
+     "name": "16107 Chennai Egmore - Mangalore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:00",
+     "arr": "21:20",
+     "arr_day_offset": 0,
+     "price_pp": 510,
+     "seats": 40,
+     "name": "12083 Mayiladuturai - Coimbatore Jan Shatabdi",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:10",
+     "arr": "00:55",
+     "arr_day_offset": 1,
+     "price_pp": 200,
+     "seats": 90,
+     "name": "16865 Tea Garden Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "12:55",
+     "arr_day_offset": 0,
+     "price_pp": 470,
+     "seats": 24,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:15",
+     "arr": "03:50",
+     "arr_day_offset": 1,
+     "price_pp": 520,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "03:00",
+     "arr": "07:40",
+     "arr_day_offset": 0,
+     "price_pp": 200,
+     "seats": 120,
+     "name": "16866 Tea Garden Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "10:55",
+     "arr_day_offset": 0,
+     "price_pp": 510,
+     "seats": 60,
+     "name": "12084 Coimbatore - Mayiladuturai Jan Shatabdi",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:50",
+     "arr": "21:50",
+     "arr_day_offset": 0,
+     "price_pp": 200,
+     "seats": 120,
+     "name": "16108 Mangalore Chennai Egmore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 470,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "22:00",
+     "arr": "03:35",
+     "arr_day_offset": 1,
+     "price_pp": 520,
+     "seats": 38,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Salem",
+   "state": "Tamil Nadu",
+   "codes": {"train": "SA", "bus": "New bus stand"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "01:20",
+     "arr": "03:50",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 90,
+     "name": "12257 Yesvantapur Kochuveli Garib Rath Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:00",
+     "arr": "13:55",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 60,
+     "name": "12675 Kovai Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:30",
+     "arr": "18:25",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 90,
+     "name": "16360 Patna - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "19:40",
+     "arr": "22:30",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 50,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "11:35",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 32,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "14:50",
+     "arr": "19:15",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "17:10",
+     "arr": "21:35",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "02:10",
+     "arr": "04:40",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 120,
+     "name": "12696 Trivandrum - Chennai Superfast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:15",
+     "arr": "08:37",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 100,
+     "name": "12680 Coimbatore - Chennai Central InterCity SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "11:45",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 110,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "14:20",
+     "arr": "16:36",
+     "arr_day_offset": 0,
+     "price_pp": 170,
+     "seats": 120,
+     "name": "12676 Kovai Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:55",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "14:10",
+     "arr": "18:35",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "17:50",
+     "arr": "22:15",
+     "arr_day_offset": 0,
+     "price_pp": 380,
+     "seats": 26,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Tirunelveli",
+   "state": "Tamil Nadu",
+   "codes": {"train": "TEN", "bus": "New bus stand"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:45",
+     "arr": "07:30",
+     "arr_day_offset": 1,
+     "price_pp": 240,
+     "seats": 120,
+     "name": "16609 Nagercoil - Coimbatore Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:55",
+     "arr": "15:40",
+     "arr_day_offset": 0,
+     "price_pp": 630,
+     "seats": 36,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "21:40",
+     "arr": "05:25",
+     "arr_day_offset": 1,
+     "price_pp": 710,
+     "seats": 36,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:30",
+     "arr": "05:05",
+     "arr_day_offset": 1,
+     "price_pp": 240,
+     "seats": 50,
+     "name": "16610 Coimbatore - Nagercoil Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "14:55",
+     "arr_day_offset": 0,
+     "price_pp": 630,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "22:20",
+     "arr": "06:05",
+     "arr_day_offset": 1,
+     "price_pp": 710,
+     "seats": 26,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Vellore",
+   "state": "Tamil Nadu",
+   "codes": {"train": "KPD", "bus": "New bus stand"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "05:50",
+     "arr": "11:25",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 110,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "17:02",
+     "arr": "22:40",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 90,
+     "name": "12757 Tirupati - Coimbatore Intercity Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "19:35",
+     "arr": "01:15",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 80,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "23:30",
+     "arr": "05:10",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 80,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:55",
+     "arr": "17:05",
+     "arr_day_offset": 0,
+     "price_pp": 740,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:05",
+     "arr": "07:15",
+     "arr_day_offset": 1,
+     "price_pp": 830,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "02:10",
+     "arr": "07:28",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 50,
+     "name": "12696 Trivandrum - Chennai Superfast Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:15",
+     "arr": "11:28",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 100,
+     "name": "12680 Coimbatore - Chennai Central InterCity SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "14:20",
+     "arr": "19:33",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 110,
+     "name": "12676 Kovai Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:55",
+     "arr": "02:23",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 60,
+     "name": "12672 Nilgiri (Blue Mountain) Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:05",
+     "arr": "16:15",
+     "arr_day_offset": 0,
+     "price_pp": 740,
+     "seats": 28,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:40",
+     "arr": "06:50",
+     "arr_day_offset": 1,
+     "price_pp": 830,
+     "seats": 34,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Hyderabad",
+   "state": "Telangana",
+   "codes": {"train": "HYB", "bus": "MGBS", "flight": "HYD"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "12:00",
+     "arr": "08:30",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 100,
+     "name": "17230 Sabari Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:00",
+     "arr": "10:30",
+     "arr_day_offset": 0,
+     "price_pp": 4220,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:40",
+     "arr": "17:10",
+     "arr_day_offset": 0,
+     "price_pp": 4220,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "22:25",
+     "arr_day_offset": 0,
+     "price_pp": 4050,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:15",
+     "arr": "10:35",
+     "arr_day_offset": 1,
+     "price_pp": 500,
+     "seats": 50,
+     "name": "12647 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:50",
+     "arr": "11:20",
+     "arr_day_offset": 0,
+     "price_pp": 4510,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:40",
+     "arr": "17:10",
+     "arr_day_offset": 0,
+     "price_pp": 4040,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:45",
+     "arr": "22:15",
+     "arr_day_offset": 0,
+     "price_pp": 4000,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Warangal",
+   "state": "Telangana",
+   "codes": {"train": "WL", "bus": "Hanamkonda"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:32",
+     "arr": "01:15",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 120,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:07",
+     "arr": "05:10",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 120,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "15:33",
+     "arr": "10:00",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 80,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "22:50",
+     "arr": "17:15",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 60,
+     "name": "22815 Bilaspur - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "09:15",
+     "arr": "03:15",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 40,
+     "name": "12969 Coimbatore - Jaipur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "06:43",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 50,
+     "name": "22816 Ernakulam - Bilaspur Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "13:00",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 110,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "17:30",
+     "arr_day_offset": 1,
+     "price_pp": 550,
+     "seats": 100,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Agartala",
+   "state": "Tripura",
+   "codes": {"train": "AGTL", "flight": "IXA"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:05",
+     "arr": "17:40",
+     "arr_day_offset": 2,
+     "price_pp": 890,
+     "seats": 70,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:45",
+     "arr": "09:20",
+     "arr_day_offset": 3,
+     "price_pp": 890,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:15",
+     "arr": "12:40",
+     "arr_day_offset": 0,
+     "price_pp": 7500,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:05",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 7720,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:25",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 6690,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "18:25",
+     "arr_day_offset": 2,
+     "price_pp": 890,
+     "seats": 90,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:20",
+     "arr": "07:55",
+     "arr_day_offset": 3,
+     "price_pp": 890,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:15",
+     "arr": "12:40",
+     "arr_day_offset": 0,
+     "price_pp": 6870,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:15",
+     "arr": "18:40",
+     "arr_day_offset": 0,
+     "price_pp": 7260,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:10",
+     "arr": "23:35",
+     "arr_day_offset": 0,
+     "price_pp": 7540,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Lucknow",
+   "state": "Uttar Pradesh",
+   "codes": {"train": "LKO", "flight": "LKO"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:50",
+     "arr": "07:55",
+     "arr_day_offset": 2,
+     "price_pp": 820,
+     "seats": 60,
+     "name": "12511 Rapti Sagar Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "12:10",
+     "arr_day_offset": 0,
+     "price_pp": 6810,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:40",
+     "arr": "18:40",
+     "arr_day_offset": 0,
+     "price_pp": 7100,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:20",
+     "arr": "23:20",
+     "arr_day_offset": 0,
+     "price_pp": 6180,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:20",
+     "arr": "09:45",
+     "arr_day_offset": 2,
+     "price_pp": 820,
+     "seats": 70,
+     "name": "12522 Raptisagar Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "11:55",
+     "arr_day_offset": 0,
+     "price_pp": 7020,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:35",
+     "arr": "17:35",
+     "arr_day_offset": 0,
+     "price_pp": 6920,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:10",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 7120,
+     "seats": 20,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Varanasi",
+   "state": "Uttar Pradesh",
+   "codes": {"train": "BSB", "flight": "VNS"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:15",
+     "arr": "18:25",
+     "arr_day_offset": 2,
+     "price_pp": 790,
+     "seats": 80,
+     "name": "16360 Patna - Ernakulam Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "08:00",
+     "arr": "12:55",
+     "arr_day_offset": 0,
+     "price_pp": 6490,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:35",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 6650,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:25",
+     "arr": "23:20",
+     "arr_day_offset": 0,
+     "price_pp": 6030,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "03:15",
+     "arr": "04:40",
+     "arr_day_offset": 2,
+     "price_pp": 790,
+     "seats": 50,
+     "name": "16359 Ernakulam - Patna Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "11:50",
+     "arr_day_offset": 0,
+     "price_pp": 6420,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:40",
+     "arr": "18:35",
+     "arr_day_offset": 0,
+     "price_pp": 5950,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:45",
+     "arr": "23:40",
+     "arr_day_offset": 0,
+     "price_pp": 6920,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Dehradun",
+   "state": "Uttarakhand",
+   "codes": {"train": "DDN", "flight": "DED"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:30",
+     "arr": "20:05",
+     "arr_day_offset": 2,
+     "price_pp": 910,
+     "seats": 120,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:50",
+     "arr": "11:25",
+     "arr_day_offset": 3,
+     "price_pp": 910,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:15",
+     "arr": "12:45",
+     "arr_day_offset": 0,
+     "price_pp": 7460,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:15",
+     "arr": "18:45",
+     "arr_day_offset": 0,
+     "price_pp": 7530,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:10",
+     "arr": "00:40",
+     "arr_day_offset": 1,
+     "price_pp": 7000,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "20:25",
+     "arr_day_offset": 2,
+     "price_pp": 910,
+     "seats": 50,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:55",
+     "arr": "11:30",
+     "arr_day_offset": 3,
+     "price_pp": 910,
+     "seats": 110,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:50",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 7620,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:45",
+     "arr": "18:15",
+     "arr_day_offset": 0,
+     "price_pp": 7390,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:40",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 6770,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Kolkata",
+   "state": "West Bengal",
+   "codes": {"train": "HWH", "flight": "CCU"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "23:15",
+     "arr": "11:25",
+     "arr_day_offset": 2,
+     "price_pp": 810,
+     "seats": 60,
+     "name": "12660 Shalimar - Nagercoil Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "12:20",
+     "arr_day_offset": 0,
+     "price_pp": 6340,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:40",
+     "arr": "17:40",
+     "arr_day_offset": 0,
+     "price_pp": 6570,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:30",
+     "arr": "23:30",
+     "arr_day_offset": 0,
+     "price_pp": 6390,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:00",
+     "arr": "13:24",
+     "arr_day_offset": 1,
+     "price_pp": 810,
+     "seats": 80,
+     "name": "12659 Gurudev Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "10:55",
+     "arr_day_offset": 2,
+     "price_pp": 810,
+     "seats": 40,
+     "name": "12515 Rivandrum - Guwahati Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:35",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 6740,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:05",
+     "arr": "18:05",
+     "arr_day_offset": 0,
+     "price_pp": 6130,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:50",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 6300,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Siliguri",
+   "state": "West Bengal",
+   "codes": {"train": "NJP", "flight": "IXB"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:25",
+     "arr": "13:20",
+     "arr_day_offset": 2,
+     "price_pp": 900,
+     "seats": 90,
+     "name": "12516 Guwahati - Trivandrum Central Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "22:00",
+     "arr": "22:30",
+     "arr_day_offset": 2,
+     "price_pp": 900,
+     "seats": 70,
+     "name": "15906 Dibrugarh - Kanniyakumari Vivek Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:30",
+     "arr": "13:00",
+     "arr_day_offset": 0,
+     "price_pp": 7620,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "18:25",
+     "arr_day_offset": 0,
+     "price_pp": 6920,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:00",
+     "arr": "23:30",
+     "arr_day_offset": 0,
+     "price_pp": 7090,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:30",
+     "arr": "23:50",
+     "arr_day_offset": 1,
+     "price_pp": 900,
+     "seats": 60,
+     "name": "12507 Trivandrum - Guwahati SF Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "21:30",
+     "arr_day_offset": 2,
+     "price_pp": 900,
+     "seats": 50,
+     "name": "12515 Rivandrum - Guwahati Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:35",
+     "arr": "12:05",
+     "arr_day_offset": 0,
+     "price_pp": 6740,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:50",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 7490,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:35",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 7280,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Sri Vijaya Puram (Port Blair)",
+   "state": "Andaman and Nicobar Islands",
+   "codes": {"flight": "IXZ"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:50",
+     "arr": "12:45",
+     "arr_day_offset": 0,
+     "price_pp": 6930,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:25",
+     "arr": "18:20",
+     "arr_day_offset": 0,
+     "price_pp": 6330,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:20",
+     "arr": "00:15",
+     "arr_day_offset": 1,
+     "price_pp": 6040,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:40",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 6050,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:10",
+     "arr": "18:05",
+     "arr_day_offset": 0,
+     "price_pp": 6550,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:10",
+     "arr": "23:05",
+     "arr_day_offset": 0,
+     "price_pp": 5970,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Chandigarh",
+   "state": "Chandigarh",
+   "codes": {"train": "CDG", "flight": "IXC"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "07:10",
+     "arr": "22:00",
+     "arr_day_offset": 2,
+     "price_pp": 920,
+     "seats": 120,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:25",
+     "arr": "12:15",
+     "arr_day_offset": 3,
+     "price_pp": 920,
+     "seats": 100,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:50",
+     "arr": "13:25",
+     "arr_day_offset": 0,
+     "price_pp": 7670,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:05",
+     "arr": "18:40",
+     "arr_day_offset": 0,
+     "price_pp": 6820,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:50",
+     "arr": "00:25",
+     "arr_day_offset": 1,
+     "price_pp": 6790,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "07:10",
+     "arr": "22:00",
+     "arr_day_offset": 2,
+     "price_pp": 920,
+     "seats": 60,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:45",
+     "arr": "12:35",
+     "arr_day_offset": 3,
+     "price_pp": 920,
+     "seats": 90,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 7710,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:55",
+     "arr": "18:30",
+     "arr_day_offset": 0,
+     "price_pp": 6880,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:30",
+     "arr": "00:05",
+     "arr_day_offset": 1,
+     "price_pp": 7710,
+     "seats": 30,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Daman",
+   "state": "Dadra and Nagar Haveli and Daman and Diu",
+   "codes": {"train": "VAPI"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:05",
+     "arr": "14:50",
+     "arr_day_offset": 1,
+     "price_pp": 630,
+     "seats": 70,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "21:00",
+     "arr": "05:45",
+     "arr_day_offset": 2,
+     "price_pp": 630,
+     "seats": 80,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "15:40",
+     "arr_day_offset": 1,
+     "price_pp": 630,
+     "seats": 50,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "21:35",
+     "arr": "06:20",
+     "arr_day_offset": 2,
+     "price_pp": 630,
+     "seats": 80,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Delhi",
+   "state": "Delhi",
+   "codes": {"train": "NDLS", "flight": "DEL"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "06:00",
+     "arr": "01:15",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 70,
+     "name": "12644 Swarna Jayanti Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "08:40",
+     "arr": "09:30",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 50,
+     "name": "12648 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "11:30",
+     "arr": "05:10",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 50,
+     "name": "12626 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "14:10",
+     "arr": "10:00",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 90,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "12:35",
+     "arr_day_offset": 0,
+     "price_pp": 6490,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:45",
+     "arr": "18:00",
+     "arr_day_offset": 0,
+     "price_pp": 6560,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:55",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 6950,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "15:15",
+     "arr": "14:15",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 120,
+     "name": "12647 Kongu Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:00",
+     "arr": "13:40",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 50,
+     "name": "12625 Kerala Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "23:45",
+     "arr": "17:05",
+     "arr_day_offset": 2,
+     "price_pp": 860,
+     "seats": 80,
+     "name": "12645 Millennium Expres",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:25",
+     "arr": "12:40",
+     "arr_day_offset": 0,
+     "price_pp": 7210,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:30",
+     "arr": "17:45",
+     "arr_day_offset": 0,
+     "price_pp": 6660,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:35",
+     "arr": "23:50",
+     "arr_day_offset": 0,
+     "price_pp": 7080,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "codes": {"flight": "SXR"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "12:55",
+     "arr_day_offset": 0,
+     "price_pp": 8860,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "19:05",
+     "arr_day_offset": 0,
+     "price_pp": 7710,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:50",
+     "arr": "01:00",
+     "arr_day_offset": 1,
+     "price_pp": 7860,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:50",
+     "arr": "14:00",
+     "arr_day_offset": 0,
+     "price_pp": 8710,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "12:30",
+     "arr": "18:40",
+     "arr_day_offset": 0,
+     "price_pp": 8820,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:00",
+     "arr": "00:10",
+     "arr_day_offset": 1,
+     "price_pp": 8440,
+     "seats": 35,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Jammu",
+   "state": "Jammu and Kashmir",
+   "codes": {"train": "JAT", "flight": "IXJ"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "23:45",
+     "arr": "10:00",
+     "arr_day_offset": 3,
+     "price_pp": 990,
+     "seats": 120,
+     "name": "16688 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "06:45",
+     "arr": "12:40",
+     "arr_day_offset": 0,
+     "price_pp": 8470,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:55",
+     "arr": "19:50",
+     "arr_day_offset": 0,
+     "price_pp": 7440,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "18:25",
+     "arr": "00:20",
+     "arr_day_offset": 1,
+     "price_pp": 8220,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "01:00",
+     "arr": "13:10",
+     "arr_day_offset": 2,
+     "price_pp": 990,
+     "seats": 110,
+     "name": "16687 Navyug Express",
+     "source": "timetable",
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:55",
+     "arr": "12:50",
+     "arr_day_offset": 0,
+     "price_pp": 8040,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:35",
+     "arr": "19:30",
+     "arr_day_offset": 0,
+     "price_pp": 7960,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:50",
+     "arr": "00:45",
+     "arr_day_offset": 1,
+     "price_pp": 7750,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Leh",
+   "state": "Ladakh",
+   "codes": {"flight": "IXL"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:05",
+     "arr": "13:15",
+     "arr_day_offset": 0,
+     "price_pp": 8490,
+     "seats": 30,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "13:50",
+     "arr": "20:00",
+     "arr_day_offset": 0,
+     "price_pp": 8480,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:10",
+     "arr": "01:20",
+     "arr_day_offset": 1,
+     "price_pp": 7660,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "06:40",
+     "arr": "12:50",
+     "arr_day_offset": 0,
+     "price_pp": 8640,
+     "seats": 35,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:50",
+     "arr": "20:00",
+     "arr_day_offset": 0,
+     "price_pp": 8830,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "19:00",
+     "arr": "01:10",
+     "arr_day_offset": 1,
+     "price_pp": 8700,
+     "seats": 40,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Agatti",
+   "state": "Lakshadweep",
+   "codes": {"flight": "AGX"},
+   "options": [
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "07:40",
+     "arr": "09:10",
+     "arr_day_offset": 0,
+     "price_pp": 3730,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "12:55",
+     "arr": "14:25",
+     "arr_day_offset": 0,
+     "price_pp": 4120,
+     "seats": 20,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "outbound",
+     "dep": "19:20",
+     "arr": "20:50",
+     "arr_day_offset": 0,
+     "price_pp": 4030,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "07:50",
+     "arr": "09:20",
+     "arr_day_offset": 0,
+     "price_pp": 4050,
+     "seats": 40,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "13:30",
+     "arr": "15:00",
+     "arr_day_offset": 0,
+     "price_pp": 3880,
+     "seats": 25,
+     "status": "unverified"
+    },
+    {
+     "mode": "flight",
+     "direction": "return",
+     "dep": "18:35",
+     "arr": "20:05",
+     "arr_day_offset": 0,
+     "price_pp": 4030,
+     "seats": 25,
+     "status": "unverified"
+    }
+   ]
+  },
+  {
+   "name": "Puducherry",
+   "state": "Puducherry",
+   "codes": {"train": "PDY", "bus": "Main bus stand"},
+   "options": [
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "07:20",
+     "arr": "16:20",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 60,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "outbound",
+     "dep": "20:05",
+     "arr": "05:05",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 60,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "07:25",
+     "arr": "16:50",
+     "arr_day_offset": 0,
+     "price_pp": 760,
+     "seats": 38,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "outbound",
+     "dep": "22:30",
+     "arr": "07:55",
+     "arr_day_offset": 1,
+     "price_pp": 850,
+     "seats": 34,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "06:25",
+     "arr": "15:25",
+     "arr_day_offset": 0,
+     "price_pp": 270,
+     "seats": 70,
+     "status": "unverified"
+    },
+    {
+     "mode": "train",
+     "direction": "return",
+     "dep": "20:55",
+     "arr": "05:55",
+     "arr_day_offset": 1,
+     "price_pp": 270,
+     "seats": 90,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "07:00",
+     "arr": "16:25",
+     "arr_day_offset": 0,
+     "price_pp": 760,
+     "seats": 26,
+     "status": "unverified"
+    },
+    {
+     "mode": "bus",
+     "direction": "return",
+     "dep": "21:55",
+     "arr": "07:20",
+     "arr_day_offset": 1,
+     "price_pp": 850,
+     "seats": 36,
+     "status": "unverified"
+    }
+   ]
+  }
+ ]
+}
