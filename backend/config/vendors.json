@@ -1,0 +1,38 @@
+{
+ "_note": "Booking link templates. Open each one by hand, then set verified to true. {values} are URL-encoded. If a template is null or a value is missing, the fallback page opens and the user copies the details across.",
+ "train": {
+  "name": "IRCTC",
+  "template": null,
+  "fallback": "https://www.irctc.co.in/nget/train-search",
+  "notes": "Official Indian Railways booking site. It has no documented way to pre-fill a search.",
+  "verified": false
+ },
+ "bus": {
+  "name": "redBus",
+  "template": null,
+  "fallback": "https://www.redbus.in/",
+  "notes": "Opens the home page. No documented search link was found.",
+  "verified": false
+ },
+ "flight": {
+  "name": "Google Flights",
+  "template": "https://www.google.com/travel/flights?q=One%20way%20flights%20from%20{from_code}%20to%20{to_code}%20on%20{date}",
+  "fallback": "https://www.google.com/travel/flights",
+  "notes": "Widely used, but Google does not document it. Google Flights passes you on to the airline to book.",
+  "verified": false
+ },
+ "hotel": {
+  "name": "Booking.com",
+  "template": "https://www.booking.com/searchresults.html?ss={area}&checkin={checkin}&checkout={checkout}&group_adults={guests}&no_rooms={rooms}&group_children=0",
+  "fallback": "https://www.booking.com/",
+  "notes": "These parameters appear in Booking.com's own search URLs, but are not publicly documented.",
+  "verified": false
+ },
+ "default": {
+  "name": "Google Maps",
+  "template": "https://www.google.com/maps/dir/?api=1&origin={from}&destination={to}&travelmode=transit",
+  "fallback": "https://www.google.com/maps",
+  "notes": "Used for any transport mode without its own entry. Documented at developers.google.com/maps/documentation/urls.",
+  "verified": false
+ }
+}
