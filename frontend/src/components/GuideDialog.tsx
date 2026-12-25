@@ -23,7 +23,7 @@ export function GuideDialog({ place, onClose }: { place: Place; onClose: () => v
 
 function Source({ text }: { text: string }) {
   const url = text.match(/https:\/\/\S+/)?.[0]
-  const words = url ? text.replace(url, '').replace(/[\s,(]+\)?$/, '') : text
+  const words = url ? text.replace(url, '').replace(/[\s,:(]+\)?$/, '') : text
   return (
     <p className="text-base text-muted">
       {c.source}: {url ? <a className="link" href={url} target="_blank" rel="noreferrer">{words || url}</a> : words}
