@@ -1,8 +1,8 @@
 # Build report, Phases 0 to 5b
 
-Checked on 25 December 2026: 146 backend tests pass, and 6 browser tests pass (3 flows, each at desktop and phone
-size, with automatic accessibility checks). The demo also ran on PostgreSQL 16. Never tried: any live Google, Azure or
-email call, the Docker image, and CI.
+Checked on 25 December 2026: 147 backend tests pass, and 8 browser tests pass (4 flows, each at desktop and phone
+size, with automatic accessibility checks). GitHub runs the same checks and builds the Docker image on every push. The demo
+also ran on PostgreSQL 16. Feature-by-feature results: `TEST-RECORD.md`. Never tried: any live Google, Azure or email call.
 
 ## Run it
 See `README.md`. In short: `uvicorn app.main:app --reload` in `backend`, `npm run dev` in `frontend`, then open
@@ -84,6 +84,13 @@ Google Flights and Booking.com are search sites, not the airline's or hotel's ow
 3. *Do all languages cover all places?* No. English and Tamil cover 22 of 26, Hindi 9.
 
 **Improve:** record the audio (low, high); supply text for the 4 missing places (low, medium); native speakers check pronunciation (low, medium).
+
+## Redesign
+The layout takes pickyourtrail.com as its example (photo start page with a trip search, filterable place cards, photo plan
+cards, day tabs). No text, images or branding were copied, and there are no invented reviews or customer numbers.
+Photos are from Wikimedia Commons under free licences, credited on `/credits` and in the Place Guide. They cover 24 of 26
+places: none for Pondy Bazaar and Theosophical Society Gardens. The Fort Museum photo shows the fort, not the museum building.
+Add or change photos in `backend/data/cities/chennai/photos.json` and its `photos` folder, then run `python -m scripts.seed`.
 
 ## Set up keys when you are ready
 Put values in `.env` in the repo root, never in chat.
