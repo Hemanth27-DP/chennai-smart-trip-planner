@@ -50,7 +50,7 @@ function Step({ step: s, tripId }: { step: BookingStep; tripId: number }) {
     <li className={`panel p-5 sm:p-6 ${checked ? 'border-bay-700 bg-bay-100' : ''}`}>
       <h2 className="text-2xl!">{s.label}</h2>
       <p className="mt-2 text-muted">{s.prefilled ? c.prefilled : c.notPrefilled}</p>
-      <dl aria-label={c.details} className="mt-3 grid grid-cols-[auto_1fr] gap-x-5 gap-y-1">
+      <dl aria-label={c.details} className="mt-3 grid grid-cols-[minmax(6.5rem,38%)_1fr] gap-x-4 gap-y-1">
         {s.details.map((d) => (
           <div key={d.label} className="contents">
             <dt className="text-muted">{d.label}</dt>

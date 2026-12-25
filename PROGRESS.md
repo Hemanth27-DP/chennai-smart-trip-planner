@@ -4,9 +4,17 @@
 - **Phase 0**: repo layout, rules, CI file (not yet run: there is no GitHub repository).
 - **Phase 1**: models, seed data for Chennai with 5 origin cities, fixture and live clients, database cache, feasibility, filtering, budget.
 - **Phase 2**: genetic scheduler, validity checker, plan generation, frozen contract in `docs/openapi.json`.
+- **Phase 3**: web app: landing, login, trip form, budget result, plan comparison, plan detail.
+- **Phase 4**: place swap, rest time, transport change, Place Guide with Photos and 360° tabs.
+- **Phase 5**: confirm screen, booking checklist, My Trips, in-app reminders, optional email script (off).
+- **Phase 5b**: Video and Listen tabs behind `FEATURE_VIDEO_LISTEN`, recording script, local and Azure Blob storage. 10 videos seeded, unwatched. No descriptions or narration text yet.
 
 ## Next
-- Phase 3 frontend, Phases 4 and 5 backend modules (stubs return 501 until then).
+1. Fill descriptions and scripts from Wikipedia: `python -m scripts.fetch_wikipedia`, check the text, `python -m scripts.seed`.
+2. Add Google keys, then make the first live calls. The live clients have only been tested against fake responses.
+3. Add Azure Speech, then `python -m scripts.generate_audio`.
+4. Push to GitHub and get CI green. CI has never run, and the Docker image has never been built.
+5. Phase 6 (Azure). Add Alembic migrations first: tables are created on start, which cannot alter an existing database.
 
 ## Decisions
 - "Return" date and time mean when the group leaves Chennai. Each service within 4 hours of the requested time is considered and the cheapest wins.
@@ -17,7 +25,17 @@
 - Default preference weights favour fewer transfers (1.0). The paper leaves weights to the user.
 - Photo names are never cached because Google's terms forbid it. This is the one exception to "cache all Google responses".
 
+- 360° shows only for places with `street_view_ok: true`, because the Embed API cannot report missing imagery. `scripts/check_street_view.py` sets it (needs Street View Static API on the server key), or set it by hand.
+- Unverified videos show in dev and are left out when `APP_ENV=prod`.
+- With live routes the shortlist is 12 places instead of 30, because each pair of places is billed.
+
+## Known weaknesses
+- Swap often has little to offer: in 12 demo trips, 36% of stops had no alternative and 37% had three. Places are few and temples close at midday. More places in the data is the fix.
+- A plan with the same inputs differs between trips (7 to 10 places by train in 12 runs), because the algorithm is random and the paper's settings are small.
+- Login tokens are kept in localStorage, and there is no rate limit or password reset.
+
 ## Open questions
+- Is `street_view_ok` by script acceptable (one more Google API on the server key), or will you set it by hand?
 - UI copy has not arrived. All text is in `frontend/src/copy.ts`, ready to be replaced.
 - Which GitHub repository to use.
 - Every value in `backend/data/cities/chennai` needs your check.

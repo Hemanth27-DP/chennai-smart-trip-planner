@@ -1,4 +1,75 @@
 {
- "_note": "Narration scripts and video ids, keyed by place slug. Scripts must come from Wikipedia, Google or the owner.",
- "places": {}
+ "_note": "Narration scripts and videos, keyed by place slug. Scripts must come from Wikipedia, Google or the owner, word for word. Videos were picked from search results by title and have not been watched: check that each is accurate and allows embedding, then set status to 'verified'. With APP_ENV=prod only verified videos are shown.",
+ "places": {
+  "marina-beach": {
+   "youtube_embed_id": {
+    "value": "jURmiTbbmas",
+    "status": "unverified",
+    "title": "How to spend a day in Chennai l Marina Beach l Lighthouse l Food Tour l Tamil Nadu Tourism"
+   }
+  },
+  "elliots-beach": {
+   "youtube_embed_id": {
+    "value": "QHpVwpWNe6k",
+    "status": "unverified",
+    "title": "Edward Elliot's Beach, Chennai, India."
+   }
+  },
+  "kapaleeshwarar-temple": {
+   "youtube_embed_id": {
+    "value": "WEZv3mM1Lxg",
+    "status": "unverified",
+    "title": "Kapaleeshwarar Temple, Mylapore, Chennai, Tamil Nadu"
+   }
+  },
+  "parthasarathy-temple": {
+   "youtube_embed_id": {
+    "value": "FqiP8SRAGgM",
+    "status": "unverified",
+    "title": "Great Parthasarathi Temple, Triplicane."
+   }
+  },
+  "ashtalakshmi-temple": {
+   "youtube_embed_id": {
+    "value": "g7Nllgbr5OU",
+    "status": "unverified",
+    "title": "Ashtalakshmi Temple Besant Nagar Chennai"
+   }
+  },
+  "fort-museum": {
+   "youtube_embed_id": {
+    "value": "kS3uwzEcubc",
+    "status": "unverified",
+    "title": "Inside Fort St George Museum, Chennai"
+   }
+  },
+  "san-thome-basilica": {
+   "youtube_embed_id": {
+    "value": "cY_T_ZWiUTg",
+    "status": "unverified",
+    "title": "Santhome Church - Virtual Tour|St.Thomas Cathedral Basilica"
+   }
+  },
+  "dakshinachitra": {
+   "youtube_embed_id": {
+    "value": "v6zCKukv_hg",
+    "status": "unverified",
+    "title": "DakshinaChitra Museum Tour"
+   }
+  },
+  "shore-temple": {
+   "youtube_embed_id": {
+    "value": "W526yGDIIg0",
+    "status": "unverified",
+    "title": "Dakshin Diaries- Shore Temple Mamallapuram"
+   }
+  },
+  "government-museum": {
+   "youtube_embed_id": {
+    "value": "5CQx4i26nMo",
+    "status": "unverified",
+    "title": "Government Museum Chennai I Second Oldest Museum in India"
+   }
+  }
+ }
 }

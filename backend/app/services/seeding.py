@@ -5,7 +5,7 @@ from pathlib import Path
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from ..config import BACKEND
+from ..config import BACKEND, get_settings
 from ..models import POI, City, Hotel, LocalRate, PlaceAudio, TransportOption
 
 DATA = BACKEND / "data" / "cities"
@@ -50,8 +50,9 @@ def seed_city(db: Session, folder: Path) -> City:
         _upsert(db, LocalRate, {"city_id": city.id, "mode": r["mode"]}, _without(r, "mode", "status"))
     for slug, guide in _read(folder, "guide")["places"].items():
         poi = db.scalar(select(POI).filter_by(slug=slug))
-        if guide.get("youtube_embed_id"):
-            poi.youtube_embed_id = guide["youtube_embed_id"]["value"]
+        video = guide.get("youtube_embed_id")
+        if video and (video["status"] == "verified" or get_settings().app_env != "prod"):
+            poi.youtube_embed_id = video["value"]  # an unwatched video may refuse to embed, so never in production
         for lang, s in guide.get("scripts", {}).items():
             row = db.scalar(select(PlaceAudio).filter_by(poi_id=poi.id, language=lang))
             if row and row.script_text != s["text"]:  # the old recording no longer matches the script

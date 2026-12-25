@@ -107,7 +107,7 @@ function Stop({ item: i, draft, busy, outboundStart, open, rest }: {
   const c = copy.plan
   const small = i.type === 'transfer'
   return (
-    <li data-type={i.type} className="grid grid-cols-[4.75rem_1fr] sm:grid-cols-[5.5rem_1fr]">
+    <li data-type={i.type} className="grid grid-cols-[5.25rem_1fr] sm:grid-cols-[5.5rem_1fr]">
       <time dateTime={i.start} className={`pt-0.5 tabular-nums ${small ? 'text-base text-muted' : 'font-semibold'}`}>{formatTime(i.start)}</time>
       <div className={`relative border-l-2 pb-5 pl-6 ${small ? 'border-dashed border-line' : 'border-line'}`}>
         <span aria-hidden="true" className={`absolute top-2 -left-[7px] size-3 rounded-full border-2 ${DOT[i.type]}`} />
