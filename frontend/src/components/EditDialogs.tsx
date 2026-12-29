@@ -205,7 +205,8 @@ export function ModeSwitch({ plan, onDone }: { plan: Plan; onDone: (p: Plan) => 
   return (
     <>
       <FormError error={change.error} />
-      <ul aria-label={c.travelBy} aria-busy={busy} className={`grid gap-3 transition-opacity md:grid-cols-3 ${busy ? 'opacity-60' : ''}`}>
+      {/* While busy only the buttons fade: fading the text too would make it hard to read */}
+      <ul aria-label={c.travelBy} aria-busy={busy} className="grid gap-3 md:grid-cols-3">
         {modes.data.map((m) => (
           <li key={m.mode} data-testid={`mode-${m.mode}`} className={`flex flex-col rounded-2xl border-2 p-4 ${m.selected ? 'border-bay-700 bg-bay-100' : 'border-line bg-white'}`}>
             <h3 className="flex items-center gap-2"><Icon name={m.mode} className="size-6 text-clay" /> {copy.mode(m.mode)}</h3>

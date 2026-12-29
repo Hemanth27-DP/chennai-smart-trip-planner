@@ -348,12 +348,18 @@ test('the plan changes with the transport, hotel and places, and so does the tot
   for (const mode of ['bus', 'flight', 'train']) {
     await expect(page.getByRole('button', { name: `Switch to ${mode}` })).toBeEnabled({ timeout: 15_000 })
     const promised = await shown(mode)
+    // Hold back the new prices after the last switch, so the scan below also covers the panel while it updates
+    if (mode === 'train') await page.route('**/modes', async (r) => { await new Promise((done) => setTimeout(done, 5000)); await r.continue() })
     await page.getByRole('button', { name: `Switch to ${mode}` }).click()
     await expect(page.getByRole('heading', { name: `Your ${mode} plan` })).toBeVisible()
     expect(await rupees(page)).toBe(promised)
     await expect(page.getByText('Updated.')).toBeVisible()
     await page.getByRole('button', { name: 'Close' }).click()
   }
+  await expect(page.locator('[aria-busy=true]')).toBeVisible()
+  await accessible(page)
+  await page.unroute('**/modes')
+  await expect(page.locator('[aria-busy=true]')).toHaveCount(0, { timeout: 15_000 })
   await shot(page, 'switched')
   await accessible(page)
 

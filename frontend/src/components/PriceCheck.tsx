@@ -21,7 +21,7 @@ export function PriceCheck({ quote, budget, group, onUse, compact }: {
   const min = q.minimum
   const short = min - typed
   return (
-    <div className={`transition-opacity ${quote.isPlaceholderData ? 'opacity-60' : ''}`}>
+    <div className={`transition-opacity ${quote.isPlaceholderData ? 'opacity-90' : ''}`}>
       <div role="status" className={compact ? 'flex flex-wrap items-center gap-x-8 gap-y-3' : 'space-y-3'}>
         <p className="leading-snug">
           <span className="text-2xl font-bold tabular-nums">{c.from(money(min))}</span>{' '}
