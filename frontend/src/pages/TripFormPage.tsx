@@ -4,21 +4,22 @@ import { useNavigate, useParams, useSearchParams } from 'react-router'
 import { api, type City, mediaUrl, type Meta, type TripDetail, type TripIn } from '../api/client'
 import { DateRange } from '../components/DateRange'
 import { Icon, type IconName } from '../components/Icon'
+import { AvoidFields, TravellerFields, WhoChooses } from '../components/Wishes'
 import { CitySelect, OriginSelect } from '../components/Journey'
 import { PageHead } from '../components/PageHead'
 import { PlacePhoto } from '../components/Photo'
 import { PriceCheck } from '../components/PriceCheck'
 import { ErrorState, Field, FormError, Loading, Notice } from '../components/ui'
 import { copy } from '../copy'
-import { originFor, tierRange } from '../details'
+import { groupInterests, originFor, tierRange } from '../details'
 import { clearPicks } from '../picks'
 import { useQuote } from '../quote'
 import { addDays, daysBetween, formatDay, money } from '../format'
 
 const PACES = {
-  relaxed: { density: 0.3, free_time: 1, variety: 0.4, fewer_transfers: 1 },
-  balanced: { density: 0.8, free_time: 0.2, variety: 0.4, fewer_transfers: 1 },
-  packed: { density: 1, free_time: 0, variety: 0.6, fewer_transfers: 0.4 },
+  relaxed: { density: 0.3, free_time: 1, variety: 0.4, fewer_transfers: 1, short_hops: 0.5 },
+  balanced: { density: 0.8, free_time: 0.2, variety: 0.4, fewer_transfers: 1, short_hops: 0.5 },
+  packed: { density: 1, free_time: 0, variety: 0.6, fewer_transfers: 0.4, short_hops: 0.5 },
 }
 type Pace = keyof typeof PACES
 
@@ -51,6 +52,7 @@ function initial(meta: Meta, city: City, q: URLSearchParams, t?: TripDetail): Tr
       city: t.city, origin: t.origin, depart_date: t.depart_date, depart_time: t.depart_time, return_date: t.return_date,
       return_time: t.return_time, group_size: t.group_size, budget: t.budget, interests: t.interests,
       must_see_poi_ids: t.must_see_poi_ids, hotel_tier: t.hotel_tier, preferences: t.preferences,
+      avoid_categories: t.avoid_categories, avoid_poi_ids: t.avoid_poi_ids, max_ride_min: t.max_ride_min, travellers: t.travellers,
     }
   // Details picked on the start page. Anything that isn't usable falls back to the default.
   const list = (key: string) => (q.get(key) ?? '').split(',').filter(Boolean)
@@ -65,6 +67,7 @@ function initial(meta: Meta, city: City, q: URLSearchParams, t?: TripDetail): Tr
     budget: Number((q.get('budget') ?? '').replace(/\D/g, '').slice(0, 8)),
     interests: city.interests.map((i) => i.slug).filter((s) => list('interests').includes(s)),
     must_see_poi_ids: list('see').map(Number).filter(Number.isInteger).slice(0, 5), hotel_tier: 'any', preferences: PACES.balanced,
+    avoid_categories: [], avoid_poi_ids: [], max_ride_min: null, travellers: [],
   }
 }
 
@@ -84,9 +87,10 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
   })
   const chooseCity = (slug: string) => {
     const next = meta.cities.find((x) => x.slug === slug)!
+    const here = (list: string[]) => list.filter((i) => next.interests.some((x) => x.slug === i))
     set({
-      city: slug, origin: originFor(next, v.origin), must_see_poi_ids: [],
-      interests: v.interests.filter((i) => next.interests.some((x) => x.slug === i)),
+      city: slug, origin: originFor(next, v.origin), must_see_poi_ids: [], avoid_poi_ids: [], interests: here(v.interests),
+      avoid_categories: here(v.avoid_categories), travellers: v.travellers.map((t) => ({ ...t, interests: here(t.interests), avoid: here(t.avoid) })),
     })
   }
   const save = useMutation({
@@ -103,13 +107,17 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
     },
   })
 
+  const each = v.travellers.length > 0
+  const interests = each ? groupInterests(v) : v.interests
   const errors = {
-    interests: v.interests.length ? undefined : c.needInterest,
+    interests: each
+      ? v.travellers.every((t) => t.name.trim() && t.interests.some((i) => interests.includes(i))) ? undefined : c.needEach
+      : interests.length ? undefined : c.needInterest,
     budget: v.budget > 0 ? undefined : c.needBudget,
   }
   const shown: Partial<typeof errors> = tried ? errors : {}
   const pace = (Object.keys(PACES) as Pace[]).find((p) => PACES[p].density === v.preferences?.density) ?? 'balanced'
-  const choices = (places.data ?? []).filter((p) => v.interests.includes(p.category))
+  const choices = (places.data ?? []).filter((p) => interests.includes(p.category) && !v.avoid_poi_ids.includes(p.id))
 
   const submit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
@@ -118,14 +126,15 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
       requestAnimationFrame(() => document.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus())
       return
     }
-    save.mutate(v)
+    const offered = new Set(choices.map((p) => p.id))
+    save.mutate({ ...v, interests, must_see_poi_ids: v.must_see_poi_ids.filter((i) => offered.has(i)) })
   }
   const toggle = (slug: string) => {
     const interests = v.interests.includes(slug) ? v.interests.filter((i) => i !== slug) : [...v.interests, slug]
     const keep = new Set((places.data ?? []).filter((p) => interests.includes(p.category)).map((p) => p.id))
-    set({ interests, must_see_poi_ids: (v.must_see_poi_ids ?? []).filter((i) => keep.has(i)) })
+    set({ interests, avoid_categories: v.avoid_categories.filter((i) => i !== slug), must_see_poi_ids: v.must_see_poi_ids.filter((i) => keep.has(i)) })
   }
-  const must = v.must_see_poi_ids ?? []
+  const must = v.must_see_poi_ids.filter((i) => !places.data || choices.some((p) => p.id === i))
   const cover = (slug: string) => {
     const url = places.data?.filter((p) => p.category === slug && p.photo).sort((a, b) => a.id - b.id)[0]?.photo?.thumb_url // best known first
     return url ? mediaUrl(url) : undefined
@@ -170,7 +179,10 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
           <div className="clear-both grid gap-5 sm:grid-cols-2">
             <Field label={c.group}>
               {(p) => (
-                <select {...p} className="input" value={v.group_size} onChange={(e) => set({ group_size: Number(e.target.value) })}>
+                <select {...p} className="input" value={v.group_size} onChange={(e) => {
+                  const group_size = Number(e.target.value)
+                  set({ group_size, travellers: group_size < 2 ? [] : v.travellers.slice(0, group_size) })
+                }}>
                   {Array.from({ length: meta.max_group_size }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
                 </select>
               )}
@@ -204,7 +216,9 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
           </div>
         </fieldset>
 
-        <fieldset className="panel p-5 sm:p-7" aria-describedby="interests-hint">
+        {v.group_size > 1 && <WhoChooses v={v} set={set} />}
+        {each && <TravellerFields v={v} set={set} types={city.interests} error={shown.interests} />}
+        {!each && <fieldset className="panel p-5 sm:p-7" aria-describedby="interests-hint">
           <legend className="float-left w-full font-display text-2xl text-bay-900">{c.interests}</legend>
           <p id="interests-hint" className={shown.interests ? 'clear-both pt-1 font-semibold text-clay-dark' : 'clear-both pt-1 text-muted'}>
             {shown.interests ?? c.interestsHint}
@@ -221,13 +235,15 @@ function TripForm({ meta, existing }: { meta: Meta; existing?: TripDetail }) {
               </label>
             ))}
           </div>
-        </fieldset>
+        </fieldset>}
+
+        <AvoidFields v={v} set={set} types={city.interests} liked={interests} places={places.data ?? []} />
 
         {choices.length > 0 && (
           <fieldset className="panel p-5 sm:p-7" aria-describedby="must-hint">
             <legend className="float-left w-full font-display text-2xl text-bay-900">{c.mustSee}</legend>
             <p id="must-hint" className="clear-both pt-1 text-muted">{c.mustSeeHint}</p>
-            {city.interests.filter((i) => v.interests.includes(i.slug)).map((i) => (
+            {city.interests.filter((i) => choices.some((p) => p.category === i.slug)).map((i) => (
               <div key={i.slug} role="group" aria-label={i.label} className="mt-5">
                 <h3>{i.label}</h3>
             <div className="mt-2 grid gap-3 sm:grid-cols-2">

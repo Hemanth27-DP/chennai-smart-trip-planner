@@ -26,6 +26,14 @@
   - Greedy planner added to the benchmark (1,680 runs), with charts on the Method page.
   - `start.py --apis` says which outside services are connected. None is yet.
   - New wording on every page, one-row trip search, slim bar for picked places, drawn cards where a photo is missing, and no empty tabs in the place guide.
+- **Beyond the base paper** (29 December 2026): what the paper lists as missing, now in the app:
+  - Every single ride over 30 minutes costs points. Mutation adds and removes stops, selection is stronger, 60 rounds.
+    The paper's own version is kept in `scheduler/paper.py` for the benchmark.
+  - Avoid list: types of place, single places, and a limit on single rides. All are hard rules for new plans and suggestions.
+  - Each traveller can have their own likes and avoids. One person's avoid counts for all. `fair_share` balances the likes.
+  - `services/live.py`: running late or skipping a stop arranges the rest of the day again, shown first and saved on request.
+    Before the trip it works as practice and saves nothing. It follows the clock, not the location.
+  - Each stop shows the time from the stop before it, and each day its total and longest ride.
 
 ## Next
 1. Read the Wikipedia text and watch the videos, then mark them verified. Four places have no text: Thiruvanmiyur Beach, Fort Museum, Birla Planetarium, Theosophical Society Gardens.
@@ -49,10 +57,9 @@
 ## Known weaknesses
 - Real fares and room prices need a paid or approved partner service. None is connected.
 - Buses are listed only for cities up to 620 km away in a straight line. Flights go to the nearest airport.
-- A plan with the same inputs differs between trips (7 to 10 places by train in 12 runs), because the algorithm is random and the paper's settings are small.
+- A plan with the same inputs differs between trips because the algorithm is random.
 - Login tokens are kept in localStorage, and there is no rate limit or password reset.
 
 ## Open questions
 - `street_view_ok`: the owner agreed on 25 December 2026 to use the Street View Static API. Run `scripts/check_street_view.py` once the server key is set.
-- The benchmark shows that letting mutation add and remove stops should improve the genetic algorithm. Not done, because the brief fixes the paper's operators.
 - Every value in `backend/data/cities` needs your check.

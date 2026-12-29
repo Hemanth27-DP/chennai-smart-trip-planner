@@ -36,7 +36,7 @@ The figures are ranges because the algorithm is random and each trip has its own
 **Check:** `pytest -q tests/test_scheduler.py`; read `validity.py` against your rules.
 1. *How do you know no invalid plan is returned?* 200 random problems are checked by a second checker written separately, and every plan is checked again before it is saved. That is strong evidence, not a proof.
 2. *Is the plan optimal?* No. The same inputs gave 7 to 10 places across 12 runs. We have not compared it with an exact method or another algorithm yet.
-3. *What differs from the paper?* No crowding term, density is measured against a full day of 5 stops, unchanged parents can survive, and default weights favour less travel. The weights were chosen by judgement, not measured.
+3. *What differs from the paper?* Added: a cost for every single ride over 30 minutes, mutation that adds and removes stops, stronger selection over 60 rounds, things to avoid, a balance between travellers, and replanning on the day. Left out: crowding. Density is measured against a full day of 5 stops. The weights were chosen by judgement, not measured.
 
 **Improve:** run the algorithm several times and keep the best (low, high); benchmark against Simulated Annealing (medium, high, Phase 7); tune weights with user ratings (medium, medium).
 
@@ -86,11 +86,11 @@ Google Flights and Booking.com are search sites, not the airline's or hotel's ow
 
 ## Phase 7: comparison and user study
 **Check:** read `docs/benchmark/README.md`; send feedback from the page footer, change it, then run `python -m scripts.export_feedback`.
-1. *Which method is better?* Simulated annealing beats the genetic algorithm in 387 of 420 draws, by up to 8% on average, in about the same time. It can add and remove stops; the paper's mutation cannot.
+1. *Which method is better?* Simulated annealing still scores slightly higher: the genetic algorithm beats it in 105 of 420 draws. Ours beats our build of the paper's version in 416 of 420. See `docs/benchmark/README.md`.
 2. *Then why does the app use the genetic algorithm?* The project follows the paper and compares against it. Both give valid plans in under a second.
 3. *Does higher fitness mean a better trip?* Not shown. Fitness is our formula. The feedback form is there to ask people, and nobody has answered yet.
 
-**Improve:** let mutation add and remove stops (low, high); run the study with 15 to 20 people (medium, high); tune both methods (medium, medium).
+**Improve:** run the study with 15 to 20 people (medium, high); tune both methods (medium, medium).
 
 ## Redesign
 The layout takes pickyourtrail.com as its example (photo start page with a trip search, filterable place cards, photo plan

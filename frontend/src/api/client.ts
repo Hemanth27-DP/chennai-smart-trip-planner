@@ -34,6 +34,10 @@ export type AddChoice = S['AddChoice']
 export type QuoteIn = S['QuoteIn']
 export type Quote = S['QuoteOut']
 export type Credentials = { email: string; password: string }
+export type Today = S['TodayOut']
+export type ReplanIn = S['ReplanIn']
+export type Replan = S['ReplanOut']
+export type Traveller = S['Traveller']
 export type Direction = 'outbound' | 'return'
 
 export const API_BASE: string = import.meta.env.VITE_API_BASE ?? ''
@@ -107,6 +111,8 @@ export const api = {
   changeMode: (plan: number, mode: string) => post<Plan>(`/plans/${plan}/mode`, { mode }),
   hotels: (plan: number) => get<HotelChoice[]>(`/plans/${plan}/hotels`),
   changeHotel: (plan: number, hotel_id: number) => post<Plan>(`/plans/${plan}/hotel`, { hotel_id }),
+  today: (plan: number, at?: string) => get<Today>(`/plans/${plan}/today${at ? `?at=${encodeURIComponent(at)}` : ''}`),
+  replan: (plan: number, b: ReplanIn) => post<Replan>(`/plans/${plan}/replan`, b),
   confirm: (plan: number) => post<Booking>(`/plans/${plan}/confirm`),
   reopen: (trip: number) => post<Trip>(`/trips/${trip}/reopen`),
   booking: (trip: number) => get<Booking>(`/trips/${trip}/booking`),

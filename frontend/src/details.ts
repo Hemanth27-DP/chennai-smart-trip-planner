@@ -1,4 +1,4 @@
-import type { City, HotelTier } from './api/client'
+import type { City, HotelTier, TripIn } from './api/client'
 import { copy } from './copy'
 import { money } from './format'
 
@@ -10,4 +10,10 @@ export const originFor = (city: City, wanted: string | null) =>
 export function tierRange({ price_from: from, price_below: below }: HotelTier) {
   if (below === null) return copy.form.tierFrom(money(from))
   return from ? copy.form.tierBetween(money(from), money(below - 1)) : copy.form.tierBelow(money(below))
+}
+
+/** Everything someone likes and nobody avoids. The server works this out in the same way. */
+export function groupInterests(v: TripIn): string[] {
+  const no = new Set([...v.avoid_categories, ...v.travellers.flatMap((t) => t.avoid)])
+  return [...new Set(v.travellers.flatMap((t) => t.interests))].filter((i) => !no.has(i))
 }
