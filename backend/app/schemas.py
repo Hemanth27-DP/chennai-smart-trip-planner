@@ -132,6 +132,14 @@ class Preferences(BaseModel):
     free_time: Weight = 0.2
     variety: Weight = 0.4
     fewer_transfers: Weight = 1.0
+    short_hops: Weight = 0.5
+
+
+class Traveller(BaseModel):
+    """One person's own likes and dislikes. A name or nickname is only a label for the plan."""
+    name: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=40)]
+    interests: list[str] = Field(min_length=1)
+    avoid: list[str] = []
 
 
 class TripIn(BaseModel):
@@ -147,6 +155,12 @@ class TripIn(BaseModel):
     must_see_poi_ids: list[int] = Field(default=[], max_length=5)
     hotel_tier: Tier = "any"
     preferences: Preferences = Preferences()
+    avoid_categories: list[str] = Field(default=[], description="Types of place that are never planned or offered")
+    avoid_poi_ids: list[int] = Field(default=[], max_length=20)
+    max_ride_min: int | None = Field(default=None, ge=15, le=240, description="Longest single ride. null = any length")
+    travellers: list[Traveller] = Field(default=[], max_length=12, description=(
+        "Leave empty for one shared set of interests. Otherwise interests is worked out from these: "
+        "everything someone likes and nobody avoids"))
 
     @model_validator(mode="after")
     def _order(self):
@@ -154,7 +168,28 @@ class TripIn(BaseModel):
             raise ValueError("Return date must be on or after the departure date")
         self.interests = list(dict.fromkeys(self.interests))
         self.must_see_poi_ids = list(dict.fromkeys(self.must_see_poi_ids))
+        self.avoid_categories = list(dict.fromkeys(self.avoid_categories))
+        self.avoid_poi_ids = list(dict.fromkeys(self.avoid_poi_ids))
+        if self.travellers:
+            self._merge_travellers()
+        elif set(self.interests) & set(self.avoid_categories):
+            raise ValueError("The same type of place is on both your like list and your avoid list")
+        if set(self.must_see_poi_ids) & set(self.avoid_poi_ids):
+            raise ValueError("The same place is on both your must-see list and your avoid list")
         return self
+
+    def _merge_travellers(self) -> None:
+        if not 2 <= len(self.travellers) <= self.group_size:
+            raise ValueError("Give interests for at least two travellers, and no more than your group size")
+        if len({t.name.lower() for t in self.travellers}) < len(self.travellers):
+            raise ValueError("Give each traveller a different name")
+        refused = {c for t in self.travellers for c in t.avoid} | set(self.avoid_categories)
+        for t in self.travellers:
+            if set(t.interests) & set(t.avoid):
+                raise ValueError(f"{t.name} has the same type of place under likes and avoids")
+            if set(t.interests) <= refused:
+                raise ValueError(f"Everything {t.name} likes is on an avoid list. Add another interest for {t.name}")
+        self.interests = list(dict.fromkeys(c for t in self.travellers for c in t.interests if c not in refused))
 
 
 class FeasibilityOut(BaseModel):
@@ -261,6 +296,14 @@ class ItemOut(Out):
     poi: PlaceOut | None
 
 
+class TravellerShare(BaseModel):
+    """How much of the plan suits one traveller."""
+    name: str
+    interests: list[str]
+    liked: int = Field(description="Stops of a type this traveller likes")
+    stops: int
+
+
 class PlanSummary(BaseModel):
     id: int
     trip_id: int
@@ -276,16 +319,24 @@ class PlanSummary(BaseModel):
     inbound: TransportOut
     places: list[PlaceOut]
     costs: list[CostGroup]
+    travellers: list[TravellerShare] = Field(description="Empty when the group shares one set of interests")
 
 
 class PlanCheck(BaseModel):
     """One rule, worked out again from the finished plan and not taken from the scheduler."""
-    key: Literal["open", "length", "travel", "order", "budget"]
+    key: Literal["open", "length", "travel", "order", "avoid", "budget"]
     ok: bool
     problems: list[str]
 
 
+class ChangeOut(BaseModel):
+    """A replan made during the trip."""
+    at: datetime
+    text: str
+
+
 class PlanOut(PlanSummary):
+    changes: list[ChangeOut]
     checks: list[PlanCheck]
     budget: float
     group_size: int
@@ -308,6 +359,10 @@ class TripOut(BaseModel):
     must_see_poi_ids: list[int]
     hotel_tier: Tier
     preferences: Preferences
+    avoid_categories: list[str]
+    avoid_poi_ids: list[int]
+    max_ride_min: int | None
+    travellers: list[Traveller]
     status: Literal["draft", "confirmed", "completed"]
     confirmed_plan_id: int | None
     booked: bool = Field(description="Every step of the booking checklist is ticked")
@@ -395,6 +450,66 @@ class AddChoice(BaseModel):
     day: int | None = Field(description="Day it fits without moving anything. null = a day has to be rearranged")
     cost_change: float | None
     over_budget: bool
+
+
+class TodayOut(BaseModel):
+    """Where the group should be now, by the clock. Nobody's position is tracked."""
+    phase: Literal["before", "during", "after"]
+    practice: bool = Field(description="True = the trip hasn't started or this plan isn't chosen, so nothing can be saved")
+    now: datetime = Field(description="Wall-clock time in the city")
+    first: datetime = Field(description="Arrival in the city")
+    last: datetime = Field(description="Departure from the city")
+    day: int | None
+    here: str | None = Field(description="The last stop that has started today")
+    next: ItemOut | None
+    ahead: list[ItemOut] = Field(description="Places still to come today, which can be skipped")
+
+
+class ReplanIn(BaseModel):
+    kind: Literal["late", "skip"]
+    minutes: int = Field(default=30, ge=5, le=480, description="How late the group is. Only for late")
+    item_id: int | None = Field(default=None, description="The stop to leave out. Only for skip")
+    at: datetime | None = Field(default=None, description=(
+        "Practice: the moment to pretend it is. Saving: `now` from the preview"))
+    save: bool = False
+
+    @model_validator(mode="after")
+    def _plain(self):
+        if self.at is not None and self.at.tzinfo is not None:
+            raise ValueError("Use the time in the city, without an offset")
+        if self.kind == "skip" and self.item_id is None:
+            raise ValueError("Choose the stop to skip")
+        return self
+
+
+class ReplanStop(BaseModel):
+    start: datetime
+    end: datetime
+    type: Literal["poi", "transfer", "rest", "hotel", "intercity"]
+    label: str
+    detail: str
+    cost: float
+    state: Literal["past", "same", "moved", "new"]
+
+
+class MovedStop(BaseModel):
+    label: str
+    was: datetime
+    now: datetime
+
+
+class ReplanOut(BaseModel):
+    practice: bool
+    saved: bool
+    now: datetime
+    day: int
+    unchanged: bool = Field(description="The rest of the day still works as planned")
+    items: list[ReplanStop]
+    moved: list[MovedStop]
+    dropped: list[str]
+    added: list[str]
+    cost_change: float
+    warning: str | None
 
 
 class DetailLine(BaseModel):

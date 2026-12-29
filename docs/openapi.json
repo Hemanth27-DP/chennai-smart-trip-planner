@@ -1656,6 +1656,169 @@
         }
       }
     },
+    "/api/plans/{plan_id}/today": {
+      "get": {
+        "tags": [
+          "during the trip"
+        ],
+        "summary": "Today",
+        "description": "What is on now and next. Before the trip, `at` shows any moment of it as practice.",
+        "operationId": "today",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          },
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TodayOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plans/{plan_id}/replan": {
+      "post": {
+        "tags": [
+          "during the trip"
+        ],
+        "summary": "Replan",
+        "description": "Work out the rest of the day again after a delay or a skipped stop. Saved only when asked.",
+        "operationId": "replan",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "plan_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Plan Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplanIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplanOut"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorOut"
+                }
+              }
+            },
+            "description": "Conflict"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/plans/{plan_id}/confirm": {
       "post": {
         "tags": [
@@ -2429,6 +2592,26 @@
           "done"
         ],
         "title": "BookingStepOut"
+      },
+      "ChangeOut": {
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "at",
+          "text"
+        ],
+        "title": "ChangeOut",
+        "description": "A replan made during the trip."
       },
       "CityOut": {
         "properties": {
@@ -3457,6 +3640,31 @@
         ],
         "title": "ModeUnavailable"
       },
+      "MovedStop": {
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "was": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Was"
+          },
+          "now": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Now"
+          }
+        },
+        "type": "object",
+        "required": [
+          "label",
+          "was",
+          "now"
+        ],
+        "title": "MovedStop"
+      },
       "OriginOut": {
         "properties": {
           "name": {
@@ -3649,6 +3857,7 @@
               "length",
               "travel",
               "order",
+              "avoid",
               "budget"
             ],
             "title": "Key"
@@ -3742,6 +3951,21 @@
             "type": "array",
             "title": "Costs"
           },
+          "travellers": {
+            "items": {
+              "$ref": "#/components/schemas/TravellerShare"
+            },
+            "type": "array",
+            "title": "Travellers",
+            "description": "Empty when the group shares one set of interests"
+          },
+          "changes": {
+            "items": {
+              "$ref": "#/components/schemas/ChangeOut"
+            },
+            "type": "array",
+            "title": "Changes"
+          },
           "checks": {
             "items": {
               "$ref": "#/components/schemas/PlanCheck"
@@ -3790,6 +4014,8 @@
           "inbound",
           "places",
           "costs",
+          "travellers",
+          "changes",
           "checks",
           "budget",
           "group_size",
@@ -3865,6 +4091,14 @@
             },
             "type": "array",
             "title": "Costs"
+          },
+          "travellers": {
+            "items": {
+              "$ref": "#/components/schemas/TravellerShare"
+            },
+            "type": "array",
+            "title": "Travellers",
+            "description": "Empty when the group shares one set of interests"
           }
         },
         "type": "object",
@@ -3882,7 +4116,8 @@
           "outbound",
           "inbound",
           "places",
-          "costs"
+          "costs",
+          "travellers"
         ],
         "title": "PlanSummary"
       },
@@ -3915,6 +4150,13 @@
             "minimum": 0.0,
             "title": "Fewer Transfers",
             "default": 1.0
+          },
+          "short_hops": {
+            "type": "number",
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Short Hops",
+            "default": 0.5
           }
         },
         "type": "object",
@@ -4147,6 +4389,203 @@
         ],
         "title": "ReminderOut"
       },
+      "ReplanIn": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "late",
+              "skip"
+            ],
+            "title": "Kind"
+          },
+          "minutes": {
+            "type": "integer",
+            "maximum": 480.0,
+            "minimum": 5.0,
+            "title": "Minutes",
+            "description": "How late the group is. Only for late",
+            "default": 30
+          },
+          "item_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Item Id",
+            "description": "The stop to leave out. Only for skip"
+          },
+          "at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "At",
+            "description": "Practice: the moment to pretend it is. Saving: `now` from the preview"
+          },
+          "save": {
+            "type": "boolean",
+            "title": "Save",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind"
+        ],
+        "title": "ReplanIn"
+      },
+      "ReplanOut": {
+        "properties": {
+          "practice": {
+            "type": "boolean",
+            "title": "Practice"
+          },
+          "saved": {
+            "type": "boolean",
+            "title": "Saved"
+          },
+          "now": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Now"
+          },
+          "day": {
+            "type": "integer",
+            "title": "Day"
+          },
+          "unchanged": {
+            "type": "boolean",
+            "title": "Unchanged",
+            "description": "The rest of the day still works as planned"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ReplanStop"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "moved": {
+            "items": {
+              "$ref": "#/components/schemas/MovedStop"
+            },
+            "type": "array",
+            "title": "Moved"
+          },
+          "dropped": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Dropped"
+          },
+          "added": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Added"
+          },
+          "cost_change": {
+            "type": "number",
+            "title": "Cost Change"
+          },
+          "warning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Warning"
+          }
+        },
+        "type": "object",
+        "required": [
+          "practice",
+          "saved",
+          "now",
+          "day",
+          "unchanged",
+          "items",
+          "moved",
+          "dropped",
+          "added",
+          "cost_change",
+          "warning"
+        ],
+        "title": "ReplanOut"
+      },
+      "ReplanStop": {
+        "properties": {
+          "start": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Start"
+          },
+          "end": {
+            "type": "string",
+            "format": "date-time",
+            "title": "End"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "poi",
+              "transfer",
+              "rest",
+              "hotel",
+              "intercity"
+            ],
+            "title": "Type"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          },
+          "cost": {
+            "type": "number",
+            "title": "Cost"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "past",
+              "same",
+              "moved",
+              "new"
+            ],
+            "title": "State"
+          }
+        },
+        "type": "object",
+        "required": [
+          "start",
+          "end",
+          "type",
+          "label",
+          "detail",
+          "cost",
+          "state"
+        ],
+        "title": "ReplanStop"
+      },
       "SignupIn": {
         "properties": {
           "name": {
@@ -4200,6 +4639,97 @@
           "poi_id"
         ],
         "title": "SwapIn"
+      },
+      "TodayOut": {
+        "properties": {
+          "phase": {
+            "type": "string",
+            "enum": [
+              "before",
+              "during",
+              "after"
+            ],
+            "title": "Phase"
+          },
+          "practice": {
+            "type": "boolean",
+            "title": "Practice",
+            "description": "True = the trip hasn't started or this plan isn't chosen, so nothing can be saved"
+          },
+          "now": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Now",
+            "description": "Wall-clock time in the city"
+          },
+          "first": {
+            "type": "string",
+            "format": "date-time",
+            "title": "First",
+            "description": "Arrival in the city"
+          },
+          "last": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Last",
+            "description": "Departure from the city"
+          },
+          "day": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Day"
+          },
+          "here": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Here",
+            "description": "The last stop that has started today"
+          },
+          "next": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ItemOut"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ahead": {
+            "items": {
+              "$ref": "#/components/schemas/ItemOut"
+            },
+            "type": "array",
+            "title": "Ahead",
+            "description": "Places still to come today, which can be skipped"
+          }
+        },
+        "type": "object",
+        "required": [
+          "phase",
+          "practice",
+          "now",
+          "first",
+          "last",
+          "day",
+          "here",
+          "next",
+          "ahead"
+        ],
+        "title": "TodayOut",
+        "description": "Where the group should be now, by the clock. Nobody's position is tracked."
       },
       "TokenOut": {
         "properties": {
@@ -4376,6 +4906,72 @@
         ],
         "title": "TransportSwapIn"
       },
+      "Traveller": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "interests": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Interests"
+          },
+          "avoid": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Avoid",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "interests"
+        ],
+        "title": "Traveller",
+        "description": "One person's own likes and dislikes. A name or nickname is only a label for the plan."
+      },
+      "TravellerShare": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "interests": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Interests"
+          },
+          "liked": {
+            "type": "integer",
+            "title": "Liked",
+            "description": "Stops of a type this traveller likes"
+          },
+          "stops": {
+            "type": "integer",
+            "title": "Stops"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "interests",
+          "liked",
+          "stops"
+        ],
+        "title": "TravellerShare",
+        "description": "How much of the plan suits one traveller."
+      },
       "TripDetail": {
         "properties": {
           "id": {
@@ -4447,6 +5043,38 @@
           "preferences": {
             "$ref": "#/components/schemas/Preferences"
           },
+          "avoid_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Avoid Categories"
+          },
+          "avoid_poi_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Avoid Poi Ids"
+          },
+          "max_ride_min": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Ride Min"
+          },
+          "travellers": {
+            "items": {
+              "$ref": "#/components/schemas/Traveller"
+            },
+            "type": "array",
+            "title": "Travellers"
+          },
           "status": {
             "type": "string",
             "enum": [
@@ -4511,6 +5139,10 @@
           "must_see_poi_ids",
           "hotel_tier",
           "preferences",
+          "avoid_categories",
+          "avoid_poi_ids",
+          "max_ride_min",
+          "travellers",
           "status",
           "confirmed_plan_id",
           "booked",
@@ -4600,8 +5232,51 @@
               "density": 0.8,
               "free_time": 0.2,
               "variety": 0.4,
-              "fewer_transfers": 1.0
+              "fewer_transfers": 1.0,
+              "short_hops": 0.5
             }
+          },
+          "avoid_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Avoid Categories",
+            "description": "Types of place that are never planned or offered",
+            "default": []
+          },
+          "avoid_poi_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Avoid Poi Ids",
+            "default": []
+          },
+          "max_ride_min": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 240.0,
+                "minimum": 15.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Ride Min",
+            "description": "Longest single ride. null = any length"
+          },
+          "travellers": {
+            "items": {
+              "$ref": "#/components/schemas/Traveller"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "title": "Travellers",
+            "description": "Leave empty for one shared set of interests. Otherwise interests is worked out from these: everything someone likes and nobody avoids",
+            "default": []
           }
         },
         "type": "object",
@@ -4686,6 +5361,38 @@
           "preferences": {
             "$ref": "#/components/schemas/Preferences"
           },
+          "avoid_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Avoid Categories"
+          },
+          "avoid_poi_ids": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Avoid Poi Ids"
+          },
+          "max_ride_min": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Ride Min"
+          },
+          "travellers": {
+            "items": {
+              "$ref": "#/components/schemas/Traveller"
+            },
+            "type": "array",
+            "title": "Travellers"
+          },
           "status": {
             "type": "string",
             "enum": [
@@ -4733,6 +5440,10 @@
           "must_see_poi_ids",
           "hotel_tier",
           "preferences",
+          "avoid_categories",
+          "avoid_poi_ids",
+          "max_ride_min",
+          "travellers",
           "status",
           "confirmed_plan_id",
           "booked",

@@ -25,7 +25,7 @@ from ..schemas import (
 )
 from .budget import rooms_needed
 from .checks import require_sound
-from .filtering import matching
+from .filtering import allowed, matching
 from .journeys import Journey, best_journey, usable
 from .planner import (
     DEFAULT_SCHEDULER,
@@ -267,6 +267,8 @@ def add_place(db: Session, plan: Plan, poi_id: int) -> None:
         raise HTTPException(409, "That place is already in your plan.")
     ctx = context_of(db, plan, wider=True)
     if poi_id not in ctx.problem.places:
+        if poi_id in ctx.pois:
+            raise HTTPException(409, "That place is on this trip's avoid list. Change your trip details to add it.")
         raise HTTPException(404, "We don't have that place for this city.")
     schedule, rests = schedule_of(plan)
     spot = _insert(ctx, schedule, rests, poi_id)
@@ -294,12 +296,13 @@ def redo(db: Session, plan: Plan, j: Journey, hotel: Hotel | None, rooms: int) -
     same_days = j.out_arr.date() == now.out_arr.date() and j.back_dep.date() == now.back_dep.date()
     if same_days and used <= ctx.problem.places.keys() and not violations(replace(ctx.problem, spend_cap=None), schedule):
         return Draft(ctx, schedule, rests)
+    # A list of choices runs this once for each, so it uses fewer rounds than a new plan.
     # Keep to the chosen places unless the new times leave a longer stay to fill.
     p = ctx.problem
     if j.back_dep - j.out_arr <= now.back_dep - now.out_arr + timedelta(hours=1):
         p.places = {i: x for i, x in p.places.items() if i in used}
     p.must_see = frozenset(used & p.places.keys())
-    new = DEFAULT_SCHEDULER().schedule(p, seed=plan.id * 31).schedule
+    new = DEFAULT_SCHEDULER(generations=20).schedule(p, seed=plan.id * 31).schedule
     return Draft(ctx, new, {}, True)
 
 
@@ -322,7 +325,8 @@ def _with_journey(db: Session, plan: Plan, j: Journey) -> Draft:
     if plan.hotel:
         return redo(db, plan, j, plan.hotel, plan.rooms)
     hotels = list(db.scalars(select(Hotel).filter_by(city_id=plan.trip.city_id).order_by(Hotel.id)))
-    pois = matching(list(db.scalars(select(POI).filter_by(city_id=plan.trip.city_id))), plan.trip.interests)
+    everywhere = list(db.scalars(select(POI).filter_by(city_id=plan.trip.city_id)))
+    pois = matching(allowed(everywhere, plan.trip), plan.trip.interests)
     return redo(db, plan, j, *choose_hotel(plan.trip, j, hotels, pois))
 
 

@@ -30,6 +30,11 @@ def gap_ok(p: Problem, a, a_end: int, b, b_start: int) -> bool:
     return leg is not None and travel_slot(a_end, b_start, leg.minutes, p.lunch) is not None
 
 
+def ride_ok(p: Problem, a, b) -> bool:
+    """The traveller can refuse single rides above a length."""
+    return p.max_ride is None or p.legs[a, b].minutes <= p.max_ride
+
+
 def spend(p: Problem, schedule: Schedule) -> float:
     total = 0.0
     for visits in schedule:
@@ -58,9 +63,13 @@ def violations(p: Problem, schedule: Schedule) -> list[str]:
             out += visit_problems(v, place, window, p.lunch)
             if not gap_ok(p, prev, prev_end, v.place_id, v.start):
                 out.append(f"Not enough time to reach {place.name}")
+            elif not ride_ok(p, prev, v.place_id):
+                out.append(f"The ride to {place.name} is longer than {p.max_ride} min")
             prev, prev_end = v.place_id, v.end
         if visits and not gap_ok(p, prev, prev_end, HOTEL, window.end):
             out.append(f"Day {window.day}: not enough time to get back to the hotel")
+        elif visits and not ride_ok(p, prev, HOTEL):
+            out.append(f"Day {window.day}: the ride back to the hotel is longer than {p.max_ride} min")
     if not out and p.spend_cap is not None and spend(p, schedule) > p.spend_cap + 1e-6:
         out.append("Entry fees and local rides exceed the remaining budget")
     return out
@@ -76,6 +85,8 @@ def fit_visit(p: Problem, place: Place, window: DayWindow, prev, prev_end: int, 
         lo, hi = max(lo, bounds[0]), min(hi, bounds[1])
     leg = p.legs.get((prev, place.id))
     if leg is None or (place.id, nxt) not in p.legs:
+        return None
+    if not ride_ok(p, prev, place.id) or not ride_ok(p, place.id, nxt):
         return None
     lo = max(lo, prev_end + leg.minutes)
     starts = range(-(-lo // STEP) * STEP, hi - place.visit_min + 1, STEP)

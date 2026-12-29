@@ -2,8 +2,10 @@
 
 Measures CPU time and fitness against the number of days and the number of places, for the genetic algorithm the
 app uses, for simulated annealing, for a greedy planner that always picks the best nearby place next, and for the best of
-the 30 random schedules the genetic algorithm starts from.
-Both searches try at most 1,200 changes after their first schedules. Writes benchmark.csv, summary.csv and benchmark.png.
+the 30 random schedules the genetic algorithm starts from, and for the genetic algorithm as the base paper describes it.
+The genetic algorithm and annealing try about 2,900 changes after their first schedules, the paper's version about 960.
+The score is our own and counts long single rides, which the paper's version does not aim for. Rides are therefore
+also reported in plain minutes. Writes benchmark.csv, summary.csv and benchmark.png.
 
 Places come from the city's own data file. Counts above that add made-up places: copies of real ones moved a few
 kilometres, so they test scale and say nothing about the city. There is no spending limit and no must-see place."""
@@ -25,8 +27,9 @@ from app.clients.fixtures import FixtureRoutesClient
 from app.config import BACKEND
 from app.scheduler.annealing import AnnealingScheduler
 from app.scheduler.base import HOTEL, DayWindow, Place, Problem, minutes
-from app.scheduler.ga import GeneticScheduler
+from app.scheduler.ga import LONG_HOP, GeneticScheduler, rides
 from app.scheduler.greedy import GreedyScheduler
+from app.scheduler.paper import PaperScheduler
 from app.scheduler.validity import violations
 from app.services.budget import Rate
 from app.services.filtering import nearness
@@ -34,7 +37,7 @@ from app.services.travel import legs_between
 from scripts.datafiles import city_folder, load
 
 DAYS, PLACES = [1, 2, 3, 4, 5, 6, 7], [5, 10, 15, 20, 26, 50, 100]
-FIXED_DAYS, FIXED_PLACES, GROUP, STEPS = 3, 26, 3, 1200
+FIXED_DAYS, FIXED_PLACES, GROUP, STEPS = 3, 26, 3, 2900
 OUT = BACKEND.parent / "docs" / "benchmark"
 MONDAY = date(2027, 1, 4)
 
@@ -47,10 +50,11 @@ class FirstGeneration(GeneticScheduler):
         super().__init__(generations=0)
 
 
-SCHEDULERS = [GeneticScheduler(), AnnealingScheduler(STEPS), GreedyScheduler(), FirstGeneration()]
-LABELS = {"genetic": "Genetic algorithm", "annealing": "Simulated annealing",
+SCHEDULERS = [GeneticScheduler(), PaperScheduler(), AnnealingScheduler(STEPS), GreedyScheduler(), FirstGeneration()]
+LABELS = {"genetic": "Genetic algorithm (ours)", "paper": "Genetic algorithm (base paper)",
+          "annealing": "Simulated annealing",
           "greedy": "Greedy: best nearby place next", "random": "Best of 30 random"}
-COLOURS = {"genetic": "#007c9e", "annealing": "#ad451c", "greedy": "#b8860b", "random": "#8b6fb0"}
+COLOURS = {"genetic": "#007c9e", "paper": "#17302f", "annealing": "#ad451c", "greedy": "#b8860b", "random": "#8b6fb0"}
 
 
 def make_problem(folder: Path, n_days: int, n_places: int, seed: int) -> Problem:
@@ -87,9 +91,11 @@ def measure(folder: Path, sweep: str, n_days: int, n_places: int, seed: int) -> 
         spent = time.process_time() - start
         if problems := violations(problem, result.schedule):
             raise RuntimeError(f"{s.name} returned an invalid itinerary: {problems}")
+        hops = [m for visits in result.schedule for m in rides(problem, visits)]
         rows.append({"sweep": sweep, "days": n_days, "places": n_places, "seed": seed, "scheduler": s.name,
                      "cpu_seconds": round(spent, 4), "fitness": round(result.fitness, 4),
-                     "stops": sum(map(len, result.schedule))})
+                     "stops": sum(map(len, result.schedule)), "longest_ride": max(hops, default=0),
+                     "long_rides": sum(m > LONG_HOP for m in hops), "ride_minutes": sum(hops)})
     return rows
 
 
@@ -112,7 +118,10 @@ def summarise(rows: list[dict]) -> list[dict]:
     return [{"sweep": k[0], "days": k[1], "places": k[2], "scheduler": k[3], "runs": len(rs),
              "fitness_mean": round(fmean(r["fitness"] for r in rs), 4), "fitness_sd": spread(rs, "fitness"),
              "cpu_seconds_mean": round(fmean(r["cpu_seconds"] for r in rs), 4), "cpu_seconds_sd": spread(rs, "cpu_seconds"),
-             "stops_mean": round(fmean(r["stops"] for r in rs), 2)} for k, rs in groups.items()]
+             "stops_mean": round(fmean(r["stops"] for r in rs), 2),
+             "longest_ride_mean": round(fmean(r["longest_ride"] for r in rs), 1),
+             "long_rides_per_day": round(fmean(r["long_rides"] / r["days"] for r in rs), 2),
+             "ride_minutes_per_day": round(fmean(r["ride_minutes"] / r["days"] for r in rs), 1)} for k, rs in groups.items()]
 
 
 def write(path: Path, rows: list[dict]) -> None:
@@ -128,7 +137,8 @@ def publish(path: Path, summary: list[dict], rows: list[dict]) -> None:
     for r in rows:
         draws[r["sweep"], r["days"], r["places"], r["seed"]][r["scheduler"]] = float(r["fitness"])
     wins = {s.name: sum(d["genetic"] > d[s.name] for d in draws.values()) for s in SCHEDULERS if s.name != "genetic"}
-    keep = ("sweep", "days", "places", "scheduler", "fitness_mean", "fitness_sd", "cpu_seconds_mean", "stops_mean")
+    keep = ("sweep", "days", "places", "scheduler", "fitness_mean", "fitness_sd", "cpu_seconds_mean", "stops_mean",
+            "longest_ride_mean", "long_rides_per_day", "ride_minutes_per_day")
     out = {"runs": summary[0]["runs"], "draws": len(draws), "wins": wins, "rows": [{k: r[k] for k in keep} for r in summary]}
     path.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
 

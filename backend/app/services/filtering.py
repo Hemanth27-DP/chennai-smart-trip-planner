@@ -2,7 +2,7 @@
 from statistics import fmean
 
 from ..clients.base import PlacesClient, haversine_km
-from ..models import POI, Hotel
+from ..models import POI, Hotel, Trip
 from ..scheduler.base import Place, minutes
 from .budget import rooms_needed
 
@@ -13,6 +13,31 @@ def nearness(km: float) -> float:
 
 def matching(pois: list[POI], interests: list[str]) -> list[POI]:
     return [p for p in pois if p.category in interests]
+
+
+def refused(trip: Trip) -> set[str]:
+    """Types of place that someone in the group asked to avoid. One person's no counts for everyone."""
+    return set(trip.avoid_categories or []) | {c for t in trip.travellers or [] for c in t["avoid"]}
+
+
+def allowed(pois: list[POI], trip: Trip) -> list[POI]:
+    no, places = refused(trip), set(trip.avoid_poi_ids or [])
+    return [p for p in pois if p.category not in no and p.id not in places]
+
+
+def take_turns(places: list[Place], likes: list[set[str]]) -> list[Place]:
+    """Each traveller in turn gets the best place left that they like, so that nobody's interests miss the shortlist."""
+    out, left = [], list(places)
+    while left:
+        before = len(left)
+        for mine in likes:
+            pick = next((p for p in left if p.category in mine), None)
+            if pick:
+                out.append(pick)
+                left.remove(pick)
+        if len(left) == before:
+            break
+    return out + left
 
 
 def pick_hotel(hotels: list[Hotel], tier: str, group: int, nights: int, affordable: float,
@@ -38,7 +63,7 @@ def pick_hotel(hotels: list[Hotel], tier: str, group: int, nights: int, affordab
 
 
 def shortlist(pois: list[POI], client: PlacesClient, base: tuple[float, float], limit: int,
-              must_see: set[int]) -> list[Place]:
+              must_see: set[int], likes: list[set[str]] | None = None) -> list[Place]:
     """Rank by rating and closeness to the hotel, then keep the best `limit`."""
     places = []
     for p in pois:
@@ -50,4 +75,7 @@ def shortlist(pois: list[POI], client: PlacesClient, base: tuple[float, float], 
                             {d: [(minutes(a), minutes(b)) for a, b in iv] for d, iv in hours.items()},
                             p.visit_min, p.visit_max, p.entry_fee))
     places.sort(key=lambda x: (x.id not in must_see, -x.score, x.id))
+    if likes:
+        first = [p for p in places if p.id in must_see]
+        places = first + take_turns(places[len(first):], likes)
     return places[:max(limit, len(must_see))]

@@ -184,6 +184,10 @@ class Trip(Base):
     must_see_poi_ids: Mapped[list] = mapped_column(JSON, default=list)
     hotel_tier: Mapped[str] = mapped_column(String(20), default="any")
     preferences: Mapped[dict] = mapped_column(JSON)
+    avoid_categories: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")
+    avoid_poi_ids: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")
+    max_ride_min: Mapped[int | None] = mapped_column(Integer)  # longest single ride; null = any length
+    travellers: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")  # [{name, interests, avoid}]
     status: Mapped[str] = mapped_column(String(20), default="draft")  # draft | confirmed | completed
     confirmed_plan_id: Mapped[int | None] = mapped_column(Integer)
     unavailable_modes: Mapped[list] = mapped_column(JSON, default=list)
@@ -205,6 +209,8 @@ class Plan(Base):
     rooms: Mapped[int] = mapped_column(Integer, default=0)
     nights: Mapped[int] = mapped_column(Integer, default=0)
     edited: Mapped[bool] = mapped_column(Boolean, server_default=false(), default=False)  # changed by the traveller
+    changes: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")  # replans during the trip: [{at, text}]
+    skipped_poi_ids: Mapped[list] = mapped_column(JSON, default=list, server_default="[]")
     outbound_option_id: Mapped[int] = mapped_column(ForeignKey("transport_options.id"))
     return_option_id: Mapped[int] = mapped_column(ForeignKey("transport_options.id"))
 
