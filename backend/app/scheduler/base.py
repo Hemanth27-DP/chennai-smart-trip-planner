@@ -61,6 +61,8 @@ class Weights:
     free_time: float = 0.2
     variety: float = 0.4
     fewer_transfers: float = 1.0
+    short_hops: float = 0.5  # against single long rides, which the total riding time alone does not catch
+    fairness: float = 1.0  # only counts when travellers gave their own interests
 
 
 @dataclass
@@ -73,6 +75,8 @@ class Problem:
     spend_cap: float | None = None  # entry fees + local rides; None = no cap
     must_see: frozenset[int] = frozenset()
     weights: Weights = field(default_factory=Weights)
+    travellers: tuple[frozenset[str], ...] = ()  # what each traveller likes; empty = one shared set
+    max_ride: int | None = None  # longest single ride in minutes; None = any length
 
 
 @dataclass

@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { api, type Direction, type Item, type Place, type Plan } from '../api/client'
 import { BudgetBar, Costs } from '../components/Costs'
+import { DayOf } from '../components/DayOf'
 import { ClipDialog } from '../components/Clip'
 import { GuideDialog } from '../components/GuideDialog'
 import { Icon, type IconName } from '../components/Icon'
@@ -11,7 +12,7 @@ import { PlacePhoto } from '../components/Photo'
 import { AddDialog, HotelDialog, ModeSwitch, SwapDialog, TransportDialog } from '../components/EditDialogs'
 import { ErrorState, Est, FormError, Loading, Sample } from '../components/ui'
 import { copy } from '../copy'
-import { addDays, formatDay, formatLongDay, formatTime, money } from '../format'
+import { addDays, duration, formatDay, formatLongDay, formatTime, money } from '../format'
 
 type Open = { kind: 'guide'; place: Place } | { kind: 'clip'; place: Place } | { kind: 'hotel' } | { kind: 'add' } | { kind: 'swap'; item: Item } | { kind: 'transport'; direction: Direction } | null
 
@@ -100,13 +101,15 @@ export function PlanPage() {
             </div>
           </section>
         )}
+        {p.trip_status !== 'completed' && <DayOf plan={p} />}
         <div className="grid items-start gap-10 lg:grid-cols-[1fr_21rem]">
           <div>
             <FormError error={rest.error} />
             {days.map((d) => (
               <Day key={d} day={d} date={dateOf(d)} serviceOf={(i) => (i.start === p.outbound.departs ? p.outbound : p.inbound).name} mode={p.transport_mode} items={p.items.filter((i) => i.day === d)}
-                draft={draft} busy={saving} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
+                from={p.hotel ? copy.plan.yourHotel : copy.plan.yourStart} draft={draft} busy={saving} outboundStart={p.outbound.departs} open={setOpen} rest={(i) => rest.mutate(i)} />
             ))}
+            <Shares plan={p} />
             <Checks plan={p} />
             <p className="mt-6 text-muted">{(p.outbound.source === 'timetable' || p.inbound.source === 'timetable') && copy.plan.timetable}</p>
           </div>
@@ -162,18 +165,54 @@ function Checks({ plan }: { plan: Plan }) {
   )
 }
 
-function Day({ day, date, serviceOf, mode, items, draft, busy, outboundStart, open, rest }: {
-  day: number; date: string; serviceOf: (i: Item) => string; mode: string; items: Item[]; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
+/** How many of the stops suit each traveller, when they chose separately. */
+function Shares({ plan }: { plan: Plan }) {
+  if (!plan.travellers.length) return null
+  return (
+    <section className="panel mb-6 p-5 sm:p-6" aria-labelledby="shares">
+      <h2 id="shares">{copy.plan.sharesTitle}</h2>
+      <ul className="mt-4 space-y-3">
+        {plan.travellers.map((t) => (
+          <li key={t.name}>
+            <p><strong>{t.name}</strong> {copy.plan.share(t.liked, t.stops)}</p>
+            <div aria-hidden="true" className="mt-1 h-2 overflow-hidden rounded-full bg-sand"><div className="h-full bg-bay-700" style={{ width: `${t.stops ? (100 * t.liked) / t.stops : 0}%` }} /></div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+const lasts = (i: Item) => (Date.parse(`${i.end}Z`) - Date.parse(`${i.start}Z`)) / 60_000
+
+/** For each place, how far it is from the stop before it. */
+function rides(items: Item[], from: string) {
+  const out = new Map<number, string>()
+  let [last, ride] = [from, 0]
+  for (const i of items) {
+    if (i.type === 'transfer') ride = lasts(i)
+    if (i.type !== 'poi') continue
+    if (ride) out.set(i.id, copy.plan.away(duration(ride), last))
+    last = i.label
+  }
+  return out
+}
+
+function Day({ day, date, serviceOf, mode, items, from, draft, busy, outboundStart, open, rest }: {
+  day: number; date: string; serviceOf: (i: Item) => string; mode: string; items: Item[]; from: string; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
 }) {
+  const away = rides(items, from)
+  const legs = items.filter((i) => i.type === 'transfer').map(lasts)
   return (
     <section className="mb-10" aria-labelledby={`day-${day}`}>
       <h2 id={`day-${day}`}>
         {day === 0 ? copy.plan.travelDay : copy.plan.day(day)}
         <span className="ml-3 font-sans text-lg text-muted">{formatLongDay(date)}</span>
       </h2>
+      {away.size > 0 && <p className="mt-1 text-base text-muted">{copy.plan.dayRides(duration(legs.reduce((a, b) => a + b, 0)), duration(Math.max(...legs)))}</p>}
       <ol className="mt-5">
         {items.map((i) => (
-          <Stop key={i.id} item={i} service={i.type === 'intercity' ? serviceOf(i) : undefined} mode={mode} draft={draft} busy={busy} outboundStart={outboundStart} open={open} rest={rest} />
+          <Stop key={i.id} item={i} away={away.get(i.id)} service={i.type === 'intercity' ? serviceOf(i) : undefined} mode={mode} draft={draft} busy={busy} outboundStart={outboundStart} open={open} rest={rest} />
         ))}
       </ol>
       {day > 0 && !items.some((i) => i.type === 'poi') && <p className="mt-2 text-muted">{copy.plan.empty}</p>}
@@ -190,8 +229,8 @@ const TONE: Record<Item['type'], string> = {
   transfer: 'bg-sand text-muted',
 }
 
-function Stop({ item: i, service, mode, draft, busy, outboundStart, open, rest }: {
-  item: Item; service?: string; mode: string; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
+function Stop({ item: i, away, service, mode, draft, busy, outboundStart, open, rest }: {
+  item: Item; away?: string; service?: string; mode: string; draft: boolean; busy: boolean; outboundStart: string; open: (o: Open) => void; rest: (i: Item) => void
 }) {
   const c = copy.plan
   const small = i.type === 'transfer'
@@ -214,6 +253,7 @@ function Stop({ item: i, service, mode, draft, busy, outboundStart, open, rest }
               {i.cost > 0 && <span className="text-ink">{money(i.cost)}</span>}
             </p>
             <h3>{i.label}</h3>
+            {away && <p className="flex items-center gap-1.5 text-base font-semibold text-clay-dark"><Icon name="cab" className="size-4" /> {away} <Est /></p>}
             {service && <p className="font-semibold">{service}</p>}
             <p className="text-muted">
               {i.detail}

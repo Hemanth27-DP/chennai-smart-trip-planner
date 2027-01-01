@@ -8,6 +8,7 @@
 - [x] 5b Place Guide Video and Listen tabs behind a feature flag, TTS script, blob storage
 - [x] 8 All India to Tamil Nadu: 57 starting cities, 10 destinations, live prices, changes to transport, hotel and places, email codes, clips, logo
 - [x] 9 Second brief, first part: believable sample fares, 20 places in every city, independent plan check, Method page, changes after choosing
-- [ ] 10 Second brief, rest: stronger genetic algorithm, re-plan one day, migrations, login limits, checked data
+- [x] 11 Beyond the base paper: short rides, avoid list, each traveller's interests, replanning on the day
+- [ ] 10 Second brief, rest: migrations, login limits, checked data
 - [ ] 6 Deploy to a free cloud (the owner put Azure on hold on 25 December 2026)
 - [x] 7 Simulated Annealing, benchmark script, feedback form

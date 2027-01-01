@@ -4,7 +4,8 @@ AI-Based Personalized Itinerary Generation with Budget-Aware Planning and Guided
 
 Choose where you start (any state in India), one of 10 Tamil Nadu cities, your dates, group size, budget and interests. The
 lowest price shows as you type. You get one budget-checked plan per way of travelling (train, bus, flight), can change the
-transport, hotel and places with the total updating each time, and then follow a booking checklist.
+transport, hotel and places with the total updating each time, and then follow a booking checklist. You can list things to avoid,
+give each traveller their own interests, and replan the rest of a day when you run late.
 
 **All fares, hotels, opening hours and entry fees are unverified sample data.** Train names and times come from a [public
 copy of the Indian Railways timetable](https://github.com/datameet/railways) from around 2016 and may be out of date.

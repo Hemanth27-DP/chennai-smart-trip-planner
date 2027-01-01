@@ -17,6 +17,7 @@ from ..schemas import (
     PlanOut,
     PlanSummary,
     TransportOut,
+    TravellerShare,
     TripDetail,
     TripIn,
     TripOut,
@@ -82,8 +83,13 @@ def apply_inputs(db: Session, trip: Trip, data: TripIn) -> Trip:
     if data.origin not in [o["name"] for o in city.origins]:
         raise HTTPException(422, "We don't have transport from that city yet.")
     known = {i["slug"] for i in city.interests}
-    if not set(data.interests) <= known:
+    asked = {*data.interests, *data.avoid_categories, *(c for t in data.travellers for c in [*t.interests, *t.avoid])}
+    if not asked <= known:
         raise HTTPException(422, "Choose interests from the list.")
+    if data.avoid_poi_ids:
+        ours = set(db.scalars(select(POI.id).where(POI.id.in_(data.avoid_poi_ids), POI.city_id == city.id)))
+        if ours != set(data.avoid_poi_ids):
+            raise HTTPException(422, "Choose places to avoid from this destination.")
     now = clock.now_in(city.timezone)
     problem = date_problem(data, now)
     if problem:
@@ -149,7 +155,13 @@ def _summary(plan: Plan) -> dict:
                 hotel=HotelOut.model_validate(plan.hotel) if plan.hotel else None,
                 outbound=transport_out(j.out, j.out_dep, j.out_arr), inbound=transport_out(j.back, j.back_dep, j.back_arr),
                 places=[PlaceOut.model_validate(i.poi) for i in plan.items if i.type == "poi"],
-                costs=cost_groups(plan))
+                costs=cost_groups(plan), travellers=_shares(plan))
+
+
+def _shares(plan: Plan) -> list[TravellerShare]:
+    kinds = [i.poi.category for i in plan.items if i.type == "poi"]
+    return [TravellerShare(name=t["name"], interests=t["interests"], stops=len(kinds),
+                           liked=sum(k in t["interests"] for k in kinds)) for t in plan.trip.travellers]
 
 
 def plan_summary(plan: Plan) -> PlanSummary:
@@ -159,7 +171,7 @@ def plan_summary(plan: Plan) -> PlanSummary:
 def plan_out(db: Session, plan: Plan) -> PlanOut:
     db.expire(plan, ["items"])  # reload in time order after an edit
     return PlanOut(**_summary(plan), budget=plan.trip.budget, group_size=plan.trip.group_size,
-                   trip_status=plan.trip.status, checks=check(db, plan),
+                   trip_status=plan.trip.status, changes=plan.changes, checks=check(db, plan),
                    items=[ItemOut.model_validate(i) for i in plan.items])
 
 

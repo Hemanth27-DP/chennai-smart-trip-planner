@@ -87,6 +87,24 @@ def _out_of_order(plan: Plan, visits: list[PlanItem], arrive: datetime, depart: 
     return out
 
 
+def _unwanted(plan: Plan, visits: list[PlanItem], items: list[PlanItem]) -> list[str] | None:
+    """What the group asked to avoid, or None when they asked for nothing."""
+    trip = plan.trip
+    kinds = {*trip.avoid_categories, *(c for t in trip.travellers for c in t["avoid"])}
+    if not kinds and not trip.avoid_poi_ids and not trip.max_ride_min:
+        return None
+    out = [f"{v.label} is something you asked to avoid." for v in visits
+           if v.poi.category in kinds or v.poi_id in trip.avoid_poi_ids]
+    rides = [i for i in items if i.type == "transfer"]
+    if plan.hotel:
+        rides = rides[1:-1]  # the rides from and to the station or airport can't be avoided
+    for r in rides if trip.max_ride_min else []:
+        took = int((r.end - r.start).total_seconds() // 60)
+        if took > trip.max_ride_min:
+            out.append(f"{r.label} takes {took} minutes, over your limit of {trip.max_ride_min}.")
+    return out
+
+
 def check(db: Session, plan: Plan) -> list[PlanCheck]:
     items = sorted(plan.items, key=lambda i: (i.start, i.end))
     visits, travel = [i for i in items if i.type == "poi"], [i for i in items if i.type == "intercity"]
@@ -97,12 +115,13 @@ def check(db: Session, plan: Plan) -> list[PlanCheck]:
         over.append("The lines don't add up to the total.")
     found = {"open": _closed(db, visits), "length": _wrong_length(visits),
              "travel": _too_tight(db, plan, visits, arrive, depart),
-             "order": _out_of_order(plan, visits, arrive, depart), "budget": over}
-    return [PlanCheck(key=k, ok=not p, problems=p) for k, p in found.items()]
+             "order": _out_of_order(plan, visits, arrive, depart), "avoid": _unwanted(plan, visits, items), "budget": over}
+    return [PlanCheck(key=k, ok=not p, problems=p) for k, p in found.items() if p is not None]
 
 
 def require_sound(db: Session, plan: Plan) -> None:
-    """Refuse to save a plan that breaks a rule. Going over the budget is allowed, because the plan says so."""
-    bad = [p for c in check(db, plan) if c.key != "budget" for p in c.problems]
+    """Refuse to save a plan that breaks a rule. Going over the budget is allowed, because the plan says so.
+    So is a ride over the group's limit, which can only come from the traveller taking out a stop."""
+    bad = [p for c in check(db, plan) if c.key not in ("budget", "avoid") for p in c.problems]
     if bad:
         raise RuntimeError(f"The plan failed its check: {bad}")

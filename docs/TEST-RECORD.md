@@ -77,6 +77,19 @@ Photos: 170 of 201 places. Descriptions: 184 of 201. Videos: 27.
 
 The demos are in `backend/tests/test_demos.py`.
 
+## Beyond the base paper (29 December 2026)
+
+| Check | Result | Seen |
+|---|---|---|
+| Backend tests | Pass | 247 |
+| Browser tests, desktop and phone, with accessibility scans | Pass | 10 flows on each |
+| Avoided types and places | Pass | never planned, never offered as a swap or an addition |
+| Ride limit of 30 minutes, Chennai and Ooty | Pass | no ride between stops is longer |
+| Three travellers with different interests | Pass | everyone gets at least one stop they like |
+| Running late and skipping, every 2 hours of a trip | Pass | nothing overlaps, stops already begun never change |
+| Saving a delay on the day | Pass | with the clock set to the trip; the plan passes its check |
+| A database made by the version before | Pass | trips and plans open as before |
+
 ## Not tested
 
 - Live Google calls (places, travel times, photos, 360°): no keys yet.

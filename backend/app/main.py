@@ -8,7 +8,7 @@ from fastapi.staticfiles import StaticFiles
 from . import models  # noqa: F401
 from .config import get_settings
 from .db import SessionLocal, create_tables
-from .routers import account, booking, edits, feedback, guide, reference, trips
+from .routers import account, booking, edits, feedback, guide, live, reference, trips
 from .services.seeding import DATA, seed_if_changed
 
 
@@ -27,7 +27,7 @@ def create_app() -> FastAPI:
                   generate_unique_id_function=lambda r: r.name)
     app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in s.cors_origins.split(",") if o.strip()],
                        allow_methods=["*"], allow_headers=["Authorization", "Content-Type"])
-    for module in (account, reference, trips, edits, booking, guide, feedback):
+    for module in (account, reference, trips, edits, live, booking, guide, feedback):
         app.include_router(module.router)
     Path(s.audio_dir).mkdir(parents=True, exist_ok=True)
     app.mount("/media/audio", StaticFiles(directory=s.audio_dir), name="audio")

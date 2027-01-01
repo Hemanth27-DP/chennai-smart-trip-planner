@@ -397,6 +397,46 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/plans/{plan_id}/today": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Today
+         * @description What is on now and next. Before the trip, `at` shows any moment of it as practice.
+         */
+        get: operations["today"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/plans/{plan_id}/replan": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Replan
+         * @description Work out the rest of the day again after a delay or a skipped stop. Saved only when asked.
+         */
+        post: operations["replan"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/plans/{plan_id}/confirm": {
         parameters: {
             query?: never;
@@ -646,6 +686,19 @@ export interface components {
             details: components["schemas"]["DetailLine"][];
             /** Done */
             done: boolean;
+        };
+        /**
+         * ChangeOut
+         * @description A replan made during the trip.
+         */
+        ChangeOut: {
+            /**
+             * At
+             * Format: date-time
+             */
+            at: string;
+            /** Text */
+            text: string;
         };
         /** CityOut */
         CityOut: {
@@ -1045,6 +1098,21 @@ export interface components {
             /** Reason */
             reason: string;
         };
+        /** MovedStop */
+        MovedStop: {
+            /** Label */
+            label: string;
+            /**
+             * Was
+             * Format: date-time
+             */
+            was: string;
+            /**
+             * Now
+             * Format: date-time
+             */
+            now: string;
+        };
         /** OriginOut */
         OriginOut: {
             /** Name */
@@ -1119,7 +1187,7 @@ export interface components {
              * Key
              * @enum {string}
              */
-            key: "open" | "length" | "travel" | "order" | "budget";
+            key: "open" | "length" | "travel" | "order" | "avoid" | "budget";
             /** Ok */
             ok: boolean;
             /** Problems */
@@ -1152,6 +1220,13 @@ export interface components {
             places: components["schemas"]["PlaceOut"][];
             /** Costs */
             costs: components["schemas"]["CostGroup"][];
+            /**
+             * Travellers
+             * @description Empty when the group shares one set of interests
+             */
+            travellers: components["schemas"]["TravellerShare"][];
+            /** Changes */
+            changes: components["schemas"]["ChangeOut"][];
             /** Checks */
             checks: components["schemas"]["PlanCheck"][];
             /** Budget */
@@ -1193,6 +1268,11 @@ export interface components {
             places: components["schemas"]["PlaceOut"][];
             /** Costs */
             costs: components["schemas"]["CostGroup"][];
+            /**
+             * Travellers
+             * @description Empty when the group shares one set of interests
+             */
+            travellers: components["schemas"]["TravellerShare"][];
         };
         /** Preferences */
         Preferences: {
@@ -1216,6 +1296,11 @@ export interface components {
              * @default 1
              */
             fewer_transfers: number;
+            /**
+             * Short Hops
+             * @default 0.5
+             */
+            short_hops: number;
         };
         /**
          * QuoteIn
@@ -1319,6 +1404,95 @@ export interface components {
             /** Message */
             message: string;
         };
+        /** ReplanIn */
+        ReplanIn: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "late" | "skip";
+            /**
+             * Minutes
+             * @description How late the group is. Only for late
+             * @default 30
+             */
+            minutes: number;
+            /**
+             * Item Id
+             * @description The stop to leave out. Only for skip
+             */
+            item_id?: number | null;
+            /**
+             * At
+             * @description Practice: the moment to pretend it is. Saving: `now` from the preview
+             */
+            at?: string | null;
+            /**
+             * Save
+             * @default false
+             */
+            save: boolean;
+        };
+        /** ReplanOut */
+        ReplanOut: {
+            /** Practice */
+            practice: boolean;
+            /** Saved */
+            saved: boolean;
+            /**
+             * Now
+             * Format: date-time
+             */
+            now: string;
+            /** Day */
+            day: number;
+            /**
+             * Unchanged
+             * @description The rest of the day still works as planned
+             */
+            unchanged: boolean;
+            /** Items */
+            items: components["schemas"]["ReplanStop"][];
+            /** Moved */
+            moved: components["schemas"]["MovedStop"][];
+            /** Dropped */
+            dropped: string[];
+            /** Added */
+            added: string[];
+            /** Cost Change */
+            cost_change: number;
+            /** Warning */
+            warning: string | null;
+        };
+        /** ReplanStop */
+        ReplanStop: {
+            /**
+             * Start
+             * Format: date-time
+             */
+            start: string;
+            /**
+             * End
+             * Format: date-time
+             */
+            end: string;
+            /**
+             * Type
+             * @enum {string}
+             */
+            type: "poi" | "transfer" | "rest" | "hotel" | "intercity";
+            /** Label */
+            label: string;
+            /** Detail */
+            detail: string;
+            /** Cost */
+            cost: number;
+            /**
+             * State
+             * @enum {string}
+             */
+            state: "past" | "same" | "moved" | "new";
+        };
         /** SignupIn */
         SignupIn: {
             /** Name */
@@ -1340,6 +1514,53 @@ export interface components {
         SwapIn: {
             /** Poi Id */
             poi_id: number;
+        };
+        /**
+         * TodayOut
+         * @description Where the group should be now, by the clock. Nobody's position is tracked.
+         */
+        TodayOut: {
+            /**
+             * Phase
+             * @enum {string}
+             */
+            phase: "before" | "during" | "after";
+            /**
+             * Practice
+             * @description True = the trip hasn't started or this plan isn't chosen, so nothing can be saved
+             */
+            practice: boolean;
+            /**
+             * Now
+             * Format: date-time
+             * @description Wall-clock time in the city
+             */
+            now: string;
+            /**
+             * First
+             * Format: date-time
+             * @description Arrival in the city
+             */
+            first: string;
+            /**
+             * Last
+             * Format: date-time
+             * @description Departure from the city
+             */
+            last: string;
+            /** Day */
+            day: number | null;
+            /**
+             * Here
+             * @description The last stop that has started today
+             */
+            here: string | null;
+            next: components["schemas"]["ItemOut"] | null;
+            /**
+             * Ahead
+             * @description Places still to come today, which can be skipped
+             */
+            ahead: components["schemas"]["ItemOut"][];
         };
         /** TokenOut */
         TokenOut: {
@@ -1429,6 +1650,38 @@ export interface components {
             /** Option Id */
             option_id: number;
         };
+        /**
+         * Traveller
+         * @description One person's own likes and dislikes. A name or nickname is only a label for the plan.
+         */
+        Traveller: {
+            /** Name */
+            name: string;
+            /** Interests */
+            interests: string[];
+            /**
+             * Avoid
+             * @default []
+             */
+            avoid: string[];
+        };
+        /**
+         * TravellerShare
+         * @description How much of the plan suits one traveller.
+         */
+        TravellerShare: {
+            /** Name */
+            name: string;
+            /** Interests */
+            interests: string[];
+            /**
+             * Liked
+             * @description Stops of a type this traveller likes
+             */
+            liked: number;
+            /** Stops */
+            stops: number;
+        };
         /** TripDetail */
         TripDetail: {
             /** Id */
@@ -1467,6 +1720,14 @@ export interface components {
              */
             hotel_tier: "any" | "budget" | "mid" | "premium";
             preferences: components["schemas"]["Preferences"];
+            /** Avoid Categories */
+            avoid_categories: string[];
+            /** Avoid Poi Ids */
+            avoid_poi_ids: number[];
+            /** Max Ride Min */
+            max_ride_min: number | null;
+            /** Travellers */
+            travellers: components["schemas"]["Traveller"][];
             /**
              * Status
              * @enum {string}
@@ -1541,10 +1802,33 @@ export interface components {
              *       "density": 0.8,
              *       "free_time": 0.2,
              *       "variety": 0.4,
-             *       "fewer_transfers": 1
+             *       "fewer_transfers": 1,
+             *       "short_hops": 0.5
              *     }
              */
             preferences: components["schemas"]["Preferences"];
+            /**
+             * Avoid Categories
+             * @description Types of place that are never planned or offered
+             * @default []
+             */
+            avoid_categories: string[];
+            /**
+             * Avoid Poi Ids
+             * @default []
+             */
+            avoid_poi_ids: number[];
+            /**
+             * Max Ride Min
+             * @description Longest single ride. null = any length
+             */
+            max_ride_min?: number | null;
+            /**
+             * Travellers
+             * @description Leave empty for one shared set of interests. Otherwise interests is worked out from these: everything someone likes and nobody avoids
+             * @default []
+             */
+            travellers: components["schemas"]["Traveller"][];
         };
         /** TripOut */
         TripOut: {
@@ -1584,6 +1868,14 @@ export interface components {
              */
             hotel_tier: "any" | "budget" | "mid" | "premium";
             preferences: components["schemas"]["Preferences"];
+            /** Avoid Categories */
+            avoid_categories: string[];
+            /** Avoid Poi Ids */
+            avoid_poi_ids: number[];
+            /** Max Ride Min */
+            max_ride_min: number | null;
+            /** Travellers */
+            travellers: components["schemas"]["Traveller"][];
             /**
              * Status
              * @enum {string}
@@ -2798,6 +3090,110 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["PlanOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    today: {
+        parameters: {
+            query?: {
+                at?: string | null;
+            };
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TodayOut"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Conflict */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorOut"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    replan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                plan_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReplanIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReplanOut"];
                 };
             };
             /** @description Not Found */

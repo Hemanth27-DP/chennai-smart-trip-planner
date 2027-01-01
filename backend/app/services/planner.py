@@ -24,7 +24,7 @@ from ..scheduler.ga import GeneticScheduler
 from ..scheduler.validity import travel_slot, violations
 from .budget import Rate
 from .checks import require_sound
-from .filtering import matching, pick_hotel, shortlist
+from .filtering import allowed, matching, pick_hotel, shortlist
 from .journeys import Journey, best_journey, journey
 from .travel import legs_between
 
@@ -103,15 +103,17 @@ def build_context(db: Session, trip: Trip, j: Journey, hotel: Hotel | None, room
     base = (hotel.lat, hotel.lng) if hotel else (hub_in["lat"], hub_in["lng"])
     must = set(trip.must_see_poi_ids or [])
     pois = {p.id: p for p in _load(db, POI, trip)}
+    wanted = [p for p in pois.values() if p.id in keep or p in allowed([p], trip)]
     routes = routes_client(db, city)
     limit, asked = MAX_PLACES[routes.source], must | set(keep)
     if only is not None:
         choice = [pois[i] for i in only]
     elif wider and routes.source == "fixture":
-        choice, limit = list(pois.values()), len(pois)
+        choice, limit = wanted, len(pois)
     else:
-        choice = [p for p in pois.values() if p.category in trip.interests or p.id in asked]
-    places = shortlist(choice, places_client(db), base, limit, asked)
+        choice = [p for p in wanted if p.category in trip.interests or p.id in asked]
+    likes = [set(t["interests"]) for t in trip.travellers or []]
+    places = shortlist(choice, places_client(db), base, limit, asked, likes)
 
     points = {HOTEL: base, HUB_IN: (hub_in["lat"], hub_in["lng"]), HUB_OUT: (hub_out["lat"], hub_out["lng"])}
     points |= {p.id: (pois[p.id].lat, pois[p.id].lng) for p in places}
@@ -126,7 +128,8 @@ def build_context(db: Session, trip: Trip, j: Journey, hotel: Hotel | None, room
         places={p.id: p for p in places}, days=_windows(trip, j, legs, hotel is not None), legs=legs,
         lunch=(minutes(city.planning["lunch_start"]), minutes(city.planning["lunch_end"])),
         group=trip.group_size, spend_cap=left if left > 0 else None,
-        must_see=frozenset(must & {p.id for p in places}), weights=Weights(**trip.preferences))
+        must_see=frozenset(must & {p.id for p in places}), weights=Weights(**trip.preferences),
+        travellers=tuple(frozenset(x) for x in likes), max_ride=trip.max_ride_min)
     return Context(trip, j, hotel, rooms, problem, pois)
 
 
@@ -229,7 +232,7 @@ def generate(db: Session, trip: Trip, scheduler: Scheduler | None = None) -> Non
     """One plan per transport mode sold from the origin. Replaces any earlier plans for the trip."""
     scheduler = scheduler or DEFAULT_SCHEDULER()
     options, hotels = transport_for(db, trip), _load(db, Hotel, trip)
-    pois = matching(_load(db, POI, trip), trip.interests)
+    pois = matching(allowed(_load(db, POI, trip), trip), trip.interests)
     trip.plans.clear()
     db.flush()
     unavailable = []
